@@ -1,0 +1,157 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/SHO_J.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "SHO": {
+    "signature": "messy hair with one tall spiky tuft on top and short spikes at the sides, huge eyes, a small 7-year-old boy (one of the two smallest kids); the same child as the fifth child from the left in story/character_lineup_raw.png. His cardigan tied at the waist and untied shoelace belong to the school outfit and are not expected here; his gap-tooth grin shows only when the mouth is open.",
+    "action": "standing straight, full body, front view, arms slightly away from the body, both wrists and both knees visible, nothing in the hands",
+    "emotion": "calm friendly neutral expression",
+    "outfit": "team outfit: a plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, knee socks, sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "Independent reader who never saw the request: One person. A slim, small boy of roughly 6-9 years with an oversized head (about 3.3 heads tall, not counting the hair spike), thin arms and short legs. Full body, straight front view, standing upright in a symmetric reference-sheet stance: feet a little wider than the shoulders with toes turned outward, legs straight, arms hanging slightly away from the body with elbows slightly bent, both hands clenched into fists at hip level, head upright, looking straight ahead. Hair: short, messy, spiky, outline only; one very tall flame-shaped cowlick tuft straight up from the crown, forked into a tall main tip and a shorter second tip on the viewer's right; jagged pointed spikes fan out, about three to four on each side; about four pointed bang locks, the longest central one coming down to a point between the eyes; side locks in front of each ear and two small triangular tufts below each ear. Head accessories: none - no headband, hat, clips, glasses, bandage or plaster, nothing behind either ear. Expression: big, happy open-mouth grin with wide bright eyes looking straight at the viewer and light blush strokes on both cheeks; reads as cheerful, energetic and eager/confident. Face: round child's face, two large round eyes (upper half of each iris solid black with one white highlight), thick hollow eyebrows partly hidden under the bangs, tiny hook-shaped nose, wide D-shaped open mouth left blank white inside (no tongue, no tooth divisions) with one small triangular tooth/fang notch at the viewer's-right corner. Clothing: plain short-sleeved crew-neck T-shirt with a double-line ribbed collar and armhole seam lines, untucked, with one large plain five-pointed star, outline only, centred on the chest; loose plain shorts ending just above the knees; plain crew socks to mid-shin; low-top lace-up sneakers with no logo. No jacket, belt, wristbands, bag or other accessories. Holding: nothing; both hands are empty closed fists drawn as simple mitten shapes with one thumb bump each and no separately countable fingers; nothing extra, fused or malformed. Limbs fine. Solid black: only the upper half of each iris (about 20 x 15 px each); hair, shirt, star, shorts, socks and shoes are all outline only. Text or symbols: only the outline star; no letters, numbers, signature, watermark or logo; under magnification the thumb-fold loop on each fist and the notch between the shorts legs look a little like a letter A but are not real text. Background: completely blank near-white with no scenery, ground line, shadow, frame or stray marks; single figure centred, tight vertical framing (hair tip about 19 px from the top edge, shoe soles about 27 px from the bottom edge of the 816 x 1024 image). Oddities: rough, hard-edged thin white slivers inside thick black lines in four places (under the chin on the neck, along the shirt hem on the viewer's right, under the hem of each shorts leg) that look like small shadow fills crudely whitened out; the sliver under the chin leaves a double line across the very short neck that could be misread as a thin band around the neck, and there are tiny loop-like holes where the neck sides meet the collar; the neck is almost absent (the reader's report was cut off at this point).",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "SHO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "SHO": {
+    "action_ok": true,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "EMOTION: a wide open-mouth happy grin with huge bright eyes, blush strokes and clenched fists - friendly, but excited and eager, not the calm neutral face a reference sheet needs; it is the open grin of the seed crop, only a little smaller (the mouth is blank inside with one small corner tooth, so the gap between the teeth of the base design is not drawn either). POSE: right - full body, front view, standing straight, arms away from the body, both wrists and both knees visible, empty hands, no props. OUTFIT: the team outfit is right - plain short-sleeved T-shirt with one big five-pointed outline star, loose shorts ending just above the knees, low-top sneakers with both laces tied; cardigan and necktie are gone; one small difference: short crew socks (lower shin) instead of the knee socks in the description, the same socks as his base design. IDENTITY: clearly the same child as the fifth child of the base lineup - tall forked tuft, three to four side spikes each side, long centre bang, ear tufts, same eyes, face and small build; nothing borrowed from another character (no headband, wristband, bandage or pencil). SOLID BLACK: only the two small pupils (lineart.py check: solid black 0.00 sq in, grey 0.0000)."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "Both hands are closed fists drawn as simple mitten shapes with one thumb fold each; single fingers are not drawn, so the digits cannot be counted (mitten-simple hands are not counted by the count table). Nothing extra, fused or malformed. The thumb-fold loops look like a tiny letter A only under strong magnification; they are part of the fist, not text."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age",
+   "result": "pass",
+   "note": "About 3.3 heads tall when the head is measured with its hair mass but without the tall tuft (about 260 px of 853 px), the same proportion as his base design in the lineup (also about 3.3). That is under the 4-5.5 guide, but it is this book's established big-head child style, and the independent reader put him at 6-9 years, which fits a small 7-year-old."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "One figure alone on a blank sheet; his size next to the other children cannot be read here and must come from the scene."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "Elbows slightly bent and knees straight in the natural direction; the fists hang at hip level, well above mid-thigh; each thumb fold is on the body side, which is right for hands hanging with the palms turned back."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "Both soles sit level on the same implied floor; nothing is held, so there is no grip to check."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Symmetric stance, feet a little wider than the shoulders, weight between both feet."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "No objects on the sheet."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "Static standing pose; the shirt hem and the shorts simply hang down."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Eyes look straight at the viewer, which is right for a design sheet."
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "Face and body agree with each other like a real happy, eager child (open grin, bright eyes, clenched fists). That mood is not the calm one the sheet asks for; this is counted once, under the role check (emotion_ok), not here."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "Sports T-shirt, shorts, socks and sneakers are what a child wears on the court; both shoelaces are tied."
+  },
+  {
+   "id": "H11",
+   "item": "a group of people looks like a real group",
+   "result": "na",
+   "note": "One person only."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "Nothing unsafe or frightening; modest sports clothes."
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "Not judged: a reference sheet has no idea line."
+ },
+ "lineart": {},
+ "code_fixable": [
+  "four rough, stair-stepped white slivers left inside thick black lines by the black-fill opening of the cleaning step (under the chin at about x385-432 y408-419, shirt hem on the viewer's right at x441-495 y614-628, under both shorts hems at x322-374 y769-779 and x450-498 y772-782): fill them back to black, because the one under the chin reads as a thin band around the neck"
+ ],
+ "lesson": {
+  "learned": "A seed crop hands over the expression together with the identity: Sho's hair, face and small build came through exactly and the clothes changed to the star T-shirt (cardigan and tie gone), but the open-mouth grin of the seed came through too, because the seed picture, his description ('huge excited eyes, gap-tooth grin') and the style block ('strong facial expressions') all pulled toward excitement and only one phrase asked for a calm neutral face.",
+  "apply": "For the redo remove the competing signals instead of adding adjectives: build the sheet prompt without mood words (in the char: branch of tools/prompt.py leave out 'strong facial expressions, dynamic poses' and cut 'huge excited eyes, gap-tooth grin' from the sheet description), state the mouth positively ('mouth closed in a small gentle smile, relaxed eyebrows'), and try a seed with no grin to copy (whiten the mouth area of the seed crop in code first). Then make the description match the approved sheet (short crew socks if that is what is drawn) and refill the thin white slivers that the fill-opening leaves on sheets.",
+  "detect": "Read the face before reading the spec: an open mouth on a sheet (here a white D shape about 70 px wide on the 816 x 1024 image) or the words cheerful, energetic or eager in the blind read-back mean the expression is not neutral; a side-by-side of seed and sheet shows at once what was copied from the pixels (hair, face, grin, short socks) and what followed the words (shirt, star, no cardigan).",
+  "when": "Every reference sheet redrawn from a seed whose face shows a strong expression (Kota's and Daichi's sheets were drawn with a grin too) and every character whose description contains mood words; it matters most when the character must look quiet or sad on some page, as Sho does when the team walks away looking down in scene 7."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "SHO: wrong emotion (EMOTION: a wide open-mouth happy grin with huge bright eyes, blush strokes and clenched fists - friendly, but excited and eager, not the calm neutral face a reference sheet needs; it is the open grin of the seed crop, only a little smaller (the mouth is blank inside with one small corner tooth, so the gap between the teeth of the base design is not drawn either). POSE: right - full body, front view, standing straight, arms away from the body, both wrists and both knees visible, empty hands, no props. OUTFIT: the team outfit is right - plain short-sleeved T-shirt with one big five-pointed outline star, loose shorts ending just above the knees, low-top sneakers with both laces tied; cardigan and necktie are gone; one small difference: short crew socks (lower shin) instead of the knee socks in the description, the same socks as his base design. IDENTITY: clearly the same child as the fifth child of the base lineup - tall forked tuft, three to four side spikes each side, long centre bang, ear tufts, same eyes, face and small build; nothing borrowed from another character (no headband, wristband, bandage or pencil). SOLID BLACK: only the two small pupils (lineart.py check: solid black 0.00 sq in, grey 0.0000).)"
+  ],
+  "fix": [
+   "fix in code: four rough, stair-stepped white slivers left inside thick black lines by the black-fill opening of the cleaning step (under the chin at about x385-432 y408-419, shirt hem on the viewer's right at x441-495 y614-628, under both shorts hems at x322-374 y769-779 and x450-498 y772-782): fill them back to black, because the one under the chin reads as a thin band around the neck"
+  ],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

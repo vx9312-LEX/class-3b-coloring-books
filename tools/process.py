@@ -55,22 +55,13 @@ def binarize(gray, dpi):
     return black, removed
 
 
-def hollow_big_fills(black, dpi, min_area_in2=0.02, min_span_in=0.3, border_in=0.03):
-    """Turn large solid black areas (hair masses, wristbands, emblems) into outlines a child can colour.
-    Only fills whose core is >= min_area_in2 or >= min_span_in wide are opened; pupils, buttons and bold
-    outlines up to about 0.06 in wide stay solid.  Returns the number of fills opened."""
-    b = black.astype(np.uint8)
-    dist = cv2.distanceTransform(b, cv2.DIST_L2, 5)
-    core = (dist > border_in * dpi).astype(np.uint8)
-    n, lab, st, _ = cv2.connectedComponentsWithStats(core, 8)
-    opened = 0
-    for i in range(1, n):
-        area = st[i, cv2.CC_STAT_AREA] / dpi / dpi
-        span = max(st[i, cv2.CC_STAT_WIDTH], st[i, cv2.CC_STAT_HEIGHT]) / dpi
-        if area >= min_area_in2 or span >= min_span_in:
-            black[lab == i] = False
-            opened += 1
-    return opened
+def hollow_big_fills(black, dpi):
+    """Open large solid black fills (hair masses, wristbands, emblems) so a child can colour them.
+    Eye-safe: uses the same rule as skill/anime-art-studio/scripts/lineart.py open_fills - a fill is opened
+    only if it has a deep core (thicker than ~0.14 in), so eyebrows, lashes and pupils stay solid."""
+    sys.path.insert(0, str(REPO / "skill" / "anime-art-studio" / "scripts"))
+    import lineart
+    return lineart.open_fills(black, dpi)
 
 
 def qc(raw_gray, black, dpi):

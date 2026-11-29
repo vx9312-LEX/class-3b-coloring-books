@@ -1,0 +1,159 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/KENTA_J.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "KENTA": {
+    "signature": "short spiky hair swept up and back in about five large sharp points, two short pointed bangs on the forehead, thick determined eyebrows, big bright eyes, a small square bandage on one cheek (viewer's left, as in the base design) and a pencil tucked behind the opposite ear (viewer's right, as in the base design)",
+    "action": "standing straight, front view, full body, arms slightly away from the body, both wrists and both knees visible, nothing in the hands",
+    "emotion": "calm friendly neutral face",
+    "outfit": "team outfit: plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, knee socks, sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "Independent reader who never saw the request: 1 person. HAIR: very large, tall, spiky anime hair drawn as one outlined white shape (no strand lines, no fill); one dominant blade-shaped spike sweeps up toward the viewer's right almost to the top edge, two more spikes on the viewer's left and three smaller ones on the viewer's right, six in all; the hair mass above the forehead is about as tall as the face; short jagged zigzag fringe with small tufts at each temple and a centre forelock of two curved pointed locks between the eyebrows; hair short at the sides, both ears exposed. HEAD ACCESSORIES: a pencil tucked behind the character's own left ear (viewer's right), tip with a tiny solid black lead pointing up, eraser end below the earlobe; a plain rectangular adhesive bandage set diagonally on the character's own right cheek (viewer's left) running into the jawline; on the other cheek a small scratch mark of two short zigzag strokes; no headband, hat, clips, glasses or earrings. FACE: strict front view, wide face with a broad angular jaw, large round eyes (ring iris, inner pupil ring, one round highlight), heavy upper lash lines, thick angular eyebrows drawn as hollow white outlined shapes with jagged outer ends slanting steeply down toward the nose, one small crease tick between the brows, small angular nose mark, closed nearly straight mouth, both ears sticking out. EXPRESSION: determined, tough and confident - eyebrows pulled steeply down toward the nose in a frown, eyes straight at the viewer, closed mouth tilted into a small one-sided smirk; a cocky, ready-for-a-challenge look, not angry-crying or sad. CLOTHING: short-sleeved crew-neck T-shirt with a ribbed double-line collar band and plain sleeve hems above the elbow; one large five-pointed star outline centred on the chest (the only emblem); at each shoulder three thin lines converge to a point at the armpit (read as sleeve-seam folds, could be mistaken for thin straps, no bag visible); shirt tucked in; shorts ending just above the knee with belt loops, centre seam, fly, two slanted pockets and a crease down each leg; plain knee-high socks; sneakers with rounded toe caps and three lace bars, no logos; no jacket, bag, wristbands or jewellery. BUILD: a child of about 8-11 reading as a boy, chibi-leaning proportions, about 4.5 heads tall without the hair spike, sturdy build. POSE: single full-body figure standing upright, strict front view, centred; feet planted wider than the hips with toes turned out; arms hanging slightly away from the torso with a slight bend; both hands clenched into fists at upper-thigh level; a symmetrical, tough 'ready' stance. HOLDING: nothing, both hands are empty closed fists (the pencil is behind the ear, not in a hand). HANDS: two simplified mitten-like fists (thumb lobe on the body side plus one merged finger mass with a small crease); digits not countable; nothing malformed. Limbs OK. SOLID BLACK: a small solid black shadow wedge under the chin on the neck (about 55 x 20 px in the 816 x 1024 image, the largest black fill), a tiny black pencil lead tip, thick black upper-lash arcs. TEXT OR SYMBOLS: the star outline on the chest; no letters, numbers, signature, watermark or logo; the cheek scratch is loosely z-shaped but reads as a scratch, not a letter. BACKGROUND: completely plain and empty, uniform off-white (about 253 of 255), no ground line, shadow, scenery, frame or specks; the figure fills nearly the full height (top spike about 12 px from the top edge, soles about 27 px from the bottom), wide side margins. ODDITIES (this list reached the judge cut off after its first words): eyebrows and pupils look hollowed out. STORY IT TELLS: one boy standing alone on a blank page like a character design sheet.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "KENTA": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KENTA": {
+    "action_ok": true,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "EMOTION: not the calm friendly neutral face the sheet asks for - steep V-shaped frowning eyebrows with a frown crease and a one-sided smirk read as determined and cocky (the blind reader: 'tough', 'frown', 'cocky, ready-for-a-challenge'); the head is a near line-for-line redraw of the base lineup head, expression included, and the clenched fists and wide planted stance add to it. IDENTITY: clearly the same child as the base design - same hair silhouette, fringe and forelock, same face, plaster on the same cheek, pencil behind the same ear, same small cheek scratch; nothing borrowed from another character (no headband, wristbands, clip or knee plaster). OUTFIT OK: short-sleeved crew-neck T-shirt with one big plain five-pointed star outline, shorts to just above the knee, knee socks, sneakers, no tie or shirt collar left; extras not asked for: three thin strap-like lines at each shoulder, and the shorts keep the uniform's belt loops, fly and pockets. ACTION OK: stands straight, strict front view, full body, arms away from the body with a clear gap, both wrists and both knees visible, hands empty (closed fists). PROPS OK: none."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "both hands are simplified closed fists (thumb lobe on the body side, one merged finger mass with small creases); single fingers are not drawn, so they are not counted; nothing malformed; wrists are bare"
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age",
+   "result": "pass",
+   "note": "about 4 to 4.5 heads tall measured without the hair - big-headed and chibi-leaning but inside the 4-5.5 range, and the same proportions as the base design"
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "single figure, nobody to compare with"
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way, arm length, hands on the correct sides",
+   "result": "pass",
+   "note": "elbows bend slightly outward, knees straight, fists hang at upper-thigh level, thumb lobes on the body side of both fists"
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "both soles sit on the same level and nothing is held; no ground line is drawn, which is right for a sheet"
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "symmetrical stance with the weight between two planted feet"
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "no counted objects; the pencil behind the ear is a short stub about half a head-width long, believable"
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "static standing pose"
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "looks straight at the viewer, as a design sheet should"
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "face and body agree with each other (frown, smirk, clenched fists and wide stance all read determined), so the figure is believable; that it is not the calm emotion requested is recorded under roles, not here"
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "T-shirt, shorts, knee socks and sneakers suit school sports and shoes are on both feet; belt-loop school shorts under a sports shirt are plausible"
+  },
+  {
+   "id": "H11",
+   "item": "a group looks like a real group",
+   "result": "na",
+   "note": "one person"
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "modest sports clothes; a cheek plaster and a small scratch are harmless; the look is cocky, not frightening"
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "not applicable: a reference sheet has no idea line"
+ },
+ "lineart": {},
+ "code_fixable": [
+  "whiten or outline the small solid black shadow wedge under the chin on the neck (about 45 x 14 px at x 384-430, y 376-398 of the 816 x 1024 sheet, the only solid fill left) - a reference sheet must carry no solid black",
+  "repair the eyes damaged by the automatic fill-opening: eyebrow, upper lash and pupil were opened as one blob, leaving stair-stepped hollow eyebrows whose white inside runs down into hollow pupils; restore solid pupils and give the eyebrows a smooth even outline (re-clean from the raw sheet with the eye area protected, or paste the eye area from the base head and outline only the eyebrows)"
+ ],
+ "lesson": {
+  "learned": "A full-body crop of the base lineup used as the seed made the model redraw Kenta's head almost line for line, so identity came out right (hair silhouette, cheek plaster, pencil, even the cheek scratch) and the small crop let the clothes change to the star T-shirt, but the head's built-in frown, smirk and clenched fists came along too and the words 'calm friendly neutral expression' changed nothing; the cleaning step then opened eyebrow, lash and pupil as one black blob and left ragged hollow eyebrows running into hollow pupils.",
+  "apply": "To get a neutral sheet, change the face in the request and in the seed, not just the adjective: send the head only (seed_head) and write the expression as shapes - 'thick eyebrows level and relaxed, no frown crease, small closed friendly smile, open relaxed hands, feet under the hips' - or first make a neutral head and seed from that; take the word 'jersey' out of the pose line so no strap-like armhole lines are drawn on the T-shirt; and make the reference-cleaning step keep pupils solid and outline eyebrows smoothly (protect the eye area or separate eyebrow from eye before opening fills), then whiten the chin shadow.",
+  "detect": "The blind reader, who never saw the request, called the face 'determined, tough, cocky' with a frown; a side-by-side crop with the base lineup head showed the same outlines and the same expression (about 82 percent of the ink coincides after scaling); 8x to 11x nearest-neighbour zooms of each eye showed stair-stepped white hollows joining eyebrow and pupil; and a distance-transform scan found one solid core under the chin (about 45 x 14 px, half-width 7 px against a typical 5.6 px line).",
+  "when": "Every outfit or pose variant sheet drawn from an existing picture of the character, above all characters whose base design carries a strong expression or gesture (Kenta's frown and fists, Kota's grin, Sho's open-mouth grin), and every time a reference sheet passes through automatic black-fill opening before it is used."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "KENTA: wrong emotion (EMOTION: not the calm friendly neutral face the sheet asks for - steep V-shaped frowning eyebrows with a frown crease and a one-sided smirk read as determined and cocky (the blind reader: 'tough', 'frown', 'cocky, ready-for-a-challenge'); the head is a near line-for-line redraw of the base lineup head, expression included, and the clenched fists and wide planted stance add to it. IDENTITY: clearly the same child as the base design - same hair silhouette, fringe and forelock, same face, plaster on the same cheek, pencil behind the same ear, same small cheek scratch; nothing borrowed from another character (no headband, wristbands, clip or knee plaster). OUTFIT OK: short-sleeved crew-neck T-shirt with one big plain five-pointed star outline, shorts to just above the knee, knee socks, sneakers, no tie or shirt collar left; extras not asked for: three thin strap-like lines at each shoulder, and the shorts keep the uniform's belt loops, fly and pockets. ACTION OK: stands straight, strict front view, full body, arms away from the body with a clear gap, both wrists and both knees visible, hands empty (closed fists). PROPS OK: none.)"
+  ],
+  "fix": [
+   "fix in code: whiten or outline the small solid black shadow wedge under the chin on the neck (about 45 x 14 px at x 384-430, y 376-398 of the 816 x 1024 sheet, the only solid fill left) - a reference sheet must carry no solid black",
+   "fix in code: repair the eyes damaged by the automatic fill-opening: eyebrow, upper lash and pupil were opened as one blob, leaving stair-stepped hollow eyebrows whose white inside runs down into hollow pupils; restore solid pupils and give the eyebrows a smooth even outline (re-clean from the raw sheet with the eye area protected, or paste the eye area from the base head and outline only the eyebrows)"
+  ],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

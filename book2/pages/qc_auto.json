@@ -50,67 +50,69 @@
   "file": "scene_02.png"
  },
  "scene_03.png": {
-  "solid_black_in2": 0.06,
+  "solid_black_in2": 0.04,
   "largest_cores_px": [
-   1111,
-   261,
-   23
+   313,
+   244,
+   117
   ],
-  "raw_gray_frac": 0.001,
-  "ink_coverage": 0.117,
-  "tiny_white_islands": 194,
-  "colorable_regions": 70,
+  "raw_gray_frac": 0.0,
+  "ink_coverage": 0.12,
+  "tiny_white_islands": 179,
+  "colorable_regions": 63,
   "flags": [],
-  "specks_removed": 108,
+  "specks_removed": 39,
+  "fills_opened": 2,
   "file": "scene_03.png"
  },
  "scene_09.png": {
-  "solid_black_in2": 0.66,
+  "solid_black_in2": 0.1,
   "largest_cores_px": [
-   5188,
-   3384,
-   1807
+   251,
+   232,
+   218
   ],
-  "raw_gray_frac": 0.0012,
-  "ink_coverage": 0.127,
-  "tiny_white_islands": 88,
-  "colorable_regions": 71,
-  "flags": [
-   "large solid black areas"
-  ],
-  "specks_removed": 518,
+  "raw_gray_frac": 0.0009,
+  "ink_coverage": 0.17,
+  "tiny_white_islands": 348,
+  "colorable_regions": 70,
+  "flags": [],
+  "specks_removed": 67,
+  "fills_opened": 1,
   "file": "scene_09.png"
  },
  "scene_08.png": {
-  "solid_black_in2": 0.66,
+  "solid_black_in2": 0.02,
   "largest_cores_px": [
-   4081,
-   2717,
-   2527
+   389,
+   28,
+   6
   ],
-  "raw_gray_frac": 0.0034,
-  "ink_coverage": 0.112,
-  "tiny_white_islands": 323,
-  "colorable_regions": 60,
+  "raw_gray_frac": 0.0365,
+  "ink_coverage": 0.124,
+  "tiny_white_islands": 2494,
+  "colorable_regions": 45,
   "flags": [
-   "large solid black areas"
+   "gray shading in raw"
   ],
-  "specks_removed": 189,
+  "specks_removed": 235,
+  "fills_opened": 4,
   "file": "scene_08.png"
  },
  "scene_10.png": {
-  "solid_black_in2": 0.21,
+  "solid_black_in2": 0.2,
   "largest_cores_px": [
-   2252,
-   1841,
-   298
+   1362,
+   1087,
+   599
   ],
-  "raw_gray_frac": 0.0014,
-  "ink_coverage": 0.124,
-  "tiny_white_islands": 153,
-  "colorable_regions": 103,
+  "raw_gray_frac": 0.0012,
+  "ink_coverage": 0.13,
+  "tiny_white_islands": 157,
+  "colorable_regions": 101,
   "flags": [],
-  "specks_removed": 80,
+  "specks_removed": 44,
+  "fills_opened": 2,
   "file": "scene_10.png"
  },
  "scene_06.png": {
@@ -148,18 +150,19 @@
   "file": "scene_12.png"
  },
  "scene_01.png": {
-  "solid_black_in2": 0.13,
+  "solid_black_in2": 0.05,
   "largest_cores_px": [
-   1199,
-   821,
-   729
+   1133,
+   11,
+   5
   ],
-  "raw_gray_frac": 0.0015,
-  "ink_coverage": 0.127,
-  "tiny_white_islands": 98,
-  "colorable_regions": 84,
+  "raw_gray_frac": 0.0011,
+  "ink_coverage": 0.137,
+  "tiny_white_islands": 93,
+  "colorable_regions": 75,
   "flags": [],
-  "specks_removed": 51,
+  "specks_removed": 60,
+  "fills_opened": 0,
   "file": "scene_01.png"
  },
  "scene_21.png": {
@@ -210,5 +213,193 @@
   "flags": [],
   "specks_removed": 69,
   "file": "scene_15.png"
+ },
+ "scene_10_s2.png": {
+  "solid_black_in2": 0.15,
+  "largest_cores_px": [
+   1405,
+   1365,
+   357
+  ],
+  "raw_gray_frac": 0.0012,
+  "ink_coverage": 0.13,
+  "tiny_white_islands": 174,
+  "colorable_regions": 94,
+  "flags": [],
+  "specks_removed": 30,
+  "fills_opened": 0,
+  "file": "scene_10_s2.png"
+ },
+ "scene_03_kota.png": {
+  "solid_black_in2": 0.2,
+  "largest_cores_px": [
+   1503,
+   825,
+   636
+  ],
+  "raw_gray_frac": 0.0004,
+  "ink_coverage": 0.075,
+  "tiny_white_islands": 27,
+  "colorable_regions": 40,
+  "flags": [],
+  "specks_removed": 3,
+  "fills_opened": 2,
+  "file": "scene_03_kota.png"
+ },
+ "scene_03_bg.png": {
+  "solid_black_in2": 0.0,
+  "largest_cores_px": [],
+  "raw_gray_frac": 0.0035,
+  "ink_coverage": 0.061,
+  "tiny_white_islands": 104,
+  "colorable_regions": 45,
+  "flags": [],
+  "specks_removed": 30,
+  "fills_opened": 0,
+  "file": "scene_03_bg.png"
+ },
+ "scene_08_s2.png": {
+  "solid_black_in2": 0.24,
+  "largest_cores_px": [
+   2880,
+   1042,
+   718
+  ],
+  "raw_gray_frac": 0.0018,
+  "ink_coverage": 0.119,
+  "tiny_white_islands": 1751,
+  "colorable_regions": 36,
+  "flags": [],
+  "specks_removed": 42,
+  "fills_opened": 1,
+  "file": "scene_08_s2.png"
+ },
+ "scene_03_sho_nana.png": {
+  "solid_black_in2": 0.16,
+  "largest_cores_px": [
+   615,
+   597,
+   547
+  ],
+  "raw_gray_frac": 0.0002,
+  "ink_coverage": 0.118,
+  "tiny_white_islands": 52,
+  "colorable_regions": 46,
+  "flags": [],
+  "specks_removed": 11,
+  "fills_opened": 1,
+  "file": "scene_03_sho_nana.png"
+ },
+ "scene_09_s2.png": {
+  "solid_black_in2": 0.3,
+  "largest_cores_px": [
+   1800,
+   1685,
+   692
+  ],
+  "raw_gray_frac": 0.0041,
+  "ink_coverage": 0.17,
+  "tiny_white_islands": 409,
+  "colorable_regions": 93,
+  "flags": [],
+  "specks_removed": 68,
+  "fills_opened": 1,
+  "file": "scene_09_s2.png"
+ },
+ "scene_03_kenta_aiko.png": {
+  "solid_black_in2": 0.31,
+  "largest_cores_px": [
+   2383,
+   2145,
+   615
+  ],
+  "raw_gray_frac": 0.0001,
+  "ink_coverage": 0.119,
+  "tiny_white_islands": 18,
+  "colorable_regions": 52,
+  "flags": [],
+  "specks_removed": 4,
+  "fills_opened": 0,
+  "file": "scene_03_kenta_aiko.png"
+ },
+ "scene_01_s2.png": {
+  "solid_black_in2": 0.06,
+  "largest_cores_px": [
+   1130,
+   81,
+   58
+  ],
+  "raw_gray_frac": 0.0041,
+  "ink_coverage": 0.141,
+  "tiny_white_islands": 87,
+  "colorable_regions": 86,
+  "flags": [],
+  "specks_removed": 94,
+  "fills_opened": 2,
+  "file": "scene_01_s2.png"
+ },
+ "scene_01.v1.png": {
+  "solid_black_in2": 0.13,
+  "largest_cores_px": [
+   1199,
+   821,
+   729
+  ],
+  "raw_gray_frac": 0.0015,
+  "ink_coverage": 0.127,
+  "tiny_white_islands": 98,
+  "colorable_regions": 84,
+  "flags": [],
+  "specks_removed": 51,
+  "fills_opened": 0,
+  "file": "scene_01.v1.png"
+ },
+ "scene_08.v1.png": {
+  "solid_black_in2": 0.36,
+  "largest_cores_px": [
+   2527,
+   1050,
+   1022
+  ],
+  "raw_gray_frac": 0.0034,
+  "ink_coverage": 0.11,
+  "tiny_white_islands": 323,
+  "colorable_regions": 61,
+  "flags": [],
+  "specks_removed": 189,
+  "fills_opened": 2,
+  "file": "scene_08.v1.png"
+ },
+ "scene_09.v1.png": {
+  "solid_black_in2": 0.28,
+  "largest_cores_px": [
+   1807,
+   1010,
+   814
+  ],
+  "raw_gray_frac": 0.0012,
+  "ink_coverage": 0.124,
+  "tiny_white_islands": 88,
+  "colorable_regions": 73,
+  "flags": [],
+  "specks_removed": 518,
+  "fills_opened": 2,
+  "file": "scene_09.v1.png"
+ },
+ "scene_10.v1.png": {
+  "solid_black_in2": 0.03,
+  "largest_cores_px": [
+   298,
+   210,
+   30
+  ],
+  "raw_gray_frac": 0.0014,
+  "ink_coverage": 0.123,
+  "tiny_white_islands": 153,
+  "colorable_regions": 103,
+  "flags": [],
+  "specks_removed": 80,
+  "fills_opened": 2,
+  "file": "scene_10.v1.png"
  }
 }
