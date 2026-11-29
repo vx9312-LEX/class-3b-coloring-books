@@ -50,6 +50,9 @@ def upscale_art(path, w_px, h_px):
         nw = int(h * ar); x0 = (w - nw) // 2; src = src[:, x0:x0 + nw]
     else:                                # too tall -> crop bottom a little more than top
         nh = int(w / ar); y0 = int((h - nh) * 0.35); src = src[y0:y0 + nh]
+    if src.shape[1] >= w_px:             # already upscaled (4x anime ESRGAN on the runner): just downsample
+        out = cv2.resize(src, (w_px, h_px), interpolation=cv2.INTER_AREA)
+        return Image.fromarray(cv2.cvtColor(out, cv2.COLOR_BGR2RGB))
     col = cv2.resize(src, (w_px, h_px), interpolation=cv2.INTER_CUBIC)
     col = cv2.bilateralFilter(col, 9, 40, 9)
     gray = cv2.cvtColor(src, cv2.COLOR_BGR2GRAY)
@@ -94,7 +97,7 @@ def build():
     # ---------- background (back + spine) ----------
     c.setFillColor(SKY); c.rect(0, 0, front_x0 * I + 2, CH * I, stroke=0, fill=1)
     c.saveState()                              # soft manga speed lines on the back
-    c.setStrokeColor(white); c.setLineWidth(1.2); c.setStrokeAlpha(0.35)
+    c.setStrokeColor(HexColor("#b6e2f8")); c.setLineWidth(1.2)   # solid tint (no transparency for KDP)
     bx, by = (BLEED + TRIM_W / 2) * I, (CH * 0.62) * I
     for i in range(90):
         a = 2 * math.pi * i / 90
@@ -103,7 +106,9 @@ def build():
     c.restoreState()
 
     # ---------- front art ----------
-    art = ROOT / "pages" / "raw" / "cover_art.png"
+    art = ROOT / "pages" / "raw" / "cover_art_x4.png"
+    if not art.exists():
+        art = ROOT / "pages" / "raw" / "cover_art.png"
     fw, fh = TRIM_W + BLEED, CH                # art runs from the spine fold to the right bleed
     if art.exists():
         im = upscale_art(art, round(fw * 300), round(fh * 300))
