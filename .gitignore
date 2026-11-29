@@ -4,3 +4,5 @@ __pycache__/
 pages/preview/
 *.pyc
 book2/pages/preview/
+.secrets/
+book2/pages/raw/try/

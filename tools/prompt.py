@@ -18,11 +18,12 @@ def build(arg: str) -> str:
     style = story["style"]
     chars = story["characters"]
     if arg == "lineup":
-        kids = ["KENTA", "AIKO", "DAICHI", "YUMI", "SHO", "NANA"]
+        kids = story.get("lineup", ["KENTA", "AIKO", "DAICHI", "YUMI", "SHO", "NANA"])
         who = "\n".join("- " + chars[k] for k in kids)
-        scene = ("Character reference lineup: the six children stand side by side in a row, "
+        names = ", ".join(k.replace("_", " ").title() for k in kids)
+        scene = (f"Character reference lineup: the {len(kids)} characters stand side by side in a row, "
                  "full body, front view, friendly poses, plain white background. From left to right: "
-                 "Kenta, Aiko, Daichi, Yumi, Sho, Nana.")
+                 f"{names}.")
         return f"{style}\n\nCharacters (draw exactly as described):\n{who}\n\nScene: {scene}"
     n = int(arg)
     sc = next(s for s in story["scenes"] if s["n"] == n)
