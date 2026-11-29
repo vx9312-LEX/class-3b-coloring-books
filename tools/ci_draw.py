@@ -59,7 +59,7 @@ def main():
            "--llm", str(models / "Qwen3-4B-Q4_K_M.gguf"),
            "-p", text, "--cfg-scale", "1.0", "--sampling-method", "euler", "--steps", str(a.steps),
            "-W", str(w), "-H", str(h), "-s", str(seed), "-t", str(os.cpu_count() or 4),
-           "-o", str(out / f"{name}.png"), "-v"]
+           "-o", str(out / f"{name}.png"), "--diffusion-fa", "-v"]
     for r in ref_paths:
         cmd += ["-r", str(r)]
     if a.dry_run:

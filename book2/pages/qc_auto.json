@@ -15,5 +15,23 @@
   ],
   "specks_removed": 125,
   "file": "lineup.png"
+ },
+ "try_horde_qwen_s02.png": {
+  "solid_black_in2": 32.13,
+  "largest_cores_px": [
+   100778,
+   97016,
+   96416
+  ],
+  "raw_gray_frac": 0.0049,
+  "ink_coverage": 0.301,
+  "tiny_white_islands": 164,
+  "colorable_regions": 11,
+  "flags": [
+   "large solid black areas",
+   "very dense ink"
+  ],
+  "specks_removed": 110,
+  "file": "try_horde_qwen_s02.png"
  }
 }

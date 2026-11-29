@@ -72,7 +72,7 @@ jobs:
           mkdir -p sd && cd sd
           curl -fL --retry 5 -o sd.zip "https://github.com/leejet/stable-diffusion.cpp/releases/download/${SD_RELEASE}/${SD_ASSET}"
           unzip -q sd.zip && rm sd.zip
-          SD=$(find . -type f -name "sd-cli*" | head -1); chmod +x "$SD"; echo "SD_BIN=$PWD/$SD" >> "$GITHUB_ENV"
+          chmod +x sd-cli; echo "SD_BIN=$PWD/sd-cli" >> "$GITHUB_ENV"; echo "LD_LIBRARY_PATH=$PWD" >> "$GITHUB_ENV"
           nproc; free -g
       - name: Draw
         env:

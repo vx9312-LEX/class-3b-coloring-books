@@ -18,5 +18,16 @@
     "extra": ""
    }
   ]
+ },
+ "try_horde_qwen_s02": {
+  "attempts": [
+   {
+    "source": "aihorde",
+    "model": "Qwen-Image_fp8",
+    "seed": 202,
+    "size": "896x1152",
+    "steps": 20
+   }
+  ]
  }
 }
