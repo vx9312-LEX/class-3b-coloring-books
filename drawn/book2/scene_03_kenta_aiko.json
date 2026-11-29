@@ -1,0 +1,14 @@
+{
+ "target": "3/kenta_aiko",
+ "seed": 303,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 3134,
+ "mode": "v2-figure",
+ "refs": [
+  "ref_1_kenta.png",
+  "ref_2_aiko.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Kenta. Reference image 2 is the design sheet of Aiko. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nExactly two children side by side, both looking up to the left. On the left, Aiko, the girl with the high ponytail tied with a big bow from image 2, claps with both hands and smiles. On the right, Kenta, the boy with swept-back spiky hair and a pencil behind his ear from image 1, raises one fist high in the air and cheers.\n\nThe figures stand on a completely blank white background: full bodies visible from the top of the hair to the shoes, no ground line, no shadow, no scenery, nothing else in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text."
+}

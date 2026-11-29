@@ -1,0 +1,14 @@
+{
+ "target": "3/sho_nana",
+ "seed": 303,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 4488,
+ "mode": "v2-figure",
+ "refs": [
+  "ref_1_sho.png",
+  "ref_2_nana.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Sho. Reference image 2 is the design sheet of Nana. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nExactly two children side by side, both looking up to the right. On the left, Sho, the smallest boy with one tall tuft of messy hair and a cardigan tied around his waist from image 1, jumps with both arms raised and cheers. On the right, Nana, the girl with wavy shoulder-length hair, a wide hairband and freckles from image 2, claps her hands and laughs.\n\nThe figures stand on a completely blank white background: full bodies visible from the top of the hair to the shoes, no ground line, no shadow, no scenery, nothing else in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text."
+}

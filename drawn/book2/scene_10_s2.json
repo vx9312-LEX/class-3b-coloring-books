@@ -1,0 +1,15 @@
+{
+ "target": "10~2",
+ "seed": 5010,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 2905,
+ "mode": "v2-page",
+ "refs": [
+  "ref_1_kota.png",
+  "ref_2_kenta.png",
+  "ref_3_aiko.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Kota. Reference image 2 is the design sheet of Kenta. Reference image 3 is the design sheet of Aiko. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nAt sunset beside an outdoor basketball court, a boy offers his hand to another boy who sits on a wooden bench, while a girl watches. In the middle, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, sits on the bench with one basketball on his lap and looks up, surprised, with sparkling eyes. On the left, Kenta, the boy with swept-back spiky hair and a pencil behind his ear from image 2, stands leaning toward Kota and holds out his open right hand to him with a big friendly smile. On the right, Aiko, the girl with the high ponytail tied with a big bow from image 3, sits on the same bench and smiles at the two boys. A hoop on a tall pole and a low sun are in the background. Exactly three children are in the picture and nobody else.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text."
+}

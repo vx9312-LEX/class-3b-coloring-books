@@ -1,0 +1,13 @@
+{
+ "target": "8~2",
+ "seed": 4808,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 1325,
+ "mode": "v2-page",
+ "refs": [
+  "ref_1_kota.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Kota. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nA wide view of an empty outdoor school basketball court at sunset: painted lines on the ground, one hoop on a tall pole at the right with the rim about twice as high as the boy, a chain fence and a big low sun behind, an empty wooden bench at the left. Exactly one person is in the picture: Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, stands alone at the free-throw line, small in the frame, bouncing one basketball with his right hand, his head a little lowered with a quiet lonely face. His long shadow lies on the court as an outline. The rest of the court is empty, with nobody else anywhere.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text."
+}

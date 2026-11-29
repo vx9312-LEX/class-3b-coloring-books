@@ -1,0 +1,14 @@
+{
+ "target": "1",
+ "seed": 101,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 1966,
+ "mode": "v2-page",
+ "refs": [
+  "ref_1_kota.png",
+  "ref_2_ms_hoshi.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Kota. Reference image 2 is the design sheet of Ms. Hoshi. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nView from the back row of a bright classroom toward the front. At the front, Ms. Hoshi, the young adult teacher with the low side ponytail and cardigan from image 2, stands beside the new boy with one hand resting on his shoulder; she is much taller than he is, his head reaches her chest. Next to her, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, holds one basketball under his left arm, waves with his right hand and grins. Behind them is a chalkboard with a simple chalk drawing of a smiling sun and a dove. In the foreground three classmates sit at desks, seen from behind, each different: a girl with two long braids, a stocky boy with a round buzz cut, and a girl with two round hair buns. Exactly five people are in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text."
+}
