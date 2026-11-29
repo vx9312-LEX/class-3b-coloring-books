@@ -1,0 +1,14 @@
+{
+ "target": "4/hoshi_yumi",
+ "seed": 404,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 2158,
+ "mode": "v2-figure",
+ "refs": [
+  "ref_1_ms_hoshi.png",
+  "ref_2_yumi.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Ms. Hoshi. Reference image 2 is the design sheet of Yumi. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nExactly two people stand side by side, full body, both turned a little to the right and looking up. On the left, Ms. Hoshi, the young adult teacher with a low side ponytail and a cardigan from image 1, stands tall, lifts her left arm up toward the upper right and presents something high on the wall with one open hand, palm up, her right hand resting at her waist, with a bright proud smile. On the right, Yumi, the girl with the straight chin-length bob and big round glasses from image 2, a child whose head reaches the teacher's chest, hugs one flat clipboard to her chest with both arms and looks up with a shy, happy smile. Exactly two people are in the picture: one tall adult woman and one small girl.\n\nThe figures stand on a completely blank white background: full bodies visible from the top of the hair to the shoes, no ground line, no shadow, no scenery, nothing else in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}

@@ -1,0 +1,14 @@
+{
+ "target": "29",
+ "seed": 2929,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 3895,
+ "mode": "v2-page",
+ "refs": [
+  "ref_1_kota.png",
+  "ref_2_mina.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Kota. Reference image 2 is the design sheet of Mina. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nHigh-angle view of a classroom floor, two desks against the back wall; four children kneel around a giant blank white paper banner, a flat paint tray beside it. Far side: Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in his school shirt and striped necktie, kneels facing us, presses his open left hand flat on the paper and grins at the girl beside him. Beside him, Mina, the tall girl with long straight loose hair from image 2, in a team shirt with three curved wave lines in outline, presses her long right hand next to his and grins back. The banner centre stays blank. Near side, from behind: at left, Pip, a tiny boy with short low messy hair in a wave team T-shirt; at right, Aiko, a girl in a sailor-collar blouse with a high ponytail and big bow; each presses one hand down. Exactly four children are in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}

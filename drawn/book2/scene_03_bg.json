@@ -4,8 +4,8 @@
  "size": "816x1024",
  "quant": "Q8_0",
  "steps": 4,
- "seconds": 1093,
+ "seconds": 1333,
  "mode": "v2-background",
  "refs": [],
- "prompt": "An empty school yard in spring: open flat ground in the foreground, a big leafy tree at the left edge, a low fence and a friendly school building with large windows across the background, two small clouds in the sky.\n\nThe scene is empty: there are no people and no animals anywhere in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text."
+ "prompt": "An empty school yard on a sunny spring day, seen at eye level, with no people and no animals anywhere. Open flat ground fills the front half of the picture, plain and smooth. A big leafy tree stands at the left edge, its crown drawn as a few large rounded shapes. Behind the yard runs a low fence, and behind the fence stands a friendly school building with large windows. Two small clouds float in a wide open sky. The yard is empty and quiet.\n\nThe scene is empty: there are no people and no animals anywhere in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
 }
