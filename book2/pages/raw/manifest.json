@@ -135,5 +135,18 @@
     ]
    }
   ]
+ },
+ "scene_21": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "46220352687",
+    "seed": 2121,
+    "seconds": 2219,
+    "refs": [
+     "ref_1.png"
+    ]
+   }
+  ]
  }
 }

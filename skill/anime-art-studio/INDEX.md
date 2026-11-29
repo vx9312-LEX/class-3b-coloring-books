@@ -1,0 +1,271 @@
+# Index of what the skill knows
+
+Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURRICULUM.md.
+
+| Level | File | Topic | Read this when | Rules | Lines |
+|---|---|---|---|---|---|
+| 1 | [01-drawing-foundations.md](references/01-drawing-foundations.md) | Drawing Foundations for Anime/Manga (line, form, proportion, perspective) | you need to describe a figure correctly in a prompt, judge whether a generated drawing is "well drawn", or decide which fundamental a failed image is breaking. | 15 | 264 |
+| 2 | [02-faces-eyes-hair-expressions.md](references/02-faces-eyes-hair-expressions.md) | Anime Faces: Head, Eyes, Hair, Expressions | you are designing a character's head, writing the face/hair part of a prompt, choosing an expression for a scene, or a generated face/hairstyle looks wrong and you need the name of the defect and its fix. | 14 | 277 |
+| 3 | [03-hands-poses-action.md](references/03-hands-poses-action.md) | Hands, Poses, Action, Interactions, Camera Angles and Motion Effects | a page needs a character doing something (not just standing), two characters touching or exchanging an object, a non-eye-level camera, or manga motion effects, and you must decide the pose, the prompt wording and the QC checks. | 17 | 246 |
+| 3 | [04-character-design-and-casts.md](references/04-character-design-and-casts.md) | Character Design and Casts an AI Model Will Not Confuse | you are inventing a character, writing or fixing a character description for prompts, planning a cast for a book, building a reference sheet, or a page came back with swapped/merged/duplicated characters. | 15 | 243 |
+| 4 | [05-composition-and-visual-storytelling.md](references/05-composition-and-visual-storytelling.md) | Composition and Visual Storytelling for Single-Image Story Scenes | you are about to write the prompt for a story scene, plan the 30-scene shot list of a book, or judge whether a generated page "reads" at a glance. | 16 | 261 |
+| 4 | [06-anime-styles-old-and-modern.md](references/06-anime-styles-old-and-modern.md) | Anime and Manga Style Families (Old and Modern) - Describing Them Without Names | you must pick a visual style for a book or page, or turn "make it look like X era/genre" into a prompt that names no artist, studio or franchise. | 15 | 247 |
+| 5 | [07-coloring-page-craft-and-print.md](references/07-coloring-page-craft-and-print.md) | Coloring-Page Craft and Print Production | you are about to prompt, clean, check or assemble black-and-white coloring pages for print, or a page "looks fine" but you need to prove it is colorable and printable. | 15 | 223 |
+| 5 | [10-image-models-and-licences.md](references/10-image-models-and-licences.md) | Image Models and Licences (late 2026 landscape) | you must pick (or re-pick) an image model for a page, sheet or cover, or check whether a model's licence lets us sell the book. | 14 | 192 |
+| 5 | [11-prompting-playbook.md](references/11-prompting-playbook.md) | Prompting Playbook: Image Models, Model by Model | you are about to write or debug a prompt for any image model, or a page came back with the wrong number of people, swapped roles, leaked attributes or grey shading. | 16 | 260 |
+| 5 | [12-character-consistency-methods.md](references/12-character-consistency-methods.md) | Character Consistency Methods (same character on every page) | a character must look identical across many pages, a multi-character scene keeps failing (duplicates, swapped roles, mixed-up hair/clothes), or you are choosing between references, a LoRA, an adapter or compositing. | 15 | 233 |
+| 6 | [13-control-pose-layout-inpainting.md](references/13-control-pose-layout-inpainting.md) | Controlling Layout and Fixing Errors (ControlNet, pose, regions, inpainting, outpainting) | a page has the wrong number of people, swapped roles, a bad hand/face, or the wrong shape, and you must decide whether to re-prompt, give the model a layout picture, composite in code, or repair a region. | 15 | 202 |
+| 6 | [14-lineart-cleanup-vector-upscale.md](references/14-lineart-cleanup-vector-upscale.md) | Line-art cleanup, extraction, vectorising and upscaling | a generated image is nearly right but has grey shading, colour, solid black fills, specks, broken or thin lines, or is too small, and you must turn it into a print-ready page without regenerating it. | 16 | 239 |
+
+## Tags
+
+- **1-bit**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md
+- **1980s**: 06-anime-styles-old-and-modern.md
+- **1990s**: 06-anime-styles-old-and-modern.md
+- **2000s**: 06-anime-styles-old-and-modern.md
+- **600 dpi**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md
+- **accessories**: 02-faces-eyes-hair-expressions.md
+- **adult**: 01-drawing-foundations.md
+- **age band**: 07-coloring-page-craft-and-print.md
+- **age group**: 06-anime-styles-old-and-modern.md
+- **anatomy**: 01-drawing-foundations.md
+- **anima**: 10-image-models-and-licences.md
+- **animagine**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **attention couple**: 13-control-pose-layout-inpainting.md
+- **attribute binding**: 11-prompting-playbook.md
+- **attribute leakage**: 04-character-design-and-casts.md
+- **background**: 05-composition-and-visual-storytelling.md
+- **basketball**: 03-hands-poses-action.md
+- **binarize**: 14-lineart-cleanup-vector-upscale.md
+- **birds-eye**: 03-hands-poses-action.md
+- **blank back**: 07-coloring-page-craft-and-print.md
+- **bleed-through**: 07-coloring-page-craft-and-print.md
+- **bounding box**: 13-control-pose-layout-inpainting.md
+- **camera angle**: 01-drawing-foundations.md, 03-hands-poses-action.md, 05-composition-and-visual-storytelling.md
+- **canny**: 13-control-pose-layout-inpainting.md
+- **caption**: 05-composition-and-visual-storytelling.md
+- **cast**: 04-character-design-and-casts.md
+- **cast readability**: 02-faces-eyes-hair-expressions.md
+- **character**: 12-character-consistency-methods.md
+- **character count**: 05-composition-and-visual-storytelling.md
+- **character design**: 04-character-design-and-casts.md
+- **chibi**: 01-drawing-foundations.md, 06-anime-styles-old-and-modern.md
+- **child**: 01-drawing-foundations.md
+- **children**: 04-character-design-and-casts.md
+- **cleanup**: 14-lineart-cleanup-vector-upscale.md
+- **clip**: 12-character-consistency-methods.md
+- **closed regions**: 07-coloring-page-craft-and-print.md
+- **code-drawn sketch**: 13-control-pose-layout-inpainting.md
+- **colab**: 10-image-models-and-licences.md
+- **coloring book**: 04-character-design-and-casts.md, 06-anime-styles-old-and-modern.md, 07-coloring-page-craft-and-print.md
+- **coloring page**: 05-composition-and-visual-storytelling.md, 11-prompting-playbook.md
+- **commercial use**: 10-image-models-and-licences.md
+- **composite**: 13-control-pose-layout-inpainting.md
+- **compositing**: 12-character-consistency-methods.md
+- **composition**: 05-composition-and-visual-storytelling.md
+- **consistency**: 12-character-consistency-methods.md
+- **construction**: 01-drawing-foundations.md
+- **contrapposto**: 03-hands-poses-action.md
+- **controlnet**: 13-control-pose-layout-inpainting.md
+- **counting**: 11-prompting-playbook.md
+- **cover**: 11-prompting-playbook.md
+- **cpu**: 10-image-models-and-licences.md, 13-control-pose-layout-inpainting.md
+- **danbooru tags**: 06-anime-styles-old-and-modern.md
+- **decision table**: 10-image-models-and-licences.md
+- **depth**: 13-control-pose-layout-inpainting.md
+- **despeckle**: 14-lineart-cleanup-vector-upscale.md
+- **dgl**: 13-control-pose-layout-inpainting.md
+- **dino**: 12-character-consistency-methods.md
+- **dribble**: 03-hands-poses-action.md
+- **duplicates**: 04-character-design-and-casts.md
+- **dynamic pose**: 03-hands-poses-action.md
+- **expression**: 02-faces-eyes-hair-expressions.md
+- **expression sheet**: 04-character-design-and-casts.md
+- **extra fingers**: 03-hands-poses-action.md
+- **extra people**: 13-control-pose-layout-inpainting.md
+- **eyebrows**: 02-faces-eyes-hair-expressions.md
+- **eyes**: 02-faces-eyes-hair-expressions.md, 06-anime-styles-old-and-modern.md
+- **face**: 02-faces-eyes-hair-expressions.md
+- **face defects**: 02-faces-eyes-hair-expressions.md
+- **face qc**: 02-faces-eyes-hair-expressions.md
+- **faces**: 13-control-pose-layout-inpainting.md
+- **failure modes**: 03-hands-poses-action.md
+- **fingers**: 03-hands-poses-action.md
+- **flat design**: 06-anime-styles-old-and-modern.md
+- **flood fill**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md
+- **flux**: 10-image-models-and-licences.md
+- **flux tools**: 13-control-pose-layout-inpainting.md
+- **flux.2**: 10-image-models-and-licences.md
+- **flux.3**: 10-image-models-and-licences.md
+- **flux2**: 11-prompting-playbook.md, 12-character-consistency-methods.md
+- **flux2 klein**: 13-control-pose-layout-inpainting.md
+- **focal point**: 05-composition-and-visual-storytelling.md
+- **focus lines**: 03-hands-poses-action.md
+- **fonts**: 07-coloring-page-craft-and-print.md
+- **foreground**: 05-composition-and-visual-storytelling.md
+- **foreshortening**: 01-drawing-foundations.md, 03-hands-poses-action.md
+- **fundamentals**: 01-drawing-foundations.md
+- **gap closing**: 14-lineart-cleanup-vector-upscale.md
+- **gaps**: 07-coloring-page-craft-and-print.md
+- **gemini**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **gesture**: 03-hands-poses-action.md
+- **gguf**: 10-image-models-and-licences.md
+- **github actions**: 10-image-models-and-licences.md
+- **gligen**: 13-control-pose-layout-inpainting.md
+- **gpt image**: 10-image-models-and-licences.md
+- **gpt-image**: 11-prompting-playbook.md
+- **grey**: 07-coloring-page-craft-and-print.md
+- **gutter**: 07-coloring-page-craft-and-print.md
+- **hair**: 02-faces-eyes-hair-expressions.md, 06-anime-styles-old-and-modern.md
+- **hair clumps**: 02-faces-eyes-hair-expressions.md
+- **hands**: 01-drawing-foundations.md, 03-hands-poses-action.md, 13-control-pose-layout-inpainting.md
+- **handshake**: 03-hands-poses-action.md
+- **hatching**: 07-coloring-page-craft-and-print.md
+- **head construction**: 02-faces-eyes-hair-expressions.md
+- **head ratio**: 06-anime-styles-old-and-modern.md
+- **head units**: 01-drawing-foundations.md
+- **high angle**: 03-hands-poses-action.md
+- **high-five**: 03-hands-poses-action.md
+- **hollow fills**: 14-lineart-cleanup-vector-upscale.md
+- **hug**: 03-hands-poses-action.md
+- **illustrious**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **img2img**: 13-control-pose-layout-inpainting.md
+- **impact burst**: 03-hands-poses-action.md
+- **inpainting**: 13-control-pose-layout-inpainting.md
+- **instantid**: 12-character-consistency-methods.md
+- **interaction**: 03-hands-poses-action.md
+- **ip-adapter**: 12-character-consistency-methods.md
+- **jump shot**: 03-hands-poses-action.md
+- **jumping**: 03-hands-poses-action.md
+- **kaggle**: 10-image-models-and-licences.md
+- **kawaii**: 06-anime-styles-old-and-modern.md
+- **kdp**: 07-coloring-page-craft-and-print.md
+- **klein**: 10-image-models-and-licences.md, 11-prompting-playbook.md, 12-character-consistency-methods.md
+- **kodomo**: 06-anime-styles-old-and-modern.md
+- **kontext**: 10-image-models-and-licences.md, 12-character-consistency-methods.md
+- **layers**: 12-character-consistency-methods.md
+- **layout**: 13-control-pose-layout-inpainting.md
+- **leak**: 07-coloring-page-craft-and-print.md
+- **licence**: 10-image-models-and-licences.md, 14-lineart-cleanup-vector-upscale.md
+- **license**: 10-image-models-and-licences.md
+- **line art**: 07-coloring-page-craft-and-print.md, 11-prompting-playbook.md
+- **line extraction**: 14-lineart-cleanup-vector-upscale.md
+- **line of action**: 03-hands-poses-action.md
+- **line quality**: 01-drawing-foundations.md
+- **line weight**: 01-drawing-foundations.md, 06-anime-styles-old-and-modern.md, 07-coloring-page-craft-and-print.md
+- **lineart**: 13-control-pose-layout-inpainting.md, 14-lineart-cleanup-vector-upscale.md
+- **lineart_anime**: 13-control-pose-layout-inpainting.md
+- **look-alike**: 04-character-design-and-casts.md
+- **lora**: 12-character-consistency-methods.md
+- **low angle**: 03-hands-poses-action.md
+- **manga conventions**: 05-composition-and-visual-storytelling.md
+- **manhwa**: 06-anime-styles-old-and-modern.md
+- **manpu**: 02-faces-eyes-hair-expressions.md
+- **margins**: 07-coloring-page-craft-and-print.md
+- **mascot**: 06-anime-styles-old-and-modern.md
+- **midground**: 05-composition-and-visual-storytelling.md
+- **model sheet**: 04-character-design-and-casts.md
+- **models**: 10-image-models-and-licences.md
+- **modern anime**: 06-anime-styles-old-and-modern.md
+- **motion effects**: 03-hands-poses-action.md
+- **mouth**: 02-faces-eyes-hair-expressions.md
+- **multi-character**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **multi-reference**: 12-character-consistency-methods.md
+- **nano banana**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **natural language prompt**: 06-anime-styles-old-and-modern.md
+- **negative prompt**: 11-prompting-playbook.md
+- **negative space**: 05-composition-and-visual-storytelling.md
+- **no-gpu**: 12-character-consistency-methods.md
+- **noobai**: 10-image-models-and-licences.md
+- **opencv**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md
+- **openpose**: 13-control-pose-layout-inpainting.md
+- **originality**: 04-character-design-and-casts.md
+- **outpainting**: 13-control-pose-layout-inpainting.md
+- **over the shoulder**: 03-hands-poses-action.md
+- **pacing**: 05-composition-and-visual-storytelling.md
+- **page ratio**: 13-control-pose-layout-inpainting.md
+- **page turn**: 05-composition-and-visual-storytelling.md
+- **pass**: 03-hands-poses-action.md
+- **pdf**: 07-coloring-page-craft-and-print.md
+- **perspective**: 01-drawing-foundations.md
+- **pillow**: 14-lineart-cleanup-vector-upscale.md
+- **potrace**: 14-lineart-cleanup-vector-upscale.md
+- **practice ladder**: 01-drawing-foundations.md
+- **preflight**: 07-coloring-page-craft-and-print.md
+- **prompt**: 11-prompting-playbook.md
+- **prompt anchor**: 12-character-consistency-methods.md
+- **prompt description**: 04-character-design-and-casts.md
+- **prompt vocabulary**: 02-faces-eyes-hair-expressions.md
+- **prompt wording**: 03-hands-poses-action.md, 05-composition-and-visual-storytelling.md
+- **prompt words**: 01-drawing-foundations.md
+- **prompting**: 11-prompting-playbook.md
+- **proportions**: 01-drawing-foundations.md, 06-anime-styles-old-and-modern.md
+- **pulid**: 12-character-consistency-methods.md
+- **qc**: 07-coloring-page-craft-and-print.md
+- **qc checklist**: 01-drawing-foundations.md
+- **quiet space**: 05-composition-and-visual-storytelling.md
+- **qwen controlnet union**: 13-control-pose-layout-inpainting.md
+- **qwen-image**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **qwen-image-edit**: 10-image-models-and-licences.md, 11-prompting-playbook.md, 12-character-consistency-methods.md
+- **real-esrgan**: 14-lineart-cleanup-vector-upscale.md
+- **reference editing**: 13-control-pose-layout-inpainting.md
+- **reference image**: 12-character-consistency-methods.md
+- **reference images**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **regional prompting**: 13-control-pose-layout-inpainting.md
+- **reportlab**: 07-coloring-page-craft-and-print.md
+- **retro**: 06-anime-styles-old-and-modern.md
+- **role swap**: 03-hands-poses-action.md, 04-character-design-and-casts.md
+- **rule of thirds**: 05-composition-and-visual-storytelling.md
+- **running**: 03-hands-poses-action.md
+- **scene brief**: 05-composition-and-visual-storytelling.md
+- **scikit-image**: 14-lineart-cleanup-vector-upscale.md
+- **scoring**: 12-character-consistency-methods.md
+- **scribble**: 13-control-pose-layout-inpainting.md
+- **sdxl**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **seed**: 12-character-consistency-methods.md
+- **segmentation**: 14-lineart-cleanup-vector-upscale.md
+- **shading**: 06-anime-styles-old-and-modern.md
+- **shape language**: 04-character-design-and-casts.md
+- **shojo**: 06-anime-styles-old-and-modern.md
+- **shonen**: 06-anime-styles-old-and-modern.md
+- **shot list**: 05-composition-and-visual-storytelling.md
+- **shot size**: 05-composition-and-visual-storytelling.md
+- **signature feature**: 04-character-design-and-casts.md
+- **silhouette**: 02-faces-eyes-hair-expressions.md, 04-character-design-and-casts.md, 05-composition-and-visual-storytelling.md
+- **simple forms**: 01-drawing-foundations.md
+- **sketch**: 14-lineart-cleanup-vector-upscale.md
+- **solid black**: 07-coloring-page-craft-and-print.md
+- **sparkle**: 02-faces-eyes-hair-expressions.md
+- **speed lines**: 03-hands-poses-action.md, 05-composition-and-visual-storytelling.md
+- **stable-diffusion.cpp**: 10-image-models-and-licences.md, 13-control-pose-layout-inpainting.md
+- **staging**: 05-composition-and-visual-storytelling.md
+- **stick figure**: 13-control-pose-layout-inpainting.md
+- **story generation**: 12-character-consistency-methods.md
+- **strength**: 13-control-pose-layout-inpainting.md
+- **style**: 06-anime-styles-old-and-modern.md
+- **style block**: 06-anime-styles-old-and-modern.md
+- **style family**: 06-anime-styles-old-and-modern.md
+- **super-deformed**: 06-anime-styles-old-and-modern.md
+- **svg**: 14-lineart-cleanup-vector-upscale.md
+- **sweat drop**: 02-faces-eyes-hair-expressions.md
+- **t2i-adapter**: 13-control-pose-layout-inpainting.md
+- **tags**: 11-prompting-playbook.md
+- **teen**: 01-drawing-foundations.md
+- **templates**: 11-prompting-playbook.md
+- **text placement**: 05-composition-and-visual-storytelling.md
+- **threshold**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md
+- **training**: 12-character-consistency-methods.md
+- **trapped ball**: 14-lineart-cleanup-vector-upscale.md
+- **turnaround**: 04-character-design-and-casts.md
+- **two characters**: 03-hands-poses-action.md
+- **upscale**: 14-lineart-cleanup-vector-upscale.md
+- **vector**: 14-lineart-cleanup-vector-upscale.md
+- **vtracer**: 14-lineart-cleanup-vector-upscale.md
+- **waifu2x**: 14-lineart-cleanup-vector-upscale.md
+- **webtoon**: 06-anime-styles-old-and-modern.md
+- **z-image**: 10-image-models-and-licences.md
+- **z-image controlnet**: 13-control-pose-layout-inpainting.md
+- **zerogpu**: 10-image-models-and-licences.md
+
+## Learning journal
+

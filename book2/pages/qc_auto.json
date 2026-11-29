@@ -161,5 +161,22 @@
   "flags": [],
   "specks_removed": 51,
   "file": "scene_01.png"
+ },
+ "scene_21.png": {
+  "solid_black_in2": 2.22,
+  "largest_cores_px": [
+   14274,
+   11870,
+   9533
+  ],
+  "raw_gray_frac": 0.0079,
+  "ink_coverage": 0.141,
+  "tiny_white_islands": 226,
+  "colorable_regions": 106,
+  "flags": [
+   "large solid black areas"
+  ],
+  "specks_removed": 247,
+  "file": "scene_21.png"
  }
 }
