@@ -11,13 +11,13 @@ Level: 5
 5. Cel-shade with exactly 2 tones per material (base + one hard-edged shadow), optional small highlight; one light direction for the whole image. [knowledge]
 6. Never shade by adding black: shift the shadow hue 10-25 degrees toward blue/violet, raise saturation a little, drop value 15-25%. [knowledge]
 7. In prompts, name colours in plain words tied to an object ("sunflower-yellow hoodie"), give at most 5, and treat hex codes as a hint only; verify the result by code. [knowledge]
-8. Reserve the title zone in the prompt itself ("upper third is plain open sky, nothing important there") and add all text later with code, never with the image model. [tested]
+8. Reserve the title zone in the prompt itself ("upper third is plain open sky, nothing important there") and add all text later with code, never with the image model. [tested] for code-placed text, [knowledge] for the reserved zone (no cover generated yet)
 9. Keep every text item and face at least 0.375 in inside the trim; art must run 0.125 in past the trim on the three outer sides (bleed). [tested]
-10. Title = one bold display font, white or yellow fill, dark outline 5-7 pt, solid drop shadow; body text = one very legible sans. Two font families maximum. [tested]
-11. Back cover carries: hook heading, 3-5 line blurb, 3 "look inside" page thumbnails, feature line, and a clean white barcode box 2 x 1.2 in (we leave 2.2 x 1.4) in the lower right, 0.25 in from the spine and the bottom trim. [tested]
-12. No spine text under 79 pages; use solid tints, no transparency, in the cover PDF. [source] [tested]
-13. Front cover art for 8.5 x 11 with bleed needs 2588 x 3375 px at 300 DPI; generate at about 1024 x 1280 and upscale 4x with an anime ESRGAN model, then downsample to exact size. [tested]
-14. Colour a finished line-art page by editing with the line art as reference (hosted model or klein 4B), or by deterministic region flood-fill in code; never use a colourisation model whose licence is non-commercial or missing. [source]
+10. Title = one bold display font, white or yellow fill, dark outline about 5 pt, solid drop shadow; body text = one very legible sans. Two font families maximum. [tested]
+11. Back cover carries: hook heading, 4-6 line blurb, 3 "look inside" page thumbnails, feature line, and a clean white barcode box 2 x 1.2 in (we leave 2.2 x 1.4) in the lower right next to the spine, 0.25 in from the spine and the bottom trim. [tested] for the layout; the corner is (unverified): the printer's help pages disagree, so follow its cover template
+12. No spine text under 79 pages (treat 80+ as the safe line); use solid tints, no transparency, in the cover PDF. [source] [tested]
+13. Front cover art for 8.5 x 11 with bleed needs 2588 x 3375 px at 300 DPI; generate at about 1024 x 1280 and upscale 4x with an anime ESRGAN model, then downsample to exact size. [source] for the upscale command; the chain is coded but has not produced a cover yet (unverified)
+14. Colour a finished line-art page by editing with the line art as reference (hosted model or klein 4B), or by deterministic region flood-fill in code; never use a colourisation model whose licence is non-commercial or missing. [knowledge] for the methods (not yet run here), [source] for the licences
 15. Work in sRGB, expect print to be duller than screen, avoid out-of-gamut colours (pure RGB blue, neon green, hot magenta, electric cyan), and always order a printed proof before publishing. [knowledge]
 
 ## Details
@@ -36,11 +36,11 @@ Think in HSV/HSL, because those three dials map to three separate jobs:
 - Warm colours advance, cool recede: warm hero on a cool sky is the safest default. [knowledge]
 - Skin, hair, and one clothing colour define a character; keep those three identical on the cover, in every colour picture, and in the character sheet. Store them as hex in the character JSON. [knowledge]
 
-Starter palettes (sRGB hex; all are safely inside what a CMYK press can approach):
+Starter palettes (sRGB hex; chosen to stay away from the neon RGB extremes, but not measured against a CMYK profile, so judge them on a printed proof):
 
 | Mood | Dominant | Support | Accent | Ink / dark | Light |
 |---|---|---|---|---|---|
-| Sunny adventure (our Book cover) | sky `#8fd3f4` | sun `#ffd23f` | coral `#ff6b6b` | navy `#1d2a5b` | white [tested] |
+| Sunny adventure (our cover build) | sky `#8fd3f4` | sun `#ffd23f` | coral `#ff6b6b` (defined, not used yet) | navy `#1d2a5b` | white [tested in the PDF layout, not on paper] |
 | Calm bedtime | indigo `#3b4a8c` | lavender `#b9a7e8` | moon yellow `#ffe58a` | deep navy `#161c3d` | cream `#fff6e0` |
 | Nature / garden | leaf `#7cc96b` | sky `#a8e0f5` | poppy `#f2553d` | forest `#1f3d2b` | cream `#fffbe8` |
 | Candy / festival | pink `#ff9ec4` | mint `#9be7d0` | lemon `#ffe24d` | plum `#4a2350` | white |
@@ -51,7 +51,7 @@ Cel shading is flat colour plus hard-edged shadow shapes, the look of hand-paint
 
 Recipe per material:
 1. Flat base colour, no gradient.
-2. One shadow tone covering roughly 25-40% of the form, hard edge, placed on the side away from the light and under overhangs (under fringe on the forehead, under chin on the neck, inside sleeves, under skirt/shirt hem, between legs). [knowledge]
+2. One shadow tone covering roughly 25-40% of the form, hard edge, placed on the side away from the light and under overhangs (under the fringe on the forehead, under the chin on the neck, inside sleeves, under the hem of a top or jacket, on the leg further from the light). [knowledge]
 3. Optional highlight: small hard shapes on hair (a band or zig-zag ring following the head curve), eyes (1-2 white dots, same side in both eyes), and shiny objects. [knowledge]
 4. Line art stays on top; use a dark navy or dark brown ink instead of pure black for a softer children's look, or tint lines locally (darker version of the fill). [knowledge]
 
@@ -66,7 +66,7 @@ Image models follow colour words attached to nouns far better than detached list
 
 - Good: `a girl with short chestnut-brown hair, a sunflower-yellow hoodie and a sky-blue backpack`.
 - Weak: `colours: #ffd23f, #8fd3f4, brown` (the model has to guess which goes where; colours leak between characters).
-- Put the colour immediately before the noun, repeat the character's name with its colours each time it appears, and give different characters clearly different dominant colours to reduce attribute leakage (a known klein 4B weakness with 3+ characters). [tested]
+- Put the colour immediately before the noun, repeat the character's name with its colours each time it appears, and give different characters clearly different dominant colours to reduce attribute leakage (a known klein 4B weakness with 3+ characters). [tested] for the leakage on B/W pages, [knowledge] for the colour remedy
 - State the rendering style explicitly, or you get painterly shading:
 
 ```
@@ -76,9 +76,9 @@ from the upper left, no gradients on characters, no text, no letters, no logo.
 Palette: sky blue background, warm yellow and coral accents, plenty of white.
 The upper third is calm open sky with nothing important in it (space for a title).
 ```
-- Our working cover instruction for reference-editing models: the references are black-and-white character sheets; keep each named character's design exactly (hair shape, face, accessories) but paint them in full colour. This produced a usable cover from klein 4B. [tested]
-- Hex codes: hosted multimodal models approximate them; diffusion models with plain text encoders mostly ignore them. Either way, measure after generation (section 9). [knowledge, unverified per model]
-- Words that reliably steer saturation and value: "pastel", "soft", "muted" (down); "vivid", "bright", "bold", "saturated" (up); "high-key" (light overall); "at dusk", "night" (dark overall). Avoid "neon", "glowing", "fluorescent" for print. [knowledge]
+- Our cover instruction for reference-editing models (in `tools/ci_draw.py`): the references are black-and-white character sheets; keep each named character's design exactly (hair shape, face, accessories) but paint them in full colour. No cover made with it exists in the repo or on the drawn branch yet (both cover previews still show the placeholder), so its result is unverified.
+- Hex codes: the FLUX.2 vendor guide says they work when written as "color #RRGGBB" tied to one named object ("the hoodie is color #ffd23f") and still advises checking the render [source]; that guide does not name klein and we have not tried hex on klein 4B (unverified). Tag-prompted SDXL-family models mostly ignore hex [knowledge]. Either way, measure after generation (section 9).
+- Words that usually steer saturation and value: "pastel", "soft", "muted" (down); "vivid", "bright", "bold", "saturated" (up); "high-key" (light overall); "at dusk", "night" (dark overall). Avoid "neon", "glowing", "fluorescent" for print. [knowledge]
 
 ### 4. Cover composition that reads as a thumbnail
 A store listing shows the cover at roughly 100-250 px tall. At that size only three things exist: a silhouette, a colour block, and the first two words of the title. [knowledge]
@@ -94,14 +94,18 @@ Layout for a portrait 8.5 x 11 front cover (fractions of trim height from the to
 - One focal point: the main character's face. Largest face, highest contrast, most saturated accent near it. [knowledge]
 - Fill the frame: the character group should occupy 55-70% of the cover area. Small figures in a big landscape vanish at thumbnail size. [knowledge]
 - For a colouring book, the cover should promise the inside: same characters, same line style, visibly "colour-able" shapes; a common device is one part of the picture left as black-and-white line art or a pencil/crayon motif. [knowledge]
-- Limit the count: 1-3 characters on the front. Models degrade at 3+ characters, and so does legibility. [tested]
+- Limit the count: 1-3 characters on the front. Models degrade at 3+ characters, and so does legibility. [tested on B/W scenes; no colour cover generated yet]
 - Overlap title and art slightly (hair or a hand crossing behind/in front of a letter) only if you composite by hand; with code-placed text keep the zones separate. [knowledge]
 - Aspect: 8.625 x 11.25 in (with bleed) is 0.767; generating at 1024 x 1280 (0.80) leaves a little to crop from the sides. Our script crops sides centred, and crops height 35% from the top and 65% from the bottom when the art is too tall. [tested]
 
-Thumbnail test (run on the rendered cover preview):
+Thumbnail test (renders the front panel of the built cover PDF so the title is included; `print/cover_front_art_300dpi.png` is the art alone, without text). Snippet not run yet:
 ```python
+import json, fitz
 from PIL import Image
-im = Image.open("print/cover_front_art_300dpi.png")
+lay = json.load(open("print/cover_layout.json"))
+pg = fitz.open("print/cover.pdf")[0]
+pix = pg.get_pixmap(dpi=100, clip=fitz.Rect(lay["front_x0_in"] * 72, 0, pg.rect.width, pg.rect.height))
+im = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
 for h in (100, 160, 250):
     t = im.resize((round(im.width * h / im.height), h), Image.LANCZOS)
     t.save(f"thumb_{h}.png"); t.convert("L").save(f"thumb_{h}_grey.png")
@@ -112,12 +116,12 @@ Pass criteria: title words legible at 160 px; hero silhouette identifiable at 10
 Numbers used by `tools/build_cover.py` (8.5 x 11 paperback, white paper, black-and-white interior): [tested]
 
 - Bleed 0.125 in on top, bottom and outer edges. Full cover width = 0.125 + 8.5 + spine + 8.5 + 0.125; height = 11.25 in.
-- Spine width = page count x 0.002252 in (white paper, B/W interior). [source] Cream paper and colour interiors use different multipliers (commonly cited: 0.0025 cream, 0.002347 premium colour; not re-verified today, check the printer's calculator). [knowledge, unverified]
+- Spine width = page count x 0.002252 in (white paper, B/W interior); our 66 pages give 0.1486 in. Cream paper is 0.0025 and premium colour 0.002347 in per page; a third-party calculator lists standard colour at 0.002252 (unverified). All of these were read as search summaries of the printer's help pages, so confirm in the printer's cover calculator. [source]
 - Text safety: the printer's minimum is small (0.125 in), but trimming drifts; we keep all text and faces 0.375 in or more inside the trim, and title width at most trim width minus 0.9 in. [tested]
 - Front art runs from the spine fold to the right bleed edge: 8.625 x 11.25 in = 2588 x 3375 px at 300 DPI.
-- Spine text only at 79+ pages; a 30-scene colouring book (about 66-70 pages) has a plain coloured spine. [source]
-- Barcode: the printer adds it on the back, lower right; keep a plain white box clear. A self-supplied barcode must be 2 x 1.2 in at 300 DPI. [source]
-- Minimum 300 DPI for cover images; there is no benefit above 600. [source]
+- Spine text needs at least 79 pages (one help page words it as "more than 79" and the printer's own cover tool wants 80, so treat 80+ as the safe line); our 66-page colouring book has a plain coloured spine. [source]
+- Barcode: the printer prints its own barcode in a 2 x 1.2 in white box on the back cover, on top of whatever is there, so keep that area plain. Our build leaves a 2.2 x 1.4 in white box in the lower right of the back panel, 0.25 in from the spine and the bottom trim. Search summaries of the printer's help pages disagreed on the corner (lower right on some, lower left on others), so the corner is (unverified): download the official cover template for the exact book and follow it. A self-supplied barcode needs the same 2 x 1.2 in area, pure black, 300 DPI or vector, at least 0.25 in from the spine and the trim. [source, via search summaries]
+- Minimum 300 DPI for cover images; the printer suggests at most 600 DPI to keep the file under its 650 MB limit. [source, via search summaries]
 
 ### 6. Typography pairing
 | Role | Font (licence) | Notes |
@@ -125,7 +129,7 @@ Numbers used by `tools/build_cover.py` (8.5 x 11 paperback, white paper, black-a
 | Title / headings | Bangers (SIL OFL 1.1) | Comic/manga energy, all-caps; in our repo with its licence file [tested] |
 | Body, subtitle, blurb | Andika (SIL OFL 1.1) | Designed for beginning readers: single-storey a and g, clear l/I/1 [tested] |
 | Rounder, younger title | Luckiest Guy, Chewy (Apache-2.0) | Verified in the Google Fonts repo under `apache/` [source] |
-| Softer alternatives | Fredoka, Baloo 2, Nunito, Lilita One (OFL per Google Fonts) | Check the licence file in the font folder before bundling [knowledge, unverified today] |
+| Softer alternatives | Fredoka, Baloo 2, Nunito, Lilita One (SIL OFL 1.1) | Each sits under `ofl/` in the Google Fonts repo with an OFL.txt; copy that file when bundling [source] |
 
 - OFL and Apache fonts may be embedded in commercial books; keep the licence text file next to the font in the repo. Do not use fonts that came with an OS or an app without checking their embedding terms. [knowledge]
 - Title size: each title line about 10-13% of cover height (86-96 pt on an 11 in page), auto-shrunk to fit width. [tested]
