@@ -56,12 +56,11 @@
   ]
  },
  "MS_HOSHI": {
-  "file": "story/refs/MS_HOSHI.png",
-  "seed_file": "pages/raw/scene_03.png",
-  "seed_box": [
-   330,
+  "file": "pages/raw/scene_03.png",
+  "box": [
+   340,
    60,
-   660,
+   540,
    470
   ]
  }

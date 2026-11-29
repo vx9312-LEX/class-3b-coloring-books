@@ -29,5 +29,18 @@
     "steps": 20
    }
   ]
+ },
+ "scene_02": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "46212526920",
+    "seed": 202,
+    "seconds": 2273,
+    "refs": [
+     "ref_1.png"
+    ]
+   }
+  ]
  }
 }

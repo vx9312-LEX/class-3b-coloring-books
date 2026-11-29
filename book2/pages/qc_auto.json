@@ -33,5 +33,20 @@
   ],
   "specks_removed": 110,
   "file": "try_horde_qwen_s02.png"
+ },
+ "scene_02.png": {
+  "solid_black_in2": 0.12,
+  "largest_cores_px": [
+   642,
+   428,
+   380
+  ],
+  "raw_gray_frac": 0.0004,
+  "ink_coverage": 0.122,
+  "tiny_white_islands": 211,
+  "colorable_regions": 68,
+  "flags": [],
+  "specks_removed": 38,
+  "file": "scene_02.png"
  }
 }
