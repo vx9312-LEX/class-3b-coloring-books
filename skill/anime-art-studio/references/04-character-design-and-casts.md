@@ -4,7 +4,7 @@ Read this when: you are inventing a character, writing or fixing a character des
 Level: 3
 
 ## Rules (the short version)
-1. Give every character ONE dominant shape (round / square / triangle) and make head, hair and body repeat it. [source]
+1. Give every character ONE dominant shape (round / square / triangle) and make head, hair and body repeat it. [knowledge]
 2. Design the hair silhouette first: it must be recognisable as a solid black blob at 64 px tall. If two cast members' blobs look alike, redesign one. [knowledge]
 3. One or two signature features per character, no more; each feature must be unique in the whole cast (never two bandages, two sweatbands, two ponytails). [tested]
 4. Signature features must be big line-art shapes on the head or upper body, not colour, not tiny details, not things below the knee. [tested]
@@ -12,7 +12,7 @@ Level: 3
 6. Write each description as a self-contained block: no "same as", "like X", "taller than Y", "X's friend". Use absolute words (tallest in the picture, head-height counts). [tested]
 7. Describe what the model actually drew, not what you wished for: after a sheet is approved, rewrite the text to match the approved image. [tested]
 8. Paste the description word-for-word every time; never paraphrase a character between pages. [tested]
-9. Cap the picture: FLUX.2 klein 4B = 1-2 named characters per image (3 is risky, 7 fails); Gemini = up to 3-4 named, more only as simple background figures. [tested]
+9. Cap the picture: FLUX.2 klein 4B = 1 named character is safe, 2 needs strict binding and QC, 3+ is a gamble, 7 failed [tested, small sample]; Gemini = up to 3-4 named, more only as simple background figures [knowledge, unverified: no Gemini rows in the Book 2 log].
 10. State the head count and forbid extras in every scene ("exactly two children in the picture, nobody else"). Delete any boilerplate sentence about "other classmates". [tested]
 11. Bind props and emotions to a named owner in the same sentence as the name ("KOTA hugs the ball and looks sad"), never in a separate list. [tested]
 12. Build a sheet per character before any scene: front full-body neutral pose first, approve, then use that image as reference. No scenes for a character without an approved sheet. [tested]
@@ -28,16 +28,16 @@ Level: 3
 | Circle / oval | friendly, soft, safe, young | gentle kids, mascots, pets, comic relief | round head, bob or fluffy hair, round glasses, round cheeks, puffy sleeves |
 | Square / rectangle | stable, strong, reliable, stubborn | the big kind kid, teacher, coach, parent | wide shoulders, crew cut with flat top, blocky torso, thick neck |
 | Triangle (point up or sharp spikes) | energetic, fast, competitive, mischievous | hero, rival, the hyper one | spiky hair crest, pointed bangs, sharp eye corners, V-shaped torso |
-[source: shape-language teaching material, see Sources]
+[knowledge: standard shape-language teaching; the listed sources were not opened, so unverified against them]
 
 - Mix deliberately: a square body with a round face = "gentle giant" (our DAICHI). A round child with one sharp triangle tuft = cute but energetic (our SHO). [tested as designs]
 - For children's books keep at least some roundness in every face; pure sharp triangles read as threatening. A rival gets sharper hair and eyebrows, not a scary face. [knowledge]
 - 70/30 rule of thumb: about 70% dominant shape, 30% contrast shape. A design that is 50/50 reads as nothing. [knowledge]
 
 ### 2. Silhouette test (do it, do not just think it)
-Method: fill the character solid black, shrink to about 64 px tall, put all cast silhouettes in a row. Each must be identifiable without interior lines. [source for the method; numbers are knowledge]
+Method: fill the character solid black, shrink to about 64 px tall, put all cast silhouettes in a row. Each must be identifiable without interior lines. [knowledge; the 64 px size is our own choice]
 
-Code version (works on our 1-bit pages and sheets, Pillow + OpenCV only):
+Code version (OpenCV + NumPy; written for 1-bit pages and sheets with one figure per image; NOT yet run - test before relying on it):
 ```python
 import cv2, numpy as np
 def silhouette(path, h=64):
@@ -95,21 +95,21 @@ Hair silhouette vocabulary that models separate well (pick each one at most once
 Caution from testing: hair texture words are weaker than hair shape words. "Fluffy curly hair" came back spiky under a style block that demanded "big spiky hair for everyone"; the style block overrode the character. Keep style-block hair words neutral ("a unique hairstyle for each character") when the cast includes non-spiky designs. [tested]
 
 Height and build:
-- Use head counts, anime child range: age 6-8 about 3-3.5 heads (very cute) to 4 heads; age 9-11 about 4.5-5; teen 6-6.5; adult 7-7.5. [knowledge]
+- Use head counts, stylised anime range (not real anatomy): age 6-8 about 3-3.5 heads (very cute) to 4 heads; age 9-11 about 4.5-5; teen 6-6.5; adult 7-7.5. [knowledge, unverified]
 - Make height differences at least half a head between neighbours, or the model evens everyone out. [knowledge]
 - Say height in the scene sentence in absolute terms: "DAICHI is the tallest and widest person in the picture; SHO's head only reaches DAICHI's chest." [knowledge]
 
 Cast size planning by model:
 | Model | Named characters per image that hold | What we saw |
 |---|---|---|
-| FLUX.2 klein 4B (sd.cpp, CPU) | 1 reliable, 2 usually, 3+ not | 7 named = duplicates, wrong clothes, collage with no background; 2-3 named = features and roles swap about half the time |
-| Gemini image (via Figma) | 3-4 with references | better adherence; daily quota (about 10/day) is the limit, so reserve it for group scenes |
-[tested on Book 2 scenes 02-10; small sample of about 6 scenes, so treat the counts as guidance]
+| FLUX.2 klein 4B (sd.cpp, CPU) | 1 reliable; 2 unreliable; 3+ a gamble | 7 named (scene 03) = duplicates, wrong clothes, collage with no background; 2 named = role swap (scene 09) or a leaked bandage (scene 06); multi-character scenes 10 and 12 failed; one pass with 3 named + 2 back-view classmates (scene 01) |
+| Gemini image (via Figma) | 3-4 with references (unverified: not in the Book 2 log) | better adherence in our experience; quota of about 10/day is our working figure (unverified), so reserve it for group scenes |
+[tested on Book 2 scenes 01-12: 8 scene renders, 1 pass, 1 minor, 6 fails; far too few to give a failure rate, so treat the counts as guidance]
 
 Consequences for story planning: write scenes so that most pages have 1-2 named characters; group pages go to the stronger model; extra kids become "three simple background children seen from behind, no faces" rather than named cast. [tested/knowledge]
 
 ### 5. Writing the description block for prompts
-Why separation matters: in diffusion models attributes spread between subjects through shared attention, so "A with X and B with Y" often gives both a bit of X and Y; research names this attribute leakage / incorrect binding / subject fusion / neglect. Shorter, more distinct, spatially separated descriptions reduce it. [source]
+Why separation matters: in diffusion models attributes spread between subjects through shared attention, so "A with X and B with Y" often gives both a bit of X and Y; research calls this semantic leakage between subjects and wrong attribute binding, and reports it is worst when subjects look or sound alike. [source] Shorter, more distinct, spatially separated descriptions should reduce it. [knowledge]
 
 Template (one line per character, always the same order of slots):
 ```
@@ -118,8 +118,8 @@ NAME (boy|girl, age, build in absolute words): HAIR SILHOUETTE; HEAD ACCESSORY; 
 Rules for the text:
 - Name in CAPITALS and unique in sound and first letter (KOTA / KENTA is a bad pair: both K, both -TA, both spiky boys. They got each other's features). Prefer names that differ in first letter, length and ending: KOTA, DAICHI, YUMI, NANA, PIP. [tested for the failure; fix is knowledge]
 - No cross-references. Bad: "the same height as Sho", "Kota's friend", "same uniform as the boys". Good: "small, 3.5 heads tall". Relations go in the scene text, not the character block. [tested: cross-references preceded our role swaps and hybrids]
-- Order = importance: hair first, accessory second. Models weight early words more; trailing details get dropped. [knowledge]
-- 25-45 words per character. Over about 60 words the tail is ignored and total prompt length hurts everyone. [knowledge]
+- Order = importance: hair first, accessory second. Put the identifier first so it is never the part that gets cut or dropped. [knowledge, unverified for klein's and Gemini's text encoders]
+- Aim for 25-45 words per character; long blocks add more details that can leak. [knowledge; the word counts are our own rule of thumb, unverified]
 - Only include characters that are IN the picture. A description of an absent character invites the model to draw them (our 7-description prompts gave crowds). [tested]
 - Outfit changes go in a separate "Clothing in this picture" line that ends with "keep every character's hair, face and accessories exactly as described". [tested]
 
@@ -131,7 +131,7 @@ On the RIGHT: AIKO, standing, holding an open notebook toward him, smiling kindl
 ```
 - One character per sentence, position first, then name, then action, prop, emotion. Never "Kota and Aiko, one sad with a ball and one with a notebook". [tested: scene 09 swapped ball and notebook when props were not bound]
 - Give different poses and different levels (sitting vs standing, near vs far). Identical poses encourage clones. [knowledge]
-- With references, state each image's job: "Image 1 is KOTA. Image 2 is AIKO. Use them only for how each character looks; draw a new pose and a full background." Gemini's guide recommends clear references plus a distinct name per character. [source]
+- With references, state each image's job: "Image 1 is KOTA. Image 2 is AIKO. Use them only for how each character looks; draw a new pose and a full background." Gemini's guide recommends clear references plus a distinct name per character [source]; the "Image 1 is ..." wording is our own practice [knowledge].
 
 ### 6. Model sheets, turnarounds, expression sheets
 What each sheet is for:
@@ -158,7 +158,7 @@ Expression vocabulary for kids' pages (keep to clear, readable faces): big open-
 - Clothing: everyday, loose, fully covering; shorts and skirts at knee length; no swimwear-style, tight or adult fashion; adults dressed plainly. Avoid any pose or camera angle that emphasises the body. [knowledge]
 - Content: no weapons, blood, injuries beyond a small bandage, smoking/alcohol, horror imagery, or religious/political symbols and real logos. Rivals show sportsmanship. [knowledge]
 - Diversity through shape, not stereotype: vary hair types, builds, glasses, mobility aids if the story fits; never use exaggerated ethnic caricature features. [knowledge]
-- Coloring-book fit: each feature should enclose an area a child can colour (at least about 5 mm wide at print size); replace solid black hair with outlined locks; avoid tiny patterns on clothes (use one big emblem or 3-4 wide stripes). [tested for black fills; size is knowledge]
+- Coloring-book fit: each feature should enclose an area a child can colour (at least about 5 mm wide at print size, unverified rule of thumb); replace solid black hair with outlined locks; avoid tiny patterns on clothes (use one big emblem or 3-4 wide stripes). [tested for black fills; size is knowledge]
 - Line-art legibility: accessories must survive thresholding to 1-bit at 600 DPI, so draw them with gaps at least as wide as the line itself. [knowledge]
 
 ### 8. Originality and look-alike risk check
@@ -223,7 +223,7 @@ Known failure modes: comes out the same height as others -> add "his head reache
 ## Pitfalls
 - Designing on paper for humans, not for the model: subtle differences (eyebrow thickness, lash length, 5 spikes vs 3 spikes) do not survive. Differences must be countable by a blob.
 - Over-decorating: 5-6 small details per character looks rich in text and guarantees leakage. Our worst-leaking items were all small marks.
-- Similar names and similar roles ("friend of X") blur identities in the text encoder as well as for the reader.
+- Similar names and similar roles ("friend of X") blur identities for the model as well as for the reader.
 - Updating a description mid-book: any wording change shifts the design. Version the block (v1, v2) and regenerate the sheet if it changes.
 - Using the reference sheet itself as scene reference: the model reproduces the sheet layout.
 - Trusting the description instead of the image: the approved image is the truth; the text must be edited to follow it.
@@ -233,11 +233,11 @@ Known failure modes: comes out the same height as others -> add "his head reache
 
 ## Sources
 - book2/pages/qc_log.md and book2/story/characters.md (this repo) — our own tested results: duplicates, leaked bandage/pencil, role swap, hybrid character, sticker-sheet collage, curly-to-spiky drift, black fills — checked 2026-11-29
-- https://huggingface.co/black-forest-labs/FLUX.2-klein-4B — klein 4B does text-to-image and multi-reference editing in one model; card warns output may not match prompts; no stated reference-count limit — licence: Apache 2.0, commercial use allowed (the 9B klein variants use the FLUX Non-Commercial License: NOT for commercial use) — checked 2026-11-29
+- https://huggingface.co/black-forest-labs/FLUX.2-klein-4B — klein 4B does text-to-image and multi-reference editing in one model; card warns output may not match prompts; no stated reference-count limit; also warns that rendered text may be distorted — licence: Apache 2.0, card says open weights are available for commercial use (the 9B klein variants are under the FLUX Non-Commercial License, confirmed on the 9B card: NOT for commercial use without a separate licence from Black Forest Labs) — checked 2026-11-29 (model cards read; licence text itself not opened)
 - https://deepmind.google/models/gemini-image/prompt-guide/ — advice to upload clear reference images and give each character a distinct name for consistency — proprietary service; output usage governed by Google/Figma terms (check the current terms before publishing) — checked 2026-11-29
-- https://blog.google/products/gemini/prompting-tips-nano-banana-pro/ — state the role of each reference image; up to 14 input images reported for the Pro model (version-dependent, not verified for the Figma route) — checked 2026-11-29
-- https://arxiv.org/abs/2403.16990 — "Be Yourself: Bounded Attention" paper: semantic leakage between subjects through attention layers; failure types neglect, wrong binding, subject fusion — research paper, no tool recommended — checked 2026-11-29
-- https://arxiv.org/abs/2404.13766 — object-attribute binding paper: an attribute's influence spreads over several objects — research paper — checked 2026-11-29
-- https://waltdisney.org/sites/default/files/2020-04/T&T_ShapeLang_v9.pdf — museum teaching sheet on circle/square/triangle shape language (found via search, not opened in this pass) — checked 2026-11-29
-- https://www.creativebloq.com/art/digital-art/how-shape-can-make-or-break-your-character-art and https://3dsense.net/blogs/shape-language-in-character-design-communicating-through-geometry — shape meanings and the solid-black silhouette test (search summaries only) — checked 2026-11-29
-- Not verified in this pass: copyright/trademark statements in section 8 (general knowledge; a PDF of the US Copyright Office Compendium ch. 300 could not be read), head-count proportions, the 0.80 IoU threshold, word-count limits.
+- https://blog.google/products/gemini/prompting-tips-nano-banana-pro/ — Pro model can take up to 14 input images, but the page says the number varies by surface (it gives 6 to 14), so unverified for the Figma route; says several characters can stay consistent in a group but gives no number — checked 2026-11-29
+- https://arxiv.org/abs/2403.16990 — "Be Yourself: Bounded Attention for Multi-Subject Text-to-Image Generation": semantic leakage between subjects comes from the attention layers blending their visual features, worst for similar subjects — research paper, abstract read only — checked 2026-11-29
+- https://arxiv.org/abs/2404.13766 — "Object-Attribute Binding in Text-to-Image Generation: Evaluation and Control": diffusion models struggle to bind attributes to the right object — research paper, abstract read only — checked 2026-11-29
+- https://waltdisney.org/sites/default/files/2020-04/T&T_ShapeLang_v9.pdf — one-page museum PDF; the file exists but its text could not be read, so what it says about shape language is unverified — checked 2026-11-29
+- https://www.creativebloq.com/art/digital-art/how-shape-can-make-or-break-your-character-art and https://3dsense.net/blogs/shape-language-in-character-design-communicating-through-geometry — shape meanings and the solid-black silhouette test (search summaries only, unverified) — checked 2026-11-29
+- Not verified in this pass: copyright/trademark statements in section 8 (general knowledge; a PDF of the US Copyright Office Compendium ch. 300 could not be read), head-count proportions, the 0.80 IoU threshold and its code, word-count limits, the 5 mm colouring area, Gemini's 3-4 character capacity and its daily quota.

@@ -34,7 +34,7 @@ def build(arg: str) -> str:
     if arg.startswith("char:"):
         k = arg.split(":", 1)[1]
         note = story.get("sheets", {}).get(k, "standing in a friendly pose")
-        scene = (f"Character reference sheet: {k.replace('_', ' ').title()} alone, one single character, full body, "
+        scene = (f"Character reference sheet: {chars[k].split(' (')[0].title()} alone, one single character, full body, "
                  f"front view, {note}, plain white background.")
         return f"{style}\n\nCharacter (draw exactly as described):\n- {chars[k]}\n\nScene: {scene}"
     n = int(arg)

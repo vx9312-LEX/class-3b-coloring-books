@@ -18,7 +18,12 @@
     "MS_HOSHI": "MS. HOSHI (kind young adult teacher): long straight hair in a low side ponytail resting on her shoulder, gentle smiling eyes, simple cardigan over a blouse, long skirt",
     "OLIVE": "OLIVE (a small, round, cute white dove with a little crest feather, drawn simply)",
     "MINA": "MINA (girl, 9, captain of the Riverside School team, the tallest player on the court, calm and kind): long straight hair worn loose down her back with straight bangs and one small upward strand on top, calm confident eyes, gentle smile, tall and lean with long arms",
-    "PIP": "PIP (boy, 7, the smallest Riverside player, shy): short messy spiky hair, round cheeks, big worried eyes with a small frown, a sweatband on one wrist"
+    "PIP": "PIP (boy, 7, the smallest Riverside player, shy): short messy spiky hair, round cheeks, big worried eyes with a small frown, a sweatband on one wrist",
+    "KOTA_J": "KOTA (boy, 8, hero, the new kid, small, the same height as Sho): a tall upswept crest of three big sharp spikes on top of his head with the sides cut short, a white sweatband across his forehead under the spikes, big determined eyes with a sparkle, a wide confident grin, a wristband on each wrist; plain sleeveless basketball jersey with one big five-pointed star emblem on the chest drawn as an outline with white inside, knee-length basketball shorts, high-top sneakers",
+    "KENTA_J": "KENTA (boy, 8, Kota's friend, average height): short spiky hair swept up and back in five large sharp points, two short pointed bangs on his forehead, thick determined eyebrows, big bright eyes, a small square bandage on his left cheek, a pencil tucked behind his right ear; plain sleeveless basketball jersey with one big five-pointed star emblem on the chest drawn as an outline with white inside, knee-length basketball shorts, high-top sneakers",
+    "AIKO_J": "AIKO (girl, 8, Kota's friend, same height as Kenta): long straight hair in one high ponytail tied with a big ribbon bow, the ponytail ends in three sharp pointed tips, straight bangs cut in three sharp points, big gentle eyes with long lashes, a small olive-leaf hair clip on the left side of her bangs; plain sleeveless basketball jersey with one big five-pointed star emblem on the chest drawn as an outline with white inside, knee-length basketball shorts, high-top sneakers",
+    "DAICHI_J": "DAICHI (boy, 8, the tallest and broadest kid in class, a gentle giant): short thick crew-cut hair with three chunky rounded tufts sticking forward over his forehead, small friendly eyes, wide grin, a bandage on one knee; plain sleeveless basketball jersey with one big five-pointed star emblem on the chest drawn as an outline with white inside, knee-length basketball shorts, high-top sneakers",
+    "SHO_J": "SHO (boy, 7, one of the two smallest kids in class, very energetic): messy hair with one tall spiky tuft on top and short spikes at the sides, huge excited eyes, gap-tooth grin; plain sleeveless basketball jersey with one big five-pointed star emblem on the chest drawn as an outline with white inside, knee-length basketball shorts, high-top sneakers"
   },
   "scenes": [
     {
@@ -498,10 +503,15 @@
   ],
   "sheets": {
     "KOTA": "standing with a basketball under one arm and a wide confident grin, wearing his school uniform",
-    "MINA": "standing tall with a calm friendly smile and a basketball held at her hip, wearing a plain sleeveless basketball jersey with one big wave emblem on the chest (no numbers, no letters), knee-length shorts and high-top sneakers",
-    "PIP": "standing shyly with both hands behind his back, wearing a plain sleeveless basketball jersey with one big wave emblem on the chest (no numbers, no letters), knee-length shorts and sneakers",
+    "MINA": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands",
+    "PIP": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands",
     "DAICHI": "standing with a wide friendly grin and one thumb up, wearing his school uniform",
-    "MS_HOSHI": "standing with a gentle smile and her hands clasped in front of her"
+    "MS_HOSHI": "standing with a gentle smile and her hands clasped in front of her",
+    "KOTA_J": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands, wearing the basketball jersey described",
+    "KENTA_J": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands, wearing the basketball jersey described",
+    "AIKO_J": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands, wearing the basketball jersey described",
+    "DAICHI_J": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands, wearing the basketball jersey described",
+    "SHO_J": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands, wearing the basketball jersey described"
   },
   "cover": {
     "chars": [

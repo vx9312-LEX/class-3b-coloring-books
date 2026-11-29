@@ -67,7 +67,7 @@ def build_refs(target, story, out_dir):
         if seed is not None:                      # redraw an existing character cleanly from a rough crop
             p = out_dir / "ref_seed.png"
             seed.save(p)
-            return [p], (f"The reference image shows {name.replace('_', ' ').title()} (other people in it must be "
+            return [p], (f"The reference image shows {name.split('_J')[0].replace('_', ' ').title()} (other people in it must be "
                          "ignored). Redraw this same character alone."), "chars"
         return [REPO / style_ref()], "", "style"   # brand-new character: style sample only
     if target == "cover":

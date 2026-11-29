@@ -9,5 +9,43 @@
  },
  "PIP": {
   "file": "book2/story/refs/PIP.png"
+ },
+ "KOTA_J": {
+  "file": "book2/story/refs/KOTA_J.png",
+  "seed_file": "book2/story/refs/KOTA.png"
+ },
+ "KENTA_J": {
+  "file": "book2/story/refs/KENTA_J.png",
+  "seed_file": "story/character_lineup_raw.png",
+  "seed_box": [
+   28,
+   30,
+   264,
+   762
+  ]
+ },
+ "AIKO_J": {
+  "file": "book2/story/refs/AIKO_J.png",
+  "seed_file": "story/character_lineup_raw.png",
+  "seed_box": [
+   262,
+   30,
+   490,
+   762
+  ]
+ },
+ "DAICHI_J": {
+  "file": "book2/story/refs/DAICHI_J.png",
+  "seed_file": "story/refs/DAICHI.png"
+ },
+ "SHO_J": {
+  "file": "book2/story/refs/SHO_J.png",
+  "seed_file": "story/character_lineup_raw.png",
+  "seed_box": [
+   930,
+   30,
+   1146,
+   762
+  ]
  }
 }
