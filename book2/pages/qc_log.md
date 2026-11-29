@@ -17,3 +17,4 @@ Same checks as Book 1 (see ../../pages/qc_log.md). Art is queued after Book 1 fi
 | 10 | GitHub klein v0 | FAIL | extra hybrid character (ponytail + boys' uniform + headband), Kota with bandage, odd arch shapes. |
 | 01 | GitHub klein v0 | PASS | Ms. Hoshi, Kota (ball, headband), Aiko waving, two classmates from behind; clean white chalkboard. Small black wristband acceptable. |
 | 12 | GitHub klein v0 | FAIL | role swap (Kota jumps instead of Sho), Sho's cardigan leaked onto Kota, Daichi with solid black hair + Kenta's cheek bandage, extra classmates. |
+| 21 | GitHub klein v0 | FAIL | a Riverside boy helps Pip up instead of Kota (role swap); Kota stands aside in school uniform although the scene is in game jerseys (his reference sheet shows the uniform and overrides the outfit text); wave emblems look like the letter R. |

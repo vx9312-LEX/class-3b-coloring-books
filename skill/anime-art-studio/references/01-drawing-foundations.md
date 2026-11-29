@@ -7,7 +7,7 @@ Level: 1
 1. Fix the head-count before anything else: decide "N heads tall" per character and write it in the character sheet AND in every prompt. [knowledge]
 2. Use these bands: chibi 2-3 heads, young child (4-7 yrs) 4-5, pre-teen (8-12) 5-6, teen (13-17) 6-7, adult 7-8; an older character never has fewer heads than a younger one on the same page. [knowledge]
 3. Age is read from ratios, not from height: head size, eye size and position, neck width, shoulder width, hand/foot size, limb length. Change all of them together. [source]
-4. Use three line weights only: thick outer contour, medium form lines, thin interior detail; ratio about 3 : 2 : 1. [source]
+4. Use three line weights only: thick outer contour, medium form lines, thin interior detail [source]; the 3 : 2 : 1 ratio is our own starting value (unverified). [knowledge]
 5. For colouring pages every shape must be a closed loop: no gaps in contours, no sketchy double lines, no hatching, no grey. [tested]
 6. Thicken lines where forms overlap, touch the ground, or face away from the light; thin them for far objects and tiny details. [source]
 7. Judge silhouette first: fill the figure black; if pose and character are not readable, the drawing fails regardless of detail. [knowledge]
@@ -23,7 +23,7 @@ Level: 1
 ## Details
 
 ### 1. Line: quality and weight hierarchy
-Good line is confident (one smooth stroke, no wobble or hairy re-strokes), closed (ends meet), and
+Good line is confident (smooth, no wobble or visible hairy re-strokes), closed (ends meet), and
 varied on purpose. Sources agree on the default hierarchy: silhouette heaviest, interior lighter,
 with weight following space and light rather than being uniform.
 
@@ -34,20 +34,21 @@ with weight following space and light rather than being uniform.
 | Detail lines | 1 | 0.5-0.75 pt = 4-6 px | eyelashes, folds, buttons, hair strands, patterns |
 | Background | 1-2, always lighter than the figure in front | 4-8 px | scenery, far objects |
 
-The px numbers are a starting recommendation, not a measured standard. [knowledge] For ages 4-8
-push everything up one step (contour up to ~3 pt) and delete most weight-1 detail: small hands
-with crayons cannot fill areas under ~5 mm. Absolute minimum printable stroke: keep >= 0.35 pt
-(3 px at 600 DPI) so 1-bit thresholding does not break it.
+The pt/px numbers and the 3 : 2 : 1 ratio are our own starting recommendation; no cited source
+gives numeric widths (unverified). [knowledge] For ages 4-8 push everything up one step (contour
+up to ~3 pt = 25 px) and delete most weight-1 detail: small hands with crayons struggle with
+areas under ~5 mm (own estimate, unverified). Working minimum stroke: keep >= 0.35 pt (3 px at
+600 DPI) so 1-bit thresholding does not break it (own estimate, unverified).
 
 Weight modifiers (apply on top of the hierarchy):
 - Overlap / contact: thicken slightly where a form sits in front of another or meets the ground.
-- Light: lit side thinner (can even break), shadow side and crevices (under chin, inside folds) thicker.
+- Light: lit side thinner, shadow side and crevices (under chin, inside folds) thicker. The cited tutorial also breaks the outline on the lit side; never do that on a colouring page (rule 5).
 - Depth: foreground thickest, mid thinner, background thinnest.
 - Taper: strokes that end in open air (hair tips, fold ends) taper to a point; strokes that close a shape do not.
 
 Prompt words for line:
 ```
-clean bold black line art, uniform confident outlines, thick outer contour, thinner inner detail lines,
+clean bold black line art, smooth confident outlines, thick outer contour, thinner inner detail lines,
 closed shapes, pure white background, no shading, no hatching, no screentone, no grey, no gradients,
 large open areas to colour
 ```
@@ -55,23 +56,24 @@ Negative / avoid list (where the model supports negatives; otherwise phrase posi
 `sketchy lines, rough pencil, cross-hatching, halftone, grey fill, solid black areas, texture, noise`
 
 QC for line (after 1-bit conversion):
-- Stroke width: distance transform on the ink mask; median width should sit in the table's range, 5th percentile >= 3 px.
+- Stroke width: distance transform on the ink mask, read only on the stroke centre ridge (edge pixels always read ~2 px); ridge 95th percentile should sit in the contour range, ridge 5th percentile >= 3 px.
 - Closure: flood-fill white from the page border; then count remaining enclosed white regions. Very few regions = open contours (colour would "leak"); thousands of tiny regions = hatching/texture.
 - Specks: connected ink components under ~25 px area are dust; remove or flag.
-- Ink coverage: line-art pages normally land around 3-12 % black pixels; above ~15 % suggests fills or hatching. [knowledge - threshold to be calibrated on our pages]
+- Ink coverage: line-art pages normally land around 3-12 % black pixels; above ~15 % suggests fills or hatching. [knowledge - own estimate (unverified), calibrate on our approved pages]
 
 ```python
 import cv2, numpy as np
 g = cv2.imread(p, 0); ink = (g < 128).astype(np.uint8)
 dt = cv2.distanceTransform(ink, cv2.DIST_L2, 5)
-w = 2 * dt[dt > 0]                      # rough stroke widths in px (biased low near stroke edges)
+ridge = (dt > 0) & (dt >= cv2.dilate(dt, np.ones((3, 3), np.uint8)))   # stroke centre pixels only
+w = 2 * dt[ridge]                       # rough stroke widths in px
 coverage = ink.mean() * 100
 n, lab, st, _ = cv2.connectedComponentsWithStats(1 - ink, 4)
 areas = st[1:, cv2.CC_STAT_AREA]        # white regions (largest is usually the page background)
 tiny = (areas < 400).sum()              # uncolourable regions (< ~0.8 mm side at 600 DPI)
-print(coverage, np.percentile(w, 95), n - 1, tiny)
+print(coverage, np.percentile(w, 5), np.percentile(w, 95), n - 1, tiny)
 ```
-Use the 95th percentile of `w` as the "thick contour" estimate; the raw median under-reads.
+5th percentile of `w` = thinnest strokes, 95th = "thick contour" estimate. Snippet not yet run on our pages (unverified).
 
 ### 2. Construction with simple forms
 Think of the figure as a stack of solids; this is what makes a description unambiguous.
@@ -124,18 +126,20 @@ One head-unit = top of skull (not hair) to chin. Total height counts the head it
 | Elderly | 6-7 (slight stoop) | as adult, rounded | as adult | smaller, narrower | larger knuckles | grandparents |
 
 These bands are stylised conventions: real children are roughly 4 heads at 1 year, 5 at ~4, 6 at
-~8, 7 at ~12, 7.5 as adults; anime usually removes about half to one head for cuteness. Sources
-disagree by about +/- 1 head for each band (some call 3-4 heads "chibi", some put teens at
-5.5-6.5), so treat our table as the house standard, not as a universal fact. One reference
-defines a super-deformed head as a third to a half of total height. [source]
+~8, 7 at ~12, 7.5 as adults (from memory, unverified; classic figure-drawing charts reach each
+count a few years earlier). Tutorials disagree by about 1 head: one fetched tutorial gives chibi 3,
+child 4, pre-teen 5, teen/young adult 6, adult 7, i.e. the low end of our bands. Treat our table
+as the house standard, not as a universal fact. One reference defines a super-deformed head as a
+third to a half of total height and a typical anime character as about 7-8 heads. [source]
 
-Landmarks to describe or check (adult, 7.5 heads): chin 1, nipple line 2, navel/elbows 3,
-crotch/wrists 4, mid-thigh fingertips 4.5, knees 5.5, ground 7.5. For a 4.5-head child: chin 1,
-chest 1.75, navel 2.4, crotch 2.75, knees 3.6, ground 4.5.
+Landmarks to describe or check (adult, 7.5 heads): chin 1, chest line 2, navel/elbows 3,
+crotch/wrists 3.75-4, mid-thigh fingertips 4.5, knees 5.5, ground 7.5. For a 4.5-head child: chin 1,
+chest 1.75, navel 2.3, crotch 2.6, knees 3.6, ground 4.5. (Approximate craft values, unverified;
+set to agree with the leg column above.)
 
 Mixed-age scenes (teacher + children): relative height is what readers notice.
 - A 4.5-head child with a head as big as the adult's reaches about the adult's waist to lower chest.
-- Children's heads are nearly the same absolute size as adults' (about 85-90 %); do not shrink the whole child like a small adult.
+- Children's heads are nearly the same absolute size as adults' (about 85-90 %, unverified); do not shrink the whole child like a small adult.
 - State it relationally in the prompt: `the boy's head reaches the teacher's waist`.
 
 Prompt words by type (pick one line, keep it identical across all pages of a book):
@@ -147,7 +151,7 @@ teen:       15-year-old, 6.5 heads tall, slender, longer legs, medium-large eyes
 adult:      adult, 7.5 heads tall, long legs, shoulders two head-widths wide, smaller eyes, oval face
 ```
 Models follow age words and body-shape words better than the number alone; give both, plus one
-relational anchor when several characters share the frame. [knowledge - not yet A/B tested by us]
+relational anchor when several characters share the frame. [knowledge - assumption (unverified), needs an A/B test]
 
 QC for proportion (do it by measuring, not by feel):
 1. Measure head height H (skull top to chin) and total height T in pixels on a standing figure. T / H = head count; accept within +/- 0.5 of the sheet value.
@@ -238,7 +242,7 @@ whose criterion it breaks, rerun that rung's small test with one changed prompt 
 which wording fixed it, then promote the wording into the book's prompt template.
 
 ## Pitfalls
-- Giving only an age ("a 6-year-old") with no body words: many models drift to 6-7 head pre-teens. Always add the head-count and the shape words.
+- Giving only an age ("a 6-year-old") with no body words: models may drift to 6-7 head pre-teens (unverified). Always add the head-count and the shape words.
 - Shrinking a child uniformly: produces a miniature adult. The head stays big; the body shrinks.
 - Mixing bands on one page without intent (chibi friend next to a 6-head friend) reads as different art styles, not different ages.
 - Uniform hairline-thin lines: look elegant on screen, break during 1-bit thresholding and are hard for kids to colour inside.
@@ -253,12 +257,13 @@ which wording fixed it, then promote the wording into the book's prompt template
 - The multi-character failures (duplicates, attribute leakage, role swaps) are a generator limit; rewriting anatomy words will not fix them.
 
 ## Sources
-- https://www.clipstudio.net/how-to-draw/archives/163108 — line art guidance: outlines as "holding lines", thicker foreground/outer lines, thinner interior and background, thicker on shadow side and in crevices, quick confident strokes — tutorial (not a tool) — checked 2026-11-29
-- https://tips.clip-studio.com/en-us/articles/1481 — manga inking: heavier contours, lighter interior lines — tutorial — checked 2026-11-29 (search summary only)
-- https://cursa.app/en/page/digital-drawing-on-a-tablet-clean-line-art-techniques-line-weight-tapers-and-corners — three pre-chosen line weights (thin detail, medium contour, thick overlaps/foreground) — tutorial — checked 2026-11-29 (search summary only)
+- https://www.clipstudio.net/how-to-draw/archives/163108 — line art guidance: outlines as "holding lines", thicker foreground/outer lines, thinner interior and background, thicker on shadow side and in crevices, quick confident strokes (it also allows building a line in several passes and breaking outlines on the lit side); no numeric widths — tutorial (not a tool) — checked 2026-11-29
+- https://tips.clip-studio.com/en-us/articles/1481 — manga inking: thicker outline, thinner inner lines such as clothing wrinkles — tutorial — checked 2026-11-29
+- https://cursa.app/en/page/digital-drawing-on-a-tablet-clean-line-art-techniques-line-weight-tapers-and-corners — three pre-chosen line weights (thin interior detail, medium for most contours and main forms, thick for overlaps/shadow side/foreground); gives no ratio or sizes — tutorial — checked 2026-11-29
 - https://tips.clip-studio.com/en-us/articles/7059 — age differences: head-unit definition, rounder head and tighter feature spacing when young, larger irises, narrower shoulders, smaller hands/feet; gives no numeric head counts in text — tutorial — checked 2026-11-29
 - https://en.wikipedia.org/wiki/Chibi_(style) — super-deformed head is a third to a half of total height; typical anime character about seven to eight heads; minimal detail — text CC BY-SA 4.0 — checked 2026-11-29
-- https://easydrawingguides.com/how-to-draw-anime-body-proportions/ and https://www.justcolor.net/?p=9953 — examples of differing head-count bands between tutorials (reason our table is a house standard) — checked 2026-11-29 (search summary only)
+- https://www.justcolor.net/?p=9953 — a tutorial with lower head counts than ours: chibi 3, child 4, pre-teen 5, teen/young adult 6, adult 7 (reason our table is a house standard) — tutorial — checked 2026-11-29
+- https://easydrawingguides.com/how-to-draw-anime-body-proportions/ — describes chibi/child/teen/adult bodies in words only; gives NO head-count numbers — tutorial — checked 2026-11-29
 - https://drawabox.com/lesson/1 — intended source for confident-stroke / box / ellipse exercises; page returned HTTP 403, NOT verified; rungs 1-3 rest on general craft knowledge
-- Head-count table, landmark positions, face placement fractions, pt/px line widths, QC thresholds and the practice ladder: general craft knowledge and our own recommendations, not verified against a single source; calibrate on approved pages.
+- Head-count table, real-child head counts, landmark positions, leg percentages, shoulder ratios, face placement fractions, pt/px line widths, 3:2:1 ratio, QC thresholds and the practice ladder: general craft knowledge and our own recommendations (unverified against any source); calibrate on approved pages.
 - Project context (multi-character weakness of the small CPU model, need for closed 1-bit line art, counting-based QC): our own pipeline experience.
