@@ -4,3 +4,4 @@ Same checks as Book 1 (see ../../pages/qc_log.md). Art is queued after Book 1 fi
 
 | Scene | Attempt | Result | Notes |
 |---|---|---|---|
+| char:KOTA | GitHub sd.cpp v0 | PASS | spiky crest, sweatband, wristbands, ball; small black wristband fill acceptable. 34 min on a 4-core runner. Used as Kota reference. |
