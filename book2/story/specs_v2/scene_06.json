@@ -1,0 +1,60 @@
+{
+ "n": 6,
+ "text": [
+  "Kenta is wide open. \"Kota, over here!\" he calls.",
+  "But Kota shoots by himself, and the ball bounces off the rim."
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "Kota's lone shot bounces off the rim and he looks up surprised, while Kenta stands wide open in the painted circle calling to him with his arms spread.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "lower left, on the floor a few steps in front of the hoop",
+   "action": "has just landed from his jump shot, both feet on the floor, his right shooting arm still raised high in the follow-through, left arm low at his side",
+   "emotion": "surprised, wide eyes and open mouth, staring up at the ball",
+   "props": []
+  },
+  {
+   "id": "KENTA",
+   "ref": "KENTA_J",
+   "face_visible": true,
+   "where": "lower right, alone in the middle of the painted free-throw circle, far from Kota",
+   "action": "spreads both arms wide with open hands, turned toward Kota, calling for the ball",
+   "emotion": "eager, mouth open, calling to Kota",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 2,
+  "max": 2
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1
+ },
+ "setting": "school gym seen steeply from just above and behind the hoop: the round rim and big-holed net, drawn as outlines, fill the top foreground; the wooden floor with the painted free-throw circle lies far below",
+ "camera": {
+  "shot": "full",
+  "angle": "high"
+ },
+ "idea": "two rings that rhyme: at the top the ball bounces up off the rim's ring without going in, while at the bottom Kenta stands wide open inside the painted ring with empty floor all around him and empty hands spread wide",
+ "reality": [
+  "the rim is about twice a child's height above the floor, so both boys look small below it; the rim is about twice as wide as the ball",
+  "Kota's feet meet the floor as he lands, his arm still in the follow-through; the ball bounces up and away from the front of the rim, outside the net",
+  "the two boys stand far apart, Kenta with empty floor all around him and his face turned to Kota; both wear the team T-shirt and sneakers, as at any practice"
+ ],
+ "prompt_scene": "Steep high-angle view from just above a basketball hoop in a school gym, looking down at exactly two boys in plain team T-shirts: the rim and big-holed net, outlines with white inside, fill the top foreground; the floor with a painted free-throw circle lies far below. One basketball bounces up and away from the front of the rim, outside the net, with three curved wobble strokes. At the left below, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, lands on both feet, right arm still raised, staring up at the ball with wide surprised eyes. At the right, Kenta, the boy with swept-back spiky hair from image 2, stands alone in the middle of the painted circle, turned toward Kota, both arms spread wide, calling eagerly. Exactly two children are in the picture.",
+ "review_notes": [
+  "Draft idea said the ball 'sits on the edge of the rim' while the action and reality said it bounces up and away; unified to 'bounces up and away from the front of the rim, outside the net'.",
+  "Kenta's gaze was unstated ('calling'); he now turns to Kota, which also keeps his face visible from above. Rim and net are 'drawn as outlines with white inside' (the earlier run of this staging produced a black bar).",
+  "Kenta's pencil behind the ear is left out of this prompt on purpose: running and jumping with a pencil is unsafe (H12) and small marks leak to the other spiky-haired boy (lesson 13). If the KENTA_J sheet still shows it, check that it does not move to Kota and erase it in code if it reads as dangerous."
+ ]
+}

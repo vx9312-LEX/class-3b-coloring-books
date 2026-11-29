@@ -1,12 +1,26 @@
 {
  "book": "book2",
  "targets": [
-  "char:KOTA_J",
-  "char:KOTA_J~2",
-  "char:AIKO_J",
-  "char:AIKO_J~2"
+  "1",
+  "2",
+  "3/bg",
+  "3/kota",
+  "3/sho_nana",
+  "3/kenta_aiko",
+  "4/bg",
+  "4/hoshi_yumi",
+  "4/kota_daichi",
+  "4/kenta_aiko",
+  "4/nana_sho",
+  "8",
+  "9",
+  "10",
+  "29",
+  "char:KENTA_J",
+  "char:SHO_J",
+  "char:DAICHI_J"
  ],
  "size": "816x1024",
  "quant": "Q8_0",
- "run": 7
+ "run": 8
 }

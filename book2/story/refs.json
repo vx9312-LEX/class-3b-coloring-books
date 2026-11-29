@@ -28,8 +28,9 @@
    28,
    30,
    264,
-   762
-  ]
+   320
+  ],
+  "seed_head": true
  },
  "AIKO_J": {
   "file": "book2/story/refs/AIKO_J.png",
@@ -44,16 +45,24 @@
  },
  "DAICHI_J": {
   "file": "book2/story/refs/DAICHI_J.png",
-  "seed_file": "story/refs/DAICHI.png"
+  "seed_file": "story/refs/DAICHI.png",
+  "seed_box": [
+   290,
+   15,
+   550,
+   330
+  ],
+  "seed_head": true
  },
  "SHO_J": {
   "file": "book2/story/refs/SHO_J.png",
   "seed_file": "story/character_lineup_raw.png",
   "seed_box": [
    930,
-   30,
+   90,
    1146,
-   762
-  ]
+   360
+  ],
+  "seed_head": true
  }
 }

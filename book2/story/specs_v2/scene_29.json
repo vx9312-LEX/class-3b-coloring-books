@@ -1,0 +1,74 @@
+{
+ "n": 29,
+ "text": [
+  "Back at school, both teams make a giant friendship banner.",
+  "Every player adds a handprint around two shaking hands."
+ ],
+ "route": "klein",
+ "outfit": "school",
+ "story_sentence": "Back at school, children from both teams kneel around a giant paper banner and press their hands on it around a drawing of two shaking hands.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA",
+   "face_visible": true,
+   "where": "far side of the banner, left of centre, kneeling, facing us, head turned toward Mina",
+   "action": "presses his open left hand (the one nearer Mina) flat on the paper next to the blank centre; his right hand rests on his knee",
+   "emotion": "big grin, looking at Mina",
+   "props": []
+  },
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "far side of the banner, right of centre, kneeling beside Kota, facing us, head turned toward him, taller than him even kneeling",
+   "action": "presses her open right hand (the one nearer Kota) flat on the paper right beside Kota's hand; her left hand rests on her knee",
+   "emotion": "warm grin, looking at Kota",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": false,
+   "face_visible": false,
+   "where": "near side of the banner, left, seen from behind, kneeling, the smallest",
+   "action": "leans forward and presses one hand flat on the paper; tiny, short low messy hair, wave team T-shirt",
+   "emotion": "eager (shown by leaning far forward)",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": false,
+   "face_visible": false,
+   "where": "near side of the banner, right, seen from behind, kneeling",
+   "action": "presses one hand flat on the paper; high ponytail with a big bow, sailor-collar school blouse",
+   "emotion": "happy (shown by her bow and ponytail tipped to one side)",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 4,
+  "max": 4
+ },
+ "props": {
+  "banner": 1,
+  "paint tray": 1,
+  "desk": 2
+ },
+ "setting": "classroom floor with two desks pushed against the back wall: a giant blank paper banner lies flat in the middle, a flat paint tray beside it; in code, an outline drawing of two shaking hands is stamped between Kota's and Mina's hands, a ring of hand outlines around it, and a trail of tiny dove footprints across one corner of the paper",
+ "camera": {
+  "shot": "full",
+  "angle": "high"
+ },
+ "idea": "Kota's small hand and Mina's long hand press side by side right next to the drawn handshake, school uniforms and wave jerseys alternate around the paper, and the poster of page 4 has become something the two teams made together - with tiny dove footprints across one corner",
+ "reality": [
+  "Kota and Aiko wear the school uniform of their own school; Mina and Pip, visitors from Riverside, wear their wave jerseys (three curved lines, outline only); uniform and jersey alternate around the paper",
+  "Kota and Mina face us, so each uses the hand nearer the other (Kota his left, Mina her right) and the two hands meet beside the blank centre; Mina's hand is clearly longer; Pip is the smallest of the four even kneeling",
+  "four hands press on the banner in all; the handshake drawing, the ring of hand outlines and the dove footprints are stamped in code, so the banner is drawn blank"
+ ],
+ "prompt_scene": "High-angle view of a classroom floor, two desks against the back wall; four children kneel around a giant blank white paper banner, a flat paint tray beside it. Far side: Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in his school shirt and striped necktie, kneels facing us, presses his open left hand flat on the paper and grins at the girl beside him. Beside him, Mina, the tall girl with long straight loose hair from image 2, in a team shirt with three curved wave lines in outline, presses her long right hand next to his and grins back. The banner centre stays blank. Near side, from behind: at left, Pip, a tiny boy with short low messy hair in a wave team T-shirt; at right, Aiko, a girl in a sailor-collar blouse with a high ponytail and big bow; each presses one hand down. Exactly four children are in the picture."
+}

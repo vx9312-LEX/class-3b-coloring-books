@@ -1,0 +1,78 @@
+{
+ "n": 15,
+ "text": [
+  "One afternoon, the Riverside team comes to watch practice.",
+  "Their captain, Mina, is SO tall. \"See you at the game!\" she says."
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "Tall Mina, the Riverside captain, stands in the gym doorway waving and smiling with tiny Pip peeking from behind her, while Kota and big Daichi, seen from behind, look up at her.",
+ "named": [
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "centre, framed in the open doorway, the tallest figure",
+   "action": "stands in the doorway with her left hand on her hip and waves with her open right hand, as if saying \"See you at the game!\"",
+   "emotion": "calm, friendly smile, looking down at the boys",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": "PIP",
+   "face_visible": true,
+   "where": "peeking out from behind Mina's hip, his head at her waist",
+   "action": "peeks out from behind Mina's hip and holds the hem of her T-shirt with one hand",
+   "emotion": "shy, big eyes",
+   "props": []
+  },
+  {
+   "id": "KOTA",
+   "ref": false,
+   "face_visible": false,
+   "where": "left foreground, seen from behind from the waist up, the smaller of the two boys",
+   "action": "holds one basketball on his hip and tilts his head far back to look up at Mina",
+   "emotion": "awe (shown by the head tilted far back)",
+   "props": [
+    "basketball"
+   ],
+   "outfit_note": "plain star team T-shirt (plain back), shorts"
+  },
+  {
+   "id": "DAICHI",
+   "ref": false,
+   "face_visible": false,
+   "where": "right foreground, seen from behind from the waist up, broad, a head taller than Kota",
+   "action": "stands with his arms at his sides and tilts his head back to look up at Mina",
+   "emotion": "awe (shown by the head tilted back)",
+   "props": [],
+   "outfit_note": "plain star team T-shirt (plain back), shorts"
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 4,
+  "max": 4
+ },
+ "props": {
+  "basketball": 1,
+  "doorway": 1,
+  "shoe shelf": 1
+ },
+ "setting": "open double doorway of the school gym seen from inside in the afternoon: tall door frame, bright corridor with a shoe shelf behind",
+ "camera": {
+  "shot": "full",
+  "angle": "over-shoulder"
+ },
+ "idea": "seen from behind, the heads climb like stairs - small Kota, then big Daichi, then Mina framed high in the tall doorway - so even the tallest boy in class tips his head back to look up at her, while tiny Pip peeks from behind her hip at her waist",
+ "reality": [
+  "height order: Pip smallest (head at Mina's waist), Kota, Daichi a head taller than Kota, Mina taller than Daichi; the camera is at the boys' shoulder height, so Mina's head is the highest of all the heads",
+  "the two boys in the foreground look bigger only because they are nearer, yet their heads tilt back toward her face, and Mina's eyes look down at them",
+  "Mina and Pip wear Riverside T-shirts with a wave emblem of three curved lines in outline; the boys wear star team T-shirts and shorts (seen from behind, plain backs)"
+ ],
+ "prompt_scene": "Over two boys' shoulders, at their shoulder height, inside a school gym looking at a tall open doorway, a corridor with a shoe shelf behind; four children. In the doorway, Mina, the tall girl with long straight loose hair from image 1, in a Riverside T-shirt with three curved wave lines in outline, puts her left hand on her hip and waves her open right hand, smiling down at the boys. Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in the same wave T-shirt, peeks shyly from behind her hip, his head at her waist, holding her shirt hem. In the left foreground, from behind, Kota, a small boy with a spiky crest, a white sweatband and a plain team T-shirt, holds one basketball on his hip, head tipped back. In the right foreground, from behind, Daichi, broad, a head taller, with a smooth crew cut, looks up too. Exactly four children are in the picture."
+}

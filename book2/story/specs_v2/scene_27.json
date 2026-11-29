@@ -1,0 +1,79 @@
+{
+ "n": 27,
+ "text": [
+  "After the game, everyone shares snacks on a big blanket.",
+  "Look! A white dove lands on the hoop. It's Olive, the class dove!"
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "After the game four friends share snacks on a big blanket; Nana points up in delight because Olive the white dove has landed on the hoop, and everyone looks up while Kota holds out a rice ball to share.",
+ "named": [
+  {
+   "id": "NANA",
+   "ref": "NANA",
+   "face_visible": true,
+   "where": "left of centre, middle ground, kneeling on the blanket just to the right of Mina's back and a little further away, fully visible",
+   "action": "points up at the dove on the rim with her whole right arm stretched out, left hand resting on her knee",
+   "emotion": "delighted, mouth open, eyes wide",
+   "props": []
+  },
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "right of Nana, middle ground, sitting cross-legged on the blanket",
+   "action": "sits cross-legged holding a rice ball in each hand, the right one held out toward Nana to share, and looks up where she points",
+   "emotion": "happy wonder, open smile",
+   "props": [
+    "rice ball",
+    "rice ball"
+   ]
+  },
+  {
+   "id": "MINA",
+   "ref": false,
+   "face_visible": false,
+   "where": "foreground left, seated on the blanket, seen from behind, large and partly cut by the page edge",
+   "action": "sits with her hands in her lap and her head tilted up toward the hoop; tall girl with long straight loose hair down her back, wave team T-shirt",
+   "emotion": "curious (shown by the tilted head)",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": false,
+   "face_visible": false,
+   "where": "foreground right, seated on the blanket, seen from behind, much smaller than Mina",
+   "action": "sits with his hands in his lap and his head tilted up toward the hoop; tiny boy with short soft messy hair close to his head (no tall crest, no sweatband), wave team T-shirt",
+   "emotion": "curious (shown by the tilted head)",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 4,
+  "max": 4
+ },
+ "props": {
+  "picnic blanket": 1,
+  "rice ball": 2,
+  "plate": 1,
+  "hoop": 1,
+  "dove": 1
+ },
+ "setting": "edge of the park court: a big plain picnic blanket with a wide plain border, one plate of sandwiches on it; the hoop on its pole rises high at the upper right with Olive, a small round white dove with a little crest feather and folded wings, sitting on top of the rim; round trees behind",
+ "camera": {
+  "shot": "wide",
+  "angle": "low"
+ },
+ "idea": "Olive sits on the rim exactly where the ball usually goes, as if she had scored, every head on the blanket tilts up along one diagonal toward her, and Kota still holds out a rice ball to share",
+ "reality": [
+  "the rim is far above the seated children (about twice a standing child's height); the dove is about as big as a basketball, clearly smaller than the rim, perched on top of it",
+  "Nana wears her school uniform (helper, no jersey); Kota, Mina and Pip wear team T-shirts; seated Mina is clearly bigger than seated Pip, and Pip's back view has no crest and no sweatband so it cannot read as Kota",
+  "Nana's pointing arm, Kota's gaze and the two tilted heads in front all lead along one diagonal to the dove"
+ ],
+ "prompt_scene": "Low view across a big plain picnic blanket by a park court, trees behind; high at the upper right, on top of a hoop rim, sits a small round white dove with a little crest feather. Exactly four children sit on the blanket. Nana, the girl with wavy shoulder-length hair, a wide hairband and freckles from image 1, in her school uniform, kneels left of centre and points up at the dove with her right arm, delighted. Beside her, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 2, in a team shirt with a star outline, sits holding a rice ball in each hand, one held out to share, looking up. A plate of sandwiches lies between them. In front, seen from behind: a tall girl with long straight loose hair at the left and a tiny boy with short soft messy hair at the right, heads tilted up. Exactly four children are in the picture."
+}

@@ -1,0 +1,80 @@
+{
+ "n": 10,
+ "text": [
+  "\"So I practiced alone every day,\" says Kota. \"I never had a team.\"",
+  "Kenta runs over, smiling. \"You do now! Come practice with us!\""
+ ],
+ "route": "klein",
+ "outfit": "school",
+ "story_sentence": "Kenta runs up smiling and holds out his open hand to invite Kota to practice with the team, Kota, who always practiced alone, looks up from the bench in sparkling surprise with his hand rising toward Kenta's, and Aiko watches happily from the front.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA",
+   "face_visible": true,
+   "where": "centre-right, seated alone on the wooden bench, beyond Aiko's shoulder, clear of her body",
+   "action": "sits with one basketball on his lap, his left hand still on the ball and his right hand just lifting off it toward Kenta's hand, looking up at Kenta's face; his feet dangle above the ground",
+   "emotion": "surprised, eyes sparkling, mouth a small open smile",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "KENTA",
+   "ref": "KENTA",
+   "face_visible": true,
+   "where": "left third, standing on the ground in front of the hoop pole, just arrived at a run",
+   "action": "leans forward and holds out his open right hand, palm up, at the exact centre of the page; two small dust puffs behind his heels (added in code if the model omits them or draws them grey)",
+   "emotion": "big friendly smile",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": false,
+   "face_visible": false,
+   "where": "right foreground, standing, back view from the waist up, filling only the right fifth of the page and partly cut by the right edge, her head lower than the top of the page",
+   "action": "stands facing the two boys with her back to us, having made room on the bench; her small closed notebook with a plain blank cover is held behind her back in her right hand, in plain view for the reader",
+   "emotion": "content, read from her relaxed shoulders and her head tilted toward the boys",
+   "props": [
+    "notebook"
+   ]
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 3,
+  "max": 3
+ },
+ "props": {
+  "basketball": 1,
+  "notebook": 1,
+  "bench": 1,
+  "hoop": 1,
+  "sun": 1
+ },
+ "setting": "the same wooden bench beside the outdoor school court at sunset, the hoop on its tall pole at the left behind Kenta, a big low sun drawn as an outline circle on the horizon behind the bench",
+ "camera": {
+  "shot": "full",
+  "angle": "over-shoulder"
+ },
+ "idea": "Kenta's open hand sits at the exact centre of the page and Kota's hand has just left the ball to rise toward it; we watch over Aiko's shoulder, her little notebook held behind her back like a kind plan that worked",
+ "reality": [
+  "standing Kenta's head is higher than seated Kota's, and Kota's feet dangle above the ground as on page 9",
+  "a handshake offer: Kenta's open right hand and Kota's rising right hand, with a small gap still between them at the centre of the page",
+  "only Kota wears the forehead sweatband and the two wristbands; Kenta's wrists and forehead are bare, and he has his swept-back spiky hair, not Kota's tall crest"
+ ],
+ "prompt_scene": "Full view at sunset beside an outdoor school court, over the shoulder of a girl in the right foreground; a wooden bench, the hoop on its pole at the left, a big low sun drawn as an outline circle behind the bench. On the bench, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, holds one basketball on his lap, feet dangling, and looks up at Kenta in sparkling surprise, his right hand rising toward Kenta's hand. At the left, Kenta, the boy with swept-back spiky hair from image 2, runs in smiling and holds out his open right hand at the centre, a small gap between the hands. In front at the right, Aiko, the girl with the high ponytail tied with a big bow, seen from behind, holds a small notebook behind her back. Exactly three children are in the picture.",
+ "check_notes": [
+  "Hands made a real handshake pair: Kenta's RIGHT hand and Kota's RIGHT hand (Kota faces us, so his right hand is the one on the page-left side, nearer Kenta); Kota's left hand stays on the ball so the ball is still held, not floating.",
+  "Aiko's back view limited to the right fifth of the page so her body cannot cover Kota (over-shoulder framing risk); notebook given a plain blank cover (lesson 15) and stated as visible to the reader, since it sits behind her back facing the camera.",
+  "Sun and hoop placed: hoop pole at the left behind Kenta, sun behind the bench, so the centre stays free for the two hands (the sun-between-heads device of page 9 is not repeated).",
+  "Kota's dangling feet and a prop-ownership sentence added to the prompt (lesson 7); Kenta's pencil and cheek bandage kept out of the prompt (lesson 13, tiny marks leak to Kota).",
+  "Story line 1 (practiced alone, never had a team) is carried by Kota seated alone on the bench with his ball and his surprised face; line 2 by Kenta's run and open hand.",
+  "Dust puffs are drawn in code as 2 small open outlines behind Kenta's heels if the model omits them or makes them grey.",
+  "Aiko has no reference image (back view only); 3 named characters with 2 faces on klein is within limits; if Aiko comes out face-on or Kota is duplicated, switch to the composite route rather than re-rolling."
+ ]
+}

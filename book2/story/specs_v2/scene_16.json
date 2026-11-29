@@ -1,0 +1,174 @@
+{
+ "n": 16,
+ "text": [
+  "Game day! The gym is full of families and friends.",
+  "Before the game, both teams shake hands. \"Good luck!\""
+ ],
+ "route": "composite",
+ "outfit": "jersey",
+ "story_sentence": "On game day, watched by a family and a friend cheering in the stands, small Kota shakes hands with tall Mina and big Daichi bends down to shake hands with tiny Pip.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "centre circle, left of Mina",
+   "action": "shakes Mina's right hand with his right hand, looking up at her",
+   "emotion": "big happy smile",
+   "props": []
+  },
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "centre circle, right of Kota",
+   "action": "shakes Kota's right hand with her right hand, head bent down toward him",
+   "emotion": "warm calm smile",
+   "props": []
+  },
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI_J",
+   "face_visible": true,
+   "where": "left of the captains, a little behind them",
+   "action": "bends low from the waist and shakes Pip's right hand with his right hand",
+   "emotion": "kind wide grin",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": "PIP",
+   "face_visible": true,
+   "where": "right of Daichi, between him and the captains, a little behind",
+   "action": "stands on tiptoe and reaches up to shake Daichi's right hand",
+   "emotion": "shy but smiling",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 4,
+  "max": 4,
+  "who": [
+   {
+    "id": "A1",
+    "where": "foreground left, at the balcony railing, back view, cut at the waist by the page bottom, waving a blank paper flag above his head"
+   },
+   {
+    "id": "R7",
+    "where": "foreground, right of the father, back view, holding up a paper star on a stick high in her right hand, pointing toward the captains"
+   },
+   {
+    "id": "A2",
+    "where": "foreground, right of the girl, back view, one hand resting on the girl's shoulder"
+   },
+   {
+    "id": "R4",
+    "where": "foreground right, back view, waving both open hands high above his head"
+   }
+  ]
+ },
+ "people_total": {
+  "min": 8,
+  "max": 8
+ },
+ "props": {
+  "balloon": 3,
+  "paper flag": 1,
+  "paper star": 1,
+  "hoop": 1
+ },
+ "setting": "school gym on game day seen from the balcony at the top of the stands: a railing in the foreground with three balloons floating high on long strings at its left end, the centre circle on the wooden floor below, one hoop on the right end wall, strings of blank paper pennants across the hall",
+ "camera": {
+  "shot": "wide",
+  "angle": "back-row"
+ },
+ "idea": "two criss-cross handshakes inside the centre circle - the smallest star jersey with the tallest wave jersey, the biggest star bending down to the tiniest wave - watched from the balcony between four very different backs, the little girl's paper star held up in the middle of the foreground, pointing straight at the captains' clasped hands",
+ "reality": [
+  "Mina is the tallest child: Kota's head reaches her shoulder; Daichi bends low from the waist, so Pip on tiptoe reaches his chest",
+  "both handshakes are two right hands meeting",
+  "the two adults are clearly taller than the two children beside them and have adult proportions; the grandmother's hand really rests on the girl's shoulder"
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "The view from a balcony at the top of a school gym on game day, looking down over a railing at the basketball court below, which is empty. A plain metal railing runs across the lower part of the picture; three round balloons drawn as outlines float high on long strings tied to its left end. Below lies the wooden floor with a big centre circle in the middle and simple court lines, one basketball hoop with a plain backboard, outline only, white inside, on the right end wall, tall windows, and two strings of small blank triangle pennants hanging across the hall under the ceiling. There are no people."
+  },
+  {
+   "id": "captains",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J",
+    "MINA"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children shake hands before a game, seen from a little above, standing on a wooden floor. On the left, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in his team T-shirt with a star drawn as an outline, white inside, faces right and looks up at her with a big happy smile. On the right, Mina, the tall girl with long straight loose hair from image 2, in her team T-shirt with a wave emblem of three curved lines, outline only, bends her head down toward him with a warm calm smile. Their two right hands clasp together in the middle between them. The boy's head reaches her shoulder. Exactly two children are in the picture."
+  },
+  {
+   "id": "giant_tiny",
+   "kind": "figure",
+   "refs": [
+    "DAICHI_J",
+    "PIP"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children shake hands before a game, seen from a little above, standing on a wooden floor. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 1, NOT spiky, in his team T-shirt with a star drawn as an outline, white inside, bends forward low from the waist with a kind wide grin and holds out his big right hand. On the right, Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in his team T-shirt with a wave emblem of three curved lines, outline only, stands on tiptoe and reaches up with his right hand, shy but smiling. Their two right hands meet in the middle. The small boy's head reaches the big boy's chest. Exactly two children are in the picture."
+  },
+  {
+   "id": "family",
+   "kind": "figure",
+   "refs": [],
+   "people": 3,
+   "prompt": "Three spectators of one family seen from behind, standing in a row shoulder to shoulder and looking away from us, down toward a basketball court. On the left, a tall thin father in a flat cap and a jacket, the tallest of them, waves a small blank paper flag on a stick above his head. In the middle, a small girl with two low pigtails, her head at his elbow, holds a paper star on a stick, outline only, high in her right hand. On the right, a short round grandmother with a big round hair bun and a shawl over her shoulders, an adult taller than the girl, rests one hand on the girl's shoulder. We see only their backs. Exactly three people are in the picture."
+  },
+  {
+   "id": "friend",
+   "kind": "figure",
+   "refs": [],
+   "people": 1,
+   "prompt": "One boy spectator seen from behind, standing and looking away from us, down toward a basketball court. He is a boy of about eight with fluffy curly hair, a plain short-sleeved T-shirt and shorts, and he waves both open hands high above his head, cheering. We see only his back, cut at the waist. Exactly one person is in the picture."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "giant_tiny",
+   "x": 0.12,
+   "y": 0.25,
+   "h": 0.22
+  },
+  {
+   "layer": "captains",
+   "x": 0.4,
+   "y": 0.22,
+   "h": 0.27
+  },
+  {
+   "layer": "family",
+   "x": 0.0,
+   "y": 0.6,
+   "h": 0.75
+  },
+  {
+   "layer": "friend",
+   "x": 0.74,
+   "y": 0.62,
+   "h": 0.62
+  }
+ ],
+ "compose_note": "Whole-book critic: the four fans were split into two generations (family of three + one friend) because one generation holds at most three extras; after composite.py read box_frac and nudge the friend's x so he stands right of the grandmother without covering the paper star, the balloons or the captains.",
+ "prompt_scene": "",
+ "check_notes": [
+  "Story line 1 says the gym is full of families AND friends: added R4 (curly-haired boy, a friend) to the fans layer, so the foreground shows a family (father, girl, grandmother) plus a friend - four distinct back silhouettes (cap / pigtails / bun / curls).",
+  "The camera now sits on a balcony at the top of the stands, so the background layer (which can hold no people) shows no empty bleacher rows that would contradict 'the gym is full'.",
+  "Balloons moved to float high at the left end of the railing on long strings, so the waist-cut fans layer cannot hide them and the count of 3 stays checkable.",
+  "Grandmother's 'hands clasped' was invisible from behind; she now rests a hand on the girl's shoulder (same layer, so real contact is possible) - it reads as family.",
+  "Idea line made placeable: the star is held up in the middle of the foreground pointing at the captains, instead of 'just under the clasped hands', which the compose positions could not guarantee.",
+  "Jersey emblems written 'outline only, white inside' (lesson 12); head-count sentence added at the end of each figure layer; background ends with 'There are no people.'",
+  "'Good luck!' is carried by the smiles; no lettering. Only two players per team shake hands on the page: the four best-contrasting silhouettes stand for both teams (more named faces would exceed the composite layer budget)."
+ ]
+}

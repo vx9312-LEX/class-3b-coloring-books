@@ -1,0 +1,204 @@
+{
+ "n": 4,
+ "text": [
+  "Ms. Hoshi has news: \"A friendly game with Riverside School!\"",
+  "Kota, Kenta, Daichi, Aiko, and Sho are the team. Nana and Yumi help!"
+ ],
+ "route": "composite",
+ "outfit": "school",
+ "story_sentence": "Ms. Hoshi presents a poster about a friendly game with another school while the five team players cheer and the two helpers, Yumi with a clipboard and Nana with pom-poms, are ready to help.",
+ "named": [
+  {
+   "id": "MS_HOSHI",
+   "ref": "MS_HOSHI",
+   "face_visible": true,
+   "where": "far left of the standing row, in front of the chalkboard",
+   "action": "lifts her left arm toward the upper right and presents the poster with one open hand, palm up; her right hand rests at her waist",
+   "emotion": "bright, proud smile, looking up at the poster",
+   "props": []
+  },
+  {
+   "id": "YUMI",
+   "ref": "YUMI",
+   "face_visible": true,
+   "where": "standing row, right beside Ms. Hoshi, her head at the teacher's chest",
+   "action": "hugs one flat clipboard to her chest with both arms",
+   "emotion": "shy, happy smile, looking up at the poster",
+   "props": [
+    "clipboard"
+   ]
+  },
+  {
+   "id": "KOTA",
+   "ref": "KOTA",
+   "face_visible": true,
+   "where": "centre of the standing row, left half of the Kota-Daichi pair",
+   "action": "presses his right fist against the middle of his own chest, one basketball tucked under his left arm, chin up",
+   "emotion": "proud, confident grin, looking up at the poster",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI",
+   "face_visible": true,
+   "where": "centre of the standing row, right beside Kota, a full head taller",
+   "action": "throws both fists high above his head",
+   "emotion": "laughing, wide open grin",
+   "props": []
+  },
+  {
+   "id": "KENTA",
+   "ref": "KENTA",
+   "face_visible": true,
+   "where": "right end of the standing row, left half of the Kenta-Aiko pair",
+   "action": "bumps his right fist against Aiko's right fist at shoulder height, left hand on his hip",
+   "emotion": "grinning at Aiko",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": "AIKO",
+   "face_visible": true,
+   "where": "far right of the standing row, facing Kenta",
+   "action": "bumps her right fist against Kenta's fist at shoulder height, left hand relaxed at her side",
+   "emotion": "grinning at Kenta",
+   "props": []
+  },
+  {
+   "id": "NANA",
+   "ref": "NANA",
+   "face_visible": true,
+   "where": "front row at the bottom left, kneeling on the floor in front of Ms. Hoshi's skirt, closest to us",
+   "action": "kneels upright and shakes two pom-poms, one raised high and one held low",
+   "emotion": "laughing",
+   "props": [
+    "pom-pom",
+    "pom-pom"
+   ]
+  },
+  {
+   "id": "SHO",
+   "ref": "SHO",
+   "face_visible": true,
+   "where": "front row at the bottom, crouching beside Nana in front of Yumi's legs",
+   "action": "crouches low with his knees deeply bent and pumps both fists in front of his chest",
+   "emotion": "shouting with joy, mouth wide open",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 8,
+  "max": 8
+ },
+ "props": {
+  "basketball": 1,
+  "poster": 1,
+  "chalkboard": 1,
+  "clipboard": 1,
+  "pom-pom": 2
+ },
+ "setting": "front of the classroom: a wide chalkboard drawn white inside a black outline, one big poster pinned high in the top centre of the picture (the background draws it blank; code stamps on it two right hands shaking under one basketball, with a small star outline at the left and a small wave outline at the right, no words; page 29's banner should reuse the same handshake stamp), a plain teacher's desk at the far left, a tall window at the far right, open wooden floor in front",
+ "camera": {
+  "shot": "wide",
+  "angle": "eye-level"
+ },
+ "idea": "a class-photo staging under the poster's two shaking hands: the two helpers hold their tools up front and beside the teacher (two pom-poms, one clipboard), and among the cheering players only Kota thumps his own chest instead of cheering with a friend",
+ "reality": [
+  "Ms. Hoshi is an adult, clearly the tallest person: Yumi's head reaches her chest; Daichi is the tallest child, a full head taller than Kota; Kenta and Aiko are the same height",
+  "Nana kneels and Sho crouches in front, so their heads sit at the standing children's waist height and nobody's face is covered; the basketball is about as wide as Kota's head",
+  "every face looks at the poster or at a friend; the handshake on the poster is two right hands"
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "prompt": "The empty front of a primary school classroom seen straight on at eye level, with no people in it. A wide chalkboard drawn as a white board inside a black outline fills the back wall, and one big blank rectangular poster sheet is pinned high up in the top centre of the picture with four round pins. A plain wooden teacher's desk stands at the far left, and a tall window with four panes and a short curtain is at the far right. Open, empty wooden floor fills the lower half of the picture.",
+   "people": 0
+  },
+  {
+   "id": "hoshi_yumi",
+   "kind": "figure",
+   "refs": [
+    "MS_HOSHI",
+    "YUMI"
+   ],
+   "prompt": "Exactly two people stand side by side, full body, both turned a little to the right and looking up. On the left, Ms. Hoshi, the young adult teacher with a low side ponytail and a cardigan from image 1, stands tall, lifts her left arm up toward the upper right and presents something high on the wall with one open hand, palm up, her right hand resting at her waist, with a bright proud smile. On the right, Yumi, the girl with the straight chin-length bob and big round glasses from image 2, a child whose head reaches the teacher's chest, hugs one flat clipboard to her chest with both arms and looks up with a shy, happy smile. Exactly two people are in the picture: one tall adult woman and one small girl.",
+   "people": 2
+  },
+  {
+   "id": "kota_daichi",
+   "kind": "figure",
+   "refs": [
+    "KOTA",
+    "DAICHI"
+   ],
+   "prompt": "Exactly two boys stand side by side on the same level, full body, cheering and looking up. On the left, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, holds one basketball tucked under his left arm, presses his right fist proudly against the middle of his own chest and lifts his chin with a big confident grin. On the right, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 2, his hair smooth and rounded, not spiky, a full head taller than Kota, throws both fists high above his head and laughs with a wide open grin. Exactly two children are in the picture: the small boy holds the ball.",
+   "people": 2
+  },
+  {
+   "id": "kenta_aiko",
+   "kind": "figure",
+   "refs": [
+    "KENTA",
+    "AIKO"
+   ],
+   "prompt": "Exactly two children of the same height stand close together, full body, facing each other, turned three-quarters toward us so both faces show, grinning at each other. On the left, Kenta, the boy with swept-back spiky hair and a pencil behind his ear from image 1, turns to the right with his left hand on his hip and holds out his right fist with a bent elbow. On the right, Aiko, the girl with the high ponytail tied with a big bow from image 2, the bow drawn as an outline, turns to the left with her left hand relaxed at her side and holds out her right fist. Their two fists touch in the middle between them at shoulder height in one friendly fist bump. Exactly two children are in the picture.",
+   "people": 2
+  },
+  {
+   "id": "nana_sho",
+   "kind": "figure",
+   "refs": [
+    "NANA",
+    "SHO"
+   ],
+   "prompt": "Exactly two children low on the floor side by side, celebrating and looking up to the right. On the left, Nana, the girl with wavy shoulder-length hair, a wide hairband and freckles from image 1, kneels upright on both knees and shakes two round fluffy pom-poms drawn as white outlines, one raised high above her head and one held low at her hip, laughing. On the right, Sho, the smallest boy, with one tall tuft of messy hair and a cardigan tied around his waist from image 2, crouches low with his knees deeply bent, both feet flat on the floor, and pumps both fists in front of his chest, shouting with joy with his mouth wide open. Exactly two children are in the picture.",
+   "people": 2
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "kenta_aiko",
+   "x": 0.66,
+   "y": 0.57,
+   "h": 0.29
+  },
+  {
+   "layer": "kota_daichi",
+   "x": 0.33,
+   "y": 0.45,
+   "h": 0.41
+  },
+  {
+   "layer": "hoshi_yumi",
+   "x": 0.01,
+   "y": 0.42,
+   "h": 0.44
+  },
+  {
+   "layer": "nana_sho",
+   "x": 0.02,
+   "y": 0.65,
+   "h": 0.33
+  }
+ ],
+ "compose_note": "Standing row shares one floor line at y=0.86; the kneeling pair is closer, floor line 0.98. Page is 816 wide x 1024 tall, so a layer's width fraction = aspect_w_over_h * h / 0.8 (expected about 0.30 for each standing pair). After composite.py, read box_frac: no two standing pairs may overlap by more than a shoulder, no face may be covered, Nana's raised pom-pom must stay below Yumi's clipboard, and the poster (top centre) must stay clear above Ms. Hoshi's hand and Daichi's fists; nudge x before accepting.",
+ "prompt_scene": "",
+ "review_notes": [
+  "Draft compose was impossible: hoshi_yumi at h 0.76 is about 0.55 of the page wide, so it would have buried sho_nana (drawn earlier at x 0.24) completely, and at eye level a standing back row hides behind a standing front row. Fixed with class-photo staging: three standing pairs in one row, the helpers' pair kneeling/crouching in front.",
+  "Draft heights were inconsistent: Daichi (fists-up layer 0.66) would stand barely taller than Yumi; Nana (0.42 with arm raised) smaller than Aiko at the same depth. Rescaled so Hoshi > Daichi > Kenta = Aiko > Yumi/Kota, all on shared floor lines.",
+  "Sho and Nana looked 'up to the left' while the poster was to their right; Hoshi pointed 'right arm up and to the right' across her body; now the arm on the poster side is used and gazes point at the poster.",
+  "'teacher's desk' removed from counted props (it can be hidden behind Ms. Hoshi); poster stamp gains a star (our team) and a wave (Riverside) so 'with Riverside School' can be read from the picture without words."
+ ]
+}

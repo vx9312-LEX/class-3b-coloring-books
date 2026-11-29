@@ -1,0 +1,54 @@
+{
+ "n": 24,
+ "text": [
+  "Mina shakes Kota's hand. \"You're super, Kota. So is your team!\"",
+  "Kota grins. \"So is yours! Let's play again soon!\""
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "After the game tall Mina leans down to Kota's eye level and shakes his hand, praising him and his team, and Kota grins back; both smile warmly at each other as friends.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "left half, side view facing right, standing straight",
+   "action": "holds out his right hand and clasps Mina's right hand in one firm handshake at the centre of the page; his other arm hangs relaxed at his side",
+   "emotion": "big warm grin, eyes meeting hers",
+   "props": []
+  },
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "right half, side view facing left; standing straight she is about a head taller than Kota",
+   "action": "bends her knees and leans in a little until her eyes are level with Kota's, her right hand clasping his; her other arm hangs relaxed at her side",
+   "emotion": "warm, kind smile, eyes meeting his",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 2,
+  "max": 2
+ },
+ "props": {
+  "pennant string": 1
+ },
+ "setting": "centre of the gym court after the game, seen from the side at the children's eye height, framed from the waist up: a plain gym wall with a string of small plain triangle pennant flags behind, lots of white space",
+ "camera": {
+  "shot": "medium",
+  "angle": "eye-level"
+ },
+ "idea": "at their first handshake Kota had to look up; now the tall captain bends down until their eyes sit on one level line across the page, and the handshake at its centre repeats the drawing on the poster of page 4",
+ "reality": [
+  "a real handshake: two right hands meet palm to palm with thumbs on top, each hand with four fingers and a thumb; only these two hands are fully drawn",
+  "Mina (9) is about a head taller than Kota (small, 8), so her eyes reach his level only because her knees are bent and she leans in a little; her long loose hair falls forward with gravity",
+  "exactly two children, both in team T-shirts (star outline on Kota, three curved wave lines on Mina); the sweatband is on Kota only"
+ ],
+ "prompt_scene": "A waist-up side view in a school gym after a game with exactly two children, a plain wall with small plain triangle pennant flags behind and lots of white space. On the left, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a T-shirt with a star outline, stands facing right and grins warmly. On the right, Mina, the tall girl with long straight loose hair from image 2, in a T-shirt with three curved wave lines drawn as outlines, bends her knees and leans in a little until her face is level with his, smiling kindly, her hair falling forward. Their two right hands clasp in one handshake at the exact centre, their eyes meeting on one level line; their other arms hang relaxed. Exactly two children are in the picture."
+}

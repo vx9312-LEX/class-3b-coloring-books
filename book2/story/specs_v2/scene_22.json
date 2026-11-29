@@ -1,0 +1,67 @@
+{
+ "n": 22,
+ "text": [
+  "The last seconds! Kota could take the big shot...",
+  "...but Sho is open. Kota passes, and Sho jumps with all his might!"
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "In the last seconds Kota could shoot, but he passes the ball forward to his open friend Sho, who jumps with all his might to catch it, while tall Mina's arms reach up over Kota a moment too late.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "centre, middle distance, facing us and Sho, an empty stretch of floor between him and Sho",
+   "action": "has just pushed a two-handed pass forward: both arms stretched out toward Sho, hands open, the ball already in the air between them",
+   "emotion": "bright, generous smile, eyes on his friend Sho, not on the hoop",
+   "props": [
+    "basketball (in the air, just left his hands)"
+   ]
+  },
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "left of centre, a step behind Kota on the hoop side; Kota's head top reaches about her shoulder",
+   "action": "has jumped to block the shot that does not come: both long arms stretched straight up, hands high above and just behind Kota's head, touching nobody",
+   "emotion": "surprised, eyebrows up, mouth a small round O, eyes turning after the ball",
+   "props": []
+  },
+  {
+   "id": "SHO",
+   "ref": false,
+   "face_visible": false,
+   "where": "right foreground, back view, the nearest and biggest figure on the page, his whole body visible from head to sneakers, no defender near him (he is open)",
+   "action": "jumps off the floor toward the ball with both open hands raised in front of him; sneakers a hand-width above the floor over a small oval shadow outline",
+   "emotion": "all-out effort, read from the stretched body, raised heels and spread fingers",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 3,
+  "max": 3
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "wall clock": 1
+ },
+ "setting": "gym court in the last seconds: painted floor lines, the hoop high on the wall at the left, a big round wall clock high at the top centre with a plain face without numbers and one single hand pointing almost straight up, open floor around Sho",
+ "camera": {
+  "shot": "full",
+  "angle": "over-shoulder"
+ },
+ "idea": "we stand right behind Sho as he jumps: the ball comes flying toward his open hands and toward the reader, while Mina's long arms close over nothing above Kota, and the wall clock's single hand is one tick from the top",
+ "reality": [
+  "Mina is the tallest of the three (Kota's head top reaches about her shoulder, a 9-year-old next to a small 8-year-old); her arms are up in the air and she touches nobody, a fair and safe defence",
+  "the one ball, about one child-head wide, flies in a flat line from Kota's hands toward Sho's hands, nearer to Sho; Sho jumps only a hand-width off the floor, as high as a real child can, with a shadow under his feet",
+  "the hoop rim is high at the left, about twice a child's height, and nobody is near it; the clock shows no numbers, only one hand nearly at the top"
+ ],
+ "prompt_scene": "Seen from just behind a jumping boy: a gym court with exactly three children, the hoop high at the left, a round wall clock at the top centre with a plain face, no numbers, its one hand almost straight up. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a star-outline T-shirt, faces us and passes the one basketball forward with both arms toward the right front, smiling at his friend. Behind him at the left, Mina, the tall girl with long straight loose hair from image 2, in a T-shirt with three curved wave lines, stretches both long arms high above his head, surprised. At the right front, nearest to us, seen from behind, Sho, the smallest boy with bare messy hair in one tall tuft, jumps with open hands up to catch the ball, an oval shadow outline under him. Exactly three children are in the picture."
+}

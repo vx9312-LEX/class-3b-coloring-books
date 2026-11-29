@@ -1,0 +1,69 @@
+{
+ "n": 11,
+ "text": [
+  "Aiko's new rule: everyone must touch the ball before a shot!",
+  "Kota frowns. Then he tries it... and passes for the first time."
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "Aiko calls out her new rule with one finger raised, and Kota, still frowning with doubt, makes his very first pass: the ball flies away from the hoop toward a teammate beyond the right edge of the page.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "left third, three-quarter view facing right so his frown is visible, the far hoop behind him at the left edge",
+   "action": "has just pushed a two-handed chest pass toward the right: both arms stretched straight out in front at chest height, hands open with thumbs turned down, his front foot stepping forward",
+   "emotion": "doubtful frown, eyebrows knitted, but trying",
+   "props": [
+    "basketball (just left his hands)"
+   ]
+  },
+  {
+   "id": "AIKO",
+   "ref": "AIKO_J",
+   "face_visible": true,
+   "where": "centre, a few steps farther back, facing the reader and turned slightly toward Kota",
+   "action": "calls out her rule with her mouth open, her right hand raised high with the index finger pointing up, her closed notebook with a plain blank cover tucked under her left arm",
+   "emotion": "proud, encouraging smile, eyes on Kota",
+   "props": [
+    "notebook"
+   ]
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 2,
+  "max": 2
+ },
+ "props": {
+  "basketball": 1,
+  "notebook": 1,
+  "training cone": 3,
+  "hoop": 1
+ },
+ "setting": "school gym at practice, side view across the court: wooden floor with two painted lines, a short section of wall bars on the back wall, three training cones drawn as outlines with two open bands each in a row on the floor, the hoop with its backboard far away at the left edge behind Kota",
+ "camera": {
+  "shot": "wide",
+  "angle": "eye-level"
+ },
+ "idea": "Kota's very first pass flies away from the hoop behind him and out toward the right edge of the page, so the reader has to turn the page to see who catches it, while Aiko's single raised finger says 'one new rule'",
+ "reality": [
+  "a pass, not a shot: the ball travels flat at chest height away from the hoop, about one child-head wide, already in the right third of the page and clear of Aiko's body",
+  "a chest pass ends with both arms straight forward and thumbs turned down, the front foot stepping toward the pass",
+  "Aiko stands farther back, so her feet are a little higher on the page and she looks slightly smaller; both wear star-outline team T-shirts, shorts and sneakers for practice"
+ ],
+ "prompt_scene": "A wide eye-level side view of a school gym at practice, with exactly two children: wooden floor lines, a short section of wall bars, three outline training cones, a hoop far away at the left edge. At the left, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, turned three-quarter right, has just pushed a two-handed chest pass, arms straight out, one foot forward, frowning with doubt. The one basketball flies flat at chest height in the right third toward the right edge, with three plain motion lines. In the centre, farther back, Aiko, the girl with the high ponytail tied with a big bow from image 2, raises one finger high, calling out with a proud smile, her notebook under her other arm. Exactly two children are in the picture.",
+ "check_notes": [
+  "Aiko's gesture changed from a referee-style open hand to one raised index finger with open mouth: the common 'here is a rule' sign, so line 1 (her new rule) reads from the picture; 'referee' kept out of the prompt so no adult official appears.",
+  "Ball moved to the right third, clear of Aiko's body, so ball and girl cannot merge and the ball counts as 1; the flat chest-height path makes it read as a pass, not a shot (the hoop is behind him).",
+  "Kota turned three-quarter so the frown (line 2) is readable; a pure side view would hide it.",
+  "Cones and wall bars written as outlines / a short section: no stripes filled black and no texture field.",
+  "The catcher is off-page on purpose (Sho is revealed on page 12, 'Sho catches the pass'); only two children are drawn so the two small spiky-haired boys never share a generation.",
+  "Hands: Kota 2 open hands, Aiko 1 hand with a single raised index finger + 1 hand clamping the notebook."
+ ]
+}

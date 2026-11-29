@@ -1,0 +1,72 @@
+{
+ "n": 18,
+ "text": [
+  "Kota grips the ball. Should he try to win all by himself again?",
+  "Then he hears his friends: \"Kota! We're right here!\""
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "Kota grips the ball tight and wonders whether to play alone, and his eyes turn toward Daichi and Aiko, who wave and call to him from behind.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "front, filling the page from the chest up",
+   "action": "grips one basketball tight against his chest with both hands, a wristband on each wrist; head turned a little, his eyes slide sideways back over his shoulder toward the voices behind him",
+   "emotion": "tense and unsure: knitted eyebrows, a sweat drop on his cheek",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "DAICHI",
+   "ref": false,
+   "face_visible": false,
+   "where": "far behind, small, left side of the picture beside Kota's head",
+   "action": "waves both arms high; the big broad boy with a short rounded crew cut, NOT spiky, in a star team T-shirt, visibly bigger than the girl",
+   "emotion": "eager, calling",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": false,
+   "face_visible": false,
+   "where": "far behind, small, right side of the picture beside Kota's head",
+   "action": "cups one hand at her mouth and waves the other; high ponytail with a big bow, star team T-shirt",
+   "emotion": "eager, calling",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 3,
+  "max": 3
+ },
+ "props": {
+  "basketball": 1
+ },
+ "setting": "gym court during the game, kept very simple: one floor line and a plain wall with a pennant string far behind",
+ "camera": {
+  "shot": "close-up",
+  "angle": "eye-level"
+ },
+ "idea": "the ball fills the bottom of the page and Kota's eyes are caught at the very moment they slide sideways back over his shoulder; above each of his shoulders a small waving friend appears, like two good thoughts - the same two friends he ran past on page 5",
+ "reality": [
+  "the ball is about as wide as Kota's head and his fingers wrap around it",
+  "the two friends are small because they stand far away on the same floor, feet on the ground",
+  "the big boy far left is still visibly bigger than the ponytail girl far right"
+ ],
+ "prompt_scene": "Close-up at eye level in a school gym during a game. Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in his star team T-shirt, fills the front from the chest up: both hands, a wristband on each wrist, grip one basketball tight against his chest at the page bottom; a sweat drop outline on his cheek, eyebrows knitted, his eyes slide sideways back over his shoulder toward the voices behind him. Far behind, small, on the same floor by a plain wall with blank pennants: above his left shoulder, a big broad boy with a short rounded crew cut, NOT spiky, in a star T-shirt, waves both arms; above his right shoulder, a smaller girl with a high ponytail and a big bow, in a star T-shirt, cups one hand at her mouth and waves. Exactly three children are in the picture.",
+ "check_notes": [
+  "Idea line: 'eyes turn away from the hoop' was not drawable (the hoop is behind the camera); now the visible thing is the sideways glance back over his shoulder.",
+  "Gaze (H8): he cannot see behind him, so his head turns a little and his eyes slide back over his shoulder - he hears them and turns toward the voices.",
+  "Daichi and Aiko now wear their star team T-shirts in the words too (outfit timeline: game day = jerseys); Daichi's crew cut stated NOT spiky and visibly bigger than Aiko, so neither far figure reads as a second Kota.",
+  "Only Daichi and Aiko (big boy, ponytail girl) are drawn of the four friends: Kenta and Sho have spiky hair and would read as Kota copies at far, small size. The plural 'friends' is satisfied.",
+  "'Kota! We're right here!' is shown by Aiko's cupped hand and Daichi's waving arms; no speech bubble or lettering. Sweat drop is an outline."
+ ]
+}

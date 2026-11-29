@@ -1,0 +1,73 @@
+{
+ "n": 21,
+ "text": [
+  "Little Pip from Riverside trips and falls on the court.",
+  "Kota stops right away and helps him up. Everyone claps!"
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "Little Pip from Riverside sits on the floor after falling and looks up gratefully, while Kota bends down and holds out his hand to help him up, the ball rolling away forgotten, and two girls far behind, one from each team, clap.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "left half, standing and bending down over Pip",
+   "action": "has stopped running and bends forward with his open right hand, wristband drawn as an outline, held out to Pip, the two hands a finger-width apart",
+   "emotion": "kind, caring smile",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": "PIP",
+   "face_visible": true,
+   "where": "right of centre, sitting on the floor in the foreground, in his Riverside jersey",
+   "action": "sits where he fell with one knee up and his left hand, with the wrist sweatband, flat on the floor; his bare right hand reaches up toward Kota's",
+   "emotion": "grateful little smile, looking up",
+   "props": []
+  },
+  {
+   "id": "MINA",
+   "ref": false,
+   "face_visible": false,
+   "where": "far behind at the left, small, in her Riverside jersey",
+   "action": "claps her hands",
+   "emotion": "happy",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": false,
+   "face_visible": false,
+   "where": "far behind at the right, small, in her star T-shirt",
+   "action": "claps her hands",
+   "emotion": "happy",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 4,
+  "max": 4
+ },
+ "props": {
+  "basketball": 1,
+  "pennant string": 1
+ },
+ "setting": "gym court during the game seen from floor height: floorboards with the free-throw line in the foreground, a plain wall with a pennant string behind",
+ "camera": {
+  "shot": "medium",
+  "angle": "low"
+ },
+ "idea": "from floor height the smallest boy of his team looks big and kind as he bends down, and the ball he has let go rolls away alone at the page edge while a star-jersey hand and a wave-jersey hand are a finger-width apart",
+ "reality": [
+  "Kota bending down is still clearly higher than seated Pip; Pip is the smallest child, his seated head below Kota's chest, and only Kota has the tall crest and forehead sweatband",
+  "the one ball, about one child-head wide, lies on the floor near the right page edge, touched by nobody",
+  "far behind, tall Mina is taller than Aiko; Kota and Aiko wear star T-shirts, Pip and Mina wear wave jerseys; the four are the only people, no adults and no referee"
+ ],
+ "prompt_scene": "Low view from floor height on a gym court: floorboards and a painted free-throw line in front, a plain wall with a string of plain triangle pennants behind. Exactly four children. Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in a Riverside jersey with one simple curved wave line drawn as an outline, sits on the floor with one knee up, his left hand flat on the floor, reaching his bare right hand up, smiling gratefully. Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in a star T-shirt, bends over him smiling kindly, his open right hand a finger-width from Pip's. One basketball lies alone at the right edge. Far behind, Mina, a tall girl with long loose hair, and Aiko, a smaller ponytail girl with a bow, clap. Exactly four children are in the picture."
+}

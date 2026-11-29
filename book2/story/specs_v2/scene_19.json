@@ -1,0 +1,85 @@
+{
+ "n": 19,
+ "text": [
+  "Time-out! The team stacks their hands in the middle.",
+  "\"One, two, three... ONE TEAM!\""
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "During the time-out the five teammates stand in a tight ring and stack their hands in one pile in the middle, Kota's wristband hand on top, and shout together, Kota and big Daichi facing us with open-mouthed determined grins.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "far side of the ring, centre-left, facing us",
+   "action": "stretches his right arm into the middle; his hand with the wristband lies on top of the hand pile",
+   "emotion": "determined grin, mouth open in a shout",
+   "props": []
+  },
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI_J",
+   "face_visible": true,
+   "where": "far side of the ring, centre-right beside Kota, facing us, his head a full head higher than Kota's",
+   "action": "stretches his big right hand into the middle of the pile",
+   "emotion": "determined wide grin, mouth open in a shout",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": false,
+   "face_visible": false,
+   "where": "foreground left edge, back view, cut by the page edge at the shoulder",
+   "action": "stretches one arm into the middle of the pile",
+   "emotion": "eager (body leaning in)",
+   "props": []
+  },
+  {
+   "id": "SHO",
+   "ref": false,
+   "face_visible": false,
+   "where": "bottom centre edge, back view, only his head with the tall tuft, shoulders and one arm visible, lower than the hand pile",
+   "action": "reaches one arm up into the bottom of the pile",
+   "emotion": "excited (arm stretched high, head tipped up)",
+   "props": []
+  },
+  {
+   "id": "KENTA",
+   "ref": false,
+   "face_visible": false,
+   "where": "foreground right edge, back view, cut by the page edge at the shoulder",
+   "action": "stretches one arm into the middle of the pile",
+   "emotion": "eager (body leaning in)",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 5,
+  "max": 5
+ },
+ "props": {
+  "hand pile": 1,
+  "team bench": 1,
+  "water bottle": 2,
+  "towel": 2,
+  "basketball": 0
+ },
+ "setting": "sideline of the gym court during the time-out: the team bench with two folded towels and two water bottles behind the ring, a plain wall above",
+ "camera": {
+  "shot": "medium",
+  "angle": "over-shoulder"
+ },
+ "idea": "five arms meet in the middle like the five points of the star on their jerseys, the hand with Kota's wristband lies on top of the pile, and we look in between three very different heads of hair: a ponytail with a bow, a tiny tuft and swept-back spikes",
+ "reality": [
+  "Daichi's head is a full head higher than Kota's; Sho, the smallest, is only a head and one arm at the bottom centre, so he hides neither the pile nor the two faces",
+  "exactly five arms meet in one pile at the children's chest height, one simple mitten-like hand from each child, and only Kota's top hand has a wristband",
+  "a time-out at the bench: nobody holds a ball, all five wear the star team T-shirts, and the shout shows only as open mouths"
+ ],
+ "prompt_scene": "Over-the-shoulder medium view at a school gym sideline: a long bench behind with two folded towels and two water bottles. Exactly five children stand in a tight ring, all in team T-shirts with one star drawn as an outline. Across the ring, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, shouts with a determined grin, his wristband hand on top of the pile. Beside him, Daichi, the tallest and broadest boy, with a short rounded crew cut, NOT spiky, from image 2, a head taller, shouts too. In front, seen from behind: Aiko, a girl with a high ponytail and big bow, at the left edge; Kenta, a boy with swept-back spiky hair, at the right edge; Sho, the smallest boy with one tall tuft, only his head and raised arm at the bottom centre. Five simple hands stack in the middle at chest height. Exactly five children are in the picture."
+}

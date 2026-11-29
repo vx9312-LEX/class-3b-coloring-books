@@ -507,11 +507,11 @@
     "PIP": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands",
     "DAICHI": "standing with a wide friendly grin and one thumb up, wearing his school uniform",
     "MS_HOSHI": "standing with a gentle smile and her hands clasped in front of her",
-    "KOTA_J": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands, wearing the basketball jersey described",
-    "KENTA_J": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands, wearing the basketball jersey described",
-    "AIKO_J": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands, wearing the basketball jersey described",
-    "DAICHI_J": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands, wearing the basketball jersey described",
-    "SHO_J": "standing straight, front view, arms slightly away from the body, both wrists and both knees visible, calm friendly neutral expression, no props, nothing in the hands, wearing the basketball jersey described"
+    "KOTA_J": "standing straight, front view, arms slightly away from the body with open relaxed hands, both knees visible, calm face: eyebrows level and relaxed, no frown crease, small closed friendly smile; no props, nothing in the hands; wearing the team T-shirt described",
+    "KENTA_J": "standing straight, front view, arms slightly away from the body with open relaxed hands, both knees visible, calm face: eyebrows level and relaxed, no frown crease, small closed friendly smile; no props, nothing in the hands; wearing the team T-shirt described",
+    "AIKO_J": "standing straight, front view, arms slightly away from the body with open relaxed hands, both knees visible, calm face: eyebrows level and relaxed, no frown crease, small closed friendly smile; no props, nothing in the hands; wearing the team T-shirt described",
+    "DAICHI_J": "standing straight, front view, arms slightly away from the body with open relaxed hands, both knees visible, calm face: eyebrows level and relaxed, no frown crease, small closed friendly smile; no props, nothing in the hands; wearing the team T-shirt described",
+    "SHO_J": "standing straight, front view, arms slightly away from the body with open relaxed hands, both knees visible, calm face: eyebrows level and relaxed, no frown crease, small closed friendly smile; no props, nothing in the hands; wearing the team T-shirt described"
   },
   "cover": {
     "chars": [

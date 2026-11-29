@@ -1,0 +1,183 @@
+{
+ "n": 30,
+ "text": [
+  "Two teams, one big circle of friends. Kota has found his team.",
+  "The smallest player had the biggest heart of all!"
+ ],
+ "route": "composite",
+ "outfit": "jersey",
+ "story_sentence": "Both teams pose together for one big team photo on the court where Kota once played alone, star and wave jerseys side by side, and small Kota in the middle holds the ball up highest of all with the white dove perched on it.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "centre, back row middle, standing in the gap between the two pairs",
+   "action": "stands tall and holds the one basketball straight up with both hands, Olive the dove perched on top of it",
+   "emotion": "beaming with joy, looking out at us",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "KENTA",
+   "ref": "KENTA_J",
+   "face_visible": true,
+   "where": "front row, centre left, kneeling in front of Kota, nearer to us",
+   "action": "kneels on one knee, his outer (right) arm stretched out to the side with an open palm, his inner hand on his raised knee",
+   "emotion": "big cheering smile",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": "AIKO_J",
+   "face_visible": true,
+   "where": "front row, centre right, kneeling beside Kenta, nearer to us",
+   "action": "kneels on one knee, her outer (left) arm stretched out to the side with an open palm, her inner hand on her raised knee",
+   "emotion": "laughing",
+   "props": []
+  },
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "back row, left, the tallest",
+   "action": "stands and claps her hands at chest height, turned a little toward the middle",
+   "emotion": "calm happy smile",
+   "props": []
+  },
+  {
+   "id": "SHO",
+   "ref": "SHO_J",
+   "face_visible": true,
+   "where": "back row, left of centre, beside Mina",
+   "action": "stands and waves one arm high above his head with an open hand",
+   "emotion": "thrilled gap-tooth grin",
+   "props": []
+  },
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI_J",
+   "face_visible": true,
+   "where": "back row, right of centre",
+   "action": "stands with both hands on his hips, turned a little toward the middle",
+   "emotion": "wide proud grin",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": "PIP",
+   "face_visible": true,
+   "where": "back row, right, beside Daichi",
+   "action": "stands on tiptoe with both fists raised at shoulder height in a little cheer",
+   "emotion": "big smile",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 7,
+  "max": 7
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "bench": 1,
+  "dove": 1,
+  "sun": 1
+ },
+ "setting": "the outdoor school court of the lonely evening of page 8, now in bright daylight and seen from low down: the hoop on its tall pole at the right, the chain fence, a round sun with rays, two small clouds, and the once-empty wooden bench now piled with bags and water bottles",
+ "camera": {
+  "shot": "full",
+  "angle": "low"
+ },
+ "idea": "on the once-empty court of page 8 the two teams stand as one curved group with wave jerseys at both ends holding the star jerseys between them, small Kota's ball with the white dove perched on it is the highest point of the page, and the lonely bench now sits in the corner buried under bags",
+ "reality": [
+  "height order: Pip smallest, Sho and Kota small and the same height, Kenta and Aiko average, Daichi broadest, Mina tallest; the ball and dove are highest only because Kota's arms are stretched up while every other hand stays near or below head height",
+  "all five back-row feet stand on one ground line (layer bottoms at 0.74); the kneeling front pair is nearer, a little larger, and covers Kota's legs and shoes; nobody jumps, so nobody floats",
+  "star jerseys for Kota, Kenta, Aiko, Sho, Daichi; wave jerseys (three curved lines, outline only) for Mina and Pip; exactly one ball; the bench in the near lower-left corner is not covered by any figure"
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "An empty outdoor school basketball court in bright daylight, seen from low down near the ground: wide flat court ground with painted lines, a tall hoop on its pole standing further back at the right with its rim high above the fence, a chain fence drawn as a simple open diamond pattern across the back, a round sun with simple rays at the upper left, two small clouds. In the lower left corner, close to us and cut by the left edge, a wooden bench piled high with school bags and water bottles, all drawn as plain outlines. The court is empty; nobody is in the picture."
+  },
+  {
+   "id": "mina_sho",
+   "kind": "figure",
+   "refs": [
+    "MINA",
+    "SHO_J"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children stand side by side on the ground, both cheering and looking a little to the right, seen from slightly below. On the left, Mina, the tall girl with long straight loose hair from image 1, in a team shirt with three curved wave lines in outline, claps her hands at chest height with a calm happy smile. On the right, Sho, the smallest boy, with one tall tuft of messy hair from image 2, in a team shirt with a star outline, waves one arm high with an open hand and a gap-tooth grin. His head reaches her shoulder."
+  },
+  {
+   "id": "daichi_pip",
+   "kind": "figure",
+   "refs": [
+    "DAICHI_J",
+    "PIP"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children stand side by side on the ground, both cheering and looking a little to the left, seen from slightly below. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 1, smooth and not spiky, in a team shirt with a star outline, stands with both hands on his hips and a wide grin. On the right, Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in a team shirt with three curved wave lines in outline, stands on tiptoe with both fists raised at shoulder height and a big smile. His head reaches the big boy's chest."
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child, seen from slightly below: Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a team shirt with a star outline, stands tall on both feet and holds one basketball straight up above his head with both hands wrapped around it, beaming with joy and looking at us. A small round white dove with a little crest feather, drawn as an outline, perches on top of the ball."
+  },
+  {
+   "id": "kenta_aiko",
+   "kind": "figure",
+   "refs": [
+    "KENTA_J",
+    "AIKO_J"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children kneel side by side on one knee, facing us, seen from slightly below. On the left, Kenta, the boy with swept-back spiky hair in five big points from image 1, in a team shirt with a star outline, stretches his outer arm out to the side with an open palm, his other hand on his raised knee, with a big cheering smile. On the right, Aiko, the girl with the high ponytail tied with a big bow from image 2, in a team shirt with a star outline, stretches her outer arm out to the side with an open palm, her other hand on her raised knee, and laughs. They are the same height."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "mina_sho",
+   "x": 0.03,
+   "y": 0.32,
+   "h": 0.42
+  },
+  {
+   "layer": "daichi_pip",
+   "x": 0.55,
+   "y": 0.34,
+   "h": 0.4
+  },
+  {
+   "layer": "kota",
+   "x": 0.355,
+   "y": 0.18,
+   "h": 0.56
+  },
+  {
+   "layer": "kenta_aiko",
+   "x": 0.2,
+   "y": 0.6,
+   "h": 0.34
+  }
+ ],
+ "prompt_scene": "",
+ "layout_note": "Portrait page about 0.77 wide per 1 high. Estimated widths: mina_sho ~0.41 (0.03-0.44), kota ~0.29 (0.355-0.645, centred), daichi_pip ~0.44 (0.55-0.99), kenta_aiko ~0.6 (0.2-0.8); the draft's daichi_pip at x 0.6, h 0.48 would have run ~0.13 past the right edge and been cut off by the compositor. Check the box_frac report after compositing and nudge x so no layer is clipped and the bench corner (x<0.2, y>0.76) stays clear."
+}

@@ -1,0 +1,90 @@
+{
+ "n": 17,
+ "text": [
+  "Riverside is fast! Mina jumps high and blocks Kota's shot.",
+  "Riverside is ahead, and Class 3-B looks worried."
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "Tall Mina from Riverside leaps between Kota and the hoop and blocks his shot with her open hand, while far away on the bench Nana and Yumi look worried.",
+ "named": [
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "right of centre, between Kota and the hoop, at the top of her jump, turned toward Kota",
+   "action": "stretches her long right arm straight up, open palm just above the ball, blocking the shot; left arm out to the side for balance; a small oval shadow outline on the floor under her feet",
+   "emotion": "calm and focused",
+   "props": []
+  },
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "left of centre, facing right toward the hoop and Mina, in mid-jump, lower than Mina",
+   "action": "jumps with both arms up, the ball just leaving his fingertips; a small oval shadow outline on the floor under his feet",
+   "emotion": "eyes wide with surprise",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "NANA",
+   "ref": false,
+   "face_visible": false,
+   "where": "far away, small, on the team bench near the floor line at the lower left, under Kota's jump",
+   "action": "lets her two pom-poms droop on her lap; school uniform, wavy shoulder-length hair and a wide hairband",
+   "emotion": "worried, shoulders low",
+   "props": [
+    "pom-pom",
+    "pom-pom"
+   ]
+  },
+  {
+   "id": "YUMI",
+   "ref": false,
+   "face_visible": false,
+   "where": "far away, small, beside Nana on the team bench at the lower left",
+   "action": "peeks over the top of her clipboard; school uniform, chin-length bob and round glasses",
+   "emotion": "worried",
+   "props": [
+    "clipboard"
+   ]
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 4,
+  "max": 4
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "bench": 1,
+  "pom-pom": 2,
+  "clipboard": 1
+ },
+ "setting": "school gym during the game, seen from low on the floor at the side of the key: backboard, rim and net high at the top right, a plain wall with windows, the team bench far away at the lower left",
+ "camera": {
+  "shot": "full",
+  "angle": "low"
+ },
+ "idea": "Mina's long arm and the ball form one tall line through the middle of the page, far above Kota's highest reach and with the rim still higher than her hand, while far below Nana's two pom-poms droop like wilted flowers",
+ "reality": [
+  "Mina is between Kota and the hoop, as a real defender is; nobody reaches the rim: the rim is still well above Mina's palm",
+  "Mina is the tallest player, so her reach is clearly higher than Kota's; both jumpers have a floor shadow under them",
+  "exactly one ball, between Kota's fingertips and Mina's palm, not yet touched"
+ ],
+ "prompt_scene": "Low-angle view from the gym floor up at a basketball game; the hoop is high at the top right, its rim above every hand. Right of centre, Mina, the tall girl with long straight loose hair from image 1, in her wave-emblem team T-shirt, outline only, leaps between the boy and the hoop, long right arm straight up, open palm just above one basketball, calm. Left of centre, lower, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 2, in his star team T-shirt, jumps with both arms up, the ball just leaving his fingertips, eyes wide with surprise. Oval shadow outlines lie under both jumpers. Far off at the lower left, two small girls in school uniforms sit on a bench: one with wavy hair and a hairband holds two drooping pom-poms, one with a bob and round glasses peeks worriedly over a clipboard. Exactly four children are in the picture.",
+ "check_notes": [
+  "Physics fix: the draft put Mina BEHIND Kota, which cannot block a shot. The camera now sits low at the side of the key, the hoop at the top right, Kota on the left shooting right, Mina between him and the hoop - both faces turned toward each other in three-quarter view.",
+  "Jersey shirts named in the prompt (star for Kota, wave for Mina, outline only); klein still follows the refs, the words back them up.",
+  "Ground cue added (oval shadow outlines) so the two jumps read as jumps, not floating (poses rule 10). Mina's second hand got a job (out to the side).",
+  "Frame is the instant before contact (poses rule 9): her palm just above the ball. No filled action lines; no lettering.",
+  "'Riverside is ahead' has no scoreboard (numbers are banned); it is told by the block and by the two worried helpers. Nana and Yumi are far and small with their own silhouettes (hairband + pom-poms, bob + glasses + clipboard), not mistakable for the hero, and keep their school uniforms (they never wear jerseys)."
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "n": 20,
+ "text": [
+  "Kota passes to Kenta. Kenta passes to Daichi. Daichi passes to Aiko...",
+  "Aiko shoots... and scores! What amazing teamwork!"
+ ],
+ "route": "composite",
+ "outfit": "jersey",
+ "story_sentence": "The ball goes from Kota to Kenta to Daichi to Aiko along a zig-zag up the court, and Aiko, in the air after her jump shot, scores as the ball drops through the net.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "bottom left, the largest figure, nearest to us",
+   "action": "both arms still stretched out toward Kenta after a chest pass, hands empty, eyes following the ball up to the net",
+   "emotion": "proud grin",
+   "props": []
+  },
+  {
+   "id": "KENTA",
+   "ref": "KENTA_J",
+   "face_visible": true,
+   "where": "middle right, the second step of the zig-zag",
+   "action": "arms stretched toward the upper left after passing on to Daichi, hands empty, head turned up toward the net",
+   "emotion": "focused smile",
+   "props": []
+  },
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI_J",
+   "face_visible": true,
+   "where": "upper left, the third step of the zig-zag, still the broadest of the three far figures",
+   "action": "big two-handed pass follow-through toward the upper right where Aiko is, hands empty, looking at the net",
+   "emotion": "happy grin",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": "AIKO_J",
+   "face_visible": true,
+   "where": "top right, just below and in front of the hoop, the farthest and smallest figure",
+   "action": "in the air after her jump shot, shooting arm up with a bent wrist, ponytail flying",
+   "emotion": "joyful, eyes on the net",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 4,
+  "max": 4
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "pennant string": 1
+ },
+ "setting": "gym half-court seen from a high corner: painted key and three-point arc on the wooden floor, the hoop and backboard at the top right with the one ball dropping through the net, a pennant string on the wall",
+ "camera": {
+  "shot": "wide",
+  "angle": "high"
+ },
+ "idea": "the four friends stand on one zig-zag that climbs the page from Kota at the bottom to Aiko under the hoop: Kota's lightning bolt of page 2 is now made of the whole team, and it ends with the ball in the net",
+ "reality": [
+  "figures farther up the court are smaller (Kota largest, Aiko smallest), Daichi still the broadest build, and the rim near the top of the page is about twice Aiko's height above the floor, far above her raised hand",
+  "exactly one ball on the page, about as wide as Aiko's head: it is in the net in the background layer and every figure's hands are empty",
+  "Aiko's feet are clearly off the floor with a small oval shadow outline drawn under her in her own layer; the other three stand with feet on the floor and all four look at the net"
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "An empty school gym half-court seen from a high corner looking down: wide wooden floor with a painted key and a three-point arc drawn as outlines, the backboard and hoop high in the top right corner of the picture with one basketball dropping through the hanging net, a string of small plain triangle pennants with nothing written on them along the plain wall. The gym is empty and quiet, with no people."
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper, seen from slightly above: Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a team T-shirt with a simple five-pointed star outline, shorts and sneakers, a wristband on each wrist drawn as outlines, stands with both arms stretched forward to the upper right after a chest pass, hands open and empty, looking up to the upper right with a proud grin. Full body, black ink outlines only."
+  },
+  {
+   "id": "kenta",
+   "kind": "figure",
+   "refs": [
+    "KENTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper, seen from slightly above: Kenta, the boy with swept-back spiky hair from image 1, in a team T-shirt with a simple five-pointed star outline, shorts and sneakers, steps forward with both arms stretched toward the upper left after passing, hands open and empty, his head turned up to look at something high above, with a focused smile. Full body, black ink outlines only."
+  },
+  {
+   "id": "daichi",
+   "kind": "figure",
+   "refs": [
+    "DAICHI_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper, seen from slightly above: Daichi, the tallest and broadest boy, with a short rounded crew cut, NOT spiky, from image 1, in a team T-shirt with a simple five-pointed star outline, shorts and sneakers, follows through a big two-handed pass with both arms stretched toward the upper right, hands open and empty, looking to the upper right and grinning happily. Full body, black ink outlines only."
+  },
+  {
+   "id": "aiko",
+   "kind": "figure",
+   "refs": [
+    "AIKO_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper, seen from slightly above: Aiko, the girl with the high ponytail tied with a big bow from image 1, in a team T-shirt with a simple five-pointed star outline, shorts and sneakers, is in the air after a jump shot, her right shooting arm raised high with a bent wrist and her hands empty, knees slightly bent, ponytail flying, looking up with a joyful smile; a small oval shadow outline lies on the floor below her feet. Full body, black ink outlines only."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "aiko",
+   "x": 0.58,
+   "y": 0.17,
+   "h": 0.24
+  },
+  {
+   "layer": "daichi",
+   "x": 0.06,
+   "y": 0.16,
+   "h": 0.32
+  },
+  {
+   "layer": "kenta",
+   "x": 0.56,
+   "y": 0.41,
+   "h": 0.34
+  },
+  {
+   "layer": "kota",
+   "x": 0.04,
+   "y": 0.52,
+   "h": 0.45
+  }
+ ],
+ "prompt_scene": "",
+ "compose_note": "boxes chosen so no figure covers another (Daichi ends at 0.48 above Kota's head at 0.52; Aiko ends at 0.41 above Kenta's head at 0.41); after assembly check that the background rim sits above y 0.12 and Aiko's raised hand stays below it, else regenerate the background"
+}

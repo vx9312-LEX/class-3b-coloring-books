@@ -1,0 +1,59 @@
+{
+ "n": 25,
+ "text": [
+  "Mina asks Kota to teach her his lightning dribble.",
+  "Kota asks Mina to teach him her super-high block. Friends share!"
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "After the game tall Mina crouches very low to practise Kota's lightning dribble while small Kota stretches up on tiptoe to practise Mina's high block: the two captains swap their best moves.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "right half, standing on the free-throw line beside Mina, body turned three-quarters toward her",
+   "action": "stands on tiptoe on the balls of both feet with both arms straight up and simple open hands, palms toward Mina, making himself a wall; his fingertips are far above Mina's crouched head",
+   "emotion": "playful effort: cheeks puffed, eyes on Mina's ball",
+   "props": []
+  },
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "left half, crouched low on the court floor",
+   "action": "crouches very low, feet flat and knees deeply bent, bouncing the one basketball in a zig-zag beside her ankles with her right hand, left arm out to the side for balance, long hair swinging forward, face turned three-quarters to us",
+   "emotion": "concentrated grin, eyes on the ball",
+   "props": [
+    "basketball"
+   ]
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 2,
+  "max": 2
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "mop": 1,
+  "bucket": 1
+ },
+ "setting": "quiet school gym court after the game: the free-throw line on the wooden floor, one hoop high on the wall at the right, a mop standing in a bucket by the wall at the far left, plenty of empty floor",
+ "camera": {
+  "shot": "full",
+  "angle": "eye-level"
+ },
+ "idea": "they trade shapes: the tallest girl folds herself as small as she can to learn the low lightning dribble while the smallest boy stretches as tall as he can to learn the high block, so for once his fingertips are far above her head",
+ "reality": [
+  "Mina's feet are flat with knees deeply bent and the ball, about one child-head wide, just above the floor beside her ankles; Kota stands on the balls of both feet, heels lifted",
+  "the hoop rim stays far above Kota's raised fingertips (about twice his height from the floor)",
+  "only one ball on the page; both wear team T-shirts with outline emblems (Kota a star, Mina three curved wave lines)"
+ ],
+ "prompt_scene": "Eye-level full view of a quiet school gym after the game: a wooden floor with the free-throw line, one hoop high on the wall at the right, a mop in a bucket by the wall at the far left. Exactly two children. On the left, Mina, the tall girl with long straight loose hair from image 2, in a team shirt with three curved wave lines drawn as outlines, crouches very low with knees bent and bounces one basketball beside her ankles with her right hand, hair swinging, a concentrated grin, eyes on the ball; a few plain zig-zag strokes mark the bounces. On the right, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in a team shirt with a star outline, stands on tiptoe facing her, both arms straight up with open hands, cheeks puffed, his fingertips far above her head. The rim is far above them both. Exactly two children are in the picture."
+}
