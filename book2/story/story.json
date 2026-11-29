@@ -5,7 +5,7 @@
   "outfits": {
     "school": "",
     "gym": "Clothing in this picture: the children wear gym clothes (plain short-sleeved T-shirt, knee-length shorts, sneakers) instead of the school uniform; keep every character's hair, face and accessories exactly as described.",
-    "game": "Clothing in this picture: Class 3-B players wear plain sleeveless basketball jerseys with one big star emblem on the chest and knee-length shorts; Riverside players wear the same kind of jersey with one big wave emblem; no numbers and no letters on any clothing; keep every character's hair, face and accessories exactly as described. Ms. Hoshi wears her usual clothes."
+    "game": "Clothing in this picture: Class 3-B players wear plain sleeveless basketball jerseys with one big star emblem on the chest and knee-length shorts; Riverside players wear the same kind of jersey with one big wave emblem; every emblem is drawn as an outline with white inside; no numbers and no letters on any clothing; keep every character's hair, face and accessories exactly as described. Ms. Hoshi wears her usual clothes."
   },
   "characters": {
     "KOTA": "KOTA (boy, 8, hero, the new kid, small, the same height as Sho): a tall upswept crest of three big sharp spikes on top of his head with the sides cut short, a white sweatband across his forehead under the spikes, big determined eyes with a sparkle, a wide confident grin, a wristband on each wrist; white short-sleeved collared shirt, striped necktie, shorts, high-top sneakers",
@@ -17,7 +17,7 @@
     "NANA": "NANA (girl, 8, animal lover): wavy shoulder-length hair with a wide headband, a small flower hairpin, round cheerful eyes, freckles on her cheeks; short-sleeved sailor-collar blouse with neckerchief bow, pleated skirt",
     "MS_HOSHI": "MS. HOSHI (kind young adult teacher): long straight hair in a low side ponytail resting on her shoulder, gentle smiling eyes, simple cardigan over a blouse, long skirt",
     "OLIVE": "OLIVE (a small, round, cute white dove with a little crest feather, drawn simply)",
-    "MINA": "MINA (girl, 9, captain of the Riverside School team, the tallest player on the court, calm and kind): long straight hair in a neat low ponytail, a wave-shaped hair clip, calm confident eyes, tall and lean with long arms",
+    "MINA": "MINA (girl, 9, captain of the Riverside School team, the tallest player on the court, calm and kind): long straight hair worn loose down her back with straight bangs and one small upward strand on top, calm confident eyes, gentle smile, tall and lean with long arms",
     "PIP": "PIP (boy, 7, the smallest Riverside player, shy): fluffy curly hair, round cheeks, big shy eyes, a sweatband on one wrist"
   },
   "scenes": [
