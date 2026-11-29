@@ -1,0 +1,13 @@
+{
+ "target": "char:DAICHI",
+ "seed": 7,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 2792,
+ "mode": "chars",
+ "refs": [
+  "ref_seed.png"
+ ],
+ "prompt": "The reference images are character design sheets. Draw the characters named below exactly as they look in the references (same hair, face, accessories) and in the same black-and-white line-art style. Do not copy the poses or the plain background. The reference image shows Daichi (other people in it must be ignored). Redraw this same character alone. Draw a completely new picture:\n\nBlack and white coloring book page for children. Clean bold black ink line art on a pure white background, in classic late-1990s / early-2000s Japanese shonen anime style: sharp angular lines and clear corners, strong confident inking with varied line weight, big spiky hair with sharp distinct locks and a unique hairstyle for each character, large sharp-cornered expressive eyes, strong facial expressions, dynamic poses and dramatic camera angles, manga speed lines and effect lines. All children are about 8 years old with childlike proportions and cute round faces, wearing school uniforms or sports clothes. Hair, clothes and every object are drawn as closed outlines with white inside. No shading, no gray, no hatching, no screentone, no solid black areas, no color, no text, no letters, no numbers, no writing anywhere. Clear, closed, medium-to-large coloring areas suitable for kids ages 6-10. Clean hands with five fingers. Original character designs.\n\nCharacter (draw exactly as described):\n- DAICHI (boy, 8, the tallest and broadest kid in class, a gentle giant): short thick crew-cut hair with three chunky rounded tufts sticking forward over his forehead, small friendly eyes, wide grin, a bandage on one knee; untucked white short-sleeved shirt, striped necktie, shorts, sneakers\n\nScene: Character reference sheet: Daichi alone, one single character, full body, front view, standing with a wide friendly grin and one thumb up, wearing his school uniform, plain white background."
+}

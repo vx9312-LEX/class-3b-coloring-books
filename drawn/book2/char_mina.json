@@ -1,0 +1,13 @@
+{
+ "target": "char:MINA",
+ "seed": 7,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 2131,
+ "mode": "style",
+ "refs": [
+  "scene_05.png"
+ ],
+ "prompt": "Use the reference image ONLY as a sample of the black-and-white line-art drawing style (line weight, white hair and clothes drawn as outlines, no black fills). The people in the reference are DIFFERENT characters: do not copy their hair, faces, clothes or accessories. Draw a completely new picture:\n\nBlack and white coloring book page for children. Clean bold black ink line art on a pure white background, in classic late-1990s / early-2000s Japanese shonen anime style: sharp angular lines and clear corners, strong confident inking with varied line weight, big spiky hair with sharp distinct locks and a unique hairstyle for each character, large sharp-cornered expressive eyes, strong facial expressions, dynamic poses and dramatic camera angles, manga speed lines and effect lines. All children are about 8 years old with childlike proportions and cute round faces, wearing school uniforms or sports clothes. Hair, clothes and every object are drawn as closed outlines with white inside. No shading, no gray, no hatching, no screentone, no solid black areas, no color, no text, no letters, no numbers, no writing anywhere. Clear, closed, medium-to-large coloring areas suitable for kids ages 6-10. Clean hands with five fingers. Original character designs.\n\nCharacter (draw exactly as described):\n- MINA (girl, 9, captain of the Riverside School team, the tallest player on the court, calm and kind): long straight hair in a neat low ponytail, a wave-shaped hair clip, calm confident eyes, tall and lean with long arms\n\nScene: Character reference sheet: Mina alone, one single character, full body, front view, standing tall with a calm friendly smile and a basketball held at her hip, wearing a plain sleeveless basketball jersey with one big wave emblem on the chest (no numbers, no letters), knee-length shorts and high-top sneakers, plain white background."
+}
