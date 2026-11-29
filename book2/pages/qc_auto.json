@@ -1,0 +1,19 @@
+{
+ "lineup.png": {
+  "solid_black_in2": 3.22,
+  "largest_cores_px": [
+   54697,
+   4613,
+   2181
+  ],
+  "raw_gray_frac": 0.0006,
+  "ink_coverage": 0.085,
+  "tiny_white_islands": 79,
+  "colorable_regions": 44,
+  "flags": [
+   "large solid black areas"
+  ],
+  "specks_removed": 125,
+  "file": "lineup.png"
+ }
+}

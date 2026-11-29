@@ -1,0 +1,22 @@
+{
+ "lineup": {
+  "attempts": [
+   {
+    "source": "hf-space black-forest-labs/FLUX.2-klein-4B",
+    "seed": 7,
+    "size": "1024x816",
+    "refs": [
+     "character_lineup_raw.png"
+    ],
+    "extra": ""
+   },
+   {
+    "source": "hf-space black-forest-labs/FLUX.2-klein-4B",
+    "seed": 21,
+    "size": "1024x816",
+    "refs": [],
+    "extra": ""
+   }
+  ]
+ }
+}
