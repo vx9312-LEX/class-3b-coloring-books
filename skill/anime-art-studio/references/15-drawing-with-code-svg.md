@@ -5,11 +5,11 @@ Level: 6
 
 ## Rules (the short version)
 1. Split every page into "geometry" and "drawing": code draws geometry (borders, frames, panels, speed lines, patterns, lettering, page numbers, simple props); image models draw characters and organic scenes. [tested]
-2. Never ask an image model for text, a border or a page frame; composite them in code afterwards. They are free, exact and identical on all 30 pages. [tested]
+2. Never ask an image model for text, a border or a page frame; composite them in code after the cleaning step (`process.py` trims, rescales and hollows whatever passes through it). They are free, exact and identical on all 30 pages. [tested]
 3. Code-drawn characters only pass at "icon/chibi/mascot" level (head plus simple body, front or 3/4 view). For a story-scene character, use an image model; a code face next to model-drawn pages looks like an emoji. [tested]
 4. Work in one unit system: page in inches, 600 px per inch, line weights in millimetres converted with `px = mm / 25.4 * 600` (1.0 mm = 24 px, 1.5 mm = 35 px). [tested]
 5. Draw strokes as closed shapes with round joins and round caps; every colourable region must be fully closed. Verify by counting white connected components after thresholding. [tested]
-6. Code-drawn elements must pass the same gates as model art (file 07): smallest colourable region at least 10 mm across for ages 4-6, 6 mm for 6-8, 3-4 mm for our 8-12 books; fills and strokes wider than about 2 mm count as solid black, capped at 0.6 in² per interior page (filled speed-line wedges and a 2.4 mm border each broke that cap). [tested]
+6. Code-drawn elements must pass the same gates as model art (file 07): smallest colourable region at least 10 mm across for ages 4-6, 6 mm for 6-8, 3-4 mm for our 8-12 books; fills and strokes wider than about 2 mm count as solid black, capped at 0.6 in² per interior page (filled speed-line wedges and a 2.4 mm border each broke that cap). [knowledge] for the sizes, [tested] for the black cap
 7. Use cubic Beziers with few nodes: a head outline is 4-6 segments, a hair clump 2-3. More nodes means wobble, not detail. [knowledge]
 8. Mirror instead of redrawing: build the left half of a face/prop, reflect it, then break symmetry on purpose (hair parting, head tilt of 3-8 degrees, one raised brow). [knowledge]
 9. Make every random element seeded (`random.Random(seed)`), and store the seed in the page manifest, so a page can be rebuilt bit-for-bit with the same library versions. [tested]
@@ -32,7 +32,7 @@ Level: 6
 | Repeating patterns (dots, scales, waves, checks, clouds, seigaiha-like arcs) | Code | Tiling must be exact |
 | Screentone dots (cover or grey interior only) | Code | Not for 1-bit colouring pages: dots are not colourable |
 | Simple props: ball, star wand, kite, balloon, cupcake, house front, signpost | Code or LLM-written SVG | 5-25 shapes each |
-| Mazes, dot-to-dot, colour-by-number grids, spot-the-difference frames | Code | Logic-driven; models cannot do them |
+| Mazes, dot-to-dot, colour-by-number grids, spot-the-difference frames | Code | Logic-driven; image models rarely get them right |
 | Mascot / chibi head, emoji-like faces, stickers | Code (parametric) | Acceptable at icon level |
 | Story character in a pose, hands, clothing folds, hair with flow | Image model | Code cannot match the gesture and line rhythm |
 | Multi-character scene | Image model, optionally guided by a code-drawn layout | See section 8 |
@@ -50,9 +50,9 @@ Rule of thumb: if you can describe it completely with fewer than about 30 primit
 | svgwrite | MIT (LICENSE.TXT read; GitHub's detector shows none) | Legacy SVG writing | Marked UNMAINTAINED by its author (README: inactive, bug fixes only). Prefer drawsvg or plain f-strings. [source] |
 | Plain Python f-strings | none | Writing SVG with zero dependencies | SVG is text; a 30-line helper is enough (snippet below). [knowledge] |
 | pycairo | LGPL-2.1-only or MPL-1.1 (dual, per its COPYING file) | High-quality anti-aliased vector raster, PDF/SVG surfaces | PyPI carries Windows wheels (1.29.2, under 1 MB each); LGPL is fine for a tool you only run. Not installed or tried on this machine. [source] |
-| skia-python | BSD-3-Clause | Best path quality, path ops (union/difference), stroke-to-fill | Self-contained Windows wheels of about 11 MB (144.1 on PyPI); needs numpy. Not installed or tried on this machine. [source] for the wheels, [knowledge] for the features |
+| skia-python | BSD-3-Clause | Best path quality, path ops (union/difference), stroke-to-fill | Self-contained Windows wheels of about 11 MB (144.1 on PyPI); depends on numpy and pybind11. Not installed or tried on this machine. [source] for the wheels, [knowledge] for the features |
 | matplotlib (`matplotlib.path`, `PathPatch`) | PSF-style (BSD-compatible) | Quick Bezier previews, saving SVG/PDF without Cairo | Heavy import; set `figsize` in inches and `dpi=600`, turn the axes off. [knowledge] |
-| svgpathtools | MIT | Measuring, offsetting, splitting, intersecting paths | Useful for "is this region closed?" in vector space. [source] |
+| svgpathtools | MIT | Measuring length and area, splitting, intersecting paths (offset curves only through an example function in its README) | `Path.isclosed()` answers "is this region closed?" in vector space. [source] |
 | fontTools | MIT | Extracting glyph outlines as Bezier paths for custom lettering | Lets you warp, arc or inflate letters as shapes. [source] |
 | CairoSVG / svglib | LGPL-3.0 | SVG to PNG / SVG to reportlab drawing | CairoSVG needs the Cairo DLL; svglib is pure Python and covers only part of SVG (no masks, limited CSS); its PDF output needs no Cairo, its PNG output needs a renderPM backend. [source] |
 | vtracer | MIT | Raster to SVG tracing (the reverse direction) | See file 14. Potrace and its pure-Python port (`potracer`, already in our venv) are GPL-2.0-or-later: fine to run, do not bundle. [source] |
@@ -69,7 +69,7 @@ Default stack for this project: draw with OpenCV at 600 DPI (or reportlab vector
 - A cubic segment is `P0, C1, C2, P3`. For a smooth join, the handle leaving a node must point exactly opposite the handle arriving at it.
 - Circle from four cubics: handle length = 0.5523 x radius. Ellipse: scale the same construction.
 - Sample a cubic to a polyline for OpenCV with 48-64 points per segment; fewer shows facets at 600 DPI on long curves.
-- Tapered ("inked") stroke: do not use a constant-width stroke. Build a closed shape from the centre line offset by `+w(t)` and `-w(t)` along the normal, with `w(t) = w_max * sin(pi*t)^0.6`, and fill it. This is what gives a manga-pen look; it is also why manga speed lines are thin filled triangles (on our interior pages keep filled shapes narrower than about 1.7 mm, see section 6).
+- Tapered ("inked") stroke: do not use a constant-width stroke. Build a closed shape from the centre line offset by `+w(t)` and `-w(t)` along the normal, with `w(t) = w_max * sin(pi*t)^0.6`, and fill it (formula not run in our test). This is what gives a manga-pen look; it is also why manga speed lines are thin filled triangles (on our interior pages keep filled shapes narrower than about 1.7 mm, see section 6).
 - Keep a parts library as functions returning point arrays (`head(u)`, `eye(u, style)`, `hair_clump(p0, p1, bulge)`), all scaled by one unit `u`. Compose with translate/rotate/mirror matrices.
 
 Minimal sampler (used in our test page):
@@ -113,7 +113,9 @@ What our test showed: the construction is correct and print-clean, but the resul
 3/4 view shortcut: shift all features 0.18u toward the turn side, shrink the far eye width to 70%, move the chin 0.12u toward the turn side, flatten the far cheek. Beyond that (profile, tilt up/down), stop coding and use a model.
 
 ### 6. Geometry recipes
-**Speed / focus lines (radial).** `n = 40-70` wedges around a vanishing point; each wedge is a triangle with its tip at radius `r_in * U(1.0, 1.35)` and base at `r_out` beyond the page edge, half-angle `U(0.5, 1.4)` degrees; jitter the angle by +/-30% of the step. Then fill a white circle or the character silhouette to knock out the centre. Filled wedges are for covers only: by the `process.py` check, 48 filled wedges gave about 6 in² of solid black (gate 0.6 in², file 07) at under 8% ink coverage. On interior pages draw each ray as a plain stroke at the page's line weight (48 strokes of 0.6-1.0 mm: no solid black, 4% ink, no new regions). Hollow wedges only work when few and wide (18 at half-angle 2-3.5 degrees passed with a few slivers to erase; 48 narrow ones left 42 slivers too small to colour). [tested]
+Only the radial speed lines and the page border were run and measured; the other recipes are untested geometry notes.
+
+**Speed / focus lines (radial).** `n = 40-70` wedges around a vanishing point; each wedge is a triangle with its tip at radius `r_in * U(1.0, 1.35)` and base at `r_out` beyond the page edge, half-angle `U(0.5, 1.4)` degrees; jitter the angle by +/-30% of the step. Then fill a white circle or the character silhouette to knock out the centre. Filled wedges are for covers only: composited after cleaning, 48 filled wedges gave about 6 in² of solid black by the `process.py` QC measure (gate 0.6 in², file 07) at under 8% ink coverage; passed through `process.py`, its hollowing step cut 30 of the 48 open. On interior pages draw each ray as a plain stroke at the page's line weight (48 strokes of 0.6-1.0 mm: no solid black, 4% ink, no new regions). Hollow wedges only work when few and wide (18 at half-angle 2-3.5 degrees passed with a few slivers to erase; 48 narrow ones left 42 slivers too small to colour). [tested]
 ```python
 tip = (cx + r0*cos(a), cy + r0*sin(a))
 base = [(cx + R*cos(a-h), cy + R*sin(a-h)), (cx + R*cos(a+h), cy + R*sin(a+h))]
@@ -155,7 +157,7 @@ The problem this targets: our local model (FLUX.2 klein 4B) duplicates, swaps or
 
 ### 9. LLM-written SVG
 Works well for: single props, icons, badges, simple animals from basic shapes, decorative frames, diagrams. Fails for: anatomy, hands, hair flow, consistent characters, anything needing more than about 60 well-placed paths.
-Prompt skeleton:
+Prompt skeleton (not yet tried on our pages):
 ```
 Write one SVG. viewBox="0 0 1000 1000". Black strokes only, stroke-width 14,
 stroke-linecap and stroke-linejoin round, fill white for every closed shape, no gradients,
@@ -173,7 +175,7 @@ Sanitise every generated SVG before use: strip `<script>`, `<foreignObject>`, ex
 | OmniSVG 1.1 (4B, 8B) | Text-to-SVG and image-to-SVG, fine-tuned from Qwen2.5-VL | Apache-2.0 (repo and both weight cards); the MMSVG training set is CC BY-NC-SA 4.0 and the cards do not say what that means for commercial output | README reports 17 GB (4B; its model card says 16 GB) and 26 GB (8B) GPU memory. Not runnable here. |
 | Chat2SVG | LLM template + diffusion-guided refinement | No licence file | No licence = no permission. Read the paper for ideas only. |
 | SVGDreamer (follow-up paper: SVGDreamer++) | Text-to-SVG by score distillation through a differentiable rasteriser | MIT (uses diffvg, Apache-2.0, plus Stable Diffusion 2.1 base under its own licence) | Per-image GPU optimisation (run time not stated in the README: unverified), many overlapping paths. Not for colouring pages. |
-| HiVG, LLM4SVG | Newer tokenisation / LLM approaches | MIT repos | Research code; HiVG links 3B weights, LLM4SVG's weights link is still pending in its README. Hardware needs and line-art quality unverified. |
+| HiVG, LLM4SVG | Newer tokenisation / LLM approaches | MIT repos | Research code; HiVG links 3B weights, LLM4SVG's weights link is still pending in its README. Weight licences, hardware needs and line-art quality unverified. |
 | SVGFusion | Text-to-SVG by diffusion in a vector latent space (paper) | MIT licence file, but the repo holds no code (README: release "coming soon"; last push 2024-12) | Nothing to run. |
 | PyTorch-SVGRender | Toolbox of the optimisation-based methods (SVGDreamer, VectorFusion, DiffSketcher, LIVE, CLIPasso, CLIPDraw and others, built on diffvg) | MPL-2.0 | Reference only. |
 | IconShop | Text-to-icon transformer | No licence file | Not usable. |
@@ -199,6 +201,7 @@ Do not ship these avatars as our characters: none is anime-styled, CC BY ones ne
 - **FreeType DLL load failure in Pillow under very long Windows paths**: `ImageFont.truetype` raises ImportError once the venv sits so deep that the module's full path reaches about 252 characters; the working directory does not matter. Put the venv in a shorter directory (untested) or use reportlab text. [tested]
 - **Open regions**: a 1 px gap makes two areas one, and digital colourers' fill buckets leak. Count connected components before and after; a sudden drop means a gap opened. [tested]
 - **Hairline strokes**: file 07 puts the print floor at 0.75 pt (0.26 mm, about 6 px at 600 DPI; marked unverified there) and our inner lines at 0.35-0.5 mm (8-12 px). Clamp code-drawn line widths to the inner-line weight or above.
+- **Tram lines**: the cleaning step in `process.py` hollows any long stroke of about 1.4 mm or wider (1.2 mm = 28 px passes untouched), so a code-drawn border that goes through it comes out as two thin lines. Composite code layers after cleaning. [tested]
 - **Too much black**: code layers must pass the gates of file 07: ink coverage 4-12%, flagged above 22% (`(img == 0).mean()`), and solid black (anything wider than 2 mm) under 0.6 in² per page. Our test page had only 10% ink yet scored 8.9 in² of solid black from its filled wedges, 2.4 mm border and fat lettering. [tested]
 - **Evenly spaced "random" lines**: without jitter in angle, length and width, speed lines look like a ruler diagram.
 - **Perfect symmetry**: mirrored faces look robotic; always add one asymmetric element.

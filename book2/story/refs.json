@@ -12,7 +12,14 @@
  },
  "KOTA_J": {
   "file": "book2/story/refs/KOTA_J.png",
-  "seed_file": "book2/story/refs/KOTA.png"
+  "seed_file": "book2/story/refs/KOTA.png",
+  "seed_box": [
+   225,
+   25,
+   595,
+   408
+  ],
+  "seed_head": true
  },
  "KENTA_J": {
   "file": "book2/story/refs/KENTA_J.png",
@@ -29,10 +36,11 @@
   "seed_file": "story/character_lineup_raw.png",
   "seed_box": [
    262,
-   30,
-   490,
-   762
-  ]
+   60,
+   505,
+   322
+  ],
+  "seed_head": true
  },
  "DAICHI_J": {
   "file": "book2/story/refs/DAICHI_J.png",

@@ -109,7 +109,7 @@ second meaning (flux = Kubernetes tool, vectorization = SIMD), add a domain word
 | Signal | 0 | 1 | 2 |
 |---|---|---|---|
 | Licence fit | none / non-commercial | custom (`NOASSERTION`) or copyleft we would have to embed | MIT / Apache-2.0 / BSD, or GPL tool we only run |
-| Runs on our hardware | needs 12 GB+ GPU | GPU preferred, CPU/quantised path exists | CPU, GGUF, ncnn, pure Python/OpenCV |
+| Runs on our hardware | needs 12 GB+ GPU | GPU preferred but a CPU/quantised path exists; `-ncnn-vulkan` tools (any Vulkan GPU, not our CPU runner) | CPU, GGUF, pure Python/OpenCV |
 | Recency | no push for 2+ years | push within 24 months | push within 12 months |
 | Docs | README is a paper abstract | install + one example | flags, parameters, example images, troubleshooting |
 | Health | issues ignored, archived | some answers | releases, answered issues, many contributors |
@@ -127,7 +127,7 @@ Engines and runtimes
 | # | Repo | Licence | Stars / last push | What to mine |
 |---|---|---|---|---|
 | 1 | leejet/stable-diffusion.cpp | MIT | 8.2k / 2026-11 | Our CPU engine: supported model list, CLI flags, one `docs/models/<model>.md` per model (`flux2.md` covers klein), `docs/guides/` for quantisation, sampling and editing, README news for new model support |
-| 2 | Comfy-Org/ComfyUI (was comfyanonymous/ComfyUI) | GPL-3.0 | 149k / 2026-11 | Reference implementation of every new model; node names reveal the "standard" pipeline even if we never run it |
+| 2 | Comfy-Org/ComfyUI (was comfyanonymous/ComfyUI) | GPL-3.0 | 149k / 2026-11 | Reference implementation of most new open models; node names reveal the "standard" pipeline even if we never run it |
 | 3 | comfyanonymous/ComfyUI_examples | custom permissive (LICENSE read: any purpose) | 4.7k / 2025-11 | One folder per model or technique (`flux2`, `z_image`, `area_composition`, `inpaint`) with the files each needs; the settings sit inside the example PNG, which the helper cannot read as text, and FLUX.2 is covered for dev only. Readable JSON incl. klein 4B: Comfy-Org/workflow_templates (MIT, 1.5k, 2026-11), `templates/*.json` |
 | 4 | Comfy-Org/docs | GPL-3.0 | 0.3k / 2026-11 | Per-model pages (`catalog/models/`, e.g. flux-2-klein) and built-in node documentation |
 | 5 | huggingface/diffusers | Apache-2.0 | 35k / 2026-11 | Pipeline docs: parameters and defaults explained in prose; scheduler guidance; memory-saving options |
@@ -142,56 +142,56 @@ Control, consistency, references
 | # | Repo | Licence | Stars / last push | What to mine |
 |---|---|---|---|---|
 | 12 | lllyasviel/ControlNet | Apache-2.0 | 34k / 2024-02 | The concept catalogue (SD 1.5): pose, scribble, straight-line, depth and normal conditioning and what each is good for. Its anime-line model is not released there; line-art models are in lllyasviel/ControlNet-v1-1-nightly (5.2k, no root licence) |
-| 13 | Fannovel16/comfyui_controlnet_aux | Apache-2.0 | 4.3k / 2026-11 | List of every preprocessor (line art, anime line art, pose, manga line) with example outputs |
-| 14 | tencent-ailab/IP-Adapter | Apache-2.0 (code; base weights card h94/IP-Adapter also Apache-2.0; FaceID card not checked) | 6.7k / 2024-06 | Image-prompt idea for SD 1.5/SDXL: how reference strength trades identity vs. prompt freedom |
+| 13 | Fannovel16/comfyui_controlnet_aux | Apache-2.0 (code; annotator models unverified) | 4.3k / 2026-11 | List of every preprocessor (line art, anime line art, pose, manga line) with example outputs |
+| 14 | tencent-ailab/IP-Adapter | Apache-2.0 (code; base weights card h94/IP-Adapter also Apache-2.0; FaceID card unverified) | 6.7k / 2024-06 | Image-prompt idea for SD 1.5/SDXL: how reference strength trades identity vs. prompt freedom |
 | 15 | cubiq/ComfyUI_IPAdapter_plus | GPL-3.0 | 6.2k / 2025-04 (maintenance-only) | Practical notes on weights, masks per character (attention masking = anti attribute-leak method) |
-| 16 | HVision-NKU/StoryDiffusion | Apache-2.0 (code; weights not checked) | 6.5k / 2024-09 | Consistent characters across story panels; comic layout ideas. README asks for 20 GB+ of GPU memory: ideas only |
+| 16 | HVision-NKU/StoryDiffusion | Apache-2.0 (code; weights unverified) | 6.5k / 2024-09 | Consistent characters across story panels; comic layout ideas. README asks for 20 GB+ of GPU memory: ideas only |
 | 17 | topic:character-consistency (126 repos) | mixed | live | A few reference-adapter nodes and dataset tools among video/agent pipelines; filter with `stars:>50`, because sorting by `updated` alone surfaces 0-star repos |
-| 18 | ltdrdata/ComfyUI-Impact-Pack | GPL-3.0 | 3.4k / 2026-11 | Detect-then-refine ("detailer") pattern for faces and hands; reusable as a concept with OpenCV crops |
+| 18 | ltdrdata/ComfyUI-Impact-Pack | GPL-3.0 | 3.4k / 2026-11 | Detect-then-refine ("detailer") pattern, documented for faces (`FaceDetailer`); the same crop-and-redo idea is reusable for hands with OpenCV crops |
 | 19 | SiatMMLab/Awesome-Diffusion-Model-Based-Image-Editing-Methods | MIT | 0.7k / 2026-11 | Taxonomy of editing methods; find the name of a technique before searching for it |
 
 Training (only if a GPU becomes available)
 | # | Repo | Licence | Stars / last push | What to mine |
 |---|---|---|---|---|
-| 20 | ostris/ai-toolkit | MIT | 13k / 2026-11 | LoRA training configs for current models; dataset size and caption guidance |
+| 20 | ostris/ai-toolkit | MIT | 13k / 2026-11 | LoRA training configs for current models; dataset folder and caption-file format; needs an Nvidia GPU |
 | 21 | kohya-ss/sd-scripts | Apache-2.0 | 7.3k / 2026-11 | Documented training parameters, caption/tag conventions |
 
 Line art, upscale, vector, clean-up
 | # | Repo | Licence | Stars / last push | What to mine |
 |---|---|---|---|---|
-| 22 | Mukosame/Anime2Sketch | MIT | 2.1k / 2026-10 | Colour illustration -> clean sketch; fallback when a model returns shaded art |
-| 23 | zhenglinpan/AniLines-Anime-Lineart-Extractor | MIT | 0.1k / 2025-09 | Dedicated anime line extraction; compare with our OpenCV threshold route |
-| 24 | carolineec/informative-drawings | MIT | 0.5k / 2024-09 | Line-drawing styles (contour vs. anime) and what makes lines "informative" |
-| 25 | xinntao/Real-ESRGAN | BSD-3-Clause | 38k / 2024-08 | Anime-specific upscale models, tile settings, ncnn CPU/Vulkan binaries |
+| 22 | Mukosame/Anime2Sketch | MIT (code; weights on Google Drive, licence unverified) | 2.1k / 2026-10 | Colour illustration -> clean sketch (README lists CPU as supported); fallback when a model returns shaded art |
+| 23 | zhenglinpan/AniLines-Anime-Lineart-Extractor | MIT (code; weights on Google Drive, licence unverified) | 0.1k / 2025-09 | Dedicated anime line extraction with basic/detail modes and a `--binarize` threshold (README recommends a GPU); compare with our OpenCV threshold route |
+| 24 | carolineec/informative-drawings | MIT (code; weights unverified) | 0.5k / 2024-09 | Photo -> line drawing research code with an `anime_style` checkpoint; what makes lines "informative" (geometry + meaning) |
+| 25 | xinntao/Real-ESRGAN | BSD-3-Clause | 38k / 2024-08 | Anime-specific upscale models (x4plus_anime_6B, animevideov3) and tile settings. Its portable ncnn-Vulkan executables need a GPU; on CPU we run the 6B model through stable-diffusion.cpp (file 08) |
 | 26 | nagadomi/waifu2x | MIT | 28k / 2023-05 | Classic anime upscaler + noise levels; stable, finished algorithm |
-| 27 | upscayl/upscayl | AGPL-3.0 | 53k / 2026-11 | Model comparison gallery; which upscale model suits flat art |
+| 27 | upscayl/upscayl | AGPL-3.0 (bundled community models unverified) | 53k / 2026-11 | Before/after comparisons (COMPARISONS.MD) for judging which upscale model suits flat art; needs a Vulkan GPU, so reading only |
 | 28 | chaiNNer-org/chaiNNer | GPL-3.0 | 6.2k / 2026-11 | Node recipes for batch image processing chains (upscale -> threshold -> save) |
-| 29 | visioncortex/vtracer | MIT | 7.6k / 2026-11 | Raster -> SVG parameters (filter speckle, corner threshold, mode) |
-| 30 | autotrace/autotrace | GPL-2.0 | 0.8k / 2026-11 | Centreline tracing (single-stroke output) that outline tracers cannot do |
-| 31 | fromtheexchange/image2svg-awesome | MIT | 0.4k / 2026-04 | The awesome-list for tracing/vectorisation: every tracer in one place |
-| 32 | willianjusten/awesome-svg | none stated | 4.7k / 2026-07 | SVG tooling, optimisers, path libraries for code-drawn pages |
-| 33 | joanrod/star-vector | Apache-2.0 (check weights) | 4.7k / 2025-11 | Image/text -> SVG code model; idea source for code-drawn simple shapes |
-| 34 | linebender/resvg | Apache-2.0 | 4.2k / 2026-11 | Reliable SVG -> PNG renderer for checking code-drawn art at 600 DPI |
-| 35 | danielgatis/rembg | MIT | 26k / 2026-11 | Background removal incl. an anime model; isolates characters for compositing |
-| 36 | SkyTNT/anime-segmentation | Apache-2.0 | 0.9k / 2025-05 | Anime character mask extraction for cut-and-compose multi-character scenes |
-| 37 | deepghs/imgutils | MIT | 0.4k / 2025-10 | Anime image utilities: detection (face/head/person count), tagging, line/monochrome checks - ideas for automatic QC |
+| 29 | visioncortex/vtracer | MIT | 7.6k / 2026-11 | Raster -> SVG parameters: `--preset bw`, `--filter-speckle`, `--mode`, `--simplify` (v1.0 README; `--corner-threshold` still works but is hidden; older builds use other names, see file 14) |
+| 30 | autotrace/autotrace | GPL-2.0 (program; library LGPL-2.1) | 0.8k / 2026-11 | Centreline tracing (`-centerline`, single-stroke output) that outline tracers cannot do |
+| 31 | fromtheexchange/image2svg-awesome | MIT | 0.4k / 2026-04 | The awesome-list for tracing/vectorisation: tracers collected in one place |
+| 32 | willianjusten/awesome-svg | no LICENSE file; README states a CC waiver (text reads like CC0, badge links to CC BY 4.0) | 4.7k / 2026-07 | SVG tooling, optimisers, path libraries for code-drawn pages |
+| 33 | joanrod/star-vector | Apache-2.0 (code; weights unverified) | 4.7k / 2025-11 | Image/text -> SVG code model. Its README says it does not work on illustrations (icons, logos, diagrams only): idea source for simple code-drawn shapes, not for pages |
+| 34 | linebender/resvg | Apache-2.0 or MIT (dual) | 4.2k / 2026-11 | Reliable SVG -> PNG renderer for checking code-drawn art at 600 DPI |
+| 35 | danielgatis/rembg | MIT (code only) | 26k / 2026-11 | Background removal to isolate characters for compositing. Trap: the default model (`bria-rmbg`) needs a paid BRIA agreement for commercial use, so always pass `-m isnet-anime` (its card skytnt/anime-seg is Apache-2.0) and never the cloud backends, which upload images |
+| 36 | SkyTNT/anime-segmentation | Apache-2.0 (code and weights card) | 0.9k / 2025-05 | Anime character mask extraction for cut-and-compose multi-character scenes |
+| 37 | deepghs/imgutils | MIT (code; bundled models unverified) | 0.4k / 2025-10 | Anime image utilities: detection (face/head/person count), CCIP same-character score, tagging with a content rating, line/monochrome checks - ideas for automatic QC and a safety gate |
 
 Lists, surveys, prompt libraries, comics
 | # | Repo | Licence | Stars / last push | What to mine |
 |---|---|---|---|---|
-| 38 | ComfyUI-Workflow/awesome-comfyui | GPL-3.0 | 0.7k / 2025-07 | Catalogue of custom nodes by purpose; use as a vocabulary of techniques |
-| 39 | Comfy-Org/ComfyUI-Manager | GPL-3.0 | 17k / 2026-11 | Its node database = the most complete, current index of the ecosystem |
+| 38 | ComfyUI-Workflow/awesome-comfyui | GPL-3.0 | 0.7k / 2025-07 | Custom nodes listed as new, trending and by stars (not grouped by purpose); use as a vocabulary of techniques |
+| 39 | Comfy-Org/ComfyUI-Manager | GPL-3.0 | 17k / 2026-11 | Its node database (`custom-node-list.json`) = a large, current index of the ecosystem |
 | 40 | diff-usion/Awesome-Diffusion-Models | MIT | 12k / 2024-08 | Foundations reading list (stale for new models, good for concepts) |
-| 41 | wangkai930418/awesome-diffusion-categorized | none stated | 2.2k / 2026-03 | Papers by sub-area: personalisation, layout control, multi-subject |
+| 41 | wangkai930418/awesome-diffusion-categorized | none stated | 2.2k / 2026-03 | Papers by sub-area; for our multi-character problem read its Storytelling, Count Guidance, Multiple Concepts and Layout Generation sections |
 | 42 | SerialLain3170/AwesomeAnimeResearch | none stated | 1.3k / 2026-07 | Anime/manga-specific research: line art colourisation, sketch simplification, datasets |
-| 43 | soruly/awesome-acg | CC0-1.0 | 1.5k / 2026-11 | Anime/comic/game tech list: upscalers, taggers, manga tools |
+| 43 | soruly/awesome-acg | CC0-1.0 | 1.5k / 2026-11 | Anime/comic/game tech list; use its Image Processing section (upscalers, cut-out tools). It also links image boards and adult-content apps: skip those |
 | 44 | steven2358/awesome-generative-ai | CC0-1.0 | 13k / 2026-11 | Broad landscape of services; quick check for new hosted image tools |
-| 45 | google-gemini/cookbook | Apache-2.0 | 18k / 2026-11 | Official Gemini image generation/editing notebooks: prompt structure, multi-image reference, limits |
-| 46 | PicoTrex/Awesome-Nano-Banana-images | Apache-2.0 | 24k / 2026-09 | Worked Gemini-image edit prompts with before/after; mine the structure, drop any named characters |
-| 47 | YouMind-OpenLab/awesome-nano-banana-pro-prompts | custom (read it) | 14k / 2026-11 | Huge prompt library; study phrasing for line art, character sheets, covers |
-| 48 | gunjchhetri/ai-coloring-book-prompts | custom (read it) | 7 stars / 2026-11 | Small but exactly our niche: coloring-page and KDP cover prompt patterns; unvetted |
+| 45 | google-gemini/cookbook | Apache-2.0 | 18k / 2026-11 | Official Gemini image generation/editing notebooks (`quickstarts/Get_Started_Nano_Banana.ipynb`): prompt structure, multi-image reference, limits |
+| 46 | PicoTrex/Awesome-Nano-Banana-images | Apache-2.0 LICENSE file, but the README badge says CC BY 4.0 (conflict: credit it if any text is reused) | 24k / 2026-09 | Worked Gemini-image edit prompts with before/after (main README in Chinese), including line-art colouring and image-to-line-art cases; mine the structure, drop any named characters |
+| 47 | YouMind-OpenLab/awesome-nano-banana-pro-prompts | CC BY 4.0 (LICENSE read) | 14k / 2026-11 | Huge vendor-run prompt library; study phrasing in its Sketch / Line Art, Anime / Manga and Comic / Storyboard categories; skip the glamour and real-person categories |
+| 48 | gunjchhetri/ai-coloring-book-prompts | prompts CC BY 4.0, sample images all rights reserved, scripts MIT (LICENSE read) | 7 stars / 2026-11 | Small but exactly our niche: coloring-page and KDP cover prompt patterns. It is a vendor's marketing repo and unvetted: read for structure only |
 | 49 | zyddnys/manga-image-translator | GPL-3.0 | 11k / 2026-11 | Text/bubble detection and inpainting pipeline; ideas for lettering and bubble-safe areas |
-| 50 | ragavsachdeva/magi | none stated (do not reuse code) | 0.5k / 2025-06 | Panel/character/text detection concepts for automatic page QC |
+| 50 | ragavsachdeva/magi | no LICENSE file; README: models and datasets for academic research only | 0.5k / 2025-06 | Panel/character/text detection concepts for automatic page QC; ideas only |
 
 Not recommended as sources of *current* settings (stale but famous): AUTOMATIC1111 web UI (last push 2026-03),
 Forge (2025-07), Fooocus (2025-12), Mikubill ControlNet extension (2024-08). Their wikis still explain concepts well.
@@ -200,17 +200,19 @@ Forge (2025-07), Fooocus (2025-12), Mikubill ControlNet extension (2024-08). The
 
 | Need | Where | What to read |
 |---|---|---|
-| FLUX model variants, licences, prompting | Black Forest Labs docs site and each model card on Hugging Face under the `black-forest-labs` organisation | Licence line on the card, recommended steps/guidance, reference-image limits |
+| FLUX model variants, licences, prompting | Black Forest Labs docs site (unverified) and each model card on Hugging Face under the `black-forest-labs` organisation (klein 4B card read) | Licence line on the card, recommended steps/guidance, reference-image limits |
 | Running a model on CPU | `docs/` folder and release notes of leejet/stable-diffusion.cpp | Exact flags per model, which text encoder/VAE files are required, quantisation names |
-| Gemini image generation | Google AI for Developers "image generation" guide + google-gemini/cookbook | Prompt templates, how many reference images, usage terms, watermark notes |
-| Standard pipeline settings | ComfyUI docs + ComfyUI_examples | Default sampler/scheduler/steps per model |
+| Gemini image generation | Gemini API "image generation" guide (ai.google.dev/gemini-api/docs/image-generation, which now redirects to aistudio.google.com/docs/image-generation) + google-gemini/cookbook | Prompt templates, reference-image limits per model, usage terms, SynthID watermark note |
+| Standard pipeline settings | ComfyUI docs + Comfy-Org/workflow_templates (JSON); ComfyUI_examples for older models | Default sampler/scheduler/steps per model |
 | Parameter meaning | Hugging Face Diffusers docs | What guidance, strength, schedulers actually do |
 | Licence text | The LICENSE file in the repo and the "License" field on the model card; choosealicense.com for plain-English summaries | Commercial use, output ownership, attribution |
-| KDP print specs | The KDP help pages (reach via kdp.amazon.com help; this workflow does not browse the retail site) | Trim, bleed, margins, cover calculator |
-| GitHub search syntax | docs.github.com "Searching for repositories" | Full qualifier list |
-| GitHub Actions limits | docs.github.com "GitHub-hosted runners" | Cores/RAM/timeouts of free runners (these change) |
+| KDP print specs | The KDP help pages (unverified: reach via kdp.amazon.com help; this workflow does not browse the retail site) | Trim, bleed, margins, cover calculator |
+| GitHub search syntax | docs.github.com "Searching for repositories" and "Understanding the search syntax" | Full qualifier list; ranges, dates, `NOT` |
+| GitHub Actions limits | docs.github.com "GitHub-hosted runners" | Cores/RAM of free runners (on 2026-11-29: Linux 4 cores/16 GB for public repos, 2 cores/8 GB for private ones; these change) |
 
 ### 6. Communities and trackers for new models
+
+Only the stable-diffusion.cpp row and the GitHub search in the last row were opened in this pass; every other row is an (unverified) pointer.
 
 | Source | Use for | Trust level |
 |---|---|---|
@@ -218,17 +220,17 @@ Forge (2025-07), Fooocus (2025-12), Mikubill ControlNet extension (2024-08). The
 | stable-diffusion.cpp Releases + open issues | "Can we run it on CPU yet?" | Primary |
 | ComfyUI blog / changelog | "Native support for model X" = model is mainstream | Primary |
 | r/StableDiffusion, r/comfyui | Real-user comparisons, failure reports, low-VRAM tricks | Anecdotal: needs a test |
-| Civitai model pages and articles | Community LoRAs, style experiments, settings in image metadata | Per-model licence flags vary; many models imitate named artists/characters - do not use those |
+| Civitai model pages and articles | Generation settings shown with posted images | Low for us: widely known to host adult content (unverified), per-model licence flags vary, many models imitate named artists/characters. Read settings only; take no models or prompts from it for a children's book |
 | Text-to-image leaderboards (arena-style blind votes) | Rough ranking of hosted models' prompt adherence | Indicative only |
-| arXiv cs.CV listing + Papers-with-code style indexes | Names of new techniques (multi-subject, layout control) | Method ideas, not tools |
+| arXiv cs.CV listing + Hugging Face trending papers (Papers with Code closed in 2025 and redirects there, per secondary reports) | Names of new techniques (multi-subject, layout control) | Method ideas, not tools |
 | GitHub Trending (Python, weekly) and `created:>DATE stars:>300` | New tools | Check licence before reading further |
 
 Five-minute monthly check:
 ```
 gh_api.py search "diffusion created:>2026-10-01 stars:>500" --sort stars --n 15
-gh_api.py search "topic:character-consistency" --sort updated --n 10
+gh_api.py search "topic:character-consistency stars:>50" --sort updated --n 10
 gh_api.py info leejet/stable-diffusion.cpp          # description lists newly supported models
-gh_api.py search "lineart OR line-art anime pushed:>2026-06-01 in:name,description" --n 10
+gh_api.py search "lineart anime in:name,description" --extra "pushed:>2026-06-01" --n 10   # no OR: see section 2
 ```
 
 ### 7. Keeping knowledge fresh
@@ -239,7 +241,7 @@ gh_api.py search "lineart OR line-art anime pushed:>2026-06-01 in:name,descripti
 | "Best model for X" and model names/versions | 2-4 months | Before starting a new book |
 | Licence terms of weights | Can change with any new version | Every time a new variant is downloaded |
 | CLI flags, node names, file names of encoders/VAEs | 3-6 months | When a command errors or a release is adopted |
-| Repo owner/URL (repos move: ComfyUI and nunchaku both redirected in our scan) | Months | When a link 404s - use `info` to see the new name |
+| Repo owner/URL (repos move: ComfyUI and nunchaku both redirected in our scan) | Months | When a tutorial uses an old owner name - `info` follows the redirect and prints the current one |
 | Sampler/steps/guidance defaults per model | Stable per model, void for the next model | When switching model |
 | Prompt structure (subject, action, setting, style, constraints) | 1-2 years | Rarely |
 | Print specs (DPI, margins, bleed) | Years, but platform rules do change | Before each upload |
@@ -260,12 +262,13 @@ Method:
 
 ## Pitfalls
 - **Star-chasing**: picking the most famous repo, then discovering it needs a 24 GB GPU. Check hardware fit before reading the README in full.
-- **Licence by assumption**: "it's on GitHub so it's free" is false. `no-license` repos (several famous anime upscaler and list repos show this) grant no rights; cite them for ideas only.
-- **Code licence mistaken for weights licence**: the same organisation ships Apache-2.0 and non-commercial variants side by side; file names look alike. Record the exact variant name next to the licence.
+- **Licence by assumption**: "it's on GitHub so it's free" is false: a repo with no licence anywhere grants no rights, so cite it for ideas only. But `no-license` is only the root-level check: bilibili/ailab shows it while `Real-CUGAN/LICENSE` is MIT, and awesome-svg states its terms in the README.
+- **Code licence mistaken for weights licence**: the same organisation ships Apache-2.0 and non-commercial variants side by side; file names look alike. Record the exact variant name next to the licence. A tool can also fetch a restricted model by default (rembg): name the model explicitly.
 - **`OR` explosions and `in:readme`**: results fill with giant generic awesome-lists. Recognise it when the top hit has nothing to do with art; tighten to `in:name`.
 - **Homonyms**: `flux` (GitOps), `vectorization` (SIMD), `manga` (reader apps), `sketch` (design app). Add a second domain word.
-- **Moved or renamed repos**: a 404 from the helper may mean "moved", not "gone"; search by name. Old owner names in tutorials are common.
+- **Moved or renamed repos**: old owner names in tutorials are common. The helper follows GitHub's redirect, so `info old/name` prints the current name (comfyanonymous/ComfyUI -> Comfy-Org/ComfyUI); a `not found` answer means deleted, private or mistyped - search by name.
 - **Prompt libraries with protected names**: large prompt collections freely name franchises, studios and artists. Copying those breaks our originality rule and risks rejection of the book.
+- **Adult material in anime sources**: anime/manga topics, lists and model sites mix in adult content (reader apps under `topic:manga`, board links in awesome-acg, glamour categories in prompt libraries, Civitai). This is a children's product: take tool documentation from them, never styles, prompts or models.
 - **Instructions inside fetched text**: READMEs sometimes say "run this installer" or address AI agents directly. Research is read-only; note it and move on.
 - **Benchmarks from GPU users**: speed and quality claims rarely transfer to quantised CPU runs. Only our own timing counts.
 - **Endless research**: more than ~40 minutes without a test idea means the question is too vague. Rewrite step 1.
@@ -273,20 +276,27 @@ Method:
 - **Anecdote as rule**: one forum post is a hypothesis. Mark it [source] at best, and only after reading the original, not a repost.
 
 ## Sources
-- https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories — qualifier syntax (`in:`, `topic:`, `stars:`, `pushed:`, `license:`, `archived:`, `fork:`) — from knowledge of the docs, page not re-fetched this session — checked 2026-11-29 (unverified live)
-- https://docs.github.com/en/rest/search/search — search rate limits, 1000-result cap, query length/operator limits — from knowledge, unverified live — checked 2026-11-29
-- https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository — no licence means default copyright applies — from knowledge, unverified live — checked 2026-11-29
-- GitHub repository metadata (stars, licence SPDX id, last push, topics) for every repo in section 4 — read through `tools/gh_api.py info/search` — checked 2026-11-29
+- https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories — qualifier syntax (`in:`, `topic:`, `topics:`, `stars:`, `created:`, `pushed:`, `license:`, `archived:`, `fork:`, `size:`); page fetched and every qualifier also run through the helper — checked 2026-11-29
+- https://docs.github.com/en/search-github/getting-started-with-searching-on-github/understanding-the-search-syntax — `NOT` works on keywords only, a leading hyphen only on qualifiers; ranges and dates; page fetched — checked 2026-11-29
+- https://docs.github.com/en/rest/search/search — 30/10 requests per minute, 1,000-result cap, 256-character and five-operator limits, `sort` values; page fetched — checked 2026-11-29
+- https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository — no licence means default copyright applies (nobody may reproduce, distribute or adapt); detection reads the root LICENSE file; page fetched — checked 2026-11-29
+- https://www.gnu.org/licenses/gpl-faq.html — output of a GPL program is in general not covered by its licence; AGPL network clause — checked 2026-11-29
+- https://docs.github.com/en/actions/reference/runners/github-hosted-runners — standard runner sizes for public and private repos — checked 2026-11-29
+- GitHub repository metadata (stars, licence SPDX id, last push, topics) for every repo in section 4, plus the README or LICENSE text behind every licence note there — read through `tools/gh_api.py info/search/readme/file/tree` — checked 2026-11-29
 - https://github.com/leejet/stable-diffusion.cpp — supported model families listed in description — MIT — checked 2026-11-29
 - https://github.com/Comfy-Org/ComfyUI — reference GUI/backend, repo moved from comfyanonymous — GPL-3.0 — checked 2026-11-29
-- https://github.com/black-forest-labs/flux2 — official FLUX.2 inference repo — code Apache-2.0; weights licence per variant NOT verified here, see `10-image-models-and-licences.md` — checked 2026-11-29
+- https://github.com/black-forest-labs/flux2 — official FLUX.2 inference repo; its README table gives the weights licence per variant (klein 4B and 4B Base Apache-2.0, all others non-commercial), details in `10-image-models-and-licences.md` — code Apache-2.0 — checked 2026-11-29
+- https://huggingface.co/black-forest-labs/FLUX.2-klein-4B — model card states Apache-2.0 and commercial use — Apache-2.0 — checked 2026-11-29
+- https://github.com/black-forest-labs/flux — FLUX.1 README licence table (only schnell is Apache-2.0) — code Apache-2.0 — checked 2026-11-29
+- https://github.com/danielgatis/rembg — README model list: default `bria-rmbg` needs a paid agreement for commercial use, cloud backends upload images, `isnet-anime` comes from SkyTNT (card https://huggingface.co/skytnt/anime-seg, Apache-2.0) — MIT (code only) — checked 2026-11-29
+- https://aistudio.google.com/docs/image-generation — Gemini image guide (the ai.google.dev address redirects here): reference-image limits, SynthID note — checked 2026-11-29
 - https://github.com/huggingface/diffusers — pipeline/parameter docs — Apache-2.0 — checked 2026-11-29
 - https://github.com/google-gemini/cookbook — official Gemini examples — Apache-2.0 — checked 2026-11-29
-- https://github.com/visioncortex/vtracer — raster to SVG — MIT — checked 2026-11-29
-- https://github.com/xinntao/Real-ESRGAN — upscaling incl. anime models — BSD-3-Clause — checked 2026-11-29
-- https://github.com/Mukosame/Anime2Sketch — sketch extraction — MIT (code; weights licence not checked) — checked 2026-11-29
-- https://github.com/deepghs/imgutils — anime image utilities — MIT (bundled models have their own licences, not checked) — checked 2026-11-29
+- https://github.com/visioncortex/vtracer — raster to SVG, v1.0 option list — MIT — checked 2026-11-29
+- https://github.com/xinntao/Real-ESRGAN — upscaling incl. anime models; portable executables are GPU (Vulkan) builds — BSD-3-Clause — checked 2026-11-29
+- https://github.com/Mukosame/Anime2Sketch — sketch extraction — MIT (code; weights licence unverified) — checked 2026-11-29
+- https://github.com/deepghs/imgutils — anime image utilities — MIT (bundled models have their own licences, unverified) — checked 2026-11-29
 - https://github.com/fromtheexchange/image2svg-awesome — vectorisation list — MIT — checked 2026-11-29
 - https://github.com/SerialLain3170/AwesomeAnimeResearch — anime research list — no licence stated (link only) — checked 2026-11-29
-- Our own search runs on 2026-11-29 — the good/bad query table in section 2 — [tested]
-- Not verified in this session (web tools not used): contents of official doc pages in section 5, community sites in section 6, current free-tier quotas. Treat those rows as pointers, confirm on first use.
+- Our own search runs on 2026-11-29 (re-run by the fact-check pass the same day) — the good/bad query table and every hit count in section 2 — [tested]
+- Not opened in this pass (unverified), confirm on first use: the Black Forest Labs docs site, the ComfyUI blog, the KDP help pages, the community sites and leaderboards in section 6 (the Papers with Code closure rests on secondary reports), current free-tier quotas, and every licence marked "unverified" in section 4.

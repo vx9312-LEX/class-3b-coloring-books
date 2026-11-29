@@ -89,6 +89,11 @@ def build_refs(target, story, out_dir):
         if seed is not None:                      # redraw an existing character cleanly from a rough crop
             p = out_dir / "ref_seed.png"
             seed.save(p)
+            if refs[name].get("seed_head"):       # outfit variant: the reference shows the head only, so the
+                who = name.split('_J')[0].replace('_', ' ').title()   # old clothes cannot be copied
+                return [p], (f"The reference image shows only the head of {who}. Keep this head exactly as it is "
+                             "(hair shape, face, hair accessories) and draw the whole body under it, wearing the "
+                             "clothes described below."), "chars"
             return [p], (f"The reference image shows {name.split('_J')[0].replace('_', ' ').title()} (other people in it must be "
                          "ignored). Redraw this same character alone."), "chars"
         return [REPO / style_ref()], "", "style"   # brand-new character: style sample only
