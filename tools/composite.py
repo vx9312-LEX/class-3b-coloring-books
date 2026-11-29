@@ -1,0 +1,143 @@
+"""Assemble a composite page from separately drawn layers (the reliable way to put many correct,
+distinct characters on one page: each layer has at most two named characters).
+
+  BOOK_DIR=book2 python tools/composite.py 3                       -> pages/raw/scene_03.png from the spec's "compose"
+  BOOK_DIR=book2 python tools/composite.py 3 --pick kota=scene_03_kota_s2 --out pages/raw/scene_03.png
+  python tools/composite.py --demo bg.png fig1.png fig2.png --out demo.png   (quick test without a spec)
+
+How it works: every figure layer is black line art on blank white. The outside white is flood-filled from the
+image border (after sealing small gaps in the outlines), so everything else is the figure's silhouette. The
+silhouette (with a thin white halo) is scaled, its lines are thickened to match the background's line weight,
+and it is pasted over the background, later layers covering earlier ones. Output is pure black and white.
+compose entries: {"layer": id, "x": left, "y": top, "h": height}  as fractions of the page; "flip": true mirrors.
+"""
+import argparse
+import json
+import os
+import pathlib
+import sys
+
+import cv2
+import numpy as np
+
+REPO = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(os.environ["BOOK_DIR"]).resolve() if os.environ.get("BOOK_DIR") else REPO
+SCALE = 2            # work at 2x the generated size so pasted lines stay smooth
+SEAL = 4             # px (at generated size) used to seal gaps in outlines before the flood fill
+HALO = 3             # px white halo kept around a figure
+
+
+def to_bw(path, scale=SCALE):
+    g = cv2.imread(str(path), cv2.IMREAD_GRAYSCALE)
+    if g is None:
+        sys.exit(f"cannot read {path}")
+    g = cv2.resize(g, None, fx=scale, fy=scale, interpolation=cv2.INTER_CUBIC)
+    g = cv2.GaussianBlur(g, (0, 0), 0.8 * scale / 2)
+    return (g < 140).astype(np.uint8)            # 1 = ink
+
+
+def stroke_px(ink):
+    d = cv2.distanceTransform(ink, cv2.DIST_L2, 5)
+    v = d[(ink > 0) & (d > 0)]
+    return 4 * float(np.median(v)) if v.size else 0.0
+
+
+def cutout(ink):
+    """Return (ink_crop, mask_crop): the figure and its silhouette mask, cropped to the bounding box."""
+    k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * SEAL * SCALE + 1, 2 * SEAL * SCALE + 1))
+    sealed = cv2.dilate(ink, k)
+    h, w = sealed.shape
+    free = (sealed == 0).astype(np.uint8)
+    pad = cv2.copyMakeBorder(free, 1, 1, 1, 1, cv2.BORDER_CONSTANT, value=1)
+    ffmask = np.zeros((h + 4, w + 4), np.uint8)
+    cv2.floodFill(pad, ffmask, (0, 0), 2)
+    outside = pad[1:-1, 1:-1] == 2
+    inside = (~outside).astype(np.uint8)
+    # shrink the sealed silhouette back to the real outline plus a small halo
+    back = max(SEAL * SCALE - HALO * SCALE, 0)
+    if back:
+        inside = cv2.erode(inside, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * back + 1, 2 * back + 1)))
+    inside = np.maximum(inside, ink)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(inside, 8)
+    keep = np.zeros_like(inside)
+    big = max(st[1:, cv2.CC_STAT_AREA].max() if n > 1 else 0, 1)
+    for i in range(1, n):
+        if st[i, cv2.CC_STAT_AREA] >= 0.004 * big:      # drop specks, keep sparkles and motion marks
+            keep[lab == i] = 1
+    ys, xs = np.where(keep > 0)
+    if not xs.size:
+        sys.exit("empty figure layer")
+    y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
+    return (ink * keep)[y0:y1, x0:x1], keep[y0:y1, x0:x1]
+
+
+def place(canvas, ink, mask, x, y, hgt, flip, target_stroke):
+    s = hgt / ink.shape[0]
+    size = (max(1, round(ink.shape[1] * s)), max(1, round(hgt)))
+    soft = cv2.resize((ink * 255).astype(np.uint8), size, interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC)
+    ink2 = (soft > 96).astype(np.uint8)
+    mask2 = (cv2.resize((mask * 255).astype(np.uint8), size, interpolation=cv2.INTER_AREA) > 100).astype(np.uint8)
+    grow = target_stroke - stroke_px(ink2)
+    if grow >= 1.5:                                        # match the background's line weight
+        r = int(round(grow / 2))
+        ink2 = cv2.dilate(ink2, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1)))
+        mask2 = np.maximum(mask2, ink2)
+    if flip:
+        ink2, mask2 = ink2[:, ::-1], mask2[:, ::-1]
+    H, W = canvas.shape
+    x0, y0 = int(round(x)), int(round(y))
+    xa, ya, xb, yb = max(x0, 0), max(y0, 0), min(x0 + ink2.shape[1], W), min(y0 + ink2.shape[0], H)
+    if xa >= xb or ya >= yb:
+        return (x0, y0, x0, y0)
+    sub_i = ink2[ya - y0:yb - y0, xa - x0:xb - x0]
+    sub_m = mask2[ya - y0:yb - y0, xa - x0:xb - x0]
+    region = canvas[ya:yb, xa:xb]
+    region[sub_m > 0] = sub_i[sub_m > 0]
+    return (xa, ya, xb, yb)
+
+
+def compose(bg_path, items, out_path):
+    """items: list of (path, x, y, h, flip) with x, y, h as page fractions; x/y None = auto row along the bottom."""
+    canvas = to_bw(bg_path)
+    H, W = canvas.shape
+    target = stroke_px(canvas)
+    report = []
+    for i, (path, x, y, h, flip) in enumerate(items):
+        ink, mask = cutout(to_bw(path))
+        hgt = (h or 0.5) * H
+        if x is None:
+            x = (0.05 + 0.9 * i / max(len(items), 1))
+        if y is None:
+            y = 0.95 - (h or 0.5)
+        box = place(canvas, ink, mask, x * W, y * H, hgt, bool(flip), target)
+        report.append({"layer": pathlib.Path(path).stem, "box_frac": [round(box[0] / W, 3), round(box[1] / H, 3), round(box[2] / W, 3), round(box[3] / H, 3)],
+                       "aspect_w_over_h": round(ink.shape[1] / ink.shape[0], 3)})
+    out = np.where(canvas > 0, 0, 255).astype(np.uint8)
+    pathlib.Path(out_path).parent.mkdir(parents=True, exist_ok=True)
+    cv2.imwrite(str(out_path), out)
+    print(json.dumps({"out": str(out_path), "size": [W, H], "background_stroke_px": round(target, 1), "layers": report}, indent=1))
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("scene", nargs="?")
+    ap.add_argument("--pick", action="append", default=[], help="layer=file_stem to use another candidate for a layer")
+    ap.add_argument("--out")
+    ap.add_argument("--demo", nargs="+")
+    a = ap.parse_args()
+    if a.demo:
+        bg, figs = a.demo[0], a.demo[1:]
+        compose(bg, [(f, None, None, 0.55, False) for f in figs], a.out or "demo_composite.png")
+        return
+    n = int(a.scene)
+    spec = next(s for s in json.loads((ROOT / "story" / "scenes_v2.json").read_text(encoding="utf-8"))["scenes"] if s["n"] == n)
+    picks = dict(p.split("=", 1) for p in a.pick)
+    raw = ROOT / "pages" / "raw"
+    path = lambda lid: raw / (picks.get(lid, f"scene_{n:02d}_{lid}") + ".png")
+    comp = spec["compose"]
+    items = [(path(c["layer"]), c.get("x"), c.get("y"), c.get("h"), c.get("flip")) for c in comp[1:]]
+    compose(path(comp[0]["layer"]), items, a.out or (raw / f"scene_{n:02d}.png"))
+
+
+if __name__ == "__main__":
+    main()

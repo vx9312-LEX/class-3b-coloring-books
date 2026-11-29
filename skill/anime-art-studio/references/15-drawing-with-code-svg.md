@@ -9,17 +9,17 @@ Level: 6
 3. Code-drawn characters only pass at "icon/chibi/mascot" level (head plus simple body, front or 3/4 view). For a story-scene character, use an image model; a code face next to model-drawn pages looks like an emoji. [tested]
 4. Work in one unit system: page in inches, 600 px per inch, line weights in millimetres converted with `px = mm / 25.4 * 600` (1.0 mm = 24 px, 1.5 mm = 35 px). [tested]
 5. Draw strokes as closed shapes with round joins and round caps; every colourable region must be fully closed. Verify by counting white connected components after thresholding. [tested]
-6. Keep the smallest colourable gap at or above 2 mm (47 px at 600 DPI) for ages 4-8, 1 mm (24 px) for older kids; reject any region smaller than that automatically. [knowledge]
+6. Code-drawn elements must pass the same gates as model art (file 07): smallest colourable region at least 10 mm across for ages 4-6, 6 mm for 6-8, 3-4 mm for our 8-12 books, and no filled shapes or strokes wider than 2 mm on interior pages (filled speed-line wedges and a 2.4 mm border both failed our solid-black gate). [tested]
 7. Use cubic Beziers with few nodes: a head outline is 4-6 segments, a hair clump 2-3. More nodes means wobble, not detail. [knowledge]
 8. Mirror instead of redrawing: build the left half of a face/prop, reflect it, then break symmetry on purpose (hair parting, head tilt of 3-8 degrees, one raised brow). [knowledge]
-9. Make every random element seeded (`random.Random(seed)`), and store the seed in the page manifest, so a page can be rebuilt bit-for-bit. [tested]
-10. Rasterise directly at final size (5100 x 6600 px for 8.5 x 11 in) with anti-aliasing, then threshold at 127 to 1-bit; do not draw small and upscale. A full page takes about 1 s and about 100 KB as PNG. [tested]
+9. Make every random element seeded (`random.Random(seed)`), and store the seed in the page manifest, so a page can be rebuilt bit-for-bit with the same library versions. [tested]
+10. Rasterise directly at final size (5100 x 6600 px for 8.5 x 11 in) with anti-aliasing, then threshold at 127 to 1-bit; do not draw small and upscale. A simple full page takes about 1 s and about 100 KB as PNG. [tested]
 11. For the PDF, prefer true vector for code-drawn layers (reportlab paths) and 1-bit raster for model-drawn art; vector lines stay sharp at any printer resolution. [knowledge]
 12. When an LLM writes SVG, give it a grid, a viewBox, a shape budget and a named-parts list, then render and look at the result before accepting; iterate 2-3 times. Never trust unrendered SVG. [knowledge]
 13. Use code-drawn layouts (coloured blobs, stick figures, labelled boxes) as a reference image to pin "who stands where" for 3+ character scenes; treat this as an experiment until it is proven on our model. [knowledge]
-14. Do not adopt a research text-to-SVG model for production: the open ones need 17-26 GB of GPU memory or are licence-unclear, and their output is icon-grade. [source]
+14. Do not adopt a research text-to-SVG model for production: OmniSVG needs 16-26 GB of GPU memory, StarVector's own README limits it to icons, logos and diagrams, Chat2SVG and IconShop have no licence, and none is shown to produce closed colouring line art. [source]
 15. Check the licence of the art, not only of the code: avatar libraries are often MIT code with CC BY or custom-licensed artwork. [source]
-16. Convert title text to outlines and use only fonts with an embedding-friendly licence (SIL OFL fonts are safe for printed books). [knowledge]
+16. Convert title text to outlines and use only fonts with an embedding-friendly licence: the SIL OFL FAQ allows use in printed books and embedding in documents. [source]
 
 ## Details
 
@@ -28,7 +28,7 @@ Level: 6
 |---|---|---|
 | Page border, rounded frame, panel gutters | Code | Exact, identical on every page, zero model time |
 | Title / "This book belongs to" / page numbers / captions | Code | Models misspell; code is always right |
-| Speed lines, focus lines, sunburst, sparkles, stars, bubbles | Code | Pure geometry, seeded randomness |
+| Speed lines, focus lines, sunburst, sparkles, stars, bubbles | Code | Pure geometry, seeded randomness. On interior pages draw them as plain strokes or outlines, never filled (section 6) |
 | Repeating patterns (dots, scales, waves, checks, clouds, seigaiha-like arcs) | Code | Tiling must be exact |
 | Screentone dots (cover or grey interior only) | Code | Not for 1-bit colouring pages: dots are not colourable |
 | Simple props: ball, star wand, kite, balloon, cupcake, house front, signpost | Code or LLM-written SVG | 5-25 shapes each |
@@ -44,32 +44,32 @@ Rule of thumb: if you can describe it completely with fewer than about 30 primit
 | Library | Licence | Use it for | Notes for our 8 GB Windows laptop |
 |---|---|---|---|
 | OpenCV (`opencv-python-headless`) | Apache-2.0 | Direct raster drawing at 600 DPI, polylines, fillPoly, thresholding, region counting | Already installed; fastest path. [tested] |
-| Pillow | MIT-CMU (HPND) | 1-bit conversion, saving with DPI, text with `stroke_width` | In our venv `ImageFont.truetype` fails ("DLL load failed ... filename or extension is too long") because the project path is very long. Fix: run from a short path, or draw text with reportlab/OpenCV. [tested] |
+| Pillow | MIT-CMU (HPND) | 1-bit conversion, saving with DPI, text with `stroke_width` | In our Windows venv `ImageFont.truetype` fails ("DLL load failed while importing _imagingft: The filename or extension is too long"): every Pillow binary module whose full path is 252 characters or longer fails to load (also ImageMath, ImageMorph, ImageCms), while those at 250 or shorter load. Fix (untested): create the venv in a shorter directory; until then draw text with reportlab or OpenCV. [tested] |
 | reportlab | BSD | True-vector paths and outlined text straight into the PDF | Already installed; `canvas.beginPath()`, `curveTo`, text render mode 2 for outline lettering. [knowledge] |
 | drawsvg 2.x | MIT | Writing SVG with a pleasant API (Path, Group, Use, clip paths) | Writing SVG is pure Python. PNG export needs Cairo via the optional extras, which is awkward on Windows. [source] |
-| svgwrite | MIT (per package metadata; GitHub shows no detected licence) | Legacy SVG writing | Marked UNMAINTAINED by its author. Prefer drawsvg or plain f-strings. [source] |
+| svgwrite | MIT (LICENSE.TXT read; GitHub's detector shows none) | Legacy SVG writing | Marked UNMAINTAINED by its author (README: inactive, bug fixes only). Prefer drawsvg or plain f-strings. [source] |
 | Plain Python f-strings | none | Writing SVG with zero dependencies | SVG is text; a 30-line helper is enough (snippet below). [knowledge] |
-| pycairo | LGPL-2.1 or MPL-1.1 (dual) | High-quality anti-aliased vector raster, PDF/SVG surfaces | Wheels exist for Windows; LGPL is fine for a tool you only run. Not verified on this machine. [knowledge] |
-| skia-python | BSD-3-Clause | Best path quality, path ops (union/difference), stroke-to-fill | Self-contained wheels, roughly 30-40 MB. Not verified on this machine. [knowledge] |
+| pycairo | LGPL-2.1-only or MPL-1.1 (dual, per its COPYING file) | High-quality anti-aliased vector raster, PDF/SVG surfaces | PyPI carries Windows wheels (1.29.2, under 1 MB each); LGPL is fine for a tool you only run. Not installed or tried on this machine. [source] |
+| skia-python | BSD-3-Clause | Best path quality, path ops (union/difference), stroke-to-fill | Self-contained Windows wheels of about 11 MB (144.1 on PyPI); needs numpy. Not installed or tried on this machine. [source] for the wheels, [knowledge] for the features |
 | matplotlib (`matplotlib.path`, `PathPatch`) | PSF-style (BSD-compatible) | Quick Bezier previews, saving SVG/PDF without Cairo | Heavy import; set `figsize` in inches and `dpi=600`, turn the axes off. [knowledge] |
 | svgpathtools | MIT | Measuring, offsetting, splitting, intersecting paths | Useful for "is this region closed?" in vector space. [source] |
 | fontTools | MIT | Extracting glyph outlines as Bezier paths for custom lettering | Lets you warp, arc or inflate letters as shapes. [source] |
-| CairoSVG / svglib | LGPL-3.0 | SVG to PNG / SVG to reportlab drawing | CairoSVG needs the Cairo DLL; svglib is pure Python but covers only part of SVG. [source] |
-| vtracer | MIT | Raster to SVG tracing (the reverse direction) | See file 14. Potrace and its Python ports are GPL-2.0: fine to run, do not bundle. [source] |
+| CairoSVG / svglib | LGPL-3.0 | SVG to PNG / SVG to reportlab drawing | CairoSVG needs the Cairo DLL; svglib is pure Python and covers only part of SVG (no masks, limited CSS); its PDF output needs no Cairo, its PNG output needs a renderPM backend. [source] |
+| vtracer | MIT | Raster to SVG tracing (the reverse direction) | See file 14. Potrace and its pure-Python port (`potracer`, already in our venv) are GPL-2.0-or-later: fine to run, do not bundle. [source] |
 
 Default stack for this project: draw with OpenCV at 600 DPI (or reportlab vector for the PDF layer), write SVG with f-strings only when an editable vector file is wanted.
 
 ### 3. Page maths at 600 DPI
-- 8.5 x 11 in = 5100 x 6600 px. Safe margin 0.375 in = 225 px (0.25 in minimum outside, more on the gutter side; follow the print spec in file 07).
-- Line weights: outer contour 1.2-1.6 mm (28-38 px), inner detail 0.7-1.0 mm (17-24 px), border 2-2.5 mm (47-59 px). Use at most three weights per page.
+- 8.5 x 11 in = 5100 x 6600 px. Margins: our layout keeps 0.6 in inside and 0.5 in elsewhere (file 07); the KDP minimums listed there are 0.375 in inside (24-150 pages) and 0.25 in outside. The test page drew its border at 0.375 in = 225 px.
+- Line weights: copy the book's age band from file 07 so code lines match the model art (our 8-12 books: outer 0.6-1.0 mm = 14-24 px, inner 0.35-0.5 mm = 8-12 px; ages 6-8: 1.0-1.5 mm = 24-35 px). The test page used 28 px (1.2 mm). Border at most 2 mm (47 px). Use at most three weights per page.
 - A uint8 page is 34 MB in RAM; a 4x supersample would be 540 MB, so on 8 GB draw at 1x with `cv2.LINE_AA` and threshold. Edges are clean at 600 DPI. [tested]
-- Test page (sunburst + parametric face + border + lettering): 1.1 s total, 102 KB 1-bit PNG. [tested]
+- Test page (sunburst + parametric face + border + lettering): about 1 s, 102 KB 1-bit PNG, byte-identical on repeat runs. [tested]
 
 ### 4. Bezier construction basics
 - A cubic segment is `P0, C1, C2, P3`. For a smooth join, the handle leaving a node must point exactly opposite the handle arriving at it.
 - Circle from four cubics: handle length = 0.5523 x radius. Ellipse: scale the same construction.
 - Sample a cubic to a polyline for OpenCV with 48-64 points per segment; fewer shows facets at 600 DPI on long curves.
-- Tapered ("inked") stroke: do not use a constant-width stroke. Build a closed shape from the centre line offset by `+w(t)` and `-w(t)` along the normal, with `w(t) = w_max * sin(pi*t)^0.6`, and fill it. This is what gives a manga-pen look; it is also why speed lines are drawn as thin filled triangles.
+- Tapered ("inked") stroke: do not use a constant-width stroke. Build a closed shape from the centre line offset by `+w(t)` and `-w(t)` along the normal, with `w(t) = w_max * sin(pi*t)^0.6`, and fill it. This is what gives a manga-pen look; it is also why manga speed lines are thin filled triangles (on our interior pages keep every filled shape narrower than 2 mm, see section 6).
 - Keep a parts library as functions returning point arrays (`head(u)`, `eye(u, style)`, `hair_clump(p0, p1, bulge)`), all scaled by one unit `u`. Compose with translate/rotate/mirror matrices.
 
 Minimal sampler (used in our test page):
@@ -96,11 +96,11 @@ Front view, child-friendly chibi proportions. All offsets are from the head cent
 | Cranium | Upper half-ellipse, radii `u` x `1.05u`, centred at `cy + 0.05u` | fixed |
 | Jaw | Two mirrored cubics from the cheek `(cx -/+ u, cy + 0.05u)` to the chin `(cx, cy + 1.05u)`; controls at `(cx - u, cy + jaw*u)` and `(cx - 0.45u, cy + 1.02u)` | `jaw` 0.45 (pointed, older) to 0.70 (round, younger) |
 | Eye line | `cy + 0.28u` (eyes sit below the middle of the head; lower = younger) | 0.15u to 0.35u |
-| Eye spacing | Eye centres at `cx -/+ 0.42u`; the gap between eyes is about one eye width | 0.38u to 0.48u |
-| Eye size | Ellipse half-width `0.24u`, half-height `0.34u` | height 0.22u (calm, older) to 0.40u (cute) |
+| Eye spacing | Eye centres at `cx -/+ 0.42u`; that leaves a 0.36u gap, three quarters of an eye width (0.48u gives a full eye width) | 0.38u to 0.48u |
+| Eye size | Ellipse half-width `0.24u`, half-height `0.34u` | half-height 0.22u (calm, older) to 0.40u (cute) |
 | Upper lash | Arc over the top 140 degrees of the eye, 2x line weight, slightly wider than the eye | tilt -10 to +10 degrees for droopy / sharp |
-| Highlight | Closed circle `0.28 x eye width`, upper-left of the iris, same side in both eyes (do not mirror it) | 1-2 highlights |
-| Brow | One cubic `1.6-1.9` eye-heights above the eye centre | angle carries the emotion |
+| Highlight | Closed circle, radius `0.28 x` eye half-width, upper-left of the iris, same side in both eyes (do not mirror it) | 1-2 highlights |
+| Brow | One cubic `1.6-1.9` eye half-heights above the eye centre | angle carries the emotion |
 | Nose | Omit, or a 0.05u tick at `cy + 0.52u` | |
 | Mouth | Cubic 0.32u wide at `cy + 0.72u`; `smile` sag 0.10u | -0.08u (sad) to 0.18u (big smile); open mouth = closed D-shape |
 | Ears | Small C-curves at `cx -/+ u`, from the eye line to the nose line | hidden by hair for speed |
@@ -108,22 +108,24 @@ Front view, child-friendly chibi proportions. All offsets are from the head cent
 
 Expression presets = brow angle + lid cut + mouth curve: happy (brows flat-high, smile 0.15u), surprised (brows +0.15u, mouth small O, eyes taller), determined (inner brow ends down 15 degrees, flat mouth), sleepy (lid line cuts the eye at 50%). For the craft behind these numbers see file 02.
 
-What our test showed: the construction is correct and print-clean, but the result reads as a generic emoji, with no hair flow, no neck and no weight variation. Adequate for stickers, badges, "draw the missing face" activity pages and layout guides; not adequate as a story character. [tested]
+What our test showed: the construction is correct and print-clean, but the result reads as a generic emoji, with no hair flow, no neck and no weight variation. Adequate for stickers, badges, "draw the missing face" activity pages and layout guides; not adequate as a story character. [tested] The test drew the cranium, jaw, eyes, lashes, highlights, brows and mouth only; the nose, ear, hair, expression-preset and 3/4-view numbers are untested.
 
 3/4 view shortcut: shift all features 0.18u toward the turn side, shrink the far eye width to 70%, move the chin 0.12u toward the turn side, flatten the far cheek. Beyond that (profile, tilt up/down), stop coding and use a model.
 
 ### 6. Geometry recipes
-**Speed / focus lines (radial).** `n = 40-70` wedges around a vanishing point; each wedge is a filled triangle with its tip at radius `r_in * U(1.0, 1.35)` and base at `r_out` beyond the page edge, half-angle `U(0.5, 1.4)` degrees; jitter the angle by +/-30% of the step. Then fill a white circle or the character silhouette to knock out the centre. For a colouring book keep 30-50% of the ring white so the page does not turn into black ink. [tested]
+**Speed / focus lines (radial).** `n = 40-70` wedges around a vanishing point; each wedge is a triangle with its tip at radius `r_in * U(1.0, 1.35)` and base at `r_out` beyond the page edge, half-angle `U(0.5, 1.4)` degrees; jitter the angle by +/-30% of the step. Then fill a white circle or the character silhouette to knock out the centre. Filled wedges are for covers only: by the `process.py` check, 48 filled wedges gave about 6 in² of solid black (gate 0.6 in², file 07) at under 8% ink coverage. On interior pages draw each ray as a plain stroke at the page's line weight (48 strokes of 0.6-1.0 mm: no solid black, 4% ink, no new regions). Hollow wedges only work when few and wide (18 at half-angle 2-3.5 degrees passed with a few slivers to erase; 48 narrow ones left 42 slivers too small to colour). [tested]
 ```python
 tip = (cx + r0*cos(a), cy + r0*sin(a))
 base = [(cx + R*cos(a-h), cy + R*sin(a-h)), (cx + R*cos(a+h), cy + R*sin(a+h))]
-cv2.fillPoly(img, [np.int32([tip, *base])], 0, cv2.LINE_AA)
+cv2.fillPoly(img, [np.int32([tip, *base])], 0, cv2.LINE_AA)                # cover: filled wedge
+end = (int(cx + R*cos(a)), int(cy + R*sin(a)))
+cv2.line(img, (int(tip[0]), int(tip[1])), end, 0, 17, cv2.LINE_AA)      # interior: plain stroke, 0.7 mm
 ```
 **Parallel motion lines.** Same idea with tapered horizontal slivers, lengths `U(0.3, 1.0) x` page width, vertical spacing drawn from a random gap list so they never look evenly ruled.
 
-**Borders and frames.** Rounded rectangle at the safe margin, 2-2.5 mm stroke; a second 0.8 mm line 3 mm inside reads as "designed". Corner ornaments: draw one corner (star, leaf, cloud) and mirror it four times. Themed edge (waves, scallops, bunting): repeat one cubic motif an integer number of times: `count = round(side_length / motif_length)`, then rescale the motif to fit exactly.
+**Borders and frames.** Rounded rectangle at the margin, 1.5-2 mm stroke (47 px at most: the 2.4 mm test border alone scored 2.4 in² on the solid-black check); a second 0.8 mm line 3 mm inside reads as "designed". Corner ornaments: draw one corner (star, leaf, cloud) and mirror it four times. Themed edge (waves, scallops, bunting): repeat one cubic motif an integer number of times: `count = round(side_length / motif_length)`, then rescale the motif to fit exactly.
 
-**Patterns.** Build one tile, repeat it on a grid, clip to the target shape (mask with `cv2.bitwise_or` or SVG `clipPath`). Half-drop (offset alternate columns by half a tile) hides the grid. Keep each cell at least 5 mm for young colourers. Overlapping-arc scales: circles of radius `r` on a grid `(2r, r)` with alternate rows offset by `r`, drawn top to bottom so each row hides the lower half of the one above.
+**Patterns.** Build one tile, repeat it on a grid, clip to the target shape (mask with `cv2.bitwise_or` or SVG `clipPath`). Half-drop (offset alternate columns by half a tile) hides the grid. Keep each cell at or above the smallest-region size of the book's age band (file 07). Overlapping-arc scales: circles of radius `r` on a grid `(2r, r)` with alternate rows offset by `r`, drawn top to bottom so each row hides the lower half of the one above.
 
 **Sparkles and stars.** A four-point sparkle is four cubics pinched toward the centre (controls at 0.15 of the radius). A five-point star: outer radius `R`, inner `0.42R` (0.382R is the geometric star; 0.42-0.5 looks friendlier and is easier to colour). Scatter with Poisson-disc style rejection so none touch.
 
@@ -133,10 +135,10 @@ cv2.fillPoly(img, [np.int32([tip, *base])], 0, cv2.LINE_AA)
 
 ### 7. Title lettering
 - Outline ("colour-me") lettering is the standard for colouring books: thick black contour, white inside. Stroke at least 1.2 mm, letter height at least 12 mm, tracking loosened 3-6% so neighbouring outlines do not merge.
-- Pillow: `draw.text(xy, s, font=f, fill=255, stroke_width=28, stroke_fill=0)`. reportlab (vector): `t = c.beginText(); t.setTextRenderMode(2); c.setLineWidth(...); c.setFillColorRGB(1,1,1)`. OpenCV fallback when FreeType is unavailable: draw the text twice, first black at thickness `T`, then white at `T - 2*line` (works, but the built-in Hershey fonts look technical, not playful). [tested]
+- Pillow: `draw.text(xy, s, font=f, fill=255, stroke_width=28, stroke_fill=0)` (not run here: FreeType would not load). reportlab (vector): `t = c.beginText(); t.setTextRenderMode(2); c.setLineWidth(...); c.setFillColorRGB(1,1,1)` (not run in this test). OpenCV fallback when FreeType is unavailable: draw the text twice, first black at thickness `T`, then white at `T - 2*line` (works, but the built-in Hershey fonts look technical, not playful). [tested] for the OpenCV fallback only
 - Always put lettering on a knocked-out white panel or banner: in our test, lettering laid directly over speed lines was unreadable. [tested]
 - Playful effects by code: arc baseline (place each glyph on a circle, rotate to the tangent), bounce (alternate +/-3% baseline shift and +/-4 degrees rotation, seeded), drop shadow as a second outline offset 2 mm down-right.
-- Fonts: use SIL Open Font Licence families (most of the Google Fonts catalogue) and read each font's own licence file; OFL allows use in commercial printed books and embedding in PDFs. System fonts shipped with Windows are licensed for documents you print but are a grey area for embedding/redistribution, so avoid them for the book. Never imitate a franchise logo style. [knowledge]
+- Fonts: use SIL Open Font Licence families (most of the Google Fonts catalogue; `print/fonts` already holds Andika and Bangers) and read each font's own licence file. The OFL FAQ allows use in printed books (1.1) and embedding in documents (1.12), and says the document itself does not fall under the OFL (1.13). Fonts supplied with Windows: Microsoft's FAQ allows selling printed work and document embedding within each font's embedding flags, but forbids copying the font files to other machines, converting or modifying them, so they cannot go into our repo or CI runner; avoid them for the book. Never imitate a franchise logo style. [source]
 
 ### 8. Code-drawn layouts as control images
 The problem this targets: our local model (FLUX.2 klein 4B) duplicates, swaps or merges characters in scenes of 3 or more.

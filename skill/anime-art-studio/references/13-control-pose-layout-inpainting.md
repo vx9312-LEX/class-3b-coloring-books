@@ -5,20 +5,20 @@ Level: 6
 
 ## Rules (the short version)
 1. Fix in this order, cheapest first: (a) erase/patch in code, (b) crop-and-edit one region, (c) re-draw with a layout picture, (d) composite separately drawn characters, (e) spend a Gemini slot. Never re-roll a 45-minute seed blindly. [knowledge]
-2. For 3+ characters do NOT ask klein 4B for the whole scene in one prompt; draw 1-2 characters per image and assemble in code, or send that scene to Gemini. [tested: scenes 3, 8, 9, 10, 12 failed with duplicates, attribute leakage, role swaps]
-3. A layout picture drawn by CODE (mannequins, boxes, a horizon line) is the cheapest control signal we own: it costs 0 model time and is fully original. [knowledge]
-4. FLUX.2 (incl. klein) has no ControlNet input; structure is given as a numbered reference image plus a sentence saying what to copy from it. Matching is semantic, not pixel-exact. [source: BFL docs]
+2. For 3+ named characters do NOT ask klein 4B for the whole scene in one prompt; draw one character (or one touching pair) per image and assemble in code, or send that scene to Gemini. [tested: Book 2 scenes 3, 10, 12, 21 (3-6 named characters) failed with duplicates, leaked attributes or role swaps and only scene 1 passed; 2-character scene 9 also swapped roles]
+3. A layout picture drawn by CODE (mannequins, boxes, a horizon line) is the cheapest control signal we own: free to draw and fully original. As a klein reference it still adds one more reference's worth of sampling time (section 3). [knowledge]
+4. BFL ships no ControlNet for FLUX.2 and sd.cpp cannot load a ControlNet for any FLUX model, so in our pipeline klein gets structure as a numbered reference image plus a sentence saying what to copy from it. Matching is semantic, not pixel-exact. Third-party FLUX.2 ControlNets exist but do not fit our pipeline (matrix in section 3). [source: BFL docs; sd.cpp source]
 5. Always name the role of every reference: "image 1 = pose and positions only, image 2 = the girl, image 3 = the boy". Un-numbered references get mixed. [source: BFL docs] [tested: role notes already used in ci_draw.py]
-6. True ControlNet in stable-diffusion.cpp exists for SD 1.5, SDXL and Z-Image only (via DGL scripts in current master). There is none for FLUX.1/FLUX.2/Qwen there. [source: sd.cpp README + docs/dgl, checked 2026-11-29]
-7. The only fully Apache-2.0 "real ControlNet on CPU" stack today is Z-Image-Turbo + Z-Image-Turbo-Fun-Controlnet-Union 2.1 (pose, canny, HED, depth, MLSD, scribble, gray, inpaint). Untested by us; plan a trial before relying on it. [source]
-8. Regional prompting / attention couple work only on SD1.5/SDXL UNets in ComfyUI/Forge-type UIs (GPU world). Not in sd.cpp, not on FLUX. Our substitute is composite-in-code. [source + knowledge]
+6. True ControlNet in stable-diffusion.cpp loads only for UNet models (SD 1.5, SDXL incl. the union checkpoint) and Z-Image, through DGL `controlnet::load` or the native `--control-net` + `--control-image` flags. The loader rejects any other family, so no FLUX.1/FLUX.2/Qwen ControlNet runs there. [source: sd.cpp src/dgl/models/control.cpp, docs/dgl.md, CLI option table at our pinned release, checked 2026-11-29]
+7. In sd.cpp the only ControlNet stack whose base model and control weights are both Apache-2.0 is Z-Image-Turbo + Z-Image-Turbo-Fun-Controlnet-Union 2.1 (pose, canny, HED, depth, MLSD, scribble, gray, inpaint). Untested by us; plan a trial before relying on it. [source]
+8. Regional prompting / attention couple live in ComfyUI/Forge-type UIs (GPU world): mature for SD1.5/SDXL, with attention-mask variants for FLUX.1 [dev] (a non-commercial model) and a few newer DiTs. None found for FLUX.2 klein (search only, unverified) and sd.cpp has no region conditioning. Our substitute is composite-in-code. [source + knowledge]
 9. Control strength: start 0.8 for pose/scribble, 0.5-0.7 for lineart you want re-interpreted, 1.0 only when the control IS the final drawing. End control at ~60-80% of the steps to let the model clean lines. [knowledge; Qwen union card says 0.8-1.0, Z-Image Fun card says 0.65-1.0]
-10. img2img strength is quantised by step count: retained steps = floor(steps x strength). With 4-step klein only 0.25 / 0.5 / 0.75 / 1.0 are distinct. [source: sd.cpp inpainting DGL script]
+10. img2img strength is quantised by step count. Native sd-cli (`-i` + `--strength`, default 0.75) keeps min(floor(steps x strength) + 1, steps) steps: with 4-step klein that is 1 step below 0.25, 2 for 0.25-0.49, 3 for 0.5-0.74, and all 4 (a brand-new image, nothing of the input survives) from 0.75 up. The shipped DGL inpainting example keeps floor(steps x strength) instead. [source: sd.cpp src/api/templates/image_helpers.dgl and docs/dgl/sd/sd1-5-inpainting.dgl; not run by us]
 11. Inpaint small things big: crop the bad region with 25-40% padding, upscale the crop to 512-768 px, fix it, shrink, paste back with a feathered mask, then re-binarise the whole page. [knowledge]
 12. For black-and-white pages, removing an extra person is usually a CODE job: paint the region white, redraw a few background lines if needed. No model required. [knowledge]
 13. Generate at the page ratio from the start (8.5x11 -> 832x1072, both divisible by 16). Outpaint only covers; for interior pages pad with white in code. [knowledge]
-14. FLUX.1 Fill / Canny / Depth / Kontext [dev] and FLUX.2 klein 9B / FLUX.2 dev are under non-commercial licences: do not put them in the book pipeline. klein 4B is Apache-2.0. [source]
-15. After every fix, re-run the same QC as a fresh page: count heads, hands (5 fingers), check each character against its sheet, check no grey pixels after 1-bit conversion. [tested: QC log habit] 
+14. FLUX.1 Fill / Canny / Depth / Kontext [dev] and FLUX.2 klein 9B / FLUX.2 dev are under non-commercial licences: do not put them in the book pipeline. klein 4B (distilled and base) is Apache-2.0. [source: model cards and the FLUX [dev] Non-Commercial License v2.0]
+15. After every fix, re-run the same QC as a fresh page: count heads, hands (5 fingers), check each character against its sheet, check no grey pixels after 1-bit conversion. [tested: QC log habit]
 
 ## Details
 
@@ -46,29 +46,31 @@ Level: 6
 | depth | grey map, near = white | staging: who is in front, room perspective | Yes for simple scenes (gradient floor + grey blobs) |
 | inpaint | image + mask (white = repaint) | repairs | Mask yes |
 [knowledge; verify conventions per model card before a long CPU run]
+ControlNet 1.1 specifics: scribble was trained on strokes up to 24 px wide on a 512 px canvas; `lineart_anime` was trained for an anime-tuned SD 1.5 base with 3x token length and clip skip 2, so its behaviour on plain SD 1.5 is unverified. [source: ControlNet 1.1 README]
 
 Why scribble/lineart beat openpose for us: chibi and kid proportions (3-5 heads tall) are far from the adult bodies pose models were trained on, and a code-drawn mannequin already carries the proportions we want. [knowledge]
 
 ### 3. Model/tool matrix with licences
 | Stack | Control available | Runs in sd.cpp on CPU? | Licence / commercial |
 |---|---|---|---|
-| FLUX.2 klein 4B (our main) | reference images (multi-ref editing), no ControlNet | Yes (`-r img` repeated; DGL `ref_latents`) | Apache-2.0, commercial OK |
-| FLUX.2 klein 9B, FLUX.2 dev; community pose/depth "refcontrol" LoRAs for 9B | better adherence, pose LoRAs | Supported, but too heavy for free CPU runners | FLUX non-commercial licence: NOT for our books |
-| FLUX.1 tools: Fill, Canny, Depth [dev]; Kontext [dev] | inpaint/outpaint, edge, depth, instruction edit | Kontext yes; Fill/Canny/Depth not documented in current docs | FLUX.1 [dev] non-commercial licence: NOT for the pipeline (outputs clause exists but running it commercially needs a paid licence; do not rely on it) |
-| Z-Image-Turbo + Fun-Controlnet-Union 2.1 | pose, canny, HED, depth, MLSD, scribble (2601+), gray (2602+), inpaint; separate Tile model | Yes via DGL (`controlnet::load family="z_image"`); needs the 2.1 checkpoint layout | Both Apache-2.0 |
-| Qwen-Image + InstantX ControlNet-Union | canny, soft edge, depth, pose; scale 0.8-1.0 | Qwen-Image yes; this ControlNet not listed in sd.cpp docs | Apache-2.0; 20B model, too slow for free runners |
+| FLUX.2 klein 4B (our main) | reference images (multi-ref editing; BFL lists up to 4 for klein); no ControlNet in sd.cpp | Yes (`-r img` repeated; DGL `ref_latents`) | Apache-2.0, commercial OK |
+| FLUX.2 klein 9B, FLUX.2 dev; community pose/depth "refcontrol" LoRAs for klein base 9B | better adherence, pose LoRAs | Supported, but too heavy for free CPU runners | FLUX Non-Commercial License: NOT for our books (a LoRA card may say apache-2.0, its 9B base is still non-commercial) |
+| Third-party FLUX.2 ControlNets: alibaba-pai FLUX.2-dev-Fun-Controlnet-Union; DiffSynth-Studio Template-KleinBase4B-ControlNet | dev one: canny, HED, depth, pose, MLSD, inpaint (scribble/gray in the 2602 file), scale 0.65-0.80; klein one: structural control (card example uses a depth map) | No: sd.cpp rejects them; they need their authors' PyTorch code (DiffSynth-Studio for the klein one) | dev one: FLUX [dev] non-commercial, NOT for us. klein one: Apache-2.0, but built for the undistilled klein base 4B (card example: 50 steps, cfg 4), far too slow for our CPU; untested |
+| FLUX.1 tools: Fill, Canny, Depth [dev]; Kontext [dev] | inpaint/outpaint, edge, depth, instruction edit | Yes: Kontext has a guide; Fill/Canny/Depth load as families `flux_fill` / `flux_control` (server recipes exist, no guide page) | FLUX [dev] Non-Commercial License v2.0: NOT for the pipeline (it allows commercial use of Outputs, but using the model for revenue-generating work needs a paid licence; do not rely on it) |
+| Z-Image-Turbo + Fun-Controlnet-Union 2.1 | pose, canny, HED, depth, MLSD, scribble (2601+ files), gray (2602+ files), inpaint; separate Tile model; "lite" files = weaker control on fewer blocks | Yes: `--control-net` or DGL `controlnet::load family="z_image"`; docs ask for a checkpoint containing `control_all_x_embedder.2-1.weight`. The shipped script fills only the control channels, so inpaint mode and which dated/lite file loads are unverified | Both Apache-2.0 |
+| Qwen-Image + InstantX ControlNet-Union | canny, soft edge, depth, pose; scale 0.8-1.0 | Qwen-Image yes; this ControlNet no (loader takes UNet and Z-Image families only) | Apache-2.0; 20B model, too slow for free runners |
 | Qwen-Image-Edit 2509 | keypoint/depth/edge/sketch maps as ordinary input images, 1-3 images best | Yes (edit model) | Apache-2.0; heavy (20B) |
-| SD 1.5 + ControlNet 1.1 (lineart_anime, scribble, openpose, depth, inpaint) | everything, mature | Yes via DGL (`family="sd1"`), fastest on CPU (512 px) | CreativeML OpenRAIL-M (model and ControlNet 1.1): commercial use allowed with use restrictions; check the specific anime checkpoint's own licence |
-| SDXL + ControlNet (union/ProMax: 12 controls + tile/inpaint/outpaint) | everything incl. anime lineart, multi-condition | Yes via DGL (`family="sdxl"`, shown in the IP-Adapter+ControlNet example) | SDXL base OpenRAIL++-M; union ControlNet Apache-2.0; anime SDXL fine-tunes vary (some add no-commercial or share-alike clauses): read each card |
-| T2I-Adapter (SDXL sketch/lineart/openpose/depth) | lighter than ControlNet (runs once, not every step) | Not supported in sd.cpp docs | Apache-2.0 (per model cards; unverified today) |
-| GLIGEN (boxes + phrases) | bounding-box layout | No; SD 1.x only, ComfyUI/diffusers | OpenRAIL-M weights (unverified today) |
-| Regional Prompter / Attention Couple nodes | per-region prompts | No; SD1.5/SDXL UNets only | extension licences are GPL/AGPL-type (tools only, outputs unaffected); unverified today |
-| Gemini image (via Figma) | sketch/pose/reference images in the prompt, mask-free edits | cloud, ~10/day | per provider terms |
+| SD 1.5 + ControlNet 1.1 (lineart_anime, scribble, openpose, depth, inpaint) | everything, mature | Yes: `--control-net` or DGL (`family="sd1"`), fastest on CPU (512 px) | SD 1.5 CreativeML OpenRAIL-M; ControlNet 1.1 weights tagged `openrail`: commercial use allowed with use restrictions; check the specific anime checkpoint's own licence |
+| SDXL + ControlNet (union/ProMax: 12 controls + tile/inpaint/outpaint) | everything incl. anime lineart, multi-condition | Yes: `--control-net` or DGL (`family="sdxl"`, shown in the IP-Adapter+ControlNet example); a union file needs `--control-type` / `type` = openpose, depth, scribble, canny, normal, segment, tile or repaint (the CLI maps lineart and anime_lineart to canny, hed/softedge to scribble) | SDXL base OpenRAIL++-M; union ControlNet Apache-2.0; anime SDXL fine-tunes vary (some add no-commercial or share-alike clauses): read each card |
+| T2I-Adapter (SDXL sketch/lineart/openpose/depth) | lighter than ControlNet (runs once, not every step) | No (not in sd.cpp) | Apache-2.0 (TencentARC SDXL adapter cards) |
+| GLIGEN (boxes + phrases) | bounding-box layout | No; SD 1.x only, ComfyUI/diffusers | diffusers weights CreativeML OpenRAIL-M; code MIT |
+| Regional Prompter / Attention Couple nodes | per-region prompts | No (GPU UIs only). SD1.5/SDXL mainly; attention-mask nodes also exist for FLUX.1 [dev] and some newer DiTs; none found for FLUX.2 klein (unverified) | Regional Prompter AGPL-3.0, attention-couple nodes GPL-3.0/AGPL-3.0 (tools only, outputs unaffected); Regional-Prompting-FLUX has no licence file and needs non-commercial FLUX.1 [dev] |
+| Gemini image (via Figma) | sketch/pose/reference images in the prompt, mask-free edits | cloud; about 10/day is our working figure (unverified) | provider terms; commercial use of Figma-routed output not checked (unverified) |
 
-Rough CPU cost on a 4-core runner (estimates, not measured by us except klein): klein 4B 816x1024 4 steps = 35-60 min [tested]; each extra reference image adds its tokens to every step, so time grows with reference pixels; SD1.5 512x704 20 steps with one ControlNet = minutes, not tens of minutes; SDXL 832x1216 25 steps = likely 30-60+ min; Z-Image-Turbo 8 steps with control = unknown, expect klein-class or slower.
+Rough CPU cost on a 4-core runner (estimates, not measured by us except klein): klein 4B 816x1024 4 steps = 33-60 min per page with 1-2 reference sheets [tested: Book 2 manifest]. Every `-r` reference adds its tokens to every step, and the native path first rescales each reference to about the output pixel area (min(1024x1024, WxH), aspect kept), so cost follows the NUMBER of references, not their file size [source: sd.cpp src/api/generation_image.cpp]. The size of that cost is not measured: runner speed varies more than our sample shows (1 reference 33-51 min over 9 pages; 2 references 36 and 60 min). SD1.5 512x704 20 steps with one ControlNet = minutes, not tens of minutes; SDXL 832x1216 25 steps = likely 30-60+ min; Z-Image-Turbo 8 steps with control = unknown, expect klein-class or slower.
 
 ### 4. Code-drawn layout picture (the "stick figure" control)
-Draw on the exact output canvas. Thick strokes (about 1% of the long side), no detail, one mannequin per character, a ground line, big prop shapes. Keep heads as circles with a cross for facing direction; kid proportions 4-5 heads tall, chibi 2.5-3.
+Draw on the exact output canvas. Thick strokes (about 1% of the long side), no detail, one mannequin per character, a ground line, big prop shapes. Keep heads as circles with a short vertical mark shifted toward the side the face points; join both arms to a shoulder line so they do not read as loose sticks; kid proportions 4-5 heads tall, chibi 2.5-3.
 ```python
 from PIL import Image, ImageDraw
 W, H, S = 832, 1072, 10                       # canvas, stroke
@@ -79,8 +81,10 @@ def kid(cx, foot_y, height, lean=0, arm=("down","down"), facing=0):
     d.ellipse([cx-hd/2+lean, top, cx+hd/2+lean, neck], outline="black", width=S)
     d.line([cx+lean+facing*hd*0.2, top+hd*0.2, cx+lean+facing*hd*0.2, neck-hd*0.2], fill="black", width=S//2)  # facing mark
     d.line([cx+lean, neck, cx, hip], fill="black", width=S)                    # spine
+    sx, sy = cx+lean*0.8, neck+hd*0.25
+    d.line([sx-hd*0.45, sy, sx+hd*0.45, sy], fill="black", width=S)            # shoulders
     for side, a in zip((-1, 1), arm):
-        sh = (cx+lean*0.8+side*hd*0.45, neck+hd*0.25)
+        sh = (sx+side*hd*0.45, sy)
         hand = {"down": (sh[0]+side*hd*0.2, hip+hd*0.2), "up": (sh[0]+side*hd*0.6, top-hd*0.3),
                 "out": (sh[0]+side*hd*1.3, neck+hd*0.4)}[a]
         d.line([sh, hand], fill="black", width=S)
@@ -91,7 +95,7 @@ kid(580, 930, 470, arm=("down", "out"), facing=-1)   # right child points, looks
 im.save("layout.png")                                 # for klein/Gemini reference
 Image.eval(im.convert("L"), lambda v: 255 - v).save("layout_scribble.png")  # white-on-black for scribble ControlNets
 ```
-Rules for the layout picture: characters must not overlap unless they really touch; leave 6-8% margin for the trim; make height differences obvious (model reads relative size as age); put the tallest/most important figure on a rule-of-thirds line; pass it at 512 px on the long side when used as a klein reference to save tokens (it carries structure, not detail). [knowledge]
+Rules for the layout picture: characters must not overlap unless they really touch; leave 6-8% margin for the trim; make height differences obvious (model reads relative size as age); put the tallest/most important figure on a rule-of-thirds line. [knowledge] Shrinking the file does NOT make it a cheaper klein reference: the native `-r` path rescales every reference to about the output area; giving the layout fewer tokens needs a DGL script (copy `flux2-klein-4b-edit.dgl` and lower the area passed to `fit_reference_area`), untested. [source: sd.cpp src/api/generation_image.cpp]
 
 Prompt wording when the layout is a reference (FLUX.2 / Gemini / Qwen-Edit):
 ```
@@ -100,12 +104,12 @@ Image 2 is Mina (left figure). Image 3 is Daichi (right figure).
 Draw exactly two children and nobody else. The child on the left raises her right arm and waves;
 the child on the right points at the kite. Clean black-and-white line art, uniform outlines, white background, no shading.
 ```
-Be explicit about what to match ("arm position, stance, head tilt") instead of "use the pose". Separate reference images work better than one collage, but a collage is acceptable for pure layout. FLUX.2 accepts up to 8 references in the hosted models; klein 4B's practical limit on our runner is time, keep to 2-3. [source: BFL docs; klein 4B behaviour with stick figures untested by us]
+Be explicit about what to match ("arm position, stance, head tilt") instead of "use the pose". Separate reference images work better than one collage, but a collage is acceptable for pure layout. BFL lists up to 4 reference images for klein (up to 8 by API for pro/max/flex); on our runner time is the tighter limit, keep to 2-3. [source: BFL docs; klein 4B behaviour with stick figures untested by us; sd.cpp's own reference limit unverified]
 
 ### 5. Composite-in-code recipe for multi-character scenes (our replacement for regional prompting)
 1. Plan the page in the layout picture (section 4). Note each figure's bounding box.
 2. Generate the background alone (no people: "empty playground, nobody").
-3. Generate each character (or a touching pair) alone on plain white, full body, in the planned pose, with its sheet as reference. klein is reliable at 1-2 figures. [tested]
+3. Generate each character alone on plain white, full body, in the planned pose, with its sheet as reference; use a pair only when the two must touch. Single-character sheets passed 4 of 5, but 2-character pages still gave a role swap (scene 9) and a leaked accessory (scene 6), so QC every pair. [tested: Book 2 QC log]
 4. Binarise each character; build its silhouette mask: flood-fill the white from the image border, invert, close holes (`cv2.morphologyEx` close 5x5), dilate 2-3 px so the outline keeps a thin white halo.
 5. Scale to the bounding-box height, paste back-to-front (far figures first); where a mask lands, white-out the background, then paste the lines. Feet on the ground line.
 6. Optional unify pass: give the composite to klein as the only reference at low change: "redraw this picture as one clean line-art page, keep every figure exactly where it is, same number of people, connect feet to the ground, even line weight". Check counts again afterwards; if the pass adds anyone, keep the raw composite.
