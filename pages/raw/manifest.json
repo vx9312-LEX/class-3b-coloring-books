@@ -1,0 +1,62 @@
+{
+ "scene_01": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/ecef68de-d947-4a1c-a3a8-165edc9f29cd.png",
+    "node": "3:2"
+   }
+  ]
+ },
+ "scene_02": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/94d5cda9-6134-4e36-9a70-446d215d771e.png",
+    "node": "3:3"
+   }
+  ]
+ },
+ "scene_03": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/b753199c-8558-42f4-af36-4c97900d6dab.png",
+    "node": "3:4"
+   }
+  ]
+ },
+ "scene_04": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/6fa138b2-057b-455f-9c48-f24129f68679.png",
+    "node": "3:5"
+   },
+   {
+    "url": "https://www.figma.com/api/mcp/asset/fb854acb-f001-4a81-8630-c564aef66924.png",
+    "node": "3:9"
+   }
+  ]
+ },
+ "scene_05": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/56880ed3-17d5-4577-b600-217c1fc35172.png",
+    "node": "3:6"
+   }
+  ]
+ },
+ "scene_06": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/63308c62-a831-48d6-b027-9b14a930294f.png",
+    "node": "3:7"
+   }
+  ]
+ },
+ "scene_07": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/4d7c612a-1d46-4873-a20b-4bb0468c6708.png",
+    "node": "3:8"
+   }
+  ]
+ }
+}

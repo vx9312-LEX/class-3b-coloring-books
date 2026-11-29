@@ -1,0 +1,35 @@
+"""Build the exact image-generation prompt for a scene (or the character lineup).
+
+Usage: python tools/prompt.py 7        -> prompt for scene 7
+       python tools/prompt.py lineup   -> character reference lineup
+The style block is copied word-for-word into every prompt so all pages match.
+"""
+import json
+import pathlib
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+story = json.loads((ROOT / "story" / "story.json").read_text(encoding="utf-8"))
+
+
+def build(arg: str) -> str:
+    style = story["style"]
+    chars = story["characters"]
+    if arg == "lineup":
+        kids = ["KENTA", "AIKO", "DAICHI", "YUMI", "SHO", "NANA"]
+        who = "\n".join("- " + chars[k] for k in kids)
+        scene = ("Character reference lineup: the six children stand side by side in a row, "
+                 "full body, front view, friendly poses, plain white background. From left to right: "
+                 "Kenta, Aiko, Daichi, Yumi, Sho, Nana.")
+        return f"{style}\n\nCharacters (draw exactly as described):\n{who}\n\nScene: {scene}"
+    n = int(arg)
+    sc = next(s for s in story["scenes"] if s["n"] == n)
+    who = "\n".join("- " + chars[k] for k in sc["chars"])
+    extra = ("Any other classmates are 8-year-old children in the same school uniforms "
+             "with simple, varied hairstyles. Each named character appears only once in the picture. No sound-effect lettering or symbols that look like writing.")
+    return (f"{style}\n\nCharacters (draw exactly as described):\n{who}\n{extra}\n\n"
+            f"Scene: {sc['image']}")
+
+
+if __name__ == "__main__":
+    print(build(sys.argv[1]))

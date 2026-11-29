@@ -1,0 +1,106 @@
+{
+ "scene_01.png": {
+  "solid_black_in2": 0.11,
+  "largest_cores_px": [
+   1648,
+   768,
+   20
+  ],
+  "raw_gray_frac": 0.0002,
+  "ink_coverage": 0.151,
+  "tiny_white_islands": 212,
+  "colorable_regions": 109,
+  "flags": [],
+  "specks_removed": 40,
+  "file": "scene_01.png"
+ },
+ "scene_02.png": {
+  "solid_black_in2": 0.02,
+  "largest_cores_px": [
+   172,
+   87,
+   47
+  ],
+  "raw_gray_frac": 0.0002,
+  "ink_coverage": 0.145,
+  "tiny_white_islands": 203,
+  "colorable_regions": 97,
+  "flags": [],
+  "specks_removed": 26,
+  "file": "scene_02.png"
+ },
+ "scene_03.png": {
+  "solid_black_in2": 0.04,
+  "largest_cores_px": [
+   327,
+   219,
+   134
+  ],
+  "raw_gray_frac": 0.0004,
+  "ink_coverage": 0.156,
+  "tiny_white_islands": 189,
+  "colorable_regions": 86,
+  "flags": [],
+  "specks_removed": 47,
+  "file": "scene_03.png"
+ },
+ "scene_04.png": {
+  "solid_black_in2": 0.0,
+  "largest_cores_px": [
+   15,
+   13
+  ],
+  "raw_gray_frac": 0.0001,
+  "ink_coverage": 0.135,
+  "tiny_white_islands": 180,
+  "colorable_regions": 101,
+  "flags": [],
+  "specks_removed": 45,
+  "file": "scene_04.png"
+ },
+ "scene_05.png": {
+  "solid_black_in2": 0.29,
+  "largest_cores_px": [
+   2372,
+   1485,
+   754
+  ],
+  "raw_gray_frac": 0.0002,
+  "ink_coverage": 0.144,
+  "tiny_white_islands": 341,
+  "colorable_regions": 82,
+  "flags": [],
+  "specks_removed": 38,
+  "file": "scene_05.png"
+ },
+ "scene_06.png": {
+  "solid_black_in2": 0.01,
+  "largest_cores_px": [
+   158,
+   54,
+   49
+  ],
+  "raw_gray_frac": 0.0001,
+  "ink_coverage": 0.158,
+  "tiny_white_islands": 72,
+  "colorable_regions": 144,
+  "flags": [],
+  "specks_removed": 25,
+  "file": "scene_06.png"
+ },
+ "scene_07.png": {
+  "solid_black_in2": 0.24,
+  "largest_cores_px": [
+   2960,
+   848,
+   552
+  ],
+  "raw_gray_frac": 0.0001,
+  "ink_coverage": 0.165,
+  "tiny_white_islands": 150,
+  "colorable_regions": 101,
+  "flags": [],
+  "specks_removed": 28,
+  "file": "scene_07.png"
+ }
+}

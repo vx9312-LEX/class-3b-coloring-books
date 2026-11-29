@@ -1,0 +1,5 @@
+.venv/
+tools/bin/
+__pycache__/
+pages/preview/
+*.pyc
