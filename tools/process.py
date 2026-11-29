@@ -55,6 +55,24 @@ def binarize(gray, dpi):
     return black, removed
 
 
+def hollow_big_fills(black, dpi, min_area_in2=0.02, min_span_in=0.3, border_in=0.03):
+    """Turn large solid black areas (hair masses, wristbands, emblems) into outlines a child can colour.
+    Only fills whose core is >= min_area_in2 or >= min_span_in wide are opened; pupils, buttons and bold
+    outlines up to about 0.06 in wide stay solid.  Returns the number of fills opened."""
+    b = black.astype(np.uint8)
+    dist = cv2.distanceTransform(b, cv2.DIST_L2, 5)
+    core = (dist > border_in * dpi).astype(np.uint8)
+    n, lab, st, _ = cv2.connectedComponentsWithStats(core, 8)
+    opened = 0
+    for i in range(1, n):
+        area = st[i, cv2.CC_STAT_AREA] / dpi / dpi
+        span = max(st[i, cv2.CC_STAT_WIDTH], st[i, cv2.CC_STAT_HEIGHT]) / dpi
+        if area >= min_area_in2 or span >= min_span_in:
+            black[lab == i] = False
+            opened += 1
+    return opened
+
+
 def qc(raw_gray, black, dpi):
     # 1) solid black fill: pixels deeper than 0.04 in inside black strokes (stroke wider than 0.08 in)
     dist = cv2.distanceTransform(black.astype(np.uint8), cv2.DIST_L2, 5)
@@ -93,6 +111,7 @@ def process(path):
     for dpi in (600, 300):
         g = fit(raw_t, dpi)
         black, removed = binarize(g, dpi)
+        opened = hollow_big_fills(black, dpi)
         img = Image.fromarray(np.where(black, 0, 255).astype(np.uint8)).convert("1")
         dest = ROOT / "pages" / ("art600" if dpi == 600 else "art300")
         dest.mkdir(parents=True, exist_ok=True)
@@ -100,6 +119,7 @@ def process(path):
         if dpi == 300:
             out = qc(fit(raw_t, 300), black, 300)
             out["specks_removed"] = removed
+            out["fills_opened"] = opened
     out["file"] = path.name
     return out
 

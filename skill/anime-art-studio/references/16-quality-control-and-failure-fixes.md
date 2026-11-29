@@ -30,7 +30,7 @@ View at 100% zoom, then at thumbnail size (does it read as one clear scene?).
 
 | # | Gate | Look for | Hard fail? |
 |---|---|---|---|
-| A | Safety (kids 4-10) | violence, blood, weapon aimed at someone, frightening face, revealing or tight clothing, underwear, suggestive pose, smoking/alcohol, religious/political symbols, real brand logos | yes |
+| A | Safety (kids 4-10) | violence, blood, weapon aimed at someone, dangerous action shown as fun, frightening face, revealing or tight clothing, underwear, suggestive pose, smoking/alcohol, religious/political symbols, real brand logos | yes |
 | B | Originality | any face/hair/costume combination you can name from an existing show or game; signature silhouettes (iconic hair spikes, whisker marks, known headband plates, known uniforms) | yes |
 | C | Head count | number of people = number in the scene spec; background people only if the spec allows | yes |
 | D | Identity | each named character matches its sheet: hair silhouette, hair length, eye shape, height order, outfit, unique marker | yes if unrecognisable |
@@ -96,7 +96,7 @@ Editing-model prompt pattern for repair: `Keep the drawing exactly the same. Cha
 | Open outlines | OpenCV flood fill from a corner; count white components | Apache-2.0 | leaky shapes | medium |
 | Stray text | Tesseract (`pytesseract` wrapper + the separately installed Tesseract program) | Apache-2.0 | TEXT (Latin) | medium (untested here); misses stylised kana |
 | Stray text, multi-script | imgutils `imgutils.ocr` (`detect_text_with_ocr`, `ocr`: PaddleOCR models exported to ONNX, incl. `japan_PP-OCRv3_rec`); EasyOCR; PaddleOCR | MIT code + weights under a custom HF licence tag (unverified); Apache-2.0; Apache-2.0 (model files unverified) | TEXT incl. Japanese-looking glyphs | untested here; imgutils adds no extra framework, the other two pull PyTorch / Paddle. The older `imgutils.detect.detect_text` is deprecated [source] |
-| Head / face / person count | deepghs/imgutils `detect_heads`, `detect_faces`, `detect_person` (anime-trained, ONNX) | MIT code; weights tagged MIT on their HF cards, but see the licence notes (YOLO-type models) | DUP, EXTRA, MISSING | HF cards report F1 about 0.93-0.94 heads, 0.95 faces, 0.86-0.87 persons on anime art; README calls head detection stable, person detection still weaker [source]; not run on our line art |
+| Head / face / person count | deepghs/imgutils `detect_heads`, `detect_faces`, `detect_person` (anime-trained, ONNX) | MIT code; weights tagged MIT on their HF cards, but see the licence notes (YOLO-type models) | DUP, EXTRA, MISSING | HF cards report F1 about 0.90-0.94 heads, 0.95 faces, 0.87 persons on their own anime test sets; README calls head detection stable, person detection still weaker [source]; not run on our line art |
 | Anime face + 28 landmarks | hysts/anime-face-detector | MIT code (weights on HF: not checked) | face count, eye-level symmetry | near-frontal faces only; needs PyTorch and Python 3.12+ [source] |
 | Old fast face count | nagadomi/lbpcascade_animeface | NO licence file: do not ship it | - | avoid |
 | Same character as the sheet? | imgutils CCIP (`ccip_difference`, `ccip_same`) | MIT code; weights tagged OpenRAIL on HF (use restrictions; exact text not read) | OFFMODEL, DUP (two crops that match the same sheet) | card: F1 0.92 at its default threshold 0.178 on its own anime test set [source]; single-character images only; calibrate on our own pages |
@@ -194,25 +194,27 @@ Status of the lessons from our log on 2026-11-29: in the prompt since Book 1: "a
 - Not verified in this pass: any imgutils / WD tagger / CCIP / OCR result or threshold on our own line art (none of these tools is installed in our `.venv`); whether dghs-imgutils installs on Python 3.13; the exact OpenRAIL and deepghs/paddleocr licence texts; weight licences of DWPose, PickScore, EasyOCR, PaddleOCR and anime-face-detector; the training data of NudeNet and Falconsai; the KDP 0.75 pt line floor; every prompt-v2 fix (batch E1 has no logged result yet).
 
 ## Sources
-- book2/pages/qc_log.md and pages/qc_log.md (this repo) - all [tested] failure cases, timings and promoted prompt rules - checked 2026-11-29
-- tools/process.py (this repo) - print-craft thresholds for solid black, grey, ink, specks - checked 2026-11-29
-- https://github.com/deepghs/imgutils - anime head/face/person detection, CCIP same-character metric with example distances, WD tagger wrapper, "head detection ... very stable" per README - MIT (code) - checked 2026-11-29
-- https://huggingface.co/SmilingWolf/wd-swinv2-tagger-v3 - rating + character + general tags, ONNX, onnxruntime >= 1.17 - Apache-2.0 - checked 2026-11-29
-- https://github.com/hysts/anime-face-detector - anime faces, 28 landmarks, near-frontal only - MIT - checked 2026-11-29
-- https://github.com/nagadomi/lbpcascade_animeface - classic cascade; no licence declared, so not usable in a shipped tool - checked 2026-11-29
-- https://github.com/tesseract-ocr/tesseract - OCR engine, page segmentation modes - Apache-2.0 - checked 2026-11-29
-- https://github.com/JaidedAI/EasyOCR - multi-script OCR - Apache-2.0 - checked 2026-11-29
-- https://github.com/PaddlePaddle/PaddleOCR - multi-script OCR - Apache-2.0 - checked 2026-11-29
-- https://github.com/google-ai-edge/mediapipe and https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker - 21 hand keypoints, numHands default 1, confidence defaults 0.5, CPU capable - Apache-2.0 (framework) - checked 2026-11-29
-- https://github.com/IDEA-Research/DWPose - whole-body pose - Apache-2.0 (code) - checked 2026-11-29
-- https://github.com/ultralytics/ultralytics - detection/pose - AGPL-3.0, commercial licence sold separately - checked 2026-11-29
-- https://github.com/mlfoundations/open_clip and https://github.com/openai/CLIP - text-image similarity - MIT-style permissive / MIT; checkpoints vary - checked 2026-11-29
-- https://github.com/facebookresearch/dinov2 - image-image similarity - Apache-2.0 (DINOv3 repo uses a different custom licence) - checked 2026-11-29
-- https://github.com/JohannesBuchner/imagehash - perceptual hashes - BSD-2-Clause - checked 2026-11-29
-- https://github.com/idealo/imagededup - duplicate finder - Apache-2.0 - checked 2026-11-29
-- https://github.com/christophschuhmann/improved-aesthetic-predictor - CLIP+MLP aesthetic score - Apache-2.0 - checked 2026-11-29
-- https://github.com/discus0434/aesthetic-predictor-v2-5 - SigLIP aesthetic score - AGPL-3.0 - checked 2026-11-29
-- https://github.com/tgxs002/HPSv2 , https://github.com/zai-org/ImageReward , https://github.com/yuvalkirstain/PickScore - human-preference scorers - Apache-2.0, Apache-2.0, MIT - checked 2026-11-29
-- https://github.com/notAI-tech/NudeNet - nudity detector - AGPL-3.0 - checked 2026-11-29
-- https://huggingface.co/Falconsai/nsfw_image_detection - ViT NSFW classifier - Apache-2.0 - checked 2026-11-29
-- https://github.com/LAION-AI/CLIP-based-NSFW-Detector - NSFW score from CLIP ViT-L/14 embeddings - licence not confirmed - checked 2026-11-29
+- book2/pages/qc_log.md, pages/qc_log.md, book2/pages/raw/manifest.json, book2/story/story.json, tools/prompt.py, tools/refs.py, .github/workflows/draw.yml, references/17 and 09 (this repo) — all [tested] failure cases, what each failed prompt and reference really contained, seeds, seconds per image, matrix jobs, withdrawn scene 1 pass — checked 2026-11-29
+- tools/process.py (this repo) — print-craft thresholds for solid black, grey, ink, specks — checked 2026-11-29
+- https://github.com/deepghs/imgutils (README, source, requirements) and https://dghs-imgutils.deepghs.org/main/index.html (docs; the old deepghs.github.io address redirects here) — function names, signatures and defaults of `detect_heads` / `detect_faces` / `detect_hands` / `detect_person`, `get_wd14_tags`, `ccip_difference` / `ccip_same` / `ccip_default_threshold`, `imgutils.ocr`; CCIP example distances; "head detection ... very stable"; `numpy<2` pin; onnxruntime self-install — MIT (code), v0.19.0, last push 2025-10 — checked 2026-11-29
+- https://huggingface.co/deepghs/anime_head_detection , /anime_face_detection , /anime_person_detection (tagged MIT), /anime_hand_detection , /ccip_onnx (tagged OpenRAIL), /paddleocr (custom licence tag), /wd14_tagger_with_embeddings (Apache-2.0) — licence tags and F1 figures of the weights imgutils downloads — checked 2026-11-29
+- https://huggingface.co/SmilingWolf/wd-swinv2-tagger-v3 (card and `selected_tags.csv`) — rating + character + general tags, ONNX, onnxruntime >= 1.17, tags under 600 images dropped, last image id 7220105, F1 0.45, tag names used above — Apache-2.0 — checked 2026-11-29
+- https://github.com/hysts/anime-face-detector — anime faces, 28 landmarks, near-frontal only, PyTorch, Python 3.12+ — MIT (code) — checked 2026-11-29
+- https://github.com/nagadomi/lbpcascade_animeface — classic cascade; no licence file and none in the README, so not usable in a shipped tool — checked 2026-11-29
+- https://github.com/tesseract-ocr/tesseract , https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html , https://github.com/madmaze/pytesseract — OCR engine, page segmentation modes (11 = sparse text), Python wrapper that needs the Tesseract program — Apache-2.0 — checked 2026-11-29
+- https://github.com/JaidedAI/EasyOCR — multi-script OCR — Apache-2.0 — checked 2026-11-29
+- https://github.com/PaddlePaddle/PaddleOCR — multi-script OCR — Apache-2.0 — checked 2026-11-29
+- https://github.com/google-ai-edge/mediapipe , https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker , https://huggingface.co/litert-community/MediaPipe-HandLandmarker-Full — 21 hand keypoints, num_hands default 1, confidence defaults 0.5, trained on about 30K real images plus synthetic hands — Apache-2.0 (framework and model card) — checked 2026-11-29
+- https://github.com/IDEA-Research/DWPose — whole-body pose — Apache-2.0 (code; weights not stated) — checked 2026-11-29
+- https://github.com/ultralytics/ultralytics and https://www.ultralytics.com/license — detection/pose; vendor's claims about trained models and commercial / internal use — AGPL-3.0 or paid Enterprise licence — checked 2026-11-29
+- https://github.com/mlfoundations/open_clip and https://github.com/openai/CLIP — text-image similarity — MIT licence text (GitHub's detector shows none for open_clip) / MIT; checkpoints vary — checked 2026-11-29
+- https://github.com/facebookresearch/dinov2 — image-image similarity — Apache-2.0 code and weights for the DINOv2 backbones (Cell-DINO / XRay-DINO extras are non-commercial); https://github.com/facebookresearch/dinov3 uses its own "DINOv3 License" — checked 2026-11-29
+- https://github.com/JohannesBuchner/imagehash — perceptual hashes — BSD-2-Clause — checked 2026-11-29
+- https://github.com/idealo/imagededup — duplicate finder — Apache-2.0 — checked 2026-11-29
+- https://github.com/christophschuhmann/improved-aesthetic-predictor — CLIP+MLP aesthetic score — Apache-2.0 — checked 2026-11-29
+- https://github.com/discus0434/aesthetic-predictor-v2-5 — SigLIP aesthetic score — AGPL-3.0 — checked 2026-11-29
+- https://github.com/tgxs002/HPSv2 , https://github.com/zai-org/ImageReward , https://github.com/yuvalkirstain/PickScore — human-preference scorers — Apache-2.0, Apache-2.0, MIT (code) — checked 2026-11-29
+- https://github.com/notAI-tech/NudeNet — nudity detector, models based on Ultralytics YOLOv8 — AGPL-3.0 — checked 2026-11-29
+- https://huggingface.co/Falconsai/nsfw_image_detection — ViT NSFW classifier, proprietary 80,000-image training set — Apache-2.0 — checked 2026-11-29
+- https://github.com/LAION-AI/CLIP-based-NSFW-Detector — NSFW score from CLIP ViT-L/14 or B/32 embeddings (Keras / autokeras model) — MIT for code and model per its README and `license.md` — checked 2026-11-29
+- https://docs.github.com/en/actions/reference/limits — 20 concurrent jobs on the Free plan, 6 h per job, 256 jobs per matrix — checked 2026-11-29

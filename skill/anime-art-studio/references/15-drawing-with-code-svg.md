@@ -9,7 +9,7 @@ Level: 6
 3. Code-drawn characters only pass at "icon/chibi/mascot" level (head plus simple body, front or 3/4 view). For a story-scene character, use an image model; a code face next to model-drawn pages looks like an emoji. [tested]
 4. Work in one unit system: page in inches, 600 px per inch, line weights in millimetres converted with `px = mm / 25.4 * 600` (1.0 mm = 24 px, 1.5 mm = 35 px). [tested]
 5. Draw strokes as closed shapes with round joins and round caps; every colourable region must be fully closed. Verify by counting white connected components after thresholding. [tested]
-6. Code-drawn elements must pass the same gates as model art (file 07): smallest colourable region at least 10 mm across for ages 4-6, 6 mm for 6-8, 3-4 mm for our 8-12 books, and no filled shapes or strokes wider than 2 mm on interior pages (filled speed-line wedges and a 2.4 mm border both failed our solid-black gate). [tested]
+6. Code-drawn elements must pass the same gates as model art (file 07): smallest colourable region at least 10 mm across for ages 4-6, 6 mm for 6-8, 3-4 mm for our 8-12 books; fills and strokes wider than about 2 mm count as solid black, capped at 0.6 in² per interior page (filled speed-line wedges and a 2.4 mm border each broke that cap). [tested]
 7. Use cubic Beziers with few nodes: a head outline is 4-6 segments, a hair clump 2-3. More nodes means wobble, not detail. [knowledge]
 8. Mirror instead of redrawing: build the left half of a face/prop, reflect it, then break symmetry on purpose (hair parting, head tilt of 3-8 degrees, one raised brow). [knowledge]
 9. Make every random element seeded (`random.Random(seed)`), and store the seed in the page manifest, so a page can be rebuilt bit-for-bit with the same library versions. [tested]
@@ -28,7 +28,7 @@ Level: 6
 |---|---|---|
 | Page border, rounded frame, panel gutters | Code | Exact, identical on every page, zero model time |
 | Title / "This book belongs to" / page numbers / captions | Code | Models misspell; code is always right |
-| Speed lines, focus lines, sunburst, sparkles, stars, bubbles | Code | Pure geometry, seeded randomness. On interior pages draw them as plain strokes or outlines, never filled (section 6) |
+| Speed lines, focus lines, sunburst, sparkles, stars, bubbles | Code | Pure geometry, seeded randomness. On interior pages draw rays as plain strokes, not filled wedges (section 6) |
 | Repeating patterns (dots, scales, waves, checks, clouds, seigaiha-like arcs) | Code | Tiling must be exact |
 | Screentone dots (cover or grey interior only) | Code | Not for 1-bit colouring pages: dots are not colourable |
 | Simple props: ball, star wand, kite, balloon, cupcake, house front, signpost | Code or LLM-written SVG | 5-25 shapes each |
@@ -61,7 +61,7 @@ Default stack for this project: draw with OpenCV at 600 DPI (or reportlab vector
 
 ### 3. Page maths at 600 DPI
 - 8.5 x 11 in = 5100 x 6600 px. Margins: our layout keeps 0.6 in inside and 0.5 in elsewhere (file 07); the KDP minimums listed there are 0.375 in inside (24-150 pages) and 0.25 in outside. The test page drew its border at 0.375 in = 225 px.
-- Line weights: copy the book's age band from file 07 so code lines match the model art (our 8-12 books: outer 0.6-1.0 mm = 14-24 px, inner 0.35-0.5 mm = 8-12 px; ages 6-8: 1.0-1.5 mm = 24-35 px). The test page used 28 px (1.2 mm). Border at most 2 mm (47 px). Use at most three weights per page.
+- Line weights: copy the book's age band from file 07 so code lines match the model art (our 8-12 books: outer 0.6-1.0 mm = 14-24 px, inner 0.35-0.5 mm = 8-12 px; ages 6-8: 1.0-1.5 mm = 24-35 px). The test page used 28 px (1.2 mm). Border 1.5-1.7 mm (35-40 px). Use at most three weights per page.
 - A uint8 page is 34 MB in RAM; a 4x supersample would be 540 MB, so on 8 GB draw at 1x with `cv2.LINE_AA` and threshold. Edges are clean at 600 DPI. [tested]
 - Test page (sunburst + parametric face + border + lettering): about 1 s, 102 KB 1-bit PNG, byte-identical on repeat runs. [tested]
 
@@ -69,7 +69,7 @@ Default stack for this project: draw with OpenCV at 600 DPI (or reportlab vector
 - A cubic segment is `P0, C1, C2, P3`. For a smooth join, the handle leaving a node must point exactly opposite the handle arriving at it.
 - Circle from four cubics: handle length = 0.5523 x radius. Ellipse: scale the same construction.
 - Sample a cubic to a polyline for OpenCV with 48-64 points per segment; fewer shows facets at 600 DPI on long curves.
-- Tapered ("inked") stroke: do not use a constant-width stroke. Build a closed shape from the centre line offset by `+w(t)` and `-w(t)` along the normal, with `w(t) = w_max * sin(pi*t)^0.6`, and fill it. This is what gives a manga-pen look; it is also why manga speed lines are thin filled triangles (on our interior pages keep every filled shape narrower than 2 mm, see section 6).
+- Tapered ("inked") stroke: do not use a constant-width stroke. Build a closed shape from the centre line offset by `+w(t)` and `-w(t)` along the normal, with `w(t) = w_max * sin(pi*t)^0.6`, and fill it. This is what gives a manga-pen look; it is also why manga speed lines are thin filled triangles (on our interior pages keep filled shapes narrower than about 1.7 mm, see section 6).
 - Keep a parts library as functions returning point arrays (`head(u)`, `eye(u, style)`, `hair_clump(p0, p1, bulge)`), all scaled by one unit `u`. Compose with translate/rotate/mirror matrices.
 
 Minimal sampler (used in our test page):
@@ -123,13 +123,13 @@ cv2.line(img, (int(tip[0]), int(tip[1])), end, 0, 17, cv2.LINE_AA)      # interi
 ```
 **Parallel motion lines.** Same idea with tapered horizontal slivers, lengths `U(0.3, 1.0) x` page width, vertical spacing drawn from a random gap list so they never look evenly ruled.
 
-**Borders and frames.** Rounded rectangle at the margin, 1.5-2 mm stroke (47 px at most: the 2.4 mm test border alone scored 2.4 in² on the solid-black check); a second 0.8 mm line 3 mm inside reads as "designed". Corner ornaments: draw one corner (star, leaf, cloud) and mirror it four times. Themed edge (waves, scallops, bunting): repeat one cubic motif an integer number of times: `count = round(side_length / motif_length)`, then rescale the motif to fit exactly.
+**Borders and frames.** Rounded rectangle at the margin, 1.5-1.7 mm stroke (35-40 px scores zero on the solid-black check; a 2.0 mm page border already uses 0.25 of the 0.6 in² cap and 2.4 mm scores 2.2 in²) [tested]; a second 0.8 mm line 3 mm inside reads as "designed". Corner ornaments: draw one corner (star, leaf, cloud) and mirror it four times. Themed edge (waves, scallops, bunting): repeat one cubic motif an integer number of times: `count = round(side_length / motif_length)`, then rescale the motif to fit exactly.
 
 **Patterns.** Build one tile, repeat it on a grid, clip to the target shape (mask with `cv2.bitwise_or` or SVG `clipPath`). Half-drop (offset alternate columns by half a tile) hides the grid. Keep each cell at or above the smallest-region size of the book's age band (file 07). Overlapping-arc scales: circles of radius `r` on a grid `(2r, r)` with alternate rows offset by `r`, drawn top to bottom so each row hides the lower half of the one above.
 
 **Sparkles and stars.** A four-point sparkle is four cubics pinched toward the centre (controls at 0.15 of the radius). A five-point star: outer radius `R`, inner `0.42R` (0.382R is the geometric star; 0.42-0.5 looks friendlier and is easier to colour). Scatter with Poisson-disc style rejection so none touch.
 
-**Panels.** Manga-style page split: gutters 4-5 mm, 2 mm panel outline, slight diagonals (2-6 degrees) for action. Generate each panel's art at the panel's aspect ratio, then paste; the frame is drawn last, on top.
+**Panels.** Manga-style page split: gutters 4-5 mm, 1.5 mm panel outline, slight diagonals (2-6 degrees) for action. Generate each panel's art at the panel's aspect ratio, then paste; the frame is drawn last, on top.
 
 **Speech bubbles.** Ellipse plus a tail: a triangle whose base is 15-20 degrees of the ellipse, unioned (fill white, then stroke the outer contour only). Shout bubble: 14-20 spikes alternating between radius `R` and `U(1.2, 1.45)R`.
 
@@ -231,6 +231,8 @@ Do not ship these avatars as our characters: none is anime-styled, CC BY ones ne
 - https://arxiv.org/abs/2604.20730 — "Render-in-the-Loop" SVG generation with intermediate renders; the abstract claims gains over open-weight baselines on MMSVGBench (abstract only, no numbers checked) — checked 2026-11-29
 - https://www.dicebear.com/licenses/ — per-style art licences (44 CC0, 14 CC BY 4.0, 4 artist terms, 1 MIT) — code MIT — checked 2026-11-29
 - https://github.com/boringdesigners/boring-avatars — geometric avatar generator — MIT — checked 2026-11-29
-- https://github.com/multiavatar/Multiavatar — avatar generator — custom licence, read before use — checked 2026-11-29
-- https://github.com/leejet/stable-diffusion.cpp (docs/guides/edit.md, docs/models/flux2.md, README) — `-r` reference images, `--img-cfg-scale`, klein reference-latent handling, ControlNet listed for SD 1.5 only — MIT — checked 2026-11-29
-- Own test 2026-11-29: OpenCV 5.1 + Pillow 13, 5100 x 6600 px page (sunburst, parametric face, border, lettering) in 1.1 s, 102 KB 1-bit PNG; Pillow FreeType import failure on the long project path; lettering-over-speed-lines readability failure.
+- https://github.com/multiavatar/Multiavatar — avatar generator — custom Multiavatar License v1.0 (commercial use allowed, no repackaging of the designs) — checked 2026-11-29
+- https://github.com/leejet/stable-diffusion.cpp (README, docs/guides/edit.md, docs/models/flux2.md, examples/common/common.cpp, current master) — `-r` reference images (repeatable), `--img-cfg-scale`, klein reference-latent handling, ControlNet for SD 1.5, SDXL and Z-Image only — MIT — checked 2026-11-29
+- https://openfontlicense.org/ofl-faq/ — OFL fonts in printed books (1.1), embedding in documents (1.12), documents not covered by the licence (1.13) — checked 2026-11-29
+- https://learn.microsoft.com/en-us/typography/fonts/font-faq — Windows-supplied fonts: print output and document embedding allowed, copying, converting or modifying the font files not allowed — checked 2026-11-29
+- Own test 2026-11-29: OpenCV 5.1 + Pillow 13, 5100 x 6600 px page (sunburst, parametric face, border, lettering) in about 1 s, 102 KB 1-bit PNG, byte-identical on repeat runs; Pillow binary modules with a full path of 252 characters or longer fail to load; lettering-over-speed-lines readability failure; solid-black and ink-coverage measures (the `process.py` formula) for filled, hollow and stroked speed lines and for the border.
