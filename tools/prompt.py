@@ -25,6 +25,12 @@ def build(arg: str) -> str:
                  "full body, front view, friendly poses, plain white background. From left to right: "
                  f"{names}.")
         return f"{style}\n\nCharacters (draw exactly as described):\n{who}\n\nScene: {scene}"
+    if arg == "cover":
+        cv = story["cover"]
+        who = "\n".join("- " + chars[k] for k in cv["chars"])
+        outfit = story.get("outfits", {}).get(cv.get("outfit", ""), "")
+        return (f"{cv['style']}\n\nCharacters (draw exactly as described):\n{who}\n"
+                f"{outfit}\n\nScene: {cv['image']}")
     if arg.startswith("char:"):
         k = arg.split(":", 1)[1]
         note = story.get("sheets", {}).get(k, "standing in a friendly pose")

@@ -23,6 +23,9 @@ NOTES = {
     "style": ("Use the reference image ONLY as a sample of the black-and-white line-art drawing style (line weight, "
               "white hair and clothes drawn as outlines, no black fills). The people in the reference are DIFFERENT "
               "characters: do not copy their hair, faces, clothes or accessories. Draw a completely new picture:\n\n"),
+    "cover": ("The reference images are black-and-white character design sheets. Keep each named character's design "
+              "exactly (hair shape, face, accessories) but paint them in FULL COLOR for a book cover. {who} "
+              "Do not copy the poses or the plain background. Draw a completely new picture:\n\n"),
 }
 
 
@@ -38,10 +41,14 @@ def main():
     ap.add_argument("--steps", type=int, default=4)
     ap.add_argument("--no-refs", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--cover-size", default="1024x1280")
+    ap.add_argument("--upscale-model", default="")
     a = ap.parse_args()
 
     t = a.target
-    name = f"scene_{int(t):02d}" if t.isdigit() else t.replace(":", "_").lower()
+    name = f"scene_{int(t):02d}" if t.isdigit() else ("cover_art" if t == "cover" else t.replace(":", "_").lower())
+    if t == "cover":
+        a.size = a.cover_size
     seed = a.seed if a.seed is not None else (int(t) * 101 if t.isdigit() else 7)
     w, h = (int(v) for v in a.size.split("x"))
     out = pathlib.Path(a.out)
@@ -50,7 +57,9 @@ def main():
     text = prompt_mod.build(t)
     ref_paths, who, mode = ([], "", "none") if a.no_refs else refs_mod.build_refs(t, prompt_mod.story, out / f"refs_{name}")
     if ref_paths:
-        text = NOTES[mode].format(who=who) + text if mode == "chars" else NOTES[mode] + text
+        if t == "cover" and mode == "chars":
+            mode = "cover"
+        text = NOTES[mode].format(who=who) + text if mode in ("chars", "cover") else NOTES[mode] + text
 
     models = pathlib.Path(a.models).expanduser()
     cmd = [a.sd,
@@ -76,6 +85,11 @@ def main():
         {"target": t, "seed": seed, "size": a.size, "quant": a.quant, "steps": a.steps, "seconds": secs,
          "mode": mode, "refs": [p.name for p in ref_paths], "prompt": text}, indent=1), encoding="utf-8")
     print(f"drew {name}.png in {secs}s with {len(ref_paths)} reference image(s)")
+    if a.upscale_model:
+        up = out / f"{name}_x4.png"
+        r2 = subprocess.run([a.sd, "-M", "upscale", "--upscale-model", a.upscale_model,
+                             "-i", str(out / f"{name}.png"), "-o", str(up), "-t", str(os.cpu_count() or 4), "-v"])
+        print("upscaled" if r2.returncode == 0 and up.exists() else f"upscale failed (exit {r2.returncode})")
 
 
 if __name__ == "__main__":

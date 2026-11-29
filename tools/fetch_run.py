@@ -54,6 +54,10 @@ def main(run_id, book):
                 if not n.endswith(".png"):
                     continue
                 stem, blob, log = n[:-4], z.read(n), logs.get(n[:-4], {})
+                if stem.startswith("cover_art"):
+                    (raw / n).write_bytes(blob)
+                    print(f"cover image {n}  {log.get('seconds', '?')}s")
+                    continue
                 if stem.startswith("char_"):
                     (pend / f"{stem[5:].upper()}.png").write_bytes(blob)
                     print(f"character sheet {stem[5:].upper()}  {log.get('seconds', '?')}s")

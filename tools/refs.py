@@ -70,10 +70,13 @@ def build_refs(target, story, out_dir):
             return [p], (f"The reference image shows {name.replace('_', ' ').title()} (other people in it must be "
                          "ignored). Redraw this same character alone."), "chars"
         return [REPO / style_ref()], "", "style"   # brand-new character: style sample only
-    if not target.isdigit():
+    if target == "cover":
+        wanted = story.get("cover", {}).get("chars", [])
+    elif target.isdigit():
+        wanted = next(s for s in story["scenes"] if s["n"] == int(target))["chars"]
+    else:
         return [REPO / style_ref()], "", "style"
-    sc = next(s for s in story["scenes"] if s["n"] == int(target))
-    have = [(k, crop_of(refs[k])) for k in sc["chars"] if k in refs]
+    have = [(k, crop_of(refs[k])) for k in wanted if k in refs]
     have = [(k, c) for k, c in have if c is not None][: PER_SHEET * MAX_SHEETS]
     if not have:
         return [REPO / style_ref()], "", "style"

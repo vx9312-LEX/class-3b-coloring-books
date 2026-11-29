@@ -502,5 +502,19 @@
     "PIP": "standing shyly with both hands behind his back, wearing a plain sleeveless basketball jersey with one big wave emblem on the chest (no numbers, no letters), knee-length shorts and sneakers",
     "DAICHI": "standing with a wide friendly grin and one thumb up, wearing his school uniform",
     "MS_HOSHI": "standing with a gentle smile and her hands clasped in front of her"
+  },
+  "cover": {
+    "chars": [
+      "KOTA",
+      "MINA",
+      "KENTA",
+      "AIKO",
+      "DAICHI",
+      "SHO",
+      "PIP"
+    ],
+    "outfit": "game",
+    "style": "Full-color children's book cover illustration in classic late-1990s / early-2000s Japanese shonen anime style: bold clean black ink outlines with varied line weight, bright cheerful flat cel-shaded colors, big spiky hair with sharp locks, large expressive eyes, strong happy expressions, dynamic poses, dramatic low camera angle, speed lines. All characters are children about 8-9 years old with childlike proportions and cute faces. Bright sunny palette: sky blue, sunny yellow, an orange basketball, white and navy jerseys. No text, no letters, no numbers, no logos anywhere. The top third of the picture is open blue sky with only a few small clouds (empty space for the title). The bottom sixth is simple court floor. Original character designs.",
+    "image": "Kota leaps high in the center holding an orange basketball above his head with both hands, zig-zag lightning-shaped speed lines behind him, a huge confident grin. Around and below him his friends cheer: Kenta and Aiko on the left, big Daichi and little Sho on the right, and Mina and Pip from the rival team jump and cheer with them, everyone smiling together. A basketball hoop on the right edge, a small white dove flying in the sky. Outdoor school basketball court under a bright blue sky."
   }
 }

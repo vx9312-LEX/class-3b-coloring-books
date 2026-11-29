@@ -78,8 +78,14 @@ jobs:
         env:
           BOOK_DIR: ${{ needs.plan.outputs.book }}
         run: |
+          UP=""
+          if [ "${{ matrix.target }}" = "cover" ]; then
+            curl -fL --retry 5 -o ~/RealESRGAN_x4plus_anime_6B.pth \
+              "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth"
+            UP="--upscale-model $HOME/RealESRGAN_x4plus_anime_6B.pth"
+          fi
           python3 tools/ci_draw.py --target "${{ matrix.target }}" --models ~/models --sd "$SD_BIN" \
-            --out out --size "${{ needs.plan.outputs.size }}" --quant "${{ needs.plan.outputs.quant }}"
+            --out out --size "${{ needs.plan.outputs.size }}" --quant "${{ needs.plan.outputs.quant }}" $UP
       - name: Artifact name
         id: n
         run: echo "name=$(echo '${{ matrix.target }}' | tr ':' '_')" >> "$GITHUB_OUTPUT"
