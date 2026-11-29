@@ -48,5 +48,118 @@
   "flags": [],
   "specks_removed": 38,
   "file": "scene_02.png"
+ },
+ "scene_03.png": {
+  "solid_black_in2": 0.06,
+  "largest_cores_px": [
+   1111,
+   261,
+   23
+  ],
+  "raw_gray_frac": 0.001,
+  "ink_coverage": 0.117,
+  "tiny_white_islands": 194,
+  "colorable_regions": 70,
+  "flags": [],
+  "specks_removed": 108,
+  "file": "scene_03.png"
+ },
+ "scene_09.png": {
+  "solid_black_in2": 0.66,
+  "largest_cores_px": [
+   5188,
+   3384,
+   1807
+  ],
+  "raw_gray_frac": 0.0012,
+  "ink_coverage": 0.127,
+  "tiny_white_islands": 88,
+  "colorable_regions": 71,
+  "flags": [
+   "large solid black areas"
+  ],
+  "specks_removed": 518,
+  "file": "scene_09.png"
+ },
+ "scene_08.png": {
+  "solid_black_in2": 0.66,
+  "largest_cores_px": [
+   4081,
+   2717,
+   2527
+  ],
+  "raw_gray_frac": 0.0034,
+  "ink_coverage": 0.112,
+  "tiny_white_islands": 323,
+  "colorable_regions": 60,
+  "flags": [
+   "large solid black areas"
+  ],
+  "specks_removed": 189,
+  "file": "scene_08.png"
+ },
+ "scene_10.png": {
+  "solid_black_in2": 0.21,
+  "largest_cores_px": [
+   2252,
+   1841,
+   298
+  ],
+  "raw_gray_frac": 0.0014,
+  "ink_coverage": 0.124,
+  "tiny_white_islands": 153,
+  "colorable_regions": 103,
+  "flags": [],
+  "specks_removed": 80,
+  "file": "scene_10.png"
+ },
+ "scene_06.png": {
+  "solid_black_in2": 1.9,
+  "largest_cores_px": [
+   36050,
+   5967,
+   392
+  ],
+  "raw_gray_frac": 0.0056,
+  "ink_coverage": 0.1,
+  "tiny_white_islands": 141,
+  "colorable_regions": 49,
+  "flags": [
+   "large solid black areas"
+  ],
+  "specks_removed": 29,
+  "file": "scene_06.png"
+ },
+ "scene_12.png": {
+  "solid_black_in2": 2.4,
+  "largest_cores_px": [
+   42511,
+   3369,
+   2519
+  ],
+  "raw_gray_frac": 0.0015,
+  "ink_coverage": 0.134,
+  "tiny_white_islands": 376,
+  "colorable_regions": 61,
+  "flags": [
+   "large solid black areas"
+  ],
+  "specks_removed": 221,
+  "file": "scene_12.png"
+ },
+ "scene_01.png": {
+  "solid_black_in2": 0.13,
+  "largest_cores_px": [
+   1199,
+   821,
+   729
+  ],
+  "raw_gray_frac": 0.0015,
+  "ink_coverage": 0.127,
+  "tiny_white_islands": 98,
+  "colorable_regions": 84,
+  "flags": [],
+  "specks_removed": 51,
+  "file": "scene_01.png"
  }
 }

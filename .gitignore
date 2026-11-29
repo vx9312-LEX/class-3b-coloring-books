@@ -10,3 +10,4 @@ book2/pages/raw/try/
 story/refs_pending/
 book2/story/refs_pending/
 .claude/
+.cache/
