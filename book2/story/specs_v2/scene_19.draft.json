@@ -1,0 +1,85 @@
+{
+ "n": 19,
+ "text": [
+  "Time-out! The team stacks their hands in the middle.",
+  "\"One, two, three... ONE TEAM!\""
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "During the time-out the five teammates stand in a tight ring and stack their hands in one pile in the middle, Kota's wristband hand on top, while Kota and big Daichi grin with determination.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "far side of the ring, centre-left, facing us",
+   "action": "stretches his right arm into the middle; his hand with the wristband lies on top of the hand pile",
+   "emotion": "determined grin",
+   "props": []
+  },
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI_J",
+   "face_visible": true,
+   "where": "far side of the ring, centre-right beside Kota, facing us, the tallest head",
+   "action": "stretches his big right hand into the middle of the pile",
+   "emotion": "determined wide grin",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": false,
+   "face_visible": false,
+   "where": "foreground left, back view",
+   "action": "stretches one arm into the middle of the pile",
+   "emotion": "eager (body leaning in)",
+   "props": []
+  },
+  {
+   "id": "SHO",
+   "ref": false,
+   "face_visible": false,
+   "where": "foreground centre, back view, the smallest, low enough that both faces show above him",
+   "action": "reaches up on tiptoe with one arm into the pile",
+   "emotion": "excited (on tiptoe)",
+   "props": []
+  },
+  {
+   "id": "KENTA",
+   "ref": false,
+   "face_visible": false,
+   "where": "foreground right, back view",
+   "action": "stretches one arm into the middle of the pile",
+   "emotion": "eager (body leaning in)",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 5,
+  "max": 5
+ },
+ "props": {
+  "hand pile": 1,
+  "team bench": 1,
+  "water bottle": 2,
+  "towel": 2,
+  "basketball": 0
+ },
+ "setting": "sideline of the gym court during the time-out: the team bench with two folded towels and two water bottles behind the ring, a plain wall above",
+ "camera": {
+  "shot": "medium",
+  "angle": "over-shoulder"
+ },
+ "idea": "five arms meet in the middle like the five points of the star on their jerseys, the hand with Kota's wristband lies on top of the pile, and we look in between three very different heads of hair: a ponytail with a bow, a tiny tuft and swept-back spikes",
+ "reality": [
+  "Daichi's head is a full head higher than Kota's; Sho in the centre foreground is the smallest, so both faces show above him",
+  "exactly five arms meet in one pile at chest height, one simple mitten-like hand from each child, and only Kota's hand has a wristband",
+  "a time-out at the bench: nobody holds a ball and all five wear the star team T-shirts"
+ ],
+ "prompt_scene": "Over-the-shoulder medium view at a school gym sideline, a bench with towels and water bottles behind; exactly five children stand in a ring, all in star T-shirts. Across the ring, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, faces us with a determined grin. Beside him, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 2, faces us grinning. In front, seen from behind: Aiko, a girl with a high ponytail and big bow, left; Sho, the smallest boy with one tall tuft, centre; Kenta, a boy with swept-back spiky hair, right. Five simple hands stack in the middle, Kota's wristband hand on top. Exactly five children are in the picture."
+}

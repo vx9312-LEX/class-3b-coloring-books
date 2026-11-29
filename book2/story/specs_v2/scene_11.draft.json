@@ -1,0 +1,61 @@
+{
+ "n": 11,
+ "text": [
+  "Aiko's new rule: everyone must touch the ball before a shot!",
+  "Kota frowns. Then he tries it... and passes for the first time."
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "Under Aiko's new rule, Kota, still frowning with doubt, makes his very first pass while Aiko raises her arm proudly to mark the moment.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "left third, side-on, the far hoop behind him at the left edge",
+   "action": "has just pushed a two-handed chest pass toward the right: both arms stretched out in front, hands open with thumbs turned down, one foot stepping forward",
+   "emotion": "doubtful frown, eyebrows knitted, but trying",
+   "props": [
+    "basketball (just left his hands)"
+   ]
+  },
+  {
+   "id": "AIKO",
+   "ref": "AIKO_J",
+   "face_visible": true,
+   "where": "middle, a few steps farther back, behind the ball's path",
+   "action": "raises her right arm straight up with an open hand like a referee's signal, her notebook tucked under her left arm",
+   "emotion": "proud smile",
+   "props": [
+    "notebook"
+   ]
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 2,
+  "max": 2
+ },
+ "props": {
+  "basketball": 1,
+  "notebook": 1,
+  "training cone": 3,
+  "hoop": 1
+ },
+ "setting": "school gym at practice, side view across the court: wooden floor lines, wall bars, three striped training cones, the hoop far away at the left edge behind Kota",
+ "camera": {
+  "shot": "wide",
+  "angle": "eye-level"
+ },
+ "idea": "Kota's very first pass flies away from the hoop behind him and out toward the right edge of the page, so the reader has to turn to the next page to see who catches it; Aiko's raised arm marks the moment like a starting flag",
+ "reality": [
+  "the ball has fully left Kota's hands and travels in a low flat arc at chest height, about one child-head wide",
+  "a chest pass ends with both arms straight forward and thumbs turned down, the front foot stepping toward the pass",
+  "Aiko stands farther back, so her feet are a little higher on the page and she looks slightly smaller; both wear star-outline team T-shirts"
+ ],
+ "prompt_scene": "A wide side view of a school gym with exactly two children: floor lines, wall bars, three striped training cones and a hoop far away at the left edge. At the left, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, has just pushed a two-handed chest pass to the right, arms stretched out, one foot forward, with a doubtful frown. The one basketball flies toward the right edge with three curved plain motion lines. In the middle, farther back, Aiko, the girl with the high ponytail tied with a big bow from image 2, raises her right arm straight up, her notebook under her left arm, smiling proudly. Exactly two children are in the picture."
+}

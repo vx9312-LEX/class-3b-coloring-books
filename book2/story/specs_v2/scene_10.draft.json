@@ -1,0 +1,70 @@
+{
+ "n": 10,
+ "text": [
+  "\"So I practiced alone every day,\" says Kota. \"I never had a team.\"",
+  "Kenta runs over, smiling. \"You do now! Come practice with us!\""
+ ],
+ "route": "klein",
+ "outfit": "school",
+ "story_sentence": "Kenta runs up and holds out his open hand to invite Kota to practice with the team, Kota looks up from the bench in sparkling surprise, and Aiko, who arranged it, watches from behind.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA",
+   "face_visible": true,
+   "where": "centre-right, seated on the wooden bench, beyond Aiko's shoulder",
+   "action": "sits with one basketball on his lap, his right hand just lifting off the ball toward Kenta's hand, looking up at Kenta's face",
+   "emotion": "surprised, eyes sparkling, mouth a small open smile",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "KENTA",
+   "ref": "KENTA",
+   "face_visible": true,
+   "where": "left, standing, just arrived at a run",
+   "action": "leans forward and holds out his open right hand, palm up, at the exact centre of the page; two small dust puffs behind his heels (added in code if the model omits them or draws them grey)",
+   "emotion": "big friendly smile",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": false,
+   "face_visible": false,
+   "where": "right foreground, standing, back view from the waist up, partly cut by the right edge",
+   "action": "stands having made room on the bench and watches the two boys, her small closed notebook held behind her back in one hand",
+   "emotion": "content, read from her relaxed shoulders and slightly tilted head",
+   "props": [
+    "notebook"
+   ]
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 3,
+  "max": 3
+ },
+ "props": {
+  "basketball": 1,
+  "notebook": 1,
+  "bench": 1,
+  "hoop": 1
+ },
+ "setting": "the same wooden bench beside the outdoor school court at sunset, the hoop on its tall pole and a big low sun behind",
+ "camera": {
+  "shot": "full",
+  "angle": "over-shoulder"
+ },
+ "idea": "Kenta's open hand sits at the exact centre of the page and Kota's hand has just left the ball to rise toward it; we watch over Aiko's shoulder, her little notebook held behind her back like a kind plan that worked",
+ "reality": [
+  "standing Kenta's head is higher than seated Kota's, and Kota's feet dangle above the ground as on page 9",
+  "the two hands have not met yet: a small gap between Kenta's open palm and Kota's rising hand",
+  "only Kota wears the forehead sweatband and the two wristbands; Kenta's wrists and forehead are bare"
+ ],
+ "prompt_scene": "At sunset beside the school court, three children are at a bench, seen over the shoulder of a girl at the right, with a hoop on its pole and a low sun behind. Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, sits with one basketball on his lap and looks up in surprise, eyes sparkling, his right hand rising off the ball. Kenta, the boy with swept-back spiky hair from image 2, runs in from the left, smiling, holding out his open right hand at the centre. Aiko, the girl with the high ponytail tied with a big bow, seen from behind, holds her little notebook behind her back. Exactly three children are in the picture."
+}

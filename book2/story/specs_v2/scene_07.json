@@ -1,0 +1,85 @@
+{
+ "n": 7,
+ "text": [
+  "\"We're a team too!\" says Daichi. \"I can win by myself,\" Kota mutters.",
+  "Practice ends early, and everyone walks away quietly."
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "Tall Daichi gently tells Kota they are a team, but Kota turns away hugging the ball, and two friends quietly walk out of the gym.",
+ "named": [
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI_J",
+   "face_visible": true,
+   "where": "left foreground, standing, a full head taller than Kota",
+   "action": "rests his open right hand on his own chest and looks down at Kota; his left arm hangs relaxed at his side",
+   "emotion": "gentle, worried frown with kind eyes (not angry)",
+   "props": []
+  },
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "right foreground, standing, turned half away from Daichi",
+   "action": "hugs one basketball against his chest with both arms, his shoulder turned toward Daichi",
+   "emotion": "pouting, eyes on the floor",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "AIKO",
+   "ref": false,
+   "face_visible": false,
+   "where": "far background, in the open double door, framed in the gap between Daichi and Kota",
+   "action": "walks out through the door, seen from behind, small and far away; high ponytail with a big bow, team T-shirt and shorts",
+   "emotion": "quiet, head lowered",
+   "props": []
+  },
+  {
+   "id": "SHO",
+   "ref": false,
+   "face_visible": false,
+   "where": "far background, walking beside Aiko in the open double door",
+   "action": "walks out through the door, seen from behind, the smallest far figure, one floppy messy tuft and a small towel hanging around his neck, team T-shirt and shorts",
+   "emotion": "quiet, head lowered",
+   "props": [
+    "towel"
+   ]
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 4,
+  "max": 4
+ },
+ "props": {
+  "basketball": 1,
+  "double door": 1,
+  "towel": 1
+ },
+ "setting": "school gym after practice: a long stretch of empty wooden floor, an open double door in the far wall",
+ "camera": {
+  "shot": "wide",
+  "angle": "eye-level"
+ },
+ "idea": "the two friends leaving are framed exactly in the gap between tall Daichi and small Kota, and Kota hugs the ball like a shield with his shoulder turned to his teammate",
+ "reality": [
+  "Daichi is a full head taller and clearly broader than Kota; the ball is about as wide as Kota's head",
+  "the two far children are small only because they are far away; their feet stand on the same floor at the door, both in the team T-shirts like everyone at practice",
+  "the far small boy has a bare messy tuft and a towel round his neck, so he cannot be read as a second Kota (no sweatband, no wristbands)"
+ ],
+ "check_notes": [
+  "Dropped the master's 'ball cart by the wall': a cart full of balls breaks the 'exactly one basketball' count and is a texture field.",
+  "Sho seen far from behind is Kota's height with spiky hair in the same jersey: clone risk (law 4). Gave him a floppy tuft and an after-practice towel round his neck as a distinct silhouette.",
+  "Far children had no clothing in the draft prompt (no refs for them): added team T-shirts and shorts for outfit continuity.",
+  "Daichi's crew cut stated as smooth and rounded (lesson 10) so it does not turn spiky; 'kind eyes' keeps the frown gentle.",
+  "Kenta is not in the picture and is not mentioned; 'everyone walks away' is carried by the two back views plus the empty floor."
+ ],
+ "prompt_scene": "Wide eye-level view of exactly four children in a quiet school gym after practice: a long empty wooden floor, an open double door in the far wall. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth, from image 1, a full head taller than the small boy, rests his open right hand on his chest and looks down at him with kind eyes and a gentle, worried frown. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 2, turns half away, hugs one basketball to his chest with both arms and pouts at the floor. Far away in the door, in the gap between them, a ponytailed girl with a big bow and a tiny boy with a floppy tuft and a towel round his neck, both in team T-shirts, walk out with lowered heads, seen from behind. Exactly four children are in the picture."
+}

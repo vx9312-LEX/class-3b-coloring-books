@@ -1,0 +1,75 @@
+{
+ "n": 14,
+ "text": [
+  "Kota shares his secret lightning dribble with everyone.",
+  "Soon even Daichi can bounce the ball between his legs!"
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "Big Daichi bounces the ball between his legs with his tongue out while small Kota crouches beside him and coaches him proudly, and two friends far behind clap and laugh.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "left, beside Daichi, crouching lower than him",
+   "action": "crouches low with both fists pumped, coaching",
+   "emotion": "proud grin",
+   "props": []
+  },
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI_J",
+   "face_visible": true,
+   "where": "centre, the biggest figure",
+   "action": "stands with feet wide apart and knees bent, bouncing the one basketball on the floor between his legs with his right hand, left arm out for balance",
+   "emotion": "tongue out in concentration",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "AIKO",
+   "ref": false,
+   "face_visible": false,
+   "where": "far behind at the right, small",
+   "action": "claps her hands",
+   "emotion": "happy",
+   "props": []
+  },
+  {
+   "id": "KENTA",
+   "ref": false,
+   "face_visible": false,
+   "where": "far behind at the right, small, beside Aiko",
+   "action": "laughs with one fist up",
+   "emotion": "laughing",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 4,
+  "max": 4
+ },
+ "props": {
+  "basketball": 1,
+  "training cone": 3
+ },
+ "setting": "school gym floor seen from knee height: wide floorboards with painted lines, three striped training cones, wall bars far behind",
+ "camera": {
+  "shot": "full",
+  "angle": "low"
+ },
+ "idea": "Daichi's wide legs make a bridge and the ball's zig-zag bounce path under it is the lightning bolt of page 2, now belonging to a friend, while the smallest player crouches even lower as the coach",
+ "reality": [
+  "the ball is about one child-head wide and sits low between Daichi's bent knees, under his right hand, with both of his feet flat on the floor",
+  "Kota, crouching, is clearly lower than Daichi's head; the two far friends are much smaller because they stand far back on the same floor",
+  "there is only one ball on the page; all four wear the star team T-shirts"
+ ],
+ "prompt_scene": "Low view from knee height across a school gym floor with painted lines and three striped cones, wall bars far behind; four children. In the middle, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 2, stands feet wide, knees bent, tongue out, bouncing one basketball between his legs; a zig-zag line like a lightning bolt marks the ball's path. At the left, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, crouches lower, both fists pumped, grinning proudly. Far behind, Aiko, a girl with a high ponytail and big bow, claps, and Kenta, a boy with swept-back spiky hair, laughs with one fist up. Exactly four children are in the picture."
+}

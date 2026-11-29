@@ -32,7 +32,7 @@ Read from the raw Book 2 images on 2026-11-29; "(log)" = also in `book2/pages/qc
 | 02 | outdoor court | floor lines; a hoop cut by the page edge with no pole; volleyball-pattern ball (log) | wrong ball; hoop construction 1 |
 | 03 | school yard | nothing: ten figures on white (log: no background) | accidental B0; the prompt gave the place six words |
 | 06 | gym | a rim on a slab with a black bar (log); no floor, no wall | hoop construction 2; no gym |
-| 08 | court at sunset | hoop on a pole with a strut, fence, trees, clouds, a sun disc filling the page, ten extra children (log: crowd) | "empty" place populated; rim about 1.4 child heights; hoop construction 3 |
+| 08 | court at sunset | hoop on a pole with a strut, fence, trees, clouds, a sun disc filling the page, ten extra children (log: crowd, caused by a boilerplate "other classmates" sentence) | "empty" place populated; rim about 1.4 child heights; hoop construction 3 |
 | 09 | bench by the court | backless plank bench, a mesh fence band right behind both heads, trees | fence = texture field at head height |
 | 10 | the same bench | a bench with a backrest; no fence, no hoop; large arcs (log: odd arch shapes) | landmark lost, bench redesigned, "sunset" turned into arcs |
 | 12 | gym | a rim under a net canopy, one floor arc | hoop construction 4; no gym |

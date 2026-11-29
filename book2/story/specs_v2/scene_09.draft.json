@@ -1,0 +1,60 @@
+{
+ "n": 9,
+ "text": [
+  "Aiko sits down next to Kota. \"Can I listen?\" she asks.",
+  "\"At my old school, they said I was too small,\" Kota says softly."
+ ],
+ "route": "klein",
+ "outfit": "school",
+ "story_sentence": "Kota sits sad hugging his basketball while Aiko sits beside him and listens kindly.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA",
+   "face_visible": true,
+   "where": "right side of the bench",
+   "action": "hugs the basketball on his lap with both arms, feet dangling above the ground",
+   "emotion": "sad, head lowered, eyes down",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "AIKO",
+   "ref": "AIKO",
+   "face_visible": true,
+   "where": "left side of the bench, turned toward him",
+   "action": "holds a small closed notebook on her knees",
+   "emotion": "gentle, listening smile",
+   "props": [
+    "notebook"
+   ]
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 2,
+  "max": 2
+ },
+ "props": {
+  "basketball": 1,
+  "notebook": 1,
+  "bench": 1
+ },
+ "setting": "wooden bench beside the outdoor school court at sunset, chain fence and treetops behind, low sun",
+ "camera": {
+  "shot": "medium",
+  "angle": "eye-level"
+ },
+ "idea": "the low sun sits between the two heads like a shared lamp, and Kota's feet dangle because the bench is too big for him",
+ "reality": [
+  "Kota's feet do not reach the ground",
+  "Aiko's knees and face point toward Kota",
+  "both sit on the bench seat"
+ ],
+ "prompt_scene": "Two children sit side by side on a wooden bench beside an outdoor basketball court at sunset, a chain fence and treetops behind, a big low sun in the sky between their heads. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, hugs one basketball on his lap with both arms, head lowered, eyes down, sad, his feet dangling above the ground. On the left, Aiko, the girl with the high ponytail tied with a big bow from image 2, sits turned toward him with a small closed notebook on her knees and a gentle listening smile. The boy holds the ball, the girl holds the notebook. Exactly two children are in the picture."
+}

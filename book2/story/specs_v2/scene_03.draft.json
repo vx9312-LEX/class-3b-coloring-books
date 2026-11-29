@@ -1,0 +1,144 @@
+{
+ "n": 3,
+ "text": [
+  "Everyone cheers, \"Super Kota! Super Kota!\"",
+  "Kota spins the ball on one finger and laughs."
+ ],
+ "route": "composite",
+ "outfit": "school",
+ "story_sentence": "Kota spins the basketball on one finger and laughs while his classmates cheer for him.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA",
+   "face_visible": true,
+   "where": "centre front",
+   "action": "spins one basketball on the tip of his raised right index finger, left hand on his hip",
+   "emotion": "laughing",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "SHO",
+   "ref": "SHO",
+   "face_visible": true,
+   "where": "left, behind Kota",
+   "action": "jumps with both arms up, cheering",
+   "emotion": "thrilled",
+   "props": []
+  },
+  {
+   "id": "NANA",
+   "ref": "NANA",
+   "face_visible": true,
+   "where": "left, behind Kota",
+   "action": "claps her hands",
+   "emotion": "laughing",
+   "props": []
+  },
+  {
+   "id": "KENTA",
+   "ref": "KENTA",
+   "face_visible": true,
+   "where": "right, behind Kota",
+   "action": "raises one fist in the air",
+   "emotion": "cheering",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": "AIKO",
+   "face_visible": true,
+   "where": "right, behind Kota",
+   "action": "claps with both hands",
+   "emotion": "happy",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 5,
+  "max": 5
+ },
+ "props": {
+  "basketball": 1
+ },
+ "setting": "school yard in spring: open flat ground, a big leafy tree at the left edge, a low fence and the school building with large windows behind, two small clouds",
+ "camera": {
+  "shot": "full",
+  "angle": "eye-level"
+ },
+ "idea": "the spinning ball sits at the very top of the picture like a little planet, with four friends looking up at it from both sides",
+ "reality": [
+  "all five stand on the same ground; the friends behind are a little smaller and higher on the page, and Sho is no taller than Nana",
+  "everyone's eyes go up to the spinning ball; the ball is about one child-head wide and balanced on a fingertip",
+  "Sho's jump is low and safe, with a small oval shadow outline under his feet"
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "prompt": "An empty school yard on a sunny spring day, seen at eye level, with no people and no animals anywhere. Open flat ground fills the front half of the picture, plain and smooth. A big leafy tree stands at the left edge, its crown drawn as a few large rounded shapes. Behind the yard runs a low fence, and behind the fence stands a friendly school building with large windows. Two small clouds float in the sky. The yard is empty and quiet.",
+   "people": 0
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA"
+   ],
+   "prompt": "Exactly one child on a plain white background, full body, seen at eye level: Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in his school uniform. He stands with his feet apart and spins one basketball on the tip of the index finger of his raised right hand, high above his head; his left hand rests on his hip. Two short curved spin lines, drawn as open outlines, circle the ball. He laughs with his mouth open, looking up at the ball.",
+   "people": 1
+  },
+  {
+   "id": "sho_nana",
+   "kind": "figure",
+   "refs": [
+    "SHO",
+    "NANA"
+   ],
+   "prompt": "Exactly two children side by side on a plain white background, full body, both looking up to the right, in their school uniforms. On the left, Sho, the smallest boy, with one tall tuft of messy hair and a cardigan tied around his waist from image 1, jumps a little off the ground with both arms raised and cheers, his face thrilled; a small oval shadow outline lies under his feet. On the right, Nana, the girl with wavy shoulder-length hair, a wide hairband and freckles from image 2, stands and claps her hands, laughing; she is a little taller than Sho.",
+   "people": 2
+  },
+  {
+   "id": "kenta_aiko",
+   "kind": "figure",
+   "refs": [
+    "KENTA",
+    "AIKO"
+   ],
+   "prompt": "Exactly two children side by side on a plain white background, full body, both looking up to the left, in their school uniforms. On the left, Aiko, the girl with the high ponytail tied with a big bow from image 2, stands and claps with both hands, smiling happily. On the right, Kenta, the boy with swept-back spiky hair and a pencil behind his ear from image 1, stands with one fist raised high in the air and cheers with his mouth open. The two are the same height and stand close together.",
+   "people": 2
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "sho_nana",
+   "x": 0.02,
+   "y": 0.34,
+   "h": 0.5
+  },
+  {
+   "layer": "kenta_aiko",
+   "x": 0.62,
+   "y": 0.34,
+   "h": 0.5
+  },
+  {
+   "layer": "kota",
+   "x": 0.3,
+   "y": 0.2,
+   "h": 0.74
+  }
+ ],
+ "prompt_scene": ""
+}

@@ -1,0 +1,68 @@
+{
+ "n": 9,
+ "text": [
+  "Aiko sits down next to Kota. \"Can I listen?\" she asks.",
+  "\"At my old school, they said I was too small,\" Kota says softly."
+ ],
+ "route": "klein",
+ "outfit": "school",
+ "story_sentence": "Kota sits sad hugging his basketball and speaks softly while Aiko sits beside him on the bench and listens kindly.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA",
+   "face_visible": true,
+   "where": "right side of the bench",
+   "action": "hugs the basketball on his lap with both arms, speaking softly, his feet dangling above the ground",
+   "emotion": "sad, head lowered, eyes down, mouth a little open",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "AIKO",
+   "ref": "AIKO",
+   "face_visible": true,
+   "where": "left side of the bench, a little apart from Kota, turned toward him",
+   "action": "holds a small closed notebook with a plain blank cover on her knees with both hands, her feet resting on the ground",
+   "emotion": "gentle, listening smile, eyes on Kota",
+   "props": [
+    "notebook"
+   ]
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 2,
+  "max": 2
+ },
+ "props": {
+  "basketball": 1,
+  "notebook": 1,
+  "bench": 1,
+  "sun": 1
+ },
+ "setting": "wooden bench beside the outdoor school court at sunset, a tall wire fence drawn as a few big open squares and two rounded treetops behind, big low sun",
+ "camera": {
+  "shot": "full",
+  "angle": "eye-level"
+ },
+ "idea": "the low sun sits between the two heads like a shared lamp, and Kota's feet dangle above the ground while taller Aiko's feet rest on it, because the bench is too big for him",
+ "reality": [
+  "Kota's feet do not reach the ground; Aiko, taller, rests her feet on it",
+  "Aiko's knees and face point toward Kota; she looks at him, he looks down at the ball",
+  "both sit on the same bench seat, a small gap between them where the sun shows"
+ ],
+ "check_notes": [
+  "Shot changed from medium to full: a medium shot crops at the waist, so the dangling feet in the idea line could never be seen. Page 10 is full over-shoulder, so the angle still changes; Kota's pose changes too (head down hugging the ball here, looking up with a rising hand on 10).",
+  "Kota now speaks softly (mouth a little open) so the second story line, his confession, is readable, not only Aiko's question.",
+  "Notebook given a plain blank cover (no lettering on a text-bearing prop, lesson 15).",
+  "Aiko's feet on the ground versus Kota's dangling ones makes the 'too small' line visible and true to their heights.",
+  "Chain fence and treetops simplified to big open squares and two rounded crowns (no texture fields)."
+ ],
+ "prompt_scene": "Full view at eye level of two children sitting a little apart on one wooden bench beside an outdoor school basketball court at sunset; behind them a tall wire fence drawn as a few big open squares, two rounded treetops, and a big low sun drawn as an outline circle exactly between their two heads. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, hugs one basketball on his lap with both arms, head lowered, eyes down, sad, speaking softly; his feet dangle above the ground. On the left, Aiko, the girl with the high ponytail tied with a big bow from image 2, sits turned toward him with her feet resting on the ground, a small closed notebook with a plain blank cover on her knees, and listens with a gentle smile. The boy holds the ball, the girl holds the notebook. Exactly two children are in the picture."
+}

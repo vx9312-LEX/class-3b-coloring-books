@@ -1,0 +1,168 @@
+{
+ "n": 23,
+ "text": [
+  "The buzzer sounds. The ball spins, spins... and drops in!",
+  "It's a tie! Both teams laugh and cheer together."
+ ],
+ "route": "composite",
+ "outfit": "jersey",
+ "story_sentence": "The ball drops through the net as the game ends in a tie, and players of both teams celebrate together under the hoop: Sho leaps with joy, Kota runs to him, big Daichi lifts little Pip, and Mina and Kenta high-five.",
+ "named": [
+  {
+   "id": "SHO",
+   "ref": "SHO_J",
+   "face_visible": true,
+   "where": "centre, under the hoop, the highest person on the page",
+   "action": "leaps with both fists raised above his head and knees tucked up",
+   "emotion": "pure joy, gap-tooth shout",
+   "props": []
+  },
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "centre front, just below Sho",
+   "action": "runs in toward Sho with both arms thrown wide open",
+   "emotion": "laughing, eyes shining",
+   "props": []
+  },
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI_J",
+   "face_visible": true,
+   "where": "left, standing on the floor",
+   "action": "lifts Pip a little off the floor with both hands under Pip's arms, in front of his chest",
+   "emotion": "big laugh",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": "PIP",
+   "face_visible": true,
+   "where": "left, held up in front of Daichi, his sneakers just above the floor",
+   "action": "kicks his feet happily with both hands resting on Daichi's forearms",
+   "emotion": "laughing, cheeks round",
+   "props": []
+  },
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "right, the outer one",
+   "action": "jumps and swings her open right palm toward Kenta's",
+   "emotion": "delighted grin",
+   "props": []
+  },
+  {
+   "id": "KENTA",
+   "ref": "KENTA_J",
+   "face_visible": true,
+   "where": "right, nearer the centre, facing Mina",
+   "action": "jumps and swings his open right palm up toward Mina's, the two palms about to meet",
+   "emotion": "cheering, mouth wide open",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 6,
+  "max": 6
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "pennant string": 1
+ },
+ "setting": "under the gym hoop seen from low down, the same view as page 12: backboard, rim and net at the top centre with the one ball dropping through inside a star-burst outline, a pennant string of plain triangle flags across the wall, one floor line",
+ "camera": {
+  "shot": "full",
+  "angle": "low"
+ },
+ "idea": "the hoop-from-below of Sho's first basket (page 12) again, but now star and wave jerseys are mixed under it - the giant of one team lifts the tiniest player of the other, a high-five crosses the team line - so nobody can tell who won",
+ "reality": [
+  "nobody reaches the rim: Sho's fists stay well below it; Daichi lifts Pip only a little, his sneakers a hand-width above the floor, held safely under the arms",
+  "heights stay true: Daichi a full head taller than Kota, Mina taller than Kenta, Kota and Sho scaled to the same body size, Pip the smallest of all; jumpers get small oval shadow outlines added in code",
+  "star-outline T-shirts on Kota, Sho, Kenta and Daichi, three-curved-line wave T-shirts on Mina and Pip; exactly one ball, inside the net"
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "The inside of a school gym seen from low down near the floor, looking up. At the top centre a backboard drawn as outlines with a rim and a net with big open holes, and one basketball dropping through the net inside a big star-burst of plain open strokes. A string of small plain triangle pennant flags across the wall, one painted floor line low in the picture, and wide quiet floor and wall. The gym is empty, with no people."
+  },
+  {
+   "id": "sho",
+   "kind": "figure",
+   "refs": [
+    "SHO_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper: Sho, the smallest boy, with one tall tuft of messy hair from image 1, in a team T-shirt with a simple five-pointed star outline, shorts, knee socks and sneakers, leaps high in the air with both fists raised above his head and his knees tucked up, mouth wide open in a gap-tooth shout of joy, eyes looking up. Full body, black ink outlines only."
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper: Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a team T-shirt with a simple five-pointed star outline, shorts, knee socks and sneakers, with a wristband on each wrist drawn as outlines, runs forward with one foot lifted behind him and both arms thrown wide open, laughing with his mouth open and looking up. Full body, black ink outlines only."
+  },
+  {
+   "id": "daichi_pip",
+   "kind": "figure",
+   "refs": [
+    "DAICHI_J",
+    "PIP"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children on plain white paper. Daichi, the tallest and broadest boy, with a short smooth rounded crew cut that is not spiky, from image 1, in a team T-shirt with a simple five-pointed star outline and shorts, stands with his knees bent and lifts the small boy a little off the floor with both hands under his arms, laughing. In front of him, Pip, the smallest boy, with short messy hair and round cheeks from image 2, in a team T-shirt with three curved wave lines drawn as outlines, rests both hands on the big boy's forearms and kicks his sneakers a hand-width above the floor, laughing. Full bodies, black ink outlines only."
+  },
+  {
+   "id": "mina_kenta",
+   "kind": "figure",
+   "refs": [
+    "MINA",
+    "KENTA_J"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children on plain white paper, facing each other in a happy jump. On the right, Mina, the tall girl with long straight loose hair from image 1, in a team T-shirt with three curved wave lines drawn as outlines and shorts, swings her open right palm up toward the boy, grinning. On the left, Kenta, the boy with swept-back spiky hair from image 2, in a team T-shirt with a simple five-pointed star outline and shorts, swings his open right palm up toward hers, cheering; their two palms are about to meet between them, with a small burst of five plain open strokes. Full bodies, black ink outlines only."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "daichi_pip",
+   "x": 0.0,
+   "y": 0.46,
+   "h": 0.46
+  },
+  {
+   "layer": "mina_kenta",
+   "x": 0.54,
+   "y": 0.38,
+   "h": 0.46
+  },
+  {
+   "layer": "sho",
+   "x": 0.38,
+   "y": 0.22,
+   "h": 0.34
+  },
+  {
+   "layer": "kota",
+   "x": 0.33,
+   "y": 0.54,
+   "h": 0.4
+  }
+ ],
+ "prompt_scene": ""
+}

@@ -5,32 +5,43 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 | Level | File | Topic | Read this when | Rules | Lines |
 |---|---|---|---|---|---|
 | 1 | [01-drawing-foundations.md](references/01-drawing-foundations.md) | Drawing Foundations for Anime/Manga (line, form, proportion, perspective) | you need to describe a figure correctly in a prompt, judge whether a generated drawing is "well drawn", or decide which fundamental a failed image is breaking. | 15 | 269 |
-| 1 | [20-research-and-source-hubs.md](references/20-research-and-source-hubs.md) | Research Playbook and Source Hubs | you need to find a tool, model, workflow or technique you do not already have a rule for, or you suspect a rule in this skill is out of date. | 15 | 290 |
+| 1 | [20-research-and-source-hubs.md](references/20-research-and-source-hubs.md) | Research Playbook and Source Hubs | you need to find a tool, model, workflow or technique you do not already have a rule for, or you suspect a rule in this skill is out of date. | 15 | 302 |
 | 2 | [02-faces-eyes-hair-expressions.md](references/02-faces-eyes-hair-expressions.md) | Anime Faces: Head, Eyes, Hair, Expressions | you are designing a character's head, writing the face/hair part of a prompt, choosing an expression for a scene, or a generated face/hairstyle looks wrong and you need the name of the defect and its fix. | 14 | 277 |
 | 3 | [03-hands-poses-action.md](references/03-hands-poses-action.md) | Hands, Poses, Action, Interactions, Camera Angles and Motion Effects | a page needs a character doing something (not just standing), two characters touching or exchanging an object, a non-eye-level camera, or manga motion effects, and you must decide the pose, the prompt wording and the QC checks. | 17 | 249 |
 | 3 | [04-character-design-and-casts.md](references/04-character-design-and-casts.md) | Character Design and Casts an AI Model Will Not Confuse | you are inventing a character, writing or fixing a character description for prompts, planning a cast for a book, building a reference sheet, or a page came back with swapped/merged/duplicated characters. | 15 | 243 |
+| 3 | [21-clothing-costume-and-drapery.md](references/21-clothing-costume-and-drapery.md) | Clothing, Costume and Drapery (what characters wear and how to keep it right) | a character needs clothes (new design, new outfit, team kit, festival or fantasy costume), a page came back in the wrong outfit or with a leaked garment, black shoes, a letter-like emblem or scribbly folds, or you are filling the `outfit` part of a page spec. | 18 | 296 |
+| 3 | [22-animals-mascots-and-creatures.md](references/22-animals-mascots-and-creatures.md) | Animals, Mascots and Creatures (non-human characters that stay the same on every page) | a page, cast or cover includes any non-human character (pet, bird, mascot, fantasy creature, animal-eared child) and you must design it, write its block and spec counts, draw it small without losing it, or judge one that came back with the wrong legs, wings, species or size. | 20 | 328 |
 | 4 | [05-composition-and-visual-storytelling.md](references/05-composition-and-visual-storytelling.md) | Composition and Visual Storytelling for Single-Image Story Scenes | you are about to write the prompt for a story scene, plan the 30-scene shot list of a book, or judge whether a generated page "reads" at a glance. | 16 | 263 |
 | 4 | [06-anime-styles-old-and-modern.md](references/06-anime-styles-old-and-modern.md) | Anime and Manga Style Families (Old and Modern) - Describing Them Without Names | you must pick a visual style for a book or page, or turn "make it look like X era/genre" into a prompt that names no artist, studio or franchise. | 15 | 249 |
+| 4 | [18-backgrounds-locations-and-set-consistency.md](references/18-backgrounds-locations-and-set-consistency.md) | Backgrounds, Locations and Set Consistency (the place as a designed, reusable asset) | a place appears on more than one page, a composite page needs an empty plate whose horizon and scale fit separately drawn figures, or a page came back with no background, a changed hoop / ball / bench, people in an "empty" place or a landmark on the wrong side. | 16 | 296 |
 | 5 | [07-coloring-page-craft-and-print.md](references/07-coloring-page-craft-and-print.md) | Coloring-Page Craft and Print Production | you are about to prompt, clean, check or assemble black-and-white coloring pages for print, or a page "looks fine" but you need to prove it is colorable and printable. | 15 | 224 |
 | 5 | [08-colour-covers-and-thumbnails.md](references/08-colour-covers-and-thumbnails.md) | Colour Covers, Picture-Book Colour and Thumbnails | you are making or judging a colour front/back cover, colouring a line-art page, choosing a palette or fonts, or preparing colour art for 300 DPI print. | 15 | 270 |
 | 5 | [09-lessons-from-our-drawings.md](references/09-lessons-from-our-drawings.md) | Lessons From Our Own Drawings | before writing any scene or reference-sheet prompt, and when a generated page fails QC. | 18 | 108 |
 | 5 | [10-image-models-and-licences.md](references/10-image-models-and-licences.md) | Image Models and Licences (late 2026 landscape) | you must pick (or re-pick) an image model for a page, sheet or cover, or check whether a model's licence lets us sell the book. | 14 | 200 |
 | 5 | [11-prompting-playbook.md](references/11-prompting-playbook.md) | Prompting Playbook: Image Models, Model by Model | you are about to write or debug a prompt for any image model, or a page came back with the wrong number of people, swapped roles, leaked attributes or grey shading. | 16 | 263 |
 | 5 | [12-character-consistency-methods.md](references/12-character-consistency-methods.md) | Character Consistency Methods (same character on every page) | a character must look identical across many pages, a multi-character scene keeps failing (duplicates, swapped roles, mixed-up hair/clothes), or you are choosing between references, a LoRA, an adapter or compositing. | 15 | 234 |
-| 5 | [16-quality-control-and-failure-fixes.md](references/16-quality-control-and-failure-fixes.md) | Quality Control and Failure Fixes for Generated Art | a generated page, character sheet or cover has to be accepted, rejected or repaired, or when you are deciding which automated checks to add and how to log results so the next prompt is better. | 18 | 217 |
-| 5 | [17-scene-self-reading-gate.md](references/17-scene-self-reading-gate.md) | The Laws and the Scene Self-Reading Gate | BEFORE generating any page (to write its spec) and AFTER generating it (to decide pass / fix / redo). Nothing is approved, shown as finished, or put in a book without passing this gate. | 12 | 139 |
-| 6 | [13-control-pose-layout-inpainting.md](references/13-control-pose-layout-inpainting.md) | Controlling Layout and Fixing Errors (ControlNet, pose, regions, inpainting, outpainting) | a page has the wrong number of people, swapped roles, a bad hand/face, or the wrong shape, and you must decide whether to re-prompt, give the model a layout picture, composite in code, or repair a region. | 15 | 206 |
-| 6 | [14-lineart-cleanup-vector-upscale.md](references/14-lineart-cleanup-vector-upscale.md) | Line-art cleanup, extraction, vectorising and upscaling | a generated image is nearly right but has grey shading, colour, solid black fills, specks, broken or thin lines, or is too small, and you must turn it into a print-ready page without regenerating it. | 16 | 247 |
-| 6 | [15-drawing-with-code-svg.md](references/15-drawing-with-code-svg.md) | Drawing with Code: SVG, Bezier Construction and Code-Drawn Control Layouts | a page element is geometric or repeated (border, pattern, speed lines, title, simple prop, mascot, layout guide) and you are deciding whether to draw it with code instead of spending an image-model run on it. | 16 | 233 |
+| 5 | [16-quality-control-and-failure-fixes.md](references/16-quality-control-and-failure-fixes.md) | Quality Control and Failure Fixes for Generated Art | a generated page, character sheet or cover has to be accepted, rejected or repaired, or when you are deciding which automated checks to add and how to log results so the next prompt is better. | 18 | 220 |
+| 5 | [17-scene-self-reading-gate.md](references/17-scene-self-reading-gate.md) | The Laws and the Scene Self-Reading Gate | BEFORE generating any page (to write its spec) and AFTER generating it (to decide pass / fix / redo). Nothing is approved, shown as finished, or put in a book without passing this gate. | 12 | 143 |
+| 5 | [23-inference-settings-and-cpu-speed.md](references/23-inference-settings-and-cpu-speed.md) | Inference Settings and CPU Speed (every knob, where the minutes go, how to shorten a klein run) | you are about to queue klein jobs, choose a size, step count, quantisation or number of references, estimate how long a page will take, plan a batch or a speed experiment, or set size and quality on a hosted model. | 18 | 273 |
+| 6 | [13-control-pose-layout-inpainting.md](references/13-control-pose-layout-inpainting.md) | Controlling Layout and Fixing Errors (ControlNet, pose, regions, inpainting, outpainting) | a page has the wrong number of people, swapped roles, a bad hand/face, or the wrong shape, and you must decide whether to re-prompt, give the model a layout picture, composite in code, or repair a region. | 15 | 213 |
+| 6 | [14-lineart-cleanup-vector-upscale.md](references/14-lineart-cleanup-vector-upscale.md) | Line-art cleanup, extraction, vectorising and upscaling | a generated image is nearly right but has grey shading, colour, solid black fills, specks, broken or thin lines, or is too small, and you must turn it into a print-ready page without regenerating it. | 16 | 250 |
+| 6 | [15-drawing-with-code-svg.md](references/15-drawing-with-code-svg.md) | Drawing with Code: SVG, Bezier Construction and Code-Drawn Control Layouts | a page element is geometric or repeated (border, pattern, speed lines, title, simple prop, mascot, layout guide) and you are deciding whether to draw it with code instead of spending an image-model run on it. | 16 | 241 |
+| 6 | [19-manga-pages-panels-balloons-lettering.md](references/19-manga-pages-panels-balloons-lettering.md) | Manga Pages: Panels, Balloons, Lettering and Tone | the job is a page with more than one picture on it (manga, comic, 4-koma, webtoon strip, comic-style coloring page), or any page that needs balloons, captions or sound effects. | 15 | 270 |
+| 6 | [24-experiments-benchmarks-and-calibration.md](references/24-experiments-benchmarks-and-calibration.md) | Experiments, Benchmarks and Calibration (proving what works) | you are about to say that something "works" or "fails" (a prompt change, a model, an engine release, a setting, a threshold, a reviewer), to mark a rule [tested], to choose between two numbers that disagree, or to report progress to the owner. | 16 | 346 |
 
 ## Tags
 
 - **1-bit**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md, 15-drawing-with-code-svg.md
+- **180-degree rule**: 19-manga-pages-panels-balloons-lettering.md
 - **1980s**: 06-anime-styles-old-and-modern.md
 - **1990s**: 06-anime-styles-old-and-modern.md
 - **2000s**: 06-anime-styles-old-and-modern.md
 - **300 dpi**: 08-colour-covers-and-thumbnails.md
+- **3d set**: 18-backgrounds-locations-and-set-consistency.md
+- **4-koma**: 19-manga-pages-panels-balloons-lettering.md
 - **600 dpi**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md, 15-drawing-with-code-svg.md
+- **a/b test**: 18-backgrounds-locations-and-set-consistency.md, 21-clothing-costume-and-drapery.md, 24-experiments-benchmarks-and-calibration.md
+- **ablation**: 24-experiments-benchmarks-and-calibration.md
 - **accessories**: 02-faces-eyes-hair-expressions.md
 - **adult**: 01-drawing-foundations.md
 - **aesthetic score**: 16-quality-control-and-failure-fixes.md
@@ -39,9 +50,15 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **anatomy**: 01-drawing-foundations.md, 17-scene-self-reading-gate.md
 - **anima**: 10-image-models-and-licences.md
 - **animagine**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **animal counts**: 22-animals-mascots-and-creatures.md
+- **animal ears**: 22-animals-mascots-and-creatures.md
+- **animals**: 22-animals-mascots-and-creatures.md
+- **anthropomorphism ladder**: 22-animals-mascots-and-creatures.md
 - **apply**: 17-scene-self-reading-gate.md
 - **approval**: 17-scene-self-reading-gate.md
+- **arabic edition**: 19-manga-pages-panels-balloons-lettering.md
 - **arithmetic**: 17-scene-self-reading-gate.md
+- **assembler**: 19-manga-pages-panels-balloons-lettering.md
 - **attention couple**: 13-control-pose-layout-inpainting.md
 - **attribute binding**: 11-prompting-playbook.md
 - **attribute bleeding**: 09-lessons-from-our-drawings.md
@@ -49,38 +66,61 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **avatar generator**: 15-drawing-with-code-svg.md
 - **awesome list**: 20-research-and-source-hubs.md
 - **back cover**: 08-colour-covers-and-thumbnails.md
-- **background**: 05-composition-and-visual-storytelling.md
+- **background**: 05-composition-and-visual-storytelling.md, 18-backgrounds-locations-and-set-consistency.md
+- **backward knee**: 22-animals-mascots-and-creatures.md
+- **bags**: 21-clothing-costume-and-drapery.md
 - **barcode**: 08-colour-covers-and-thumbnails.md
-- **basketball**: 03-hands-poses-action.md
+- **basketball**: 03-hands-poses-action.md, 18-backgrounds-locations-and-set-consistency.md
+- **batch**: 23-inference-settings-and-cpu-speed.md
+- **bench**: 18-backgrounds-locations-and-set-consistency.md
+- **benchmark**: 24-experiments-benchmarks-and-calibration.md
 - **bezier**: 15-drawing-with-code-svg.md
 - **binarize**: 14-lineart-cleanup-vector-upscale.md
+- **bird**: 22-animals-mascots-and-creatures.md
 - **birds-eye**: 03-hands-poses-action.md
 - **blank back**: 07-coloring-page-craft-and-print.md
 - **bleed-through**: 07-coloring-page-craft-and-print.md
+- **blender**: 18-backgrounds-locations-and-set-consistency.md
 - **blind read-back**: 17-scene-self-reading-gate.md
+- **body language**: 22-animals-mascots-and-creatures.md
 - **boilerplate**: 09-lessons-from-our-drawings.md
 - **border**: 15-drawing-with-code-svg.md
 - **bounding box**: 13-control-pose-layout-inpainting.md
+- **bubble detection**: 19-manga-pages-panels-balloons-lettering.md
+- **bucket fill**: 24-experiments-benchmarks-and-calibration.md
+- **caching**: 23-inference-settings-and-cpu-speed.md
+- **calibration**: 24-experiments-benchmarks-and-calibration.md
 - **camera angle**: 01-drawing-foundations.md, 03-hands-poses-action.md, 05-composition-and-visual-storytelling.md
+- **camera height**: 18-backgrounds-locations-and-set-consistency.md
 - **canny**: 13-control-pose-layout-inpainting.md
-- **caption**: 05-composition-and-visual-storytelling.md
+- **canvas**: 23-inference-settings-and-cpu-speed.md
+- **caption**: 05-composition-and-visual-storytelling.md, 19-manga-pages-panels-balloons-lettering.md
 - **cast**: 04-character-design-and-casts.md
 - **cast readability**: 02-faces-eyes-hair-expressions.md
+- **cat**: 22-animals-mascots-and-creatures.md
+- **cc0**: 18-backgrounds-locations-and-set-consistency.md
 - **ccip**: 16-quality-control-and-failure-fixes.md
 - **cel shading**: 08-colour-covers-and-thumbnails.md
+- **cfg**: 23-inference-settings-and-cpu-speed.md
 - **character**: 12-character-consistency-methods.md
 - **character count**: 05-composition-and-visual-storytelling.md
 - **character design**: 04-character-design-and-casts.md
 - **chat2svg**: 15-drawing-with-code-svg.md
 - **checklist**: 16-quality-control-and-failure-fixes.md
 - **chibi**: 01-drawing-foundations.md, 06-anime-styles-old-and-modern.md, 15-drawing-with-code-svg.md
+- **chibi animal**: 22-animals-mascots-and-creatures.md
 - **child**: 01-drawing-foundations.md
 - **child safety**: 16-quality-control-and-failure-fixes.md
 - **children**: 04-character-design-and-casts.md
+- **classroom**: 18-backgrounds-locations-and-set-consistency.md
 - **cleanup**: 14-lineart-cleanup-vector-upscale.md
 - **clip**: 12-character-consistency-methods.md, 16-quality-control-and-failure-fixes.md
 - **clones**: 17-scene-self-reading-gate.md
 - **closed regions**: 07-coloring-page-craft-and-print.md
+- **clothes**: 21-clothing-costume-and-drapery.md
+- **clothing**: 21-clothing-costume-and-drapery.md
+- **clothing line**: 21-clothing-costume-and-drapery.md
+- **clouds**: 18-backgrounds-locations-and-set-consistency.md
 - **cmyk**: 08-colour-covers-and-thumbnails.md
 - **code drawing**: 15-drawing-with-code-svg.md
 - **code-drawn sketch**: 13-control-pose-layout-inpainting.md
@@ -93,43 +133,76 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **colour**: 08-colour-covers-and-thumbnails.md
 - **colourisation**: 08-colour-covers-and-thumbnails.md
 - **comfyui**: 20-research-and-source-hubs.md
+- **comic font**: 19-manga-pages-panels-balloons-lettering.md
+- **comic page**: 19-manga-pages-panels-balloons-lettering.md
 - **commercial use**: 10-image-models-and-licences.md
-- **composite**: 13-control-pose-layout-inpainting.md
+- **composite**: 13-control-pose-layout-inpainting.md, 18-backgrounds-locations-and-set-consistency.md
 - **compositing**: 12-character-consistency-methods.md
 - **composition**: 05-composition-and-visual-storytelling.md
+- **conflict**: 24-experiments-benchmarks-and-calibration.md
+- **confound**: 24-experiments-benchmarks-and-calibration.md
 - **consistency**: 12-character-consistency-methods.md
 - **construction**: 01-drawing-foundations.md
+- **contact sheet**: 24-experiments-benchmarks-and-calibration.md
+- **continuity**: 19-manga-pages-panels-balloons-lettering.md, 21-clothing-costume-and-drapery.md
 - **contrapposto**: 03-hands-poses-action.md
 - **control image**: 15-drawing-with-code-svg.md
 - **controlnet**: 13-control-pose-layout-inpainting.md
+- **corridor**: 18-backgrounds-locations-and-set-consistency.md
+- **costume**: 21-clothing-costume-and-drapery.md
 - **counting**: 11-prompting-playbook.md
 - **counts**: 17-scene-self-reading-gate.md
+- **court**: 18-backgrounds-locations-and-set-consistency.md
 - **cover**: 08-colour-covers-and-thumbnails.md, 11-prompting-playbook.md
 - **cpu**: 10-image-models-and-licences.md, 13-control-pose-layout-inpainting.md
+- **cpu runner**: 23-inference-settings-and-cpu-speed.md
 - **creativity**: 17-scene-self-reading-gate.md
+- **creature**: 22-animals-mascots-and-creatures.md
+- **creature sheet**: 22-animals-mascots-and-creatures.md
+- **crop**: 24-experiments-benchmarks-and-calibration.md
 - **crowd**: 17-scene-self-reading-gate.md
 - **danbooru tags**: 06-anime-styles-old-and-modern.md
 - **decision table**: 10-image-models-and-licences.md
 - **depth**: 13-control-pose-layout-inpainting.md
+- **desk**: 18-backgrounds-locations-and-set-consistency.md
 - **despeckle**: 14-lineart-cleanup-vector-upscale.md
 - **detect**: 17-scene-self-reading-gate.md
 - **dgl**: 13-control-pose-layout-inpainting.md
+- **diaper fold**: 21-clothing-costume-and-drapery.md
 - **dicebear**: 15-drawing-with-code-svg.md
 - **diffusion**: 20-research-and-source-hubs.md
+- **digitigrade**: 22-animals-mascots-and-creatures.md
 - **dino**: 12-character-consistency-methods.md, 16-quality-control-and-failure-fixes.md
+- **dog**: 22-animals-mascots-and-creatures.md
+- **dot eyes**: 22-animals-mascots-and-creatures.md
+- **dove**: 22-animals-mascots-and-creatures.md
+- **draft**: 23-inference-settings-and-cpu-speed.md
+- **dragon**: 22-animals-mascots-and-creatures.md
+- **drapery**: 21-clothing-costume-and-drapery.md
 - **drawsvg**: 15-drawing-with-code-svg.md
 - **dribble**: 03-hands-poses-action.md
+- **drop fold**: 21-clothing-costume-and-drapery.md
 - **duplicate character**: 16-quality-control-and-failure-fixes.md
 - **duplicates**: 04-character-design-and-casts.md, 09-lessons-from-our-drawings.md, 17-scene-self-reading-gate.md
 - **dynamic pose**: 03-hands-poses-action.md
+- **early abort**: 23-inference-settings-and-cpu-speed.md
+- **emblem**: 21-clothing-costume-and-drapery.md
+- **empty plate**: 18-backgrounds-locations-and-set-consistency.md
 - **esrgan**: 08-colour-covers-and-thumbnails.md
+- **evidence grade**: 24-experiments-benchmarks-and-calibration.md
+- **experiment**: 24-experiments-benchmarks-and-calibration.md
+- **experiments**: 23-inference-settings-and-cpu-speed.md
 - **expression**: 02-faces-eyes-hair-expressions.md
 - **expression sheet**: 04-character-design-and-casts.md
 - **extra fingers**: 03-hands-poses-action.md
+- **extra legs**: 22-animals-mascots-and-creatures.md
 - **extra people**: 13-control-pose-layout-inpainting.md, 16-quality-control-and-failure-fixes.md
 - **extras**: 17-scene-self-reading-gate.md
+- **eye level**: 18-backgrounds-locations-and-set-consistency.md
 - **eyebrows**: 02-faces-eyes-hair-expressions.md
+- **eyeline**: 19-manga-pages-panels-balloons-lettering.md
 - **eyes**: 02-faces-eyes-hair-expressions.md, 06-anime-styles-old-and-modern.md
+- **fabric weight**: 21-clothing-costume-and-drapery.md
 - **face**: 02-faces-eyes-hair-expressions.md
 - **face count**: 16-quality-control-and-failure-fixes.md
 - **face defects**: 02-faces-eyes-hair-expressions.md
@@ -138,49 +211,84 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **failure modes**: 03-hands-poses-action.md
 - **failure taxonomy**: 16-quality-control-and-failure-fixes.md
 - **failures**: 09-lessons-from-our-drawings.md
+- **false alarm**: 24-experiments-benchmarks-and-calibration.md
+- **fantasy costume**: 21-clothing-costume-and-drapery.md
+- **fantasy creature**: 22-animals-mascots-and-creatures.md
+- **feathers**: 22-animals-mascots-and-creatures.md
+- **festival**: 21-clothing-costume-and-drapery.md
+- **figma tool**: 23-inference-settings-and-cpu-speed.md
 - **fingers**: 03-hands-poses-action.md
+- **first-try pass rate**: 24-experiments-benchmarks-and-calibration.md
+- **fish**: 22-animals-mascots-and-creatures.md
+- **flash attention**: 23-inference-settings-and-cpu-speed.md
 - **flat design**: 06-anime-styles-old-and-modern.md
 - **flat fill**: 08-colour-covers-and-thumbnails.md
 - **flood fill**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md
+- **floor plan**: 18-backgrounds-locations-and-set-consistency.md
+- **flow shift**: 23-inference-settings-and-cpu-speed.md
 - **flux**: 10-image-models-and-licences.md, 20-research-and-source-hubs.md
 - **flux tools**: 13-control-pose-layout-inpainting.md
 - **flux.2**: 10-image-models-and-licences.md
 - **flux.3**: 10-image-models-and-licences.md
 - **flux2**: 11-prompting-playbook.md, 12-character-consistency-methods.md
-- **flux2 klein**: 09-lessons-from-our-drawings.md, 13-control-pose-layout-inpainting.md
+- **flux2 klein**: 09-lessons-from-our-drawings.md, 13-control-pose-layout-inpainting.md, 23-inference-settings-and-cpu-speed.md
+- **focal**: 18-backgrounds-locations-and-set-consistency.md
 - **focal point**: 05-composition-and-visual-storytelling.md
 - **focus lines**: 03-hands-poses-action.md
+- **folds**: 21-clothing-costume-and-drapery.md
 - **fonts**: 07-coloring-page-craft-and-print.md, 08-colour-covers-and-thumbnails.md
+- **foot line**: 18-backgrounds-locations-and-set-consistency.md
 - **foreground**: 05-composition-and-visual-storytelling.md
 - **foreshortening**: 01-drawing-foundations.md, 03-hands-poses-action.md
 - **frame**: 15-drawing-with-code-svg.md
+- **freestyle**: 18-backgrounds-locations-and-set-consistency.md
 - **freshness**: 20-research-and-source-hubs.md
 - **fundamentals**: 01-drawing-foundations.md
+- **fur**: 22-animals-mascots-and-creatures.md
 - **gap closing**: 14-lineart-cleanup-vector-upscale.md
 - **gaps**: 07-coloring-page-craft-and-print.md
 - **gate**: 17-scene-self-reading-gate.md
 - **gemini**: 09-lessons-from-our-drawings.md, 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **gemini settings**: 23-inference-settings-and-cpu-speed.md
 - **gesture**: 03-hands-poses-action.md
-- **gguf**: 10-image-models-and-licences.md
+- **gguf**: 10-image-models-and-licences.md, 23-inference-settings-and-cpu-speed.md
 - **github actions**: 10-image-models-and-licences.md
 - **github search**: 20-research-and-source-hubs.md
 - **gligen**: 13-control-pose-layout-inpainting.md
+- **gpl**: 18-backgrounds-locations-and-set-consistency.md
 - **gpt image**: 10-image-models-and-licences.md
+- **gpt image settings**: 23-inference-settings-and-cpu-speed.md
 - **gpt-image**: 11-prompting-playbook.md
 - **grey**: 07-coloring-page-craft-and-print.md
-- **gutter**: 07-coloring-page-craft-and-print.md
+- **guidance**: 23-inference-settings-and-cpu-speed.md
+- **gutter**: 07-coloring-page-craft-and-print.md, 19-manga-pages-panels-balloons-lettering.md
+- **gym**: 18-backgrounds-locations-and-set-consistency.md
+- **gym clothes**: 21-clothing-costume-and-drapery.md
 - **hair**: 02-faces-eyes-hair-expressions.md, 06-anime-styles-old-and-modern.md
 - **hair clumps**: 02-faces-eyes-hair-expressions.md
+- **half-lock**: 21-clothing-costume-and-drapery.md
+- **halftone**: 19-manga-pages-panels-balloons-lettering.md
 - **hands**: 01-drawing-foundations.md, 03-hands-poses-action.md, 13-control-pose-layout-inpainting.md
 - **handshake**: 03-hands-poses-action.md
 - **hatching**: 07-coloring-page-craft-and-print.md
+- **hats**: 21-clothing-costume-and-drapery.md
 - **head construction**: 02-faces-eyes-hair-expressions.md
 - **head ratio**: 06-anime-styles-old-and-modern.md
 - **head units**: 01-drawing-foundations.md
+- **headless**: 18-backgrounds-locations-and-set-consistency.md
+- **headscarf**: 21-clothing-costume-and-drapery.md
 - **hex**: 08-colour-covers-and-thumbnails.md
 - **high angle**: 03-hands-poses-action.md
 - **high-five**: 03-hands-poses-action.md
+- **hock**: 22-animals-mascots-and-creatures.md
+- **holding animals**: 22-animals-mascots-and-creatures.md
 - **hollow fills**: 14-lineart-cleanup-vector-upscale.md
+- **home**: 18-backgrounds-locations-and-set-consistency.md
+- **hoop**: 18-backgrounds-locations-and-set-consistency.md
+- **horizon**: 18-backgrounds-locations-and-set-consistency.md
+- **horse**: 22-animals-mascots-and-creatures.md
+- **house numbers**: 24-experiments-benchmarks-and-calibration.md
+- **house size**: 23-inference-settings-and-cpu-speed.md
 - **hubs**: 20-research-and-source-hubs.md
 - **hue**: 08-colour-covers-and-thumbnails.md
 - **hug**: 03-hands-poses-action.md
@@ -189,26 +297,40 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **illustrious**: 10-image-models-and-licences.md, 11-prompting-playbook.md
 - **img2img**: 13-control-pose-layout-inpainting.md
 - **impact burst**: 03-hands-poses-action.md
+- **inert fold**: 21-clothing-costume-and-drapery.md
+- **inference settings**: 23-inference-settings-and-cpu-speed.md
+- **inferred**: 24-experiments-benchmarks-and-calibration.md
 - **inpainting**: 13-control-pose-layout-inpainting.md
+- **insect**: 22-animals-mascots-and-creatures.md
+- **inspection protocol**: 24-experiments-benchmarks-and-calibration.md
 - **instantid**: 12-character-consistency-methods.md
 - **interaction**: 03-hands-poses-action.md
 - **ip-adapter**: 12-character-consistency-methods.md
+- **jersey**: 21-clothing-costume-and-drapery.md
+- **joints**: 22-animals-mascots-and-creatures.md
+- **jsonl**: 24-experiments-benchmarks-and-calibration.md
 - **jump shot**: 03-hands-poses-action.md
 - **jumping**: 03-hands-poses-action.md
 - **kaggle**: 10-image-models-and-licences.md
 - **kawaii**: 06-anime-styles-old-and-modern.md
 - **kdp**: 07-coloring-page-craft-and-print.md, 08-colour-covers-and-thumbnails.md
+- **kemonomimi**: 22-animals-mascots-and-creatures.md
 - **klein**: 10-image-models-and-licences.md, 11-prompting-playbook.md, 12-character-consistency-methods.md
 - **kodomo**: 06-anime-styles-old-and-modern.md
 - **kontext**: 10-image-models-and-licences.md, 12-character-consistency-methods.md
+- **laces**: 21-clothing-costume-and-drapery.md
+- **landmark**: 18-backgrounds-locations-and-set-consistency.md
 - **laws**: 17-scene-self-reading-gate.md
 - **layers**: 12-character-consistency-methods.md
 - **layout**: 13-control-pose-layout-inpainting.md, 15-drawing-with-code-svg.md
+- **layout json**: 19-manga-pages-panels-balloons-lettering.md
 - **leak**: 07-coloring-page-craft-and-print.md
+- **leaked garment**: 21-clothing-costume-and-drapery.md
 - **learned**: 17-scene-self-reading-gate.md
+- **legs**: 22-animals-mascots-and-creatures.md
 - **lesson card**: 17-scene-self-reading-gate.md
 - **lessons**: 09-lessons-from-our-drawings.md
-- **lettering**: 15-drawing-with-code-svg.md
+- **lettering**: 15-drawing-with-code-svg.md, 19-manga-pages-panels-balloons-lettering.md
 - **licence**: 10-image-models-and-licences.md, 14-lineart-cleanup-vector-upscale.md
 - **licence check**: 20-research-and-source-hubs.md
 - **licences**: 16-quality-control-and-failure-fixes.md
@@ -221,168 +343,281 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **lineart**: 13-control-pose-layout-inpainting.md, 14-lineart-cleanup-vector-upscale.md
 - **lineart_anime**: 13-control-pose-layout-inpainting.md
 - **llm svg**: 15-drawing-with-code-svg.md
-- **look-alike**: 04-character-design-and-casts.md, 16-quality-control-and-failure-fixes.md
+- **location**: 18-backgrounds-locations-and-set-consistency.md
+- **location bible**: 18-backgrounds-locations-and-set-consistency.md
+- **location sheet**: 18-backgrounds-locations-and-set-consistency.md
+- **look-alike**: 04-character-design-and-casts.md, 16-quality-control-and-failure-fixes.md, 22-animals-mascots-and-creatures.md
 - **lookalike**: 17-scene-self-reading-gate.md
 - **lora**: 12-character-consistency-methods.md
 - **low angle**: 03-hands-poses-action.md
+- **lpi**: 19-manga-pages-panels-balloons-lettering.md
+- **ltr**: 19-manga-pages-panels-balloons-lettering.md
 - **manga conventions**: 05-composition-and-visual-storytelling.md
+- **manga page**: 19-manga-pages-panels-balloons-lettering.md
 - **manhwa**: 06-anime-styles-old-and-modern.md
 - **manpu**: 02-faces-eyes-hair-expressions.md
 - **margins**: 07-coloring-page-craft-and-print.md
-- **mascot**: 06-anime-styles-old-and-modern.md
+- **mascot**: 06-anime-styles-old-and-modern.md, 22-animals-mascots-and-creatures.md
 - **matplotlib**: 15-drawing-with-code-svg.md
+- **matrix**: 23-inference-settings-and-cpu-speed.md
 - **midground**: 05-composition-and-visual-storytelling.md
+- **minutes per page**: 23-inference-settings-and-cpu-speed.md
+- **mirror**: 24-experiments-benchmarks-and-calibration.md
+- **miss rate**: 24-experiments-benchmarks-and-calibration.md
+- **mlsd**: 18-backgrounds-locations-and-set-consistency.md
+- **model cache**: 23-inference-settings-and-cpu-speed.md
 - **model sheet**: 04-character-design-and-casts.md
 - **model tracker**: 20-research-and-source-hubs.md
 - **models**: 10-image-models-and-licences.md
 - **modern anime**: 06-anime-styles-old-and-modern.md
+- **modesty**: 21-clothing-costume-and-drapery.md
+- **moire**: 19-manga-pages-panels-balloons-lettering.md
 - **motion effects**: 03-hands-poses-action.md
 - **mouth**: 02-faces-eyes-hair-expressions.md
 - **multi-character**: 09-lessons-from-our-drawings.md, 10-image-models-and-licences.md, 11-prompting-playbook.md
 - **multi-reference**: 12-character-consistency-methods.md
+- **name**: 19-manga-pages-panels-balloons-lettering.md
 - **nano banana**: 10-image-models-and-licences.md, 11-prompting-playbook.md
 - **natural language prompt**: 06-anime-styles-old-and-modern.md
-- **negative prompt**: 11-prompting-playbook.md
+- **negative prompt**: 11-prompting-playbook.md, 23-inference-settings-and-cpu-speed.md
 - **negative space**: 05-composition-and-visual-storytelling.md
 - **no-gpu**: 12-character-consistency-methods.md
 - **noobai**: 10-image-models-and-licences.md
 - **nsfw filter**: 16-quality-control-and-failure-fixes.md
 - **numbers**: 17-scene-self-reading-gate.md
+- **observed**: 24-experiments-benchmarks-and-calibration.md
 - **ocr**: 16-quality-control-and-failure-fixes.md
+- **olive**: 22-animals-mascots-and-creatures.md
 - **omnisvg**: 15-drawing-with-code-svg.md
+- **one-point**: 18-backgrounds-locations-and-set-consistency.md
+- **onomatopoeia**: 19-manga-pages-panels-balloons-lettering.md
 - **opencv**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md, 15-drawing-with-code-svg.md
 - **openpose**: 13-control-pose-layout-inpainting.md
-- **originality**: 04-character-design-and-casts.md
+- **originality**: 04-character-design-and-casts.md, 22-animals-mascots-and-creatures.md
+- **outfit**: 21-clothing-costume-and-drapery.md
+- **outfit id**: 21-clothing-costume-and-drapery.md
+- **outfit qc**: 21-clothing-costume-and-drapery.md
+- **outfit sheet**: 21-clothing-costume-and-drapery.md
 - **outpainting**: 13-control-pose-layout-inpainting.md
 - **over the shoulder**: 03-hands-poses-action.md
+- **overlay**: 24-experiments-benchmarks-and-calibration.md
+- **owner file**: 24-experiments-benchmarks-and-calibration.md
 - **pacing**: 05-composition-and-visual-storytelling.md
 - **page ratio**: 13-control-pose-layout-inpainting.md
-- **page turn**: 05-composition-and-visual-storytelling.md
+- **page turn**: 05-composition-and-visual-storytelling.md, 19-manga-pages-panels-balloons-lettering.md
 - **palette**: 08-colour-covers-and-thumbnails.md
+- **panel layout**: 19-manga-pages-panels-balloons-lettering.md
+- **panels**: 19-manga-pages-panels-balloons-lettering.md
 - **parametric face**: 15-drawing-with-code-svg.md
+- **park**: 18-backgrounds-locations-and-set-consistency.md
 - **pass**: 03-hands-poses-action.md
-- **pattern**: 15-drawing-with-code-svg.md
+- **pattern**: 15-drawing-with-code-svg.md, 21-clothing-costume-and-drapery.md
 - **pdf**: 07-coloring-page-craft-and-print.md
 - **perspective**: 01-drawing-foundations.md
+- **pet**: 22-animals-mascots-and-creatures.md
 - **physics**: 17-scene-self-reading-gate.md
 - **pillow**: 14-lineart-cleanup-vector-upscale.md, 15-drawing-with-code-svg.md
+- **pipe fold**: 21-clothing-costume-and-drapery.md
+- **placebo**: 24-experiments-benchmarks-and-calibration.md
+- **plaid**: 21-clothing-costume-and-drapery.md
+- **planted defect**: 24-experiments-benchmarks-and-calibration.md
+- **plate reuse**: 18-backgrounds-locations-and-set-consistency.md
+- **pleats**: 21-clothing-costume-and-drapery.md
 - **pose keypoints**: 16-quality-control-and-failure-fixes.md
+- **pose library**: 22-animals-mascots-and-creatures.md
 - **potrace**: 14-lineart-cleanup-vector-upscale.md
 - **practice ladder**: 01-drawing-foundations.md
+- **practice task**: 21-clothing-costume-and-drapery.md
+- **pre-registration**: 24-experiments-benchmarks-and-calibration.md
 - **preflight**: 07-coloring-page-craft-and-print.md
+- **preview**: 23-inference-settings-and-cpu-speed.md
 - **print-on-demand**: 08-colour-covers-and-thumbnails.md
 - **procedural**: 15-drawing-with-code-svg.md
+- **progress metrics**: 24-experiments-benchmarks-and-calibration.md
 - **prompt**: 11-prompting-playbook.md
 - **prompt anchor**: 12-character-consistency-methods.md
 - **prompt description**: 04-character-design-and-casts.md
+- **prompt hash**: 24-experiments-benchmarks-and-calibration.md
 - **prompt vocabulary**: 02-faces-eyes-hair-expressions.md
 - **prompt wording**: 03-hands-poses-action.md, 05-composition-and-visual-storytelling.md
 - **prompt words**: 01-drawing-foundations.md
 - **prompting**: 11-prompting-playbook.md
+- **prop sheet**: 18-backgrounds-locations-and-set-consistency.md
 - **proportions**: 01-drawing-foundations.md, 06-anime-styles-old-and-modern.md, 17-scene-self-reading-gate.md
 - **protocol**: 20-research-and-source-hubs.md
 - **pulid**: 12-character-consistency-methods.md
 - **pycairo**: 15-drawing-with-code-svg.md
-- **qc**: 07-coloring-page-craft-and-print.md, 09-lessons-from-our-drawings.md, 16-quality-control-and-failure-fixes.md
+- **q4_0**: 23-inference-settings-and-cpu-speed.md
+- **q8_0**: 23-inference-settings-and-cpu-speed.md
+- **qc**: 07-coloring-page-craft-and-print.md, 09-lessons-from-our-drawings.md, 16-quality-control-and-failure-fixes.md, 18-backgrounds-locations-and-set-consistency.md
 - **qc checklist**: 01-drawing-foundations.md
 - **qc log**: 16-quality-control-and-failure-fixes.md
+- **quadruped**: 22-animals-mascots-and-creatures.md
 - **qualifiers**: 20-research-and-source-hubs.md
 - **quality control**: 16-quality-control-and-failure-fixes.md
+- **quantisation**: 23-inference-settings-and-cpu-speed.md
+- **queue order**: 23-inference-settings-and-cpu-speed.md
 - **quiet space**: 05-composition-and-visual-storytelling.md
 - **qwen controlnet union**: 13-control-pose-layout-inpainting.md
 - **qwen-image**: 10-image-models-and-licences.md, 11-prompting-playbook.md
 - **qwen-image-edit**: 10-image-models-and-licences.md, 11-prompting-playbook.md, 12-character-consistency-methods.md
+- **rabbit**: 22-animals-mascots-and-creatures.md
 - **ranking**: 20-research-and-source-hubs.md
+- **reader calibration**: 24-experiments-benchmarks-and-calibration.md
+- **reading order**: 19-manga-pages-panels-balloons-lettering.md
 - **real life**: 17-scene-self-reading-gate.md
 - **real-esrgan**: 14-lineart-cleanup-vector-upscale.md
+- **reference cost**: 23-inference-settings-and-cpu-speed.md
+- **reference edit**: 21-clothing-costume-and-drapery.md
 - **reference editing**: 13-control-pose-layout-inpainting.md
 - **reference image**: 12-character-consistency-methods.md, 15-drawing-with-code-svg.md
 - **reference images**: 10-image-models-and-licences.md, 11-prompting-playbook.md
 - **reference sheets**: 09-lessons-from-our-drawings.md
 - **regional prompting**: 13-control-pose-layout-inpainting.md
 - **reportlab**: 07-coloring-page-craft-and-print.md, 15-drawing-with-code-svg.md
+- **reproducibility**: 23-inference-settings-and-cpu-speed.md
 - **research**: 20-research-and-source-hubs.md
+- **resolution**: 23-inference-settings-and-cpu-speed.md
 - **retro**: 06-anime-styles-old-and-modern.md
 - **review**: 17-scene-self-reading-gate.md
 - **rgb**: 08-colour-covers-and-thumbnails.md
+- **robe**: 21-clothing-costume-and-drapery.md
 - **role swap**: 03-hands-poses-action.md, 04-character-design-and-casts.md, 16-quality-control-and-failure-fixes.md
+- **rtl**: 19-manga-pages-panels-balloons-lettering.md
 - **rule of thirds**: 05-composition-and-visual-storytelling.md
+- **rule of three**: 24-experiments-benchmarks-and-calibration.md
+- **run log**: 23-inference-settings-and-cpu-speed.md
+- **runner lottery**: 23-inference-settings-and-cpu-speed.md
+- **runner variance**: 24-experiments-benchmarks-and-calibration.md
 - **running**: 03-hands-poses-action.md
+- **safety**: 21-clothing-costume-and-drapery.md
+- **sailor collar**: 21-clothing-costume-and-drapery.md
+- **sample size**: 24-experiments-benchmarks-and-calibration.md
+- **sampler**: 23-inference-settings-and-cpu-speed.md
+- **sampling**: 23-inference-settings-and-cpu-speed.md
 - **saturation**: 08-colour-covers-and-thumbnails.md
 - **scale**: 17-scene-self-reading-gate.md
+- **scale chain**: 18-backgrounds-locations-and-set-consistency.md
+- **scales**: 22-animals-mascots-and-creatures.md
 - **scene brief**: 05-composition-and-visual-storytelling.md
+- **scheduler**: 23-inference-settings-and-cpu-speed.md
+- **school uniform**: 21-clothing-costume-and-drapery.md
 - **scikit-image**: 14-lineart-cleanup-vector-upscale.md
 - **scoring**: 12-character-consistency-methods.md
-- **screentone**: 15-drawing-with-code-svg.md
+- **screentone**: 15-drawing-with-code-svg.md, 19-manga-pages-panels-balloons-lettering.md
 - **scribble**: 13-control-pose-layout-inpainting.md
+- **sd-server**: 23-inference-settings-and-cpu-speed.md
 - **sdxl**: 10-image-models-and-licences.md, 11-prompting-playbook.md
-- **seed**: 12-character-consistency-methods.md
+- **seed**: 12-character-consistency-methods.md, 23-inference-settings-and-cpu-speed.md, 24-experiments-benchmarks-and-calibration.md
 - **seed selection**: 16-quality-control-and-failure-fixes.md
 - **segmentation**: 14-lineart-cleanup-vector-upscale.md
 - **self-reading**: 17-scene-self-reading-gate.md
+- **set design**: 18-backgrounds-locations-and-set-consistency.md
+- **setting**: 18-backgrounds-locations-and-set-consistency.md
+- **sfx**: 19-manga-pages-panels-balloons-lettering.md
 - **shading**: 06-anime-styles-old-and-modern.md
 - **shape language**: 04-character-design-and-casts.md
+- **shoes**: 21-clothing-costume-and-drapery.md
 - **shojo**: 06-anime-styles-old-and-modern.md
 - **shonen**: 06-anime-styles-old-and-modern.md
 - **shortlist**: 20-research-and-source-hubs.md
 - **shot list**: 05-composition-and-visual-storytelling.md
 - **shot size**: 05-composition-and-visual-storytelling.md
+- **sidekick**: 22-animals-mascots-and-creatures.md
+- **sigma**: 23-inference-settings-and-cpu-speed.md
 - **signature feature**: 04-character-design-and-casts.md
 - **silhouette**: 02-faces-eyes-hair-expressions.md, 04-character-design-and-casts.md, 05-composition-and-visual-storytelling.md
 - **simple forms**: 01-drawing-foundations.md
 - **sketch**: 14-lineart-cleanup-vector-upscale.md
 - **skia**: 15-drawing-with-code-svg.md
+- **sky**: 18-backgrounds-locations-and-set-consistency.md
+- **socks**: 21-clothing-costume-and-drapery.md
 - **solid black**: 07-coloring-page-craft-and-print.md
 - **solid black fill**: 16-quality-control-and-failure-fixes.md
+- **sound effects**: 19-manga-pages-panels-balloons-lettering.md
 - **sparkle**: 02-faces-eyes-hair-expressions.md
+- **species drift**: 22-animals-mascots-and-creatures.md
+- **speech balloon**: 19-manga-pages-panels-balloons-lettering.md
+- **speech bubble**: 19-manga-pages-panels-balloons-lettering.md
+- **speed**: 23-inference-settings-and-cpu-speed.md
 - **speed lines**: 03-hands-poses-action.md, 05-composition-and-visual-storytelling.md, 15-drawing-with-code-svg.md
 - **spine**: 08-colour-covers-and-thumbnails.md
-- **stable-diffusion.cpp**: 10-image-models-and-licences.md, 13-control-pose-layout-inpainting.md
+- **spiral fold**: 21-clothing-costume-and-drapery.md
+- **sportswear**: 21-clothing-costume-and-drapery.md
+- **squash and stretch**: 22-animals-mascots-and-creatures.md
+- **stable-diffusion.cpp**: 10-image-models-and-licences.md, 13-control-pose-layout-inpainting.md, 23-inference-settings-and-cpu-speed.md
 - **staging**: 05-composition-and-visual-storytelling.md
 - **stale knowledge**: 20-research-and-source-hubs.md
 - **starvector**: 15-drawing-with-code-svg.md
+- **steps**: 23-inference-settings-and-cpu-speed.md
 - **stick figure**: 13-control-pose-layout-inpainting.md
 - **story generation**: 12-character-consistency-methods.md
 - **story match**: 17-scene-self-reading-gate.md
+- **storyboard**: 19-manga-pages-panels-balloons-lettering.md
 - **stray text**: 16-quality-control-and-failure-fixes.md
-- **strength**: 13-control-pose-layout-inpainting.md
+- **street**: 18-backgrounds-locations-and-set-consistency.md
+- **strength**: 13-control-pose-layout-inpainting.md, 23-inference-settings-and-cpu-speed.md
 - **strict rules**: 17-scene-self-reading-gate.md
+- **stripes**: 21-clothing-costume-and-drapery.md
 - **style**: 06-anime-styles-old-and-modern.md
 - **style block**: 06-anime-styles-old-and-modern.md
 - **style drift**: 16-quality-control-and-failure-fixes.md
 - **style family**: 06-anime-styles-old-and-modern.md
+- **sunset**: 18-backgrounds-locations-and-set-consistency.md
 - **super-deformed**: 06-anime-styles-old-and-modern.md
 - **svg**: 14-lineart-cleanup-vector-upscale.md, 15-drawing-with-code-svg.md
 - **svgdreamer**: 15-drawing-with-code-svg.md
 - **svgwrite**: 15-drawing-with-code-svg.md
 - **sweat drop**: 02-faces-eyes-hair-expressions.md
 - **t2i-adapter**: 13-control-pose-layout-inpainting.md
+- **taesd**: 23-inference-settings-and-cpu-speed.md
 - **tags**: 11-prompting-playbook.md
+- **tail**: 19-manga-pages-panels-balloons-lettering.md, 22-animals-mascots-and-creatures.md
+- **team uniform**: 21-clothing-costume-and-drapery.md
 - **teen**: 01-drawing-foundations.md
 - **templates**: 11-prompting-playbook.md
-- **tested**: 09-lessons-from-our-drawings.md
+- **tested**: 09-lessons-from-our-drawings.md, 24-experiments-benchmarks-and-calibration.md
 - **text placement**: 05-composition-and-visual-storytelling.md
-- **threshold**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md
+- **threads**: 23-inference-settings-and-cpu-speed.md
+- **three-point**: 18-backgrounds-locations-and-set-consistency.md
+- **threshold**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md, 24-experiments-benchmarks-and-calibration.md
 - **thumbnail**: 08-colour-covers-and-thumbnails.md
+- **thumbnails**: 19-manga-pages-panels-balloons-lettering.md
+- **time of day**: 18-backgrounds-locations-and-set-consistency.md
+- **timing model**: 23-inference-settings-and-cpu-speed.md
 - **title**: 15-drawing-with-code-svg.md
 - **title-safe**: 08-colour-covers-and-thumbnails.md
+- **tokens**: 23-inference-settings-and-cpu-speed.md
+- **traditional wear**: 21-clothing-costume-and-drapery.md
 - **training**: 12-character-consistency-methods.md
 - **trapped ball**: 14-lineart-cleanup-vector-upscale.md
+- **trees**: 18-backgrounds-locations-and-set-consistency.md
 - **turnaround**: 04-character-design-and-casts.md
 - **two characters**: 03-hands-poses-action.md
+- **two-point**: 18-backgrounds-locations-and-set-consistency.md
 - **typography**: 08-colour-covers-and-thumbnails.md
 - **upscale**: 14-lineart-cleanup-vector-upscale.md
 - **upscaling**: 08-colour-covers-and-thumbnails.md
+- **vae**: 23-inference-settings-and-cpu-speed.md
 - **value**: 08-colour-covers-and-thumbnails.md
+- **vanishing point**: 18-backgrounds-locations-and-set-consistency.md
+- **vanishing-line check**: 18-backgrounds-locations-and-set-consistency.md
 - **variety**: 17-scene-self-reading-gate.md
 - **vector**: 14-lineart-cleanup-vector-upscale.md, 15-drawing-with-code-svg.md
+- **vertical scroll**: 19-manga-pages-panels-balloons-lettering.md
 - **vtracer**: 14-lineart-cleanup-vector-upscale.md
 - **waifu2x**: 14-lineart-cleanup-vector-upscale.md
-- **webtoon**: 06-anime-styles-old-and-modern.md
+- **water**: 18-backgrounds-locations-and-set-consistency.md
+- **weather**: 18-backgrounds-locations-and-set-consistency.md
+- **webtoon**: 06-anime-styles-old-and-modern.md, 19-manga-pages-panels-balloons-lettering.md
 - **when**: 17-scene-self-reading-gate.md
+- **wind**: 21-clothing-costume-and-drapery.md
+- **wings**: 22-animals-mascots-and-creatures.md
+- **yonkoma**: 19-manga-pages-panels-balloons-lettering.md
 - **z-image**: 09-lessons-from-our-drawings.md, 10-image-models-and-licences.md
 - **z-image controlnet**: 13-control-pose-layout-inpainting.md
 - **zerogpu**: 10-image-models-and-licences.md
+- **zigzag fold**: 21-clothing-costume-and-drapery.md
 
 ## Learning journal
 

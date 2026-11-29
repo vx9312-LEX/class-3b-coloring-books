@@ -1,0 +1,189 @@
+{
+ "image": "book2/pages/raw/scene_08_s2.png",
+ "scene": 8,
+ "model": "FLUX.2 klein 4B (sd.cpp), v2 specs, one reference per character; scene_03 composited from layers",
+ "expected": {
+  "story_sentence": "Kota practices completely alone on the big empty court in the evening and feels lonely.",
+  "named": {
+   "KOTA": {
+    "signature": "tall upswept crest of sharp spikes, white sweatband across the forehead, wristband on each wrist",
+    "action": "bounces one basketball with his right hand at the free-throw line, small in the frame",
+    "emotion": "quiet, lonely, head a little lowered",
+    "outfit": "school: white short-sleeved collared shirt, striped necktie, shorts, sneakers",
+    "props": [
+     "basketball"
+    ]
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {
+   "basketball": 1,
+   "hoop": 1
+  },
+  "setting": "empty outdoor school basketball court at sunset, one hoop on a pole, fence, empty bench",
+  "idea": "a very wide shot: Kota is small on a big empty court and his long shadow stretches toward an empty bench"
+ },
+ "blind_readback": "One child, a boy with tall spiky hair and a headband, wearing a collared short-sleeve shirt with striped tie, shorts, knee socks and sneakers, dribbles one basketball with his left hand on an empty outdoor fenced court. One bench at left, one hoop at right, big circle sun/moon behind the fence. No text. Oddities: tie on a basketball player, heavy black shadow with a detached oval blob, inconsistent court arcs.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "KOTA": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KOTA": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Kota is clearly himself (spike crest, sweatband, school shirt and striped tie, wristband on the visible right wrist). But the ball is in his LEFT hand (viewer's right), held at hip height against the side of the hand, not bounced below the right hand; he walks rather than standing at the free-throw line. His face is a determined, angry-looking frown with eyes to the side, not quiet and lonely with the head lowered. Exactly one ball."
+   }
+  },
+  "props": {
+   "basketball": 1,
+   "hoop": 1
+  },
+  "hands": {
+   "visible": 1,
+   "wrong": 1,
+   "note": "Right hand (viewer's left, wristband) hangs at the side as a rough lumpy shape with a ragged lower edge and no readable fingers. Left hand is hidden behind the ball (only the forearm reaches it), so it is not counted."
+  },
+  "limb_errors": [
+   "Right hand is malformed: a ragged blob without countable fingers",
+   "Body about 3.2 heads tall without the hair spike (chibi), shorter than the 4-5.5 head standard"
+  ],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age",
+   "result": "fail",
+   "note": "About 3.2 heads tall (skull top to soles about 290 px, head about 90 px); short chibi legs, below the 4-5.5 head standard and stubbier than the KOTA reference sheet."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "na",
+   "note": "Only one person."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend correctly, hands on correct sides",
+   "result": "pass",
+   "note": "Elbows and knees bend naturally; hanging arm ends at upper thigh. Ball is in the left hand, which is the wrong hand for the spec but not an anatomy error."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "fail",
+   "note": "The ball rests against the side of the forearm/hidden hand with no palm on top; it reads as carried at the hip, not dribbled. Spec reality fact 'ball below his hand in mid-bounce' is not met. Feet do meet the ground."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Walking stance, weight between the feet."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Ball a bit under one head wide. Hoop pole base sits behind Kota; allowing for depth the rim is roughly twice his height, matching the spec fact."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "fail",
+   "note": "No bounce or motion cue for the ball. The big sun is straight ahead behind the fence, yet the long shadow falls sideways to the left, so light and shadow disagree. Net hangs down correctly."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "He scowls sideways toward the viewer's right at nothing in particular, not at the ball or the hoop."
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "fail",
+   "note": "Face reads as determined or annoyed, the opposite of the lonely, lowered-head mood the page needs; the body is neutral."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place",
+   "result": "pass",
+   "note": "School uniform is what the spec asks for (practising alone after school); shoes on; nobody else around, as the spec says."
+  },
+  {
+   "id": "H11",
+   "item": "group looks real",
+   "result": "na",
+   "note": "Only one person."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "Nothing unsafe or frightening."
+  }
+ ],
+ "variety": {
+  "camera": "wide shot, roughly eye level / slightly high (spec asked for very wide, high angle); scene 7 was a medium-wide gym shot with two kids facing off",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": false,
+  "note": "Partly there: a long shadow does reach left toward the empty bench, and the court is empty. But it is not a very wide high shot (Kota fills a fair part of the frame), the shadow was a solid black mass in the raw image (spec asked for an outline) and its direction contradicts the sun, and the lonely mood the idea depends on is replaced by a scowl. The idea does not read as intended."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.119,
+  "solid_black_in2": 0.24,
+  "grey": 0.0,
+  "regions": 36,
+  "tiny_regions": 1751,
+  "line_px": 8.0,
+  "line_pt": 1.92
+ },
+ "code_fixable": [
+  "Solid black cast shadow in the raw image (already hollowed in the art300 cleaned version)"
+ ],
+ "lesson": {
+  "learned": "With one reference image of a grinning, determined hero, FLUX.2 klein keeps the reference's fierce brow even when the prompt says 'quiet lonely face', and the phrase 'bouncing one basketball with his right hand' still produced a ball carried at the hip in the left hand, because the model copies the reference pose and expression more strongly than the action words.",
+  "apply": "For quiet or sad pages, describe the mood with visible body facts (eyes looking down at the ball, head bowed, shoulders dropped, mouth a small flat line) and put the ball in a concrete place ('the ball is in the air below his right palm, a gap between palm and ball'); for very wide shots state a size number ('Kota is only one sixth of the page height') and the light direction ('sun low on the left so his shadow runs right toward the bench').",
+  "detect": "In the read-back check the face first (brow angle, mouth) against the spec emotion, then whether there is a gap between palm and ball for a dribble, which hand holds it, and whether the shadow points away from the sun; measure the figure height against the page to confirm 'small in the frame'.",
+  "when": "Every emotional low-point page made from a cheerful hero reference (Kota sad or lonely pages), every dribble or bounce action, and every wide establishing shot with a sun and cast shadow."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "limb error: Right hand is malformed: a ragged blob without countable fingers",
+   "limb error: Body about 3.2 heads tall without the hair spike (chibi), shorter than the 4-5.5 head standard",
+   "KOTA: wrong action (Kota is clearly himself (spike crest, sweatband, school shirt and striped tie, wristband on the visible right wrist). But the ball is in his LEFT hand (viewer's right), held at hip height against the side of the hand, not bounced below the right hand; he walks rather than standing at the free-throw line. His face is a determined, angry-looking frown with eyes to the side, not quiet and lonely with the head lowered. Exactly one ball.)",
+   "KOTA: wrong emotion (Kota is clearly himself (spike crest, sweatband, school shirt and striped tie, wristband on the visible right wrist). But the ball is in his LEFT hand (viewer's right), held at hip height against the side of the hand, not bounced below the right hand; he walks rather than standing at the free-throw line. His face is a determined, angry-looking frown with eyes to the side, not quiet and lonely with the head lowered. Exactly one ball.)",
+   "1 hand(s) with a wrong finger count (Right hand (viewer's left, wristband) hangs at the side as a rough lumpy shape with a ragged lower edge and no readable fingers. Left hand is hidden behind the ball (only the forearm reaches it), so it is not counted.)",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H1 failed: About 3.2 heads tall (skull top to soles about 290 px, head about 90 px); short chibi legs, below the 4-5.5 head standard and stubbier than the KOTA reference sheet.",
+   "real-life check H4 failed: The ball rests against the side of the forearm/hidden hand with no palm on top; it reads as carried at the hip, not dribbled. Spec reality fact 'ball below his hand in mid-bounce' is not met. Feet do meet the ground.",
+   "real-life check H7 failed: No bounce or motion cue for the ball. The big sun is straight ahead behind the fence, yet the long shadow falls sideways to the left, so light and shadow disagree. Net hangs down correctly.",
+   "real-life check H8 failed: He scowls sideways toward the viewer's right at nothing in particular, not at the ball or the hoop.",
+   "real-life check H9 failed: Face reads as determined or annoyed, the opposite of the lonely, lowered-head mood the page needs; the body is neutral.",
+   "the page's idea line is not visible (law 7)"
+  ],
+  "fix": [
+   "fix in code: Solid black cast shadow in the raw image (already hollowed in the art300 cleaned version)"
+  ],
+  "incomplete": [],
+  "warnings": []
+ }
+}

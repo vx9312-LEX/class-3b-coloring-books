@@ -1,0 +1,49 @@
+{
+ "n": 8,
+ "text": [
+  "That evening, Kota practices alone on the empty court.",
+  "Bounce... bounce... It's very quiet without friends."
+ ],
+ "route": "klein",
+ "outfit": "school",
+ "story_sentence": "Kota practices completely alone on the big empty court in the evening and feels lonely.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA",
+   "face_visible": true,
+   "where": "at the free-throw line, small in the frame",
+   "action": "bounces one basketball with his right hand",
+   "emotion": "quiet, lonely, head a little lowered",
+   "props": [
+    "basketball"
+   ]
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 1,
+  "max": 1
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "bench": 1
+ },
+ "setting": "empty outdoor school basketball court at sunset: painted lines, one hoop on a tall pole at the right, chain fence, big low sun, an empty wooden bench at the left",
+ "camera": {
+  "shot": "very wide",
+  "angle": "high"
+ },
+ "idea": "a very wide shot: Kota is small on a big empty court and his long shadow (outline only) stretches toward an empty bench",
+ "reality": [
+  "the hoop rim is about twice Kota's height",
+  "the ball is below his hand, in mid-bounce",
+  "the low sun is at the right, so his long shadow points left, away from the sun, toward the bench"
+ ],
+ "prompt_scene": "A very wide, high view looking down on an empty outdoor school basketball court at sunset with one boy on it: painted lines, one hoop on a tall pole at the right with the rim twice the boy's height, a big low sun behind the hoop, a chain fence, an empty wooden bench at the left. Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, stands alone at the free-throw line, small in the frame, bouncing one basketball with his right hand, head a little lowered, quiet and lonely. His long shadow stretches left toward the empty bench, drawn as a thin outline, white inside. Exactly one person is in the picture."
+}

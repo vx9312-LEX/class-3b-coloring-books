@@ -1,0 +1,57 @@
+{
+ "n": 2,
+ "text": [
+  "At recess, Kota dribbles so fast that his feet look like lightning!",
+  "He zooms past Daichi and jumps... swish! The ball drops right in."
+ ],
+ "route": "klein",
+ "outfit": "school",
+ "story_sentence": "At recess the small new boy Kota zooms past big surprised Daichi and leaps up to lay the basketball into the hoop.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA",
+   "face_visible": true,
+   "where": "right half, in mid-air below the hoop",
+   "action": "leaps up in a layup, one knee raised, right arm stretched high, the one basketball a ball-width above his fingertips rising toward the rim far above him",
+   "emotion": "bright, determined, joyful",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI",
+   "face_visible": true,
+   "where": "left half, behind Kota, feet on the ground",
+   "action": "still in a wide guarding stance with both arms spread out, twists his head and shoulders round to look at Kota",
+   "emotion": "surprised, mouth open, eyebrows up",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 2,
+  "max": 2
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1
+ },
+ "setting": "outdoor school basketball court at recess in bright daylight: painted ground lines, one hoop with a big-holed net on a tall pole at the right, a low fence and the school building behind",
+ "camera": {
+  "shot": "wide",
+  "angle": "low"
+ },
+ "idea": "a zig-zag row of small dust puffs on the ground draws the lightning path Kota took around big Daichi, whose arms are still spread to guard the spot where Kota no longer is",
+ "reality": [
+  "the hoop rim is about twice a child's height, well above Kota's stretched hand; the ball has just left his fingertips",
+  "Daichi is a full head taller and much broader than small Kota, and both his feet stand on the ground",
+  "Kota's feet are off the ground with a small oval shadow outline under him; the ball is about one child-head wide"
+ ],
+ "prompt_scene": "A low-angle wide view of a school basketball court at recess with two boys: one hoop with a big-holed net on a tall pole at right, a low fence and the school behind. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, leaps for a layup, one knee raised, right arm high, the basketball leaving his fingertips toward the high rim, grinning, an oval shadow outline below. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 2, spreads both arms wide and twists round, mouth open in surprise. Zig-zag dust puffs in open outlines trail between them. Exactly two children are in the picture."
+}

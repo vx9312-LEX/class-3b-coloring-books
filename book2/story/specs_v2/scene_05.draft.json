@@ -1,0 +1,66 @@
+{
+ "n": 5,
+ "text": [
+  "At practice, Kota grabs the ball and runs down the court alone.",
+  "He doesn't pass. Not even once."
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "At practice Kota dribbles fast toward the basket all by himself and ignores his two open teammates who raise their hands for the ball.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "middle distance, centre, between the two raised hands",
+   "action": "dribbles one basketball at full speed straight toward the basket and the viewer, leaning forward, right hand on the ball",
+   "emotion": "fierce, focused, eyes locked on the rim above",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "DAICHI",
+   "ref": false,
+   "face_visible": false,
+   "where": "left foreground, back view, cut by the frame at the waist",
+   "action": "raises one open hand high, calling for the ball",
+   "emotion": "eager (read from the raised hand and leaning body)",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": false,
+   "face_visible": false,
+   "where": "right foreground, back view, cut by the frame at the waist",
+   "action": "raises one open hand high, calling for the ball",
+   "emotion": "eager (read from the raised hand and leaning body)",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 3,
+  "max": 3
+ },
+ "props": {
+  "basketball": 1,
+  "hoop net": 1
+ },
+ "setting": "school gym seen from under the basket: wooden floor with painted lines, wall bars and tall windows behind, the bottom of the hoop net hanging into the top edge of the picture",
+ "camera": {
+  "shot": "full",
+  "angle": "over-shoulder"
+ },
+ "idea": "the raised hands of his own two teammates frame the picture left and right like an open gate, and Kota's eyes shoot straight through the gap to the net at the top edge: the passes he does not give are the empty space on both sides",
+ "reality": [
+  "the two teammates in the foreground look bigger only because they are close; the broad crew-cut boy is clearly taller and wider than the ponytail girl",
+  "the ball is about as wide as Kota's head and sits just below his dribbling hand in mid-bounce beside his front foot",
+  "all three wear the team T-shirt; only Kota wears a sweatband, the two back views have bare heads (crew cut, ponytail with bow)"
+ ],
+ "prompt_scene": "Over-the-shoulder view from under the basket in a school gym with exactly three children: painted floor lines, wall bars and tall windows behind, the hoop net at the top edge. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, dribbles one basketball toward us, leaning forward, eyes locked on the rim above, fierce and focused. At the left front, seen from behind, Daichi, the tallest and broadest boy, with a short smooth crew cut, raises one open hand. At the right front, seen from behind, Aiko, the girl with the high ponytail tied with a big bow, raises one open hand. Kota runs between them. Exactly three children are in the picture."
+}

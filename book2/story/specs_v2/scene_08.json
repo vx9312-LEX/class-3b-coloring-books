@@ -1,0 +1,57 @@
+{
+ "n": 8,
+ "text": [
+  "That evening, Kota practices alone on the empty court.",
+  "Bounce... bounce... It's very quiet without friends."
+ ],
+ "route": "klein",
+ "outfit": "school",
+ "story_sentence": "Kota practices completely alone on the big empty court in the evening and feels lonely.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA",
+   "face_visible": true,
+   "where": "at the free-throw line, right of centre, small in the frame (about one fifth of the page height) but with sweatband and spiky crest still readable",
+   "action": "bounces one basketball with his right hand, the ball just below his hand in mid-bounce",
+   "emotion": "quiet, lonely, head a little lowered, shoulders low",
+   "props": [
+    "basketball"
+   ]
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "bench": 1,
+  "sun": 1
+ },
+ "people_total": {
+  "min": 1,
+  "max": 1
+ },
+ "setting": "empty outdoor school basketball court at sunset: painted lines, one hoop on a tall pole at the right, a tall wire fence drawn as a few big open squares, big low sun behind the hoop, an empty wooden bench at the left",
+ "camera": {
+  "shot": "very wide",
+  "angle": "high"
+ },
+ "idea": "a very wide shot: Kota is small on a big empty court and his long shadow (outline only) stretches all the way across the court to the empty bench",
+ "reality": [
+  "the hoop rim is about twice Kota's height",
+  "the ball is below his hand, in mid-bounce, about as wide as his head",
+  "the low sun is at the right behind the hoop, so his long shadow points left, away from the sun, toward the bench; he wears his school uniform because it is after school"
+ ],
+ "check_notes": [
+  "Chain fence replaced by 'a few big open squares': a chain-link diamond mesh is a texture field that cannot be coloured (composition rule 12). Same wording used on page 9 for continuity.",
+  "Sun stated as an outline circle so it is not filled solid; the bench is stated empty.",
+  "Added a size for Kota (about one fifth of page height) so the very wide shot does not shrink him below the point where his sweatband and crest are recognisable.",
+  "School uniform named in the prompt (after school, outfit timeline 8-10).",
+  "No sound-effect lettering for 'Bounce... bounce...': the bounce is shown by the ball in mid-air below his hand."
+ ],
+ "prompt_scene": "A very wide, high view looking down on an empty outdoor school basketball court at sunset, with one boy on it: painted court lines, one hoop on a tall pole at the right with its rim about twice the boy's height, a big low sun drawn as an outline circle just behind the hoop, a tall wire fence drawn as a few big open squares, and an empty wooden bench at the left. Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in his school shirt, necktie and shorts, stands alone at the free-throw line, small in the frame, bouncing one basketball with his right hand, head a little lowered, quiet and lonely. His long shadow stretches left across the court to the empty bench, drawn as a thin outline, white inside. Exactly one person is in the picture."
+}

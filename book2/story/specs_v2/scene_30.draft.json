@@ -1,0 +1,182 @@
+{
+ "n": 30,
+ "text": [
+  "Two teams, one big circle of friends. Kota has found his team.",
+  "The smallest player had the biggest heart of all!"
+ ],
+ "route": "composite",
+ "outfit": "jersey",
+ "story_sentence": "Both teams pose together for one big team photo on the court where Kota once played alone, and the smallest player, Kota, holds the ball up highest of all.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "centre, back row middle, standing in the gap between the two pairs",
+   "action": "stands tall and holds the one basketball straight up with both hands, Olive the dove perched on top of it",
+   "emotion": "beaming with joy",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "KENTA",
+   "ref": "KENTA_J",
+   "face_visible": true,
+   "where": "front row, centre left, kneeling in front of Kota",
+   "action": "kneels on one knee with both arms spread wide",
+   "emotion": "big cheering smile",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": "AIKO_J",
+   "face_visible": true,
+   "where": "front row, centre right, kneeling beside Kenta",
+   "action": "kneels on one knee with both arms spread wide",
+   "emotion": "laughing",
+   "props": []
+  },
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "back row, left, the tallest",
+   "action": "claps her hands at chest height",
+   "emotion": "calm happy smile",
+   "props": []
+  },
+  {
+   "id": "SHO",
+   "ref": "SHO_J",
+   "face_visible": true,
+   "where": "back row, left of centre, beside Mina",
+   "action": "jumps with both arms up",
+   "emotion": "thrilled gap-tooth grin",
+   "props": []
+  },
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI_J",
+   "face_visible": true,
+   "where": "back row, right of centre",
+   "action": "stands with both hands on his hips",
+   "emotion": "wide proud grin",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": "PIP",
+   "face_visible": true,
+   "where": "back row, right, beside Daichi",
+   "action": "jumps with both fists up",
+   "emotion": "big smile",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 7,
+  "max": 7
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "bench": 1,
+  "dove": 1,
+  "sun": 1
+ },
+ "setting": "the outdoor school court of the lonely evening of page 8, now in bright daylight and seen from low down: the hoop on its tall pole at the right, the chain fence, a round sun with rays, two small clouds, and the once-empty wooden bench now piled with bags and water bottles",
+ "camera": {
+  "shot": "full",
+  "angle": "low"
+ },
+ "idea": "on the once-empty court of page 8 both teams form one half-circle with star and wave jerseys side by side, the ball in the smallest player's hands is the highest point of the page with Olive the dove perched on it, and the lonely bench is now buried under bags",
+ "reality": [
+  "height order: Pip and Sho smallest, Kota small, Kenta and Aiko average, Daichi broad, Mina tallest; Kota's ball and the dove are the highest point only because his arms are stretched up while Mina's hands stay at her chest",
+  "back-row feet stand on one ground line; the kneeling pair in front is nearer, a little larger, and covers Kota's shoes; jumpers get small oval ground-shadow outlines added in code",
+  "star jerseys for Kota, Kenta, Aiko, Sho, Daichi; wave jerseys (three curved lines, outline only) for Mina and Pip; exactly one ball"
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "An empty outdoor school basketball court in bright daylight, seen from low down near the ground: wide flat court ground in the foreground, a tall hoop on its pole at the right edge, a chain fence drawn as a simple open diamond pattern across the back, a wooden bench at the left piled with school bags and water bottles drawn as plain outlines, a round sun with simple rays, two small clouds. The court is empty; nobody is in the picture."
+  },
+  {
+   "id": "mina_sho",
+   "kind": "figure",
+   "refs": [
+    "MINA",
+    "SHO_J"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children stand side by side, both cheering and looking a little to the right, seen from slightly below. On the left, Mina, the tall girl with long straight loose hair from image 1, in a team shirt with three curved wave lines in outline, claps her hands at chest height with a calm happy smile. On the right, Sho, the smallest boy, with one tall tuft of messy hair from image 2, in a team shirt with a star outline, jumps with both arms up and a gap-tooth grin. His head reaches her shoulder."
+  },
+  {
+   "id": "daichi_pip",
+   "kind": "figure",
+   "refs": [
+    "DAICHI_J",
+    "PIP"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children stand side by side, both cheering and looking a little to the left, seen from slightly below. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 1, smooth and rounded, in a team shirt with a star outline, stands with both hands on his hips and a wide grin. On the right, Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in a team shirt with three curved wave lines in outline, jumps with both fists up and a big smile. His head reaches the big boy's chest."
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child, seen from slightly below: Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a team shirt with a star outline, stands tall on both feet and holds one basketball straight up above his head with both hands, beaming with joy. A small round white dove with a little crest feather, drawn as an outline, perches on top of the ball."
+  },
+  {
+   "id": "kenta_aiko",
+   "kind": "figure",
+   "refs": [
+    "KENTA_J",
+    "AIKO_J"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children kneel side by side on one knee, facing us, seen from slightly below. On the left, Kenta, the boy with swept-back spiky hair in five big points from image 1, in a team shirt with a star outline, spreads both arms wide with a big cheering smile. On the right, Aiko, the girl with the high ponytail tied with a big bow from image 2, in a team shirt with a star outline, spreads both arms wide and laughs. They are the same height."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "mina_sho",
+   "x": 0.02,
+   "y": 0.24,
+   "h": 0.5
+  },
+  {
+   "layer": "daichi_pip",
+   "x": 0.6,
+   "y": 0.26,
+   "h": 0.48
+  },
+  {
+   "layer": "kota",
+   "x": 0.34,
+   "y": 0.08,
+   "h": 0.66
+  },
+  {
+   "layer": "kenta_aiko",
+   "x": 0.22,
+   "y": 0.52,
+   "h": 0.44
+  }
+ ],
+ "prompt_scene": ""
+}

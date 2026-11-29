@@ -1,0 +1,74 @@
+{
+ "n": 29,
+ "text": [
+  "Back at school, both teams make a giant friendship banner.",
+  "Every player adds a handprint around two shaking hands."
+ ],
+ "route": "klein",
+ "outfit": "school",
+ "story_sentence": "Back at school, children from both teams kneel around a giant paper banner and press their hands on it around a drawing of two shaking hands.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA",
+   "face_visible": true,
+   "where": "far side of the banner, left of centre, kneeling, facing us",
+   "action": "presses his open right hand flat on the paper next to the handshake drawing; his left hand rests on his knee",
+   "emotion": "big grin, looking at Mina",
+   "props": []
+  },
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "far side of the banner, right of centre, kneeling beside Kota, facing us, taller than him even kneeling",
+   "action": "presses her open left hand flat on the paper right beside Kota's hand; her right hand rests on her knee",
+   "emotion": "warm grin, looking at Kota",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": false,
+   "face_visible": false,
+   "where": "near side of the banner, left, seen from behind, kneeling, the smallest",
+   "action": "leans forward and presses one hand flat on the paper",
+   "emotion": "eager (shown by leaning far forward)",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": false,
+   "face_visible": false,
+   "where": "near side of the banner, right, seen from behind, kneeling",
+   "action": "presses one hand flat on the paper",
+   "emotion": "happy (shown by her bow and ponytail tipped to one side)",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 4,
+  "max": 4
+ },
+ "props": {
+  "banner": 1,
+  "paint tray": 1,
+  "desk": 4
+ },
+ "setting": "classroom floor with the desks pushed to the walls: a giant paper banner lies flat in the middle with an outline drawing of two shaking hands at its centre and a ring of hand outlines around it, a flat paint tray beside it, and a trail of tiny dove footprints across one corner of the paper",
+ "camera": {
+  "shot": "full",
+  "angle": "high"
+ },
+ "idea": "Kota's small hand and Mina's long hand press side by side right next to the drawn handshake, school uniforms and wave jerseys alternate around the paper, and the poster of page 4 has become something the two teams made together - with tiny dove footprints across one corner",
+ "reality": [
+  "Kota and Aiko wear the school uniform of their own school; Mina and Pip, visitors from Riverside, wear their wave jerseys (three curved lines, outline only)",
+  "Mina's hand is clearly longer than Kota's; Pip is the smallest of the four even kneeling",
+  "each child uses one hand on the paper (four hands on the banner in all); the handshake emblem, ring of hand outlines and dove footprints are stamped in code, not drawn by the model"
+ ],
+ "prompt_scene": "High-angle view of a classroom floor, desks pushed to the walls; four children kneel around a giant blank paper banner, a paint tray beside it. On the far side, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, kneels facing us, presses his open right hand flat on it and grins. Beside him, Mina, the tall girl with long straight loose hair from image 2, her shirt showing three curved wave lines in outline, presses her long hand next to his, grinning. Near side, from behind: Pip, a tiny boy with messy hair, and Aiko, a girl in a sailor collar with a high ponytail and big bow, each press one hand down. Exactly four children are in the picture."
+}

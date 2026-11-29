@@ -1,0 +1,83 @@
+{
+ "n": 17,
+ "text": [
+  "Riverside is fast! Mina jumps high and blocks Kota's shot.",
+  "Riverside is ahead, and Class 3-B looks worried."
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "Tall Mina from Riverside jumps much higher than Kota and blocks his shot with her open hand, while far away on the bench Nana and Yumi look worried.",
+ "named": [
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "middle, behind and above Kota, at the top of her jump",
+   "action": "stretches her long right arm straight up, open palm just above the ball, blocking the shot",
+   "emotion": "calm and focused",
+   "props": []
+  },
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "lower centre, in front of Mina, in mid-jump",
+   "action": "jumps with both arms up, the ball just leaving his fingertips",
+   "emotion": "eyes wide with surprise",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "NANA",
+   "ref": false,
+   "face_visible": false,
+   "where": "far away, bottom left, sitting on the team bench, small",
+   "action": "lets her two pom-poms droop on her lap; school uniform, wavy shoulder-length hair and a wide hairband",
+   "emotion": "worried, shoulders low",
+   "props": [
+    "pom-pom",
+    "pom-pom"
+   ]
+  },
+  {
+   "id": "YUMI",
+   "ref": false,
+   "face_visible": false,
+   "where": "far away, bottom left, beside Nana on the bench, small",
+   "action": "peeks over the top of her clipboard; school uniform, chin-length bob and round glasses",
+   "emotion": "worried",
+   "props": [
+    "clipboard"
+   ]
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 4,
+  "max": 4
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "bench": 1,
+  "pom-pom": 2,
+  "clipboard": 1
+ },
+ "setting": "school gym under the hoop during the game, seen from low down: backboard, rim and net high at the top, the team bench far away at the bottom left",
+ "camera": {
+  "shot": "full",
+  "angle": "low"
+ },
+ "idea": "Mina's long arm and the ball form one tall line through the middle of the page, far above Kota's highest reach and with the rim still higher than her hand, while far below Nana's two pom-poms droop like wilted flowers",
+ "reality": [
+  "nobody reaches the rim: the rim is still well above Mina's palm",
+  "Mina is the tallest player, so her reach is clearly higher than Kota's",
+  "exactly one ball, between Kota's fingertips and Mina's palm, not yet touched"
+ ],
+ "prompt_scene": "Low-angle view from a gym floor up at a basketball hoop, its rim high above every hand; four children are in the picture. In the middle, Mina, the tall girl with long straight loose hair from image 1, leaps high, one long arm straight up, open palm just above the ball, calm. Below her, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 2, jumps with both arms up, the ball just leaving his fingertips, his face surprised. Far off at bottom left, two small girls in school uniforms sit on a bench: one with wavy hair and a hairband holds two drooping pom-poms, one with a bob and round glasses peeks worriedly over a clipboard. Exactly four children are in the picture."
+}

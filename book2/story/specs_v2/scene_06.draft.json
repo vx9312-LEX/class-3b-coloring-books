@@ -1,0 +1,55 @@
+{
+ "n": 6,
+ "text": [
+  "Kenta is wide open. \"Kota, over here!\" he calls.",
+  "But Kota shoots by himself, and the ball bounces off the rim."
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "Kota's lone shot bounces off the rim and he looks up surprised, while Kenta stands wide open in the circle calling for the ball.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "lower left, on the floor below the hoop",
+   "action": "lands from his jump shot with his right shooting arm still raised",
+   "emotion": "surprised, wide eyes staring up at the ball",
+   "props": []
+  },
+  {
+   "id": "KENTA",
+   "ref": "KENTA_J",
+   "face_visible": true,
+   "where": "lower right, alone in the middle of the painted free-throw circle",
+   "action": "spreads both arms wide, calling for the ball",
+   "emotion": "eager, mouth open, calling",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 2,
+  "max": 2
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1
+ },
+ "setting": "school gym seen from just above the hoop: the round rim and big-holed net fill the top foreground, the wooden floor with the painted free-throw circle lies far below",
+ "camera": {
+  "shot": "full",
+  "angle": "high"
+ },
+ "idea": "'wide open' drawn literally: Kenta stands by himself in the middle of the painted circle with empty floor all around him, while the ball sits on the edge of the rim, not inside it",
+ "reality": [
+  "the rim is about twice a child's height above the floor, so both boys look small below it; the rim is about twice as wide as the ball",
+  "Kota's feet meet the floor as he lands, his arm still in the follow-through; the ball bounces up and away from the rim, outside the net",
+  "the two boys stand far apart, Kenta with empty floor all around him"
+ ],
+ "prompt_scene": "High-angle view from above a basketball hoop in a school gym, looking down at exactly two boys: the rim and net fill the top foreground, the floor with a painted free-throw circle lies far below. One basketball bounces up off the front of the rim, with three curved wobble strokes. Below at the left, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, lands from his shot, right arm still raised, staring up at the ball with wide surprised eyes. At the right, Kenta, the boy with swept-back spiky hair from image 2, stands alone in the middle of the painted circle, arms spread wide, calling eagerly. Exactly two children are in the picture."
+}

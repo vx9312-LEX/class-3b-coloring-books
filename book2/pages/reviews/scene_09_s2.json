@@ -1,0 +1,194 @@
+{
+ "image": "book2/pages/raw/scene_09_s2.png",
+ "scene": 9,
+ "model": "FLUX.2 klein 4B (sd.cpp), v2 specs, one reference per character; scene_03 composited from layers",
+ "expected": {
+  "story_sentence": "Kota sits sad hugging his basketball while Aiko sits beside him and listens kindly.",
+  "named": {
+   "KOTA": {
+    "signature": "tall upswept crest of sharp spikes, white sweatband across the forehead, wristband on each wrist",
+    "action": "sits on the right side of the bench and hugs the basketball on his lap with both arms",
+    "emotion": "sad, head lowered, eyes down",
+    "outfit": "school: white short-sleeved collared shirt, striped necktie, shorts, high-top sneakers",
+    "props": [
+     "basketball"
+    ]
+   },
+   "AIKO": {
+    "signature": "one high ponytail tied with a big ribbon bow, straight pointed bangs, small olive-leaf hair clip on the left of her bangs",
+    "action": "sits on the left side of the bench turned toward Kota, holding a small closed notebook on her knees",
+    "emotion": "gentle, listening smile",
+    "outfit": "school: short-sleeved sailor-collar blouse with neckerchief bow, pleated skirt, knee socks, strap shoes",
+    "props": [
+     "notebook"
+    ]
+   }
+  },
+  "people_total": {
+   "min": 2,
+   "max": 2
+  },
+  "props": {
+   "basketball": 1,
+   "notebook": 1,
+   "bench": 1
+  },
+  "setting": "wooden bench beside the outdoor court at sunset, chain fence and treetops behind",
+  "idea": "the low sun sits between the two heads like a shared lamp, and Kota's feet dangle because the bench is too big for him"
+ },
+ "blind_readback": "Two children on one wooden bench by a chain-link fence: left, a smiling ponytail girl with bow, sailor uniform, holding a small notebook/box; right, a frowning boy with huge spiky hair and headband, collared shirt with tie and shorts, hugging a ball. Big sun circle behind boy's hair, trees both sides, no text. Not copies of each other.",
+ "observed": {
+  "people_total": 2,
+  "named_counts": {
+   "KOTA": 1,
+   "AIKO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KOTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Clearly Kota: spike crest, sweatband, white collared shirt with striped tie and pocket, shorts, sneakers, wristband on his left wrist (the right wrist band is not visible). Sits on the right of the bench holding one ball on his lap with both hands (hands spread on the ball rather than arms wrapped round it, close enough to 'hugs'). Head bowed, eyes down at the ball, small frown with blush: reads sad/sulky, although the brows lean a little toward cross."
+   },
+   "AIKO": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Clearly Aiko: high ponytail with a big bow, leaf hair clip, sailor collar with neckerchief, pleated skirt, knee sock, strap shoe. Sleeves are long instead of short (minor). Holds one closed spiral notebook on her lap; head and eyes turned toward Kota with a gentle smile. Her body and knee face the viewer, not Kota. Only ONE leg is drawn (see limb errors)."
+   }
+  },
+  "props": {
+   "basketball": 1,
+   "notebook": 1,
+   "bench": 1
+  },
+  "hands": {
+   "visible": 4,
+   "wrong": 0,
+   "note": "Aiko: both hands on the notebook, fingers curled, thumbs hidden, plausible. Kota: his left hand (image right, wristband) shows thumb plus four long fingers; his right hand (image left) shows thumb plus about three finger strokes, partly merged; long, stiff and slightly spidery but not clearly miscounted."
+  },
+  "limb_errors": [
+   "Aiko has only ONE leg: a single thigh, knee, knee sock and strap shoe under the skirt; the second leg is missing completely (zoom confirmed, no second knee at the hem, no second foot)."
+  ],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age",
+   "result": "pass",
+   "note": "Both about 4 heads (seated estimate), the low end of the child range, consistent with the reference sheets."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "pass",
+   "note": "Seated, the two are about the same height (story: Aiko same height as Kenta, Kota small); Kota looks taller only because of the hair crest. Acceptable."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way, limbs complete",
+   "result": "fail",
+   "note": "Knees and elbows bend naturally, but Aiko is drawn with one leg only; the body is anatomically incomplete."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "Both sit on the seat; hands touch the notebook and the ball; shoes rest on the ground. Spec reality fact 'Kota's feet do not reach the ground' is NOT met: his sneakers stand flat on the ground (recorded under creativity)."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Both seated with stable weight."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Ball about 0.75 of Kota's head width, notebook and bench fit the children."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "Nothing moving. The faint diagonal line behind the bench is a court or path line, not a stray mark."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Aiko looks at Kota; Kota looks down at the ball. Spec fact 'Aiko's knees point toward Kota' is not met (her knee faces the viewer), but her face does point at him."
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "Kota: bowed head, hunched over the ball, frown. Aiko: calm upright posture and gentle smile."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "pass",
+   "note": "School uniforms on a bench by the court after school, shoes on."
+  },
+  {
+   "id": "H11",
+   "item": "group looks real",
+   "result": "pass",
+   "note": "Two clearly different children: hair, outfits, accessories all differ."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Calm, modest, gentle scene."
+  }
+ ],
+ "variety": {
+  "camera": "medium shot, eye level (scene 8 was a wide shot of Kota alone standing on the court)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": false,
+  "note": "Half survived: the big low sun does sit between and behind the two heads (partly hidden by Kota's crest). The second half, Kota's feet dangling because the bench is too big for him, is missing: both sneakers stand flat on the ground."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.17,
+  "solid_black_in2": 0.3,
+  "grey": 0.0,
+  "regions": 93,
+  "tiny_regions": 409,
+  "line_px": 11.2,
+  "line_pt": 2.69
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "FLUX.2 klein drew the right two children with the right props and mood on a bench, but dropped Aiko's second leg because her pleated skirt and the notebook hand crowd the lap, and it ignored 'his feet dangle above the ground' because a seated child with feet flat is the model's default pose.",
+  "apply": "For seated characters state both legs as visible facts ('both her knees side by side, two knee socks, two strap shoes, legs angled toward him') and for dangling feet give a measurable gap ('a clear gap of white space between his sneakers and the ground; the bench seat is at his waist height'); keep the same medium eye-level framing and the sun-between-heads layout, which worked.",
+  "detect": "Zoom on the area under each seated child's skirt or shorts and count knees, socks and shoes (two each), and look for a white gap between the soles and the ground line when the spec says feet dangle.",
+  "when": "Every bench, chair or desk page with seated children, especially girls in skirts holding something on the lap, and any page whose idea depends on a body detail the model treats as unusual."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "limb error: Aiko has only ONE leg: a single thigh, knee, knee sock and strap shoe under the skirt; the second leg is missing completely (zoom confirmed, no second knee at the hem, no second foot).",
+   "real-life check H3 failed: Knees and elbows bend naturally, but Aiko is drawn with one leg only; the body is anatomically incomplete.",
+   "the page's idea line is not visible (law 7)"
+  ],
+  "fix": [],
+  "incomplete": [],
+  "warnings": []
+ }
+}

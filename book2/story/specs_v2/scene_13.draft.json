@@ -1,0 +1,67 @@
+{
+ "n": 13,
+ "text": [
+  "Every day, the team gets better together.",
+  "Daichi teaches blocking, and Yumi draws game plans with arrows."
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "At practice Yumi draws a game plan of circles and arrows on a whiteboard while big Daichi shows blocking with both arms up and small Kota copies him.",
+ "named": [
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI_J",
+   "face_visible": true,
+   "where": "centre, right of the whiteboard, facing the reader at three-quarter view",
+   "action": "stands tall with both arms straight up and simple open hands like a wall, showing how to block",
+   "emotion": "big friendly grin, looking down at Kota",
+   "props": []
+  },
+  {
+   "id": "YUMI",
+   "ref": "YUMI",
+   "face_visible": true,
+   "where": "left, standing at the wheeled whiteboard, in her school uniform",
+   "action": "draws on the whiteboard with a chunky marker in her right hand: one big circle, one small circle and two curved arrows",
+   "emotion": "shy smile, glancing at the boys",
+   "props": [
+    "marker"
+   ]
+  },
+  {
+   "id": "KOTA",
+   "ref": false,
+   "face_visible": false,
+   "where": "right foreground, seen from behind, a head shorter than Daichi",
+   "action": "stretches both arms straight up to copy the block; his hands end well below Daichi's",
+   "emotion": "eager (shown by the body: up on his toes, arms reaching)",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 3,
+  "max": 3
+ },
+ "props": {
+  "whiteboard": 1,
+  "marker": 1,
+  "bench": 1
+ },
+ "setting": "school gym at practice: a whiteboard on wheels as tall as Yumi at the left, wall bars and a bench with towels behind",
+ "camera": {
+  "shot": "medium",
+  "angle": "eye-level"
+ },
+ "idea": "the big circle and the small circle on Yumi's board stand right beside it in real life: big Daichi as a wall with both arms up and small Kota, seen from behind, copying him, his hands ending well below Daichi's",
+ "reality": [
+  "Daichi is a full head taller and much broader than Kota, so Kota's raised hands end well below Daichi's raised hands",
+  "the whiteboard is about as tall as Yumi and stands on the floor on wheels; she holds the marker against it",
+  "Yumi wears her school uniform (she helps, she does not play); the two boys wear the star team T-shirts"
+ ],
+ "prompt_scene": "A school gym at practice at eye level, with wall bars and a bench behind; three children. At the left, Yumi, the girl with the straight chin-length bob and big round glasses from image 2, draws with a marker on a tall wheeled whiteboard, smiling shyly; the board shows one big circle, one small circle and two curved arrows. Beside it, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 1, raises both arms up with open hands like a wall, grinning down. In the right foreground, seen from behind, Kota, a small boy with a spiky crest and a white sweatband, stretches both arms up to copy him, his hands below Daichi's. Exactly three children are in the picture."
+}

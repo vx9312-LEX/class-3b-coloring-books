@@ -1,0 +1,99 @@
+{
+ "n": 12,
+ "text": [
+  "Sho catches the pass and shoots... swish! It goes in!",
+  "Sho jumps for joy, and Kota feels warm inside."
+ ],
+ "route": "composite",
+ "outfit": "jersey",
+ "story_sentence": "Sho's shot drops through the net and he leaps up shouting with joy, while Kota stands below with his hand on his chest, feeling warm inside.",
+ "named": [
+  {
+   "id": "SHO",
+   "ref": "SHO_J",
+   "face_visible": true,
+   "where": "upper left, under the hoop, the highest person on the page",
+   "action": "leaps high off the floor with both fists raised and knees tucked, one loose shoelace flying",
+   "emotion": "pure joy, gap-tooth shout",
+   "props": []
+  },
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "lower right, standing on the floor",
+   "action": "stands still with his right hand flat on his chest, looking up to the left at Sho; small sparkle stars float beside that hand",
+   "emotion": "soft warm smile, quietly moved",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 2,
+  "max": 2
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1
+ },
+ "setting": "under the gym hoop seen from low down: backboard, rim and big-holed net at the top with the one ball dropping through it, wall bars behind, one floor line",
+ "camera": {
+  "shot": "full",
+  "angle": "low"
+ },
+ "idea": "Sho, the smallest, is the highest person on the page, and the little sparkle stars float around Kota's hand on his chest, not around the scorer: the warm feeling made visible",
+ "reality": [
+  "nobody reaches the rim: Sho's raised fists stay well below it, and the rim is about twice a child's height above the floor",
+  "Sho and Kota have the same body size (heads and torsos scaled alike in both layers); Sho's feet are clearly off the ground, with a small oval shadow outline added in code below him",
+  "the one ball hangs inside the net just below the rim, falling straight down"
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "The inside of a school gym seen from low down near the floor, looking up. At the top centre-left a backboard drawn as outlines with a rim and a net with big open holes, and one basketball dropping through the net. Wall bars along the wall behind, one painted floor line across the lower part of the picture, and wide open quiet floor and wall. The gym is empty, with no people."
+  },
+  {
+   "id": "sho",
+   "kind": "figure",
+   "refs": [
+    "SHO_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper: Sho, the smallest boy, with one tall tuft of messy hair from image 1, in a team T-shirt with a simple five-pointed star outline, shorts, knee socks and sneakers, leaps high in the air with both fists raised above his head and his knees tucked up, his mouth wide open in a gap-tooth shout of joy, eyes looking up; one loose shoelace flies out below his sneaker. Full body, black ink outlines only."
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper: Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a team T-shirt with a simple five-pointed star outline, shorts, knee socks and sneakers, with a wristband on each wrist drawn as outlines, stands still with his weight on one leg, his right hand resting flat on his chest and his left arm relaxed, looking up to the left with a soft warm smile. Four small sparkle stars drawn as open outlines float beside the hand on his chest. Full body, black ink outlines only."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "sho",
+   "x": 0.1,
+   "y": 0.24,
+   "h": 0.46
+  },
+  {
+   "layer": "kota",
+   "x": 0.56,
+   "y": 0.46,
+   "h": 0.48
+  }
+ ],
+ "prompt_scene": ""
+}

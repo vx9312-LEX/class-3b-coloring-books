@@ -1,0 +1,211 @@
+{
+ "image": "book2/pages/raw/scene_01_s2.png",
+ "scene": 1,
+ "model": "FLUX.2 klein 4B (sd.cpp), v2 specs, one reference per character; scene_03 composited from layers",
+ "expected": {
+  "story_sentence": "The teacher introduces the new boy Kota, who holds a basketball and greets the class with a grin.",
+  "named": {
+   "KOTA": {
+    "signature": "tall upswept crest of three big sharp spikes, white sweatband across the forehead, wristband on each wrist",
+    "action": "holds one basketball under his left arm and waves with his right hand, front of the class right of the teacher",
+    "emotion": "confident grin",
+    "outfit": "school: white short-sleeved collared shirt, striped necktie, shorts, high-top sneakers",
+    "props": [
+     "basketball"
+    ]
+   },
+   "MS_HOSHI": {
+    "signature": "young adult teacher, long straight hair in a low side ponytail resting on her shoulder, cardigan over a blouse, long skirt",
+    "action": "rests one hand on Kota's shoulder, presenting him; face visible",
+    "emotion": "warm smile",
+    "outfit": "cardigan over a blouse, long skirt",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 5,
+   "max": 5
+  },
+  "props": {
+   "basketball": 1,
+   "chalkboard": 1
+  },
+  "setting": "bright classroom seen from the back row; chalkboard with a chalk drawing of a sun and a dove",
+  "idea": "we meet Kota from the class's own seats, framed by three very different heads of hair; the chalkboard still shows the sun and dove from the first book"
+ },
+ "blind_readback": "5 people: 3 children seated from behind (braids, bare head, two buns), 1 ponytailed adult woman from behind with hand on boy's head, 1 boy facing viewer, grinning, waving, ball under arm, headband, tie, tall spiky hair. Classroom with blackboard (chalk sun + bird), 3 desks, 3 chairs. No readable text; small scribble marks on chair backs. Oddities: giant spike hair, bald middle child, black blob on right chair. Story: A grinning boy with a ball under his arm stands at the front of the class waving hello while a ponytailed woman, seen from behind, rests her hand on his head, as three seated classmates watch.",
+ "observed": {
+  "people_total": 5,
+  "named_counts": {
+   "KOTA": 1,
+   "MS_HOSHI": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KOTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": false,
+    "note": "Kota matches his reference (spike crest, sweatband, wristband, shirt and tie, shorts, sneakers), waves and grins (brows drawn as angry Vs over the grin, as on the reference sheet). Ball and waving hands are mirrored from the spec (ball under his right arm, waves with his left), which would be acceptable alone. But no hand holds the ball: his forearm lies over its top and nothing supports it, so the prop is not really held."
+   },
+   "MS_HOSHI": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Drawn in full back view facing the chalkboard, so the spec's face_visible and 'warm smile' are lost. She pats the top of Kota's head instead of resting a hand on his shoulder, and looks at neither him nor the class, so she does not read as presenting him. Her ponytail is a low centred back ponytail, not the side ponytail resting on her shoulder. Sweater and pleated skirt are close enough to a cardigan and long skirt."
+   }
+  },
+  "props": {
+   "basketball": 1,
+   "chalkboard": 1
+  },
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "Kota's waving hand has 5 digits; the teacher's patting hand is foreshortened but plausible. Kota's ball arm has no hand drawn. The right seated girl's forward hand merges into Kota's sneaker."
+  },
+  "limb_errors": [
+   "Kota: right arm curves over the top of the basketball with no hand gripping or supporting it; the ball floats against his side",
+   "Kota: the visible sneaker is a crumpled lace knot with no clear toe or sole, set on the back edge of the right girl's desk and merged with her arm",
+   "Right seated girl: forward hand unreadable, merged into Kota's shoe"
+  ],
+  "text_marks": [
+   "small letter-like scribble ('EK'-like) on the back of the right chair",
+   "small tick marks on the back of the left chair"
+  ],
+  "setting_ok": true,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age",
+   "result": "fail",
+   "note": "Kota about 3.3 heads (target 4-5.5); the adult teacher only about 5.3 heads (target 6.5-7.5)."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "pass",
+   "note": "Kota's head reaches about the teacher's chest/shoulder, as the spec's reality line asks; seated children sit lower than the standing ones."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "Elbows bend naturally; the waving hand is on the correct side with the thumb toward the midline."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "fail",
+   "note": "No hand holds the basketball; Kota's shoe sits on and merges with the back edge of the right girl's desk and her hand."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "fail",
+   "note": "The teacher's feet are at y~875 and Kota's at y~745 while she touches his head: the floor plane is inconsistent and he reads as standing on or among the desks."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "The ball is about one child head wide (spec reality line met); desks and chairs fit the seated children."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "Ponytail and tie hang down; nothing is in motion."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "The teacher stands with her back to the class facing the chalkboard and looks at neither Kota nor the class while introducing him."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "pass",
+   "note": "Kota: open chest, wave, big smile (the angry-looking brows are his design). The teacher's emotion cannot be read; that is counted under roles."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "pass",
+   "note": "School uniforms in a classroom; a ball under the arm is fine for a new-kid introduction."
+  },
+  {
+   "id": "H11",
+   "item": "group looks real",
+   "result": "pass",
+   "note": "The three seated kids differ in hair (braids, round dome, buns). The middle head has no hair texture and looks unfinished rather than a buzz cut, a weak point but not a clone."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Nothing unsafe; modest clothing."
+  }
+ ],
+ "variety": {
+  "camera": "back-row eye-level, wide",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": true,
+  "note": "We see Kota from the class's seats framed by three different heads of hair (braids, round dome, two buns), and the chalkboard shows the sun and dove. The middle head is weak (no hair drawn), but the idea is visible."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.141,
+  "solid_black_in2": 0.06,
+  "grey": 0.0,
+  "regions": 86,
+  "tiny_regions": 87,
+  "line_px": 12.0,
+  "line_pt": 2.88
+ },
+ "code_fixable": [
+  "solid black shorts/under-seat fill under the right seated girl (lineart.py hollow)",
+  "letter-like scribble on the right chair back and tick marks on the left chair back (erase in code)"
+ ],
+ "lesson": {
+  "learned": "With klein, the words 'view from the back row' leaked onto the subjects, so the teacher was also drawn from behind facing the board; and because the foreground desks overlap the front-of-class floor with no visible floor gap, the model put Kota's feet on the desk line and the ground plane collapsed.",
+  "apply": "In the prompt say 'Ms. Hoshi faces the class in three-quarter front view, smiling down at Kota, her hand on his shoulder', add 'a wide strip of empty floor between the back-row desks and the front; both standing figures' feet are on the same floor line, well above the desks', and ask for 'his left hand grips the basketball against his hip'; if the teacher turns away again, composite the teacher-and-Kota pair as a figure layer over a classroom background.",
+  "detect": "Check that every face_visible named character really shows a face, compare the y-position of all standing figures' feet (more than about 40 px apart while touching means a broken ground plane), and zoom on any held prop to see fingers wrapped around it.",
+  "when": "Any back-row or over-the-shoulder classroom or audience shot where a camera direction can leak onto the subjects, and any page where a child holds a ball while making a second gesture with the other hand."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "limb error: Kota: right arm curves over the top of the basketball with no hand gripping or supporting it; the ball floats against his side",
+   "limb error: Kota: the visible sneaker is a crumpled lace knot with no clear toe or sole, set on the back edge of the right girl's desk and merged with her arm",
+   "limb error: Right seated girl: forward hand unreadable, merged into Kota's shoe",
+   "text or logo-like mark: small letter-like scribble ('EK'-like) on the back of the right chair",
+   "text or logo-like mark: small tick marks on the back of the left chair",
+   "KOTA: wrong prop (Kota matches his reference (spike crest, sweatband, wristband, shirt and tie, shorts, sneakers), waves and grins (brows drawn as angry Vs over the grin, as on the reference sheet). Ball and waving hands are mirrored from the spec (ball under his right arm, waves with his left), which would be acceptable alone. But no hand holds the ball: his forearm lies over its top and nothing supports it, so the prop is not really held.)",
+   "MS_HOSHI: wrong action (Drawn in full back view facing the chalkboard, so the spec's face_visible and 'warm smile' are lost. She pats the top of Kota's head instead of resting a hand on his shoulder, and looks at neither him nor the class, so she does not read as presenting him. Her ponytail is a low centred back ponytail, not the side ponytail resting on her shoulder. Sweater and pleated skirt are close enough to a cardigan and long skirt.)",
+   "MS_HOSHI: wrong emotion (Drawn in full back view facing the chalkboard, so the spec's face_visible and 'warm smile' are lost. She pats the top of Kota's head instead of resting a hand on his shoulder, and looks at neither him nor the class, so she does not read as presenting him. Her ponytail is a low centred back ponytail, not the side ponytail resting on her shoulder. Sweater and pleated skirt are close enough to a cardigan and long skirt.)",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H1 failed: Kota about 3.3 heads (target 4-5.5); the adult teacher only about 5.3 heads (target 6.5-7.5).",
+   "real-life check H4 failed: No hand holds the basketball; Kota's shoe sits on and merges with the back edge of the right girl's desk and her hand.",
+   "real-life check H5 failed: The teacher's feet are at y~875 and Kota's at y~745 while she touches his head: the floor plane is inconsistent and he reads as standing on or among the desks.",
+   "real-life check H8 failed: The teacher stands with her back to the class facing the chalkboard and looks at neither Kota nor the class while introducing him."
+  ],
+  "fix": [
+   "fix in code: solid black shorts/under-seat fill under the right seated girl (lineart.py hollow)",
+   "fix in code: letter-like scribble on the right chair back and tick marks on the left chair back (erase in code)"
+  ],
+  "incomplete": [],
+  "warnings": []
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "n": 22,
+ "text": [
+  "The last seconds! Kota could take the big shot...",
+  "...but Sho is open. Kota passes, and Sho jumps with all his might!"
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "In the last seconds Kota could shoot, but he passes the ball forward to his open friend Sho, who jumps with all his might to catch it, while tall Mina's arms reach up over Kota a moment too late.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "centre, middle distance, facing us and Sho",
+   "action": "has just pushed a two-handed pass forward: both arms stretched out toward Sho, hands open, the ball already gone",
+   "emotion": "bright, generous smile, eyes on his friend, not on the hoop",
+   "props": [
+    "basketball (just left his hands)"
+   ]
+  },
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "left of centre, just beside and behind Kota, between him and the hoop",
+   "action": "rushes in with both long arms stretched straight up above Kota's head, guarding a shot that does not come",
+   "emotion": "surprised, eyebrows up, mouth a small round O",
+   "props": []
+  },
+  {
+   "id": "SHO",
+   "ref": false,
+   "face_visible": false,
+   "where": "right foreground, back view, the nearest and biggest figure on the page, cut by the frame below the knees",
+   "action": "leaves the floor in a jump with both open hands raised in front of him to catch the ball flying toward him",
+   "emotion": "all-out effort (read from the stretched body and spread fingers)",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 3,
+  "max": 3
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "wall clock": 1
+ },
+ "setting": "gym court in front of the hoop in the last seconds: the hoop high at the left, painted floor lines, a plain wall with a big round wall clock whose face is blank and whose single hand is one tick from the top",
+ "camera": {
+  "shot": "full",
+  "angle": "over-shoulder"
+ },
+ "idea": "we stand right behind Sho as he jumps: the ball comes flying toward his open hands and toward the reader, while Mina's long arms close over nothing above Kota, and the wall clock's single hand is one tick from the top",
+ "reality": [
+  "Mina is clearly the tallest (Kota's head reaches about her chest); her arms are up in the air above him and she touches nobody, a fair and safe defence",
+  "the ball, about one child-head wide, flies in a flat line between Kota's hands and Sho's hands, nearer to Sho; Sho's sneakers are only a little off the floor, as high as a real child can jump",
+  "the hoop rim is high on the wall at the left, about twice a child's height, and nobody is near it; the clock face carries no numbers"
+ ],
+ "prompt_scene": "Over-the-shoulder view on a school gym court from just behind a jumping boy, with exactly three children: painted floor lines, the hoop high at the left, and a big round wall clock with a plain empty face and one single hand pointing almost straight up. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a team T-shirt with a simple five-pointed star outline, has just pushed the one basketball forward with both arms, his eyes on his friend, smiling. Beside him, Mina, the tall girl with long straight loose hair from image 2, in a team T-shirt with three curved wave lines drawn as outlines, stretches both long arms up above his head, surprised, a moment too late. In the right front, seen from behind, Sho, the smallest boy, with one tall tuft of messy hair and a bare head, jumps with both open hands raised to catch the ball flying toward him. Exactly three children are in the picture."
+}

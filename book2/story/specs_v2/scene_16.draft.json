@@ -1,0 +1,147 @@
+{
+ "n": 16,
+ "text": [
+  "Game day! The gym is full of families and friends.",
+  "Before the game, both teams shake hands. \"Good luck!\""
+ ],
+ "route": "composite",
+ "outfit": "jersey",
+ "story_sentence": "On game day, watched by families in the stands, small Kota shakes hands with tall Mina and big Daichi bends down to shake hands with tiny Pip.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "centre circle, left of Mina",
+   "action": "shakes Mina's right hand with his right hand, looking up at her",
+   "emotion": "big happy smile",
+   "props": []
+  },
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "centre circle, right of Kota",
+   "action": "shakes Kota's right hand with her right hand, head bent down toward him",
+   "emotion": "warm calm smile",
+   "props": []
+  },
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI_J",
+   "face_visible": true,
+   "where": "left of the captains, a little behind them",
+   "action": "bends low from the waist and shakes Pip's right hand with his right hand",
+   "emotion": "kind wide grin",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": "PIP",
+   "face_visible": true,
+   "where": "right of Daichi, between him and the captains, a little behind",
+   "action": "stands on tiptoe and reaches up to shake Daichi's right hand",
+   "emotion": "shy but smiling",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 3,
+  "max": 3,
+  "who": [
+   {
+    "id": "A1",
+    "where": "foreground left, in the stands, back view, cut at the waist by the page bottom, waving a blank paper flag"
+   },
+   {
+    "id": "R7",
+    "where": "foreground centre, in the stands, back view, holding up a paper star on a stick"
+   },
+   {
+    "id": "A2",
+    "where": "foreground right, in the stands, back view, hands clasped"
+   }
+  ]
+ },
+ "people_total": {
+  "min": 7,
+  "max": 7
+ },
+ "props": {
+  "balloon": 3,
+  "paper flag": 1,
+  "paper star": 1,
+  "hoop": 1
+ },
+ "setting": "school gym on game day seen from the top row of the stands: a railing with balloons in the foreground, the centre circle on the wooden floor, one hoop, strings of blank paper pennants across the hall",
+ "camera": {
+  "shot": "wide",
+  "angle": "back-row"
+ },
+ "idea": "two criss-cross handshakes inside the centre circle - the smallest star jersey with the tallest wave jersey, the biggest star bending down to the tiniest wave - watched from the stands between three very different backs, the little girl's paper star rising just under the captains' clasped hands like a prize between them",
+ "reality": [
+  "Mina is the tallest child: Kota's head reaches her shoulder; Daichi is taller than Kota but bends low, so Pip on tiptoe reaches his chest",
+  "both handshakes are two right hands meeting",
+  "the two adults are clearly taller than the little girl and have adult proportions"
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "The view from the top row of a school gym on game day, looking down over a railing at an empty basketball court. A plain metal railing runs across the lower part of the picture with three round balloons tied to it, drawn as outlines. Beyond it lies the wooden floor with a big centre circle in the middle and simple court lines, one basketball hoop with a plain backboard on the right end wall, tall windows, and two strings of small blank triangle pennants hanging across the hall under the ceiling."
+  },
+  {
+   "id": "captains",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J",
+    "MINA"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children shake hands before a game, seen from a little above. On the left, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in a team shirt with a star outline, faces right and looks up at her with a big happy smile. On the right, Mina, the tall girl with long straight loose hair from image 2, in a team shirt with a wave outline of three curved lines, bends her head down toward him with a warm calm smile. Their two right hands clasp together in the middle between them. The boy's head reaches her shoulder."
+  },
+  {
+   "id": "giant_tiny",
+   "kind": "figure",
+   "refs": [
+    "DAICHI_J",
+    "PIP"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children shake hands before a game, seen from a little above. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 1, NOT spiky, in a team shirt with a star outline, bends forward low from the waist with a kind wide grin and holds out his big right hand. On the right, Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in a team shirt with a wave outline of three curved lines, stands on tiptoe and reaches up with his right hand, shy but smiling. Their two right hands meet in the middle. The small boy's head reaches the big boy's chest."
+  },
+  {
+   "id": "fans",
+   "kind": "figure",
+   "refs": [],
+   "people": 3,
+   "prompt": "Three spectators seen from behind, standing close together shoulder to shoulder and looking away from us, down toward a basketball court. On the left, a tall thin father in a flat cap and a jacket, much taller than the others, waves a small blank paper flag on a stick above his head. In the middle, a small girl with two low pigtails, a child who reaches his elbow, holds up a paper star on a stick high in her right hand. On the right, a short round grandmother with a big round hair bun and a shawl over her shoulders, an adult taller than the girl, clasps her hands. We see only their backs. Exactly three people are in the picture."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "giant_tiny",
+   "x": 0.12,
+   "y": 0.25,
+   "h": 0.22
+  },
+  {
+   "layer": "captains",
+   "x": 0.4,
+   "y": 0.22,
+   "h": 0.27
+  },
+  {
+   "layer": "fans",
+   "x": 0.03,
+   "y": 0.58,
+   "h": 0.8
+  }
+ ],
+ "prompt_scene": ""
+}

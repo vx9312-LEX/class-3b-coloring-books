@@ -1,0 +1,71 @@
+{
+ "n": 1,
+ "text": [
+  "A new boy walks into Class 3-B with a basketball under his arm.",
+  "\"This is Kota,\" says Ms. Hoshi. Kota grins. \"Nice to meet you!\""
+ ],
+ "route": "klein",
+ "outfit": "school",
+ "story_sentence": "The teacher introduces the new boy Kota, who holds a basketball and greets the class with a grin.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA",
+   "face_visible": true,
+   "where": "front of the class, right of the teacher, standing",
+   "action": "holds one basketball under his left arm and waves with his right hand",
+   "emotion": "confident grin",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "MS_HOSHI",
+   "ref": "MS_HOSHI",
+   "face_visible": true,
+   "where": "front of the class, left of Kota, standing",
+   "action": "rests one hand on Kota's shoulder, presenting him",
+   "emotion": "warm smile",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 3,
+  "max": 3,
+  "who": [
+   {
+    "id": "R1",
+    "where": "foreground left desk, back view"
+   },
+   {
+    "id": "R2",
+    "where": "foreground middle desk, back view"
+   },
+   {
+    "id": "R5",
+    "where": "foreground right desk, back view"
+   }
+  ]
+ },
+ "people_total": {
+  "min": 5,
+  "max": 5
+ },
+ "props": {
+  "basketball": 1,
+  "chalkboard": 1,
+  "desk": 3
+ },
+ "setting": "bright classroom seen from the back row; chalkboard (white inside) with a chalk drawing of a sun and a dove; three desks in the foreground",
+ "camera": {
+  "shot": "wide",
+  "angle": "back-row"
+ },
+ "idea": "we meet Kota from the class's own seats, framed by three very different heads of hair; the chalkboard still shows the sun and dove from the first book",
+ "reality": [
+  "the adult teacher is much taller: Kota's head reaches about her chest",
+  "the ball is about as wide as Kota's head",
+  "seated children are lower than the standing ones"
+ ],
+ "prompt_scene": "Back-row view of a classroom with five people. At the front, Ms. Hoshi, the young adult teacher with a low side ponytail and a cardigan from image 2, rests a hand on the new boy's shoulder, smiling; his head reaches her chest. Beside her, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, holds a basketball under his left arm, waves his right hand and grins. The white chalkboard shows a chalk sun and dove. In front, three children sit at desks, seen from behind: a girl with two long braids, a stocky boy with a round buzz cut, a girl with two round hair buns. Exactly five people are in the picture."
+}

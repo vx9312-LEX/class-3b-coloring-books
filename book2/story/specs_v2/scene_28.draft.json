@@ -1,0 +1,76 @@
+{
+ "n": 28,
+ "text": [
+  "Kota looks at all his new friends and smiles.",
+  "\"A real team is friends who share the ball,\" he says."
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "At sunset on the park court Kota sits with his new friends from both teams, smiles at them and holds the ball out to share it.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "middle ground, centre, seated on the court facing us, his face above Pip's head",
+   "action": "sits cross-legged and holds the one basketball out toward his friends with both hands",
+   "emotion": "soft warm smile, looking at his friends",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "MINA",
+   "ref": false,
+   "face_visible": false,
+   "where": "foreground left, seen from behind, seated, the tallest head of the three",
+   "action": "sits with her hands in her lap, head turned a little toward Kota",
+   "emotion": "calm (shown by her relaxed shoulders)",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": false,
+   "face_visible": false,
+   "where": "foreground centre, seen from behind, seated, the smallest head, lower than Kota's face",
+   "action": "sits hugging his knees and looks up at Kota",
+   "emotion": "happy (shown by his head tilted up)",
+   "props": []
+  },
+  {
+   "id": "DAICHI",
+   "ref": false,
+   "face_visible": false,
+   "where": "foreground right, seen from behind, seated, the broadest back",
+   "action": "sits with his big hands resting on his knees",
+   "emotion": "content (shown by his relaxed broad shoulders)",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 4,
+  "max": 4
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "sun": 1
+ },
+ "setting": "park court at sunset: a big low sun with simple rays behind the hoop on its pole, treetops, long shadow outlines on the ground",
+ "camera": {
+  "shot": "medium",
+  "angle": "back-row"
+ },
+ "idea": "the picture of page 1 again - Kota seen between three very different heads - but now the heads are friends from two schools sitting close, and the ball is held out to them instead of tucked under his arm",
+ "reality": [
+  "all four sit on the same ground; the three in front are nearer, so their heads and shoulders are bigger on the page, and Kota's face shows above tiny Pip's head",
+  "head order of the backs: Pip smallest, Daichi broadest, Mina tallest; only Kota has a sweatband and a spiky crest",
+  "the ball is about as wide as Kota's head and he holds it with both hands, arms reaching forward; shadows are outlines, not grey"
+ ],
+ "prompt_scene": "Back-row view of a park basketball court at sunset, four children sitting close together. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a star team shirt, sits cross-legged facing us, holds one basketball out to his friends with both hands and smiles softly. In front, seen from behind: at left, Mina, a tall girl with long straight loose hair; in the centre, Pip, a tiny boy with short low messy hair; at right, Daichi, a broad boy with a smooth crew cut. Behind Kota a big low sun with rays sits behind the hoop on its pole, with treetops and long outline shadows. Exactly four children are in the picture."
+}
