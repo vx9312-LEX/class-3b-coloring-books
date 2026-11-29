@@ -1,0 +1,110 @@
+# Draws coloring pages on GitHub's free runners with stable-diffusion.cpp + FLUX.2 [klein] 4B (Apache-2.0),
+# one page per job, many jobs in parallel.  Triggered by pushing a change to queue/request.json:
+#   {"book": "book2", "targets": ["char:KOTA", "1", "2"], "size": "816x1024", "quant": "Q8_0"}
+# Finished pages are committed to the "drawn" branch under drawn/<book>/.
+name: Draw pages
+on:
+  push:
+    branches: [main]
+    paths: ["queue/request.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  SD_RELEASE: master-1154-3d0df00
+  SD_ASSET: sd-master-3d0df00-bin-Linux-Ubuntu-26.04-x86_64.zip
+
+jobs:
+  plan:
+    runs-on: ubuntu-26.04
+    outputs:
+      targets: ${{ steps.read.outputs.targets }}
+      book: ${{ steps.read.outputs.book }}
+      size: ${{ steps.read.outputs.size }}
+      quant: ${{ steps.read.outputs.quant }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: read
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json
+          r = json.load(open("queue/request.json"))
+          print("targets=" + json.dumps(r["targets"]))
+          print("book=" + r.get("book", "."))
+          print("size=" + r.get("size", "816x1024"))
+          print("quant=" + r.get("quant", "Q8_0"))
+          EOF
+
+  draw:
+    needs: plan
+    runs-on: ubuntu-26.04
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        target: ${{ fromJson(needs.plan.outputs.targets) }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Python packages
+        run: pip install --quiet --break-system-packages pillow
+      - name: Model cache
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: ~/models
+          key: klein4b-${{ needs.plan.outputs.quant }}-qwen3-q4km-v1
+      - name: Download models (Hugging Face, public files)
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/models && cd ~/models
+          curl -fL --retry 5 -o flux-2-klein-4b-${{ needs.plan.outputs.quant }}.gguf \
+            "https://huggingface.co/leejet/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-${{ needs.plan.outputs.quant }}.gguf"
+          curl -fL --retry 5 -o Qwen3-4B-Q4_K_M.gguf \
+            "https://huggingface.co/unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf"
+          curl -fL --retry 5 -o flux2-vae.safetensors \
+            "https://huggingface.co/Comfy-Org/flux2-klein-4B/resolve/main/split_files/vae/flux2-vae.safetensors"
+          ls -la
+      - name: Download sd-cli (stable-diffusion.cpp release)
+        run: |
+          mkdir -p sd && cd sd
+          curl -fL --retry 5 -o sd.zip "https://github.com/leejet/stable-diffusion.cpp/releases/download/${SD_RELEASE}/${SD_ASSET}"
+          unzip -q sd.zip && rm sd.zip
+          SD=$(find . -type f -name "sd-cli*" | head -1); chmod +x "$SD"; echo "SD_BIN=$PWD/$SD" >> "$GITHUB_ENV"
+          nproc; free -g
+      - name: Draw
+        env:
+          BOOK_DIR: ${{ needs.plan.outputs.book }}
+        run: |
+          python3 tools/ci_draw.py --target "${{ matrix.target }}" --models ~/models --sd "$SD_BIN" \
+            --out out --size "${{ needs.plan.outputs.size }}" --quant "${{ needs.plan.outputs.quant }}"
+      - name: Artifact name
+        id: n
+        run: echo "name=$(echo '${{ matrix.target }}' | tr ':' '_')" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: page-${{ steps.n.outputs.name }}
+          path: out/
+          retention-days: 7
+
+  collect:
+    needs: [plan, draw]
+    if: always()
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          pattern: page-*
+          merge-multiple: true
+      - name: Commit pages to the "drawn" branch
+        run: |
+          BOOK="${{ needs.plan.outputs.book }}"; [ "$BOOK" = "." ] && BOOK=book1
+          git config user.name "page-drawer"; git config user.email "page-drawer@users.noreply.github.com"
+          if git fetch origin drawn:drawn 2>/dev/null; then git checkout drawn; else git checkout --orphan drawn; git rm -rq --cached . || true; fi
+          mkdir -p "drawn/$BOOK" && cp -r artifacts/. "drawn/$BOOK/" 2>/dev/null || true
+          git add -f drawn && git commit -q -m "Drawn pages for $BOOK (run ${{ github.run_number }})" || echo "nothing new"
+          git push origin drawn

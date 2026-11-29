@@ -1,0 +1,13 @@
+{
+ "book": "book2",
+ "targets": [
+  "char:KOTA",
+  "char:MINA",
+  "char:PIP",
+  "char:DAICHI",
+  "char:MS_HOSHI",
+  "2"
+ ],
+ "size": "816x1024",
+ "quant": "Q8_0"
+}

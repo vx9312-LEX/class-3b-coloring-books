@@ -1,0 +1,68 @@
+{
+ "style_ref": "pages/raw/scene_06.png",
+ "KENTA": {
+  "file": "story/character_lineup_raw.png",
+  "box": [
+   28,
+   30,
+   264,
+   762
+  ]
+ },
+ "AIKO": {
+  "file": "story/character_lineup_raw.png",
+  "box": [
+   262,
+   30,
+   505,
+   762
+  ]
+ },
+ "YUMI": {
+  "file": "story/character_lineup_raw.png",
+  "box": [
+   728,
+   30,
+   922,
+   762
+  ]
+ },
+ "SHO": {
+  "file": "story/character_lineup_raw.png",
+  "box": [
+   920,
+   30,
+   1146,
+   762
+  ]
+ },
+ "NANA": {
+  "file": "story/character_lineup_raw.png",
+  "box": [
+   1142,
+   30,
+   1364,
+   762
+  ]
+ },
+ "DAICHI": {
+  "file": "story/refs/DAICHI.png",
+  "seed_file": "pages/raw/scene_03.png",
+  "seed_box": [
+   520,
+   400,
+   760,
+   1070
+  ]
+ },
+ "MS_HOSHI": {
+  "file": "story/refs/MS_HOSHI.png",
+  "seed_file": "pages/raw/scene_03.png",
+  "seed_box": [
+   330,
+   60,
+   660,
+   470
+  ]
+ }
+}

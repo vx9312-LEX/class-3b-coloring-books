@@ -1,0 +1,13 @@
+{
+ "inherit": "../../story/refs.json",
+ "style_ref": "pages/raw/scene_05.png",
+ "KOTA": {
+  "file": "book2/story/refs/KOTA.png"
+ },
+ "MINA": {
+  "file": "book2/story/refs/MINA.png"
+ },
+ "PIP": {
+  "file": "book2/story/refs/PIP.png"
+ }
+}

@@ -5,4 +5,5 @@ pages/preview/
 *.pyc
 book2/pages/preview/
 .secrets/
+out/
 book2/pages/raw/try/
