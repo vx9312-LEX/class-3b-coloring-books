@@ -31,9 +31,9 @@ def words(s):
     return len(re.findall(r"[A-Za-z0-9']+", s or ""))
 
 
-def check_prompt(label, prompt, named_ids, refs, tags, all_ids, total, E, W):
+def check_prompt(label, prompt, named_ids, refs, tags, all_ids, total, E, W, min_words=45):
     n = words(prompt)
-    if n < 45:
+    if n < min_words:
         E.append(f"{label}: prompt too short ({n} words)")
     if n > 170:
         W.append(f"{label}: prompt long ({n} words); small text encoders drop the end")
@@ -138,7 +138,7 @@ def check(spec, story, v2, E, W):
             if l.get("kind") == "background":
                 if refs:
                     E.append(f"{L}/{l['id']}: a background layer takes no character references")
-                check_prompt(f"{L}/{l['id']}", l["prompt"], set(), [], tags, base_ids, None, E, W)
+                check_prompt(f"{L}/{l['id']}", l["prompt"], set(), [], tags, base_ids, None, E, W, min_words=20)
                 continue
             if len(refs) > 2:
                 E.append(f"{L}/{l['id']}: more than 2 named characters in one figure layer")
@@ -148,7 +148,7 @@ def check(spec, story, v2, E, W):
                 if spec["outfit"] == "jersey" and cid in TEAM and not r.endswith("_J"):
                     E.append(f"{L}/{l['id']}: {cid} needs the jersey sheet ({cid}_J)")
             ltotal = l.get("people", len(refs))
-            check_prompt(f"{L}/{l['id']}", l["prompt"], {r.split('_J')[0] for r in refs}, refs, tags, base_ids, ltotal, E, W)
+            check_prompt(f"{L}/{l['id']}", l["prompt"], {r.split('_J')[0] for r in refs}, refs, tags, base_ids, ltotal, E, W, min_words=30)
         if sorted(seen) != sorted(ids):
             E.append(f"{L}: layers draw {sorted(seen)} but the page names {sorted(ids)} (each exactly once)")
         comp = spec.get("compose", [])

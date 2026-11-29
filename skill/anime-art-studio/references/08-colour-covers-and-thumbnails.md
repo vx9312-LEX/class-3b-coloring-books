@@ -133,20 +133,20 @@ Numbers used by `tools/build_cover.py` (8.5 x 11 paperback, white paper, black-a
 
 - OFL and Apache fonts may be embedded in commercial books; keep the licence text file next to the font in the repo. Do not use fonts that came with an OS or an app without checking their embedding terms. [knowledge]
 - Title size: each title line about 10-13% of cover height (86-96 pt on an 11 in page), auto-shrunk to fit width. [tested]
-- Legibility stack for a title over art: fill (white or accent yellow) + outline in the ink colour (5-7 pt at these sizes; 3.5 pt for 40-46 pt headings) + solid offset shadow (about 5% of font size right, 6% down). Draw shadow, then outline, then fill. [tested]
+- Legibility stack for a title over art: fill (white or accent yellow) + outline in the ink colour (5 pt on our 86-96 pt title; 3.5 pt for 40-46 pt headings) + solid offset shadow (about 5% of font size right, 6% down). Draw shadow, then outline, then fill. [tested in the PDF over a flat placeholder, not yet over real art]
 - Two lines, different fills (white then yellow) reads as a logo and separates series name from book name. [tested]
 - Text over busy art needs a container: rounded white ribbon with ink-colour border (3 pt) for the subtitle, solid ink-colour pill with white text for the author. [tested]
-- Contrast target for small text: at least 4.5:1 luminance ratio (the web accessibility threshold is a convenient yardstick); navy `#1d2a5b` on white is about 13:1. [knowledge]
-- Never ask the image model to render the title; it misspells and you cannot move it. Prompt "no text, no letters". [tested]
+- Contrast target for small text: at least 4.5:1 luminance ratio (the web accessibility threshold is a convenient yardstick); navy `#1d2a5b` on white is about 13.7:1. [knowledge]
+- Never ask the image model to render the title; it misspells and you cannot move it (the klein 4B model card itself warns that rendered text may be inaccurate [source]). Prompt "no text, no letters, no sound effects", and drop wording such as "manga effect lines" if lettering still appears (file 09). [tested on B/W pages]
 
 ### 7. Back-cover design
 Top-to-bottom order that works for a children's colouring/story book: [tested]
 
 1. Two-line hook heading in the title font (46 and 40 pt), same white/yellow scheme as the front.
 2. Blurb in a white rounded box: 4-6 short centred lines, 15-16 pt, written to the adult buyer (what the child gets, age range, what is inside).
-3. Three "look inside" interior page thumbnails, each about 2.05 in wide with a 2 pt ink border, evenly spaced. Showing real pages is the strongest selling element for colouring books.
+3. Three "look inside" interior page thumbnails, each about 2.05 in wide with a 2 pt ink border, evenly spaced. Showing real pages is a strong selling element for colouring books. [knowledge]
 4. One or two feature lines in bold 14 pt (scene count, age range, single-sided pages).
-5. Barcode clearance box, lower right.
+5. Barcode clearance box in the lower corner next to the spine (corner unverified, see section 5).
 
 Background: a single flat tint taken from the front cover's dominant colour, with a quiet pattern (our radial speed lines in a slightly lighter solid tint). Keep the back calmer than the front; it must not compete. Use solid colours rather than alpha transparency, because print workflows flatten transparency and that can shift colour or leave thin seams; our build script was changed to solid tints for this reason. [tested as a pipeline choice; the exact failure it prevents is not documented]
 
