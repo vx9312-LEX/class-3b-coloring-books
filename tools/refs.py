@@ -57,6 +57,28 @@ def sheet(crops):
     return out
 
 
+def single_refs(ref_ids, out_dir):
+    """One reference image per character (law: never a multi-character sheet for a scene).
+    Falls back from an outfit variant (KOTA_J) to the base sheet (KOTA) when the variant is not approved yet."""
+    out_dir = pathlib.Path(out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    table = load_refs()
+    paths, used = [], []
+    for i, rid in enumerate(ref_ids, 1):
+        crop = crop_of(table.get(rid, {}))
+        chosen = rid
+        if crop is None and "_" in rid:
+            chosen = rid.split("_")[0]
+            crop = crop_of(table.get(chosen, {}))
+        if crop is None:
+            continue
+        p = out_dir / f"ref_{i}_{chosen.lower()}.png"
+        sheet([crop]).save(p)
+        paths.append(p)
+        used.append(chosen)
+    return paths, used
+
+
 def build_refs(target, story, out_dir):
     out_dir = pathlib.Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)

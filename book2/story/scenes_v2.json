@@ -1,0 +1,407 @@
+{
+ "note": "v2 specs (laws in skill/anime-art-studio/references/17-scene-self-reading-gate.md)",
+ "tags": {
+  "KOTA": "Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair",
+  "KENTA": "Kenta, the boy with swept-back spiky hair and a pencil behind his ear",
+  "AIKO": "Aiko, the girl with the high ponytail tied with a big bow",
+  "DAICHI": "Daichi, the tallest and broadest boy, with a short rounded crew cut",
+  "YUMI": "Yumi, the girl with the straight chin-length bob and big round glasses",
+  "SHO": "Sho, the smallest boy, with one tall tuft of messy hair and a cardigan tied around his waist",
+  "NANA": "Nana, the girl with wavy shoulder-length hair, a wide hairband and freckles",
+  "MS_HOSHI": "Ms. Hoshi, the young adult teacher with a low side ponytail and a cardigan",
+  "MINA": "Mina, the tall girl with long straight loose hair",
+  "PIP": "Pip, the smallest boy of the other team, with short messy hair and round cheeks"
+ },
+ "roster": {
+  "R1": "a girl with two long braids",
+  "R2": "a stocky boy with a round buzz cut",
+  "R3": "a tall girl with a very short pixie cut",
+  "R4": "a boy with fluffy curly hair",
+  "R5": "a girl with two round hair buns",
+  "R6": "a thin boy with a neat bowl cut",
+  "R7": "a small girl with two low pigtails",
+  "R8": "a boy with a side parting and big ears"
+ },
+ "scenes": [
+  {
+   "n": 1,
+   "text": [
+    "A new boy walks into Class 3-B with a basketball under his arm.",
+    "\"This is Kota,\" says Ms. Hoshi. Kota grins. \"Nice to meet you!\""
+   ],
+   "route": "klein",
+   "outfit": "school",
+   "story_sentence": "The teacher introduces the new boy Kota, who holds a basketball and greets the class with a grin.",
+   "named": [
+    {
+     "id": "KOTA",
+     "ref": "KOTA",
+     "face_visible": true,
+     "where": "front of the class, right of the teacher",
+     "action": "holds one basketball under his left arm and waves with his right hand",
+     "emotion": "confident grin",
+     "props": [
+      "basketball"
+     ]
+    },
+    {
+     "id": "MS_HOSHI",
+     "ref": "MS_HOSHI",
+     "face_visible": true,
+     "where": "front of the class, beside Kota",
+     "action": "rests one hand on Kota's shoulder, presenting him",
+     "emotion": "warm smile",
+     "props": []
+    }
+   ],
+   "extras": {
+    "min": 3,
+    "max": 3,
+    "who": [
+     {
+      "id": "R1",
+      "where": "foreground left desk, back view"
+     },
+     {
+      "id": "R2",
+      "where": "foreground middle desk, back view"
+     },
+     {
+      "id": "R5",
+      "where": "foreground right desk, back view"
+     }
+    ]
+   },
+   "people_total": {
+    "min": 5,
+    "max": 5
+   },
+   "props": {
+    "basketball": 1,
+    "chalkboard": 1
+   },
+   "setting": "bright classroom seen from the back row; chalkboard with a chalk drawing of a sun and a dove",
+   "camera": {
+    "shot": "wide",
+    "angle": "eye-level from the back row"
+   },
+   "idea": "we meet Kota from the class's own seats, framed by three very different heads of hair; the chalkboard still shows the sun and dove from the first book",
+   "reality": [
+    "the adult teacher is much taller: Kota's head reaches about her chest",
+    "the ball is about as wide as Kota's head",
+    "seated children are lower than the standing ones"
+   ],
+   "prompt_scene": "View from the back row of a bright classroom toward the front. At the front, Ms. Hoshi, the young adult teacher with the low side ponytail and cardigan from image 2, stands beside the new boy with one hand resting on his shoulder; she is much taller than he is, his head reaches her chest. Next to her, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, holds one basketball under his left arm, waves with his right hand and grins. Behind them is a chalkboard with a simple chalk drawing of a smiling sun and a dove. In the foreground three classmates sit at desks, seen from behind, each different: a girl with two long braids, a stocky boy with a round buzz cut, and a girl with two round hair buns. Exactly five people are in the picture."
+  },
+  {
+   "n": 3,
+   "text": [
+    "Everyone cheers, \"Super Kota! Super Kota!\"",
+    "Kota spins the ball on one finger and laughs."
+   ],
+   "route": "composite",
+   "outfit": "school",
+   "story_sentence": "Kota spins the basketball on one finger and laughs while his classmates cheer for him.",
+   "named": [
+    {
+     "id": "KOTA",
+     "face_visible": true,
+     "where": "centre front",
+     "action": "spins one basketball on the tip of his raised index finger",
+     "emotion": "laughing",
+     "props": [
+      "basketball"
+     ]
+    },
+    {
+     "id": "SHO",
+     "face_visible": true,
+     "where": "left, behind Kota",
+     "action": "jumps with both arms up, cheering",
+     "emotion": "thrilled",
+     "props": []
+    },
+    {
+     "id": "NANA",
+     "face_visible": true,
+     "where": "left, behind Kota",
+     "action": "claps her hands",
+     "emotion": "laughing",
+     "props": []
+    },
+    {
+     "id": "KENTA",
+     "face_visible": true,
+     "where": "right, behind Kota",
+     "action": "raises one fist in the air",
+     "emotion": "cheering",
+     "props": []
+    },
+    {
+     "id": "AIKO",
+     "face_visible": true,
+     "where": "right, behind Kota",
+     "action": "claps with both hands",
+     "emotion": "happy",
+     "props": []
+    }
+   ],
+   "extras": {
+    "min": 0,
+    "max": 0,
+    "who": []
+   },
+   "people_total": {
+    "min": 5,
+    "max": 5
+   },
+   "props": {
+    "basketball": 1
+   },
+   "setting": "school yard with a big tree, a low fence and the school building behind",
+   "camera": {
+    "shot": "full",
+    "angle": "slightly low"
+   },
+   "idea": "the spinning ball sits at the very top of the picture like a little planet, with four friends looking up at it from both sides",
+   "reality": [
+    "all five stand on the same ground; the friends behind are a little smaller and higher on the page",
+    "everyone's eyes go to the spinning ball or to Kota",
+    "Sho is the smallest, Kota is small too"
+   ],
+   "layers": [
+    {
+     "id": "bg",
+     "kind": "background",
+     "refs": [],
+     "prompt": "An empty school yard in spring: open flat ground in the foreground, a big leafy tree at the left edge, a low fence and a friendly school building with large windows across the background, two small clouds in the sky."
+    },
+    {
+     "id": "kota",
+     "kind": "figure",
+     "refs": [
+      "KOTA"
+     ],
+     "prompt": "Exactly one child: Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, stands with his feet apart and spins one basketball on the tip of the index finger of his raised right hand; his left hand is on his hip and he laughs with his mouth open, looking up at the ball."
+    },
+    {
+     "id": "sho_nana",
+     "kind": "figure",
+     "refs": [
+      "SHO",
+      "NANA"
+     ],
+     "prompt": "Exactly two children side by side, both looking up to the right. On the left, Sho, the smallest boy with one tall tuft of messy hair and a cardigan tied around his waist from image 1, jumps with both arms raised and cheers. On the right, Nana, the girl with wavy shoulder-length hair, a wide hairband and freckles from image 2, claps her hands and laughs."
+    },
+    {
+     "id": "kenta_aiko",
+     "kind": "figure",
+     "refs": [
+      "KENTA",
+      "AIKO"
+     ],
+     "prompt": "Exactly two children side by side, both looking up to the left. On the left, Aiko, the girl with the high ponytail tied with a big bow from image 2, claps with both hands and smiles. On the right, Kenta, the boy with swept-back spiky hair and a pencil behind his ear from image 1, raises one fist high in the air and cheers."
+    }
+   ],
+   "compose": [
+    {
+     "layer": "bg"
+    },
+    {
+     "layer": "sho_nana",
+     "x": 0.02,
+     "y": 0.34,
+     "h": 0.5
+    },
+    {
+     "layer": "kenta_aiko",
+     "x": 0.62,
+     "y": 0.34,
+     "h": 0.5
+    },
+    {
+     "layer": "kota",
+     "x": 0.3,
+     "y": 0.2,
+     "h": 0.74
+    }
+   ],
+   "prompt_scene": ""
+  },
+  {
+   "n": 8,
+   "text": [
+    "That evening, Kota practices alone on the empty court.",
+    "Bounce... bounce... It's very quiet without friends."
+   ],
+   "route": "klein",
+   "outfit": "school",
+   "story_sentence": "Kota practices completely alone on the big empty court in the evening and feels lonely.",
+   "named": [
+    {
+     "id": "KOTA",
+     "ref": "KOTA",
+     "face_visible": true,
+     "where": "at the free-throw line, small in the frame",
+     "action": "bounces one basketball with his right hand",
+     "emotion": "quiet, lonely, head a little lowered",
+     "props": [
+      "basketball"
+     ]
+    }
+   ],
+   "extras": {
+    "min": 0,
+    "max": 0,
+    "who": []
+   },
+   "people_total": {
+    "min": 1,
+    "max": 1
+   },
+   "props": {
+    "basketball": 1,
+    "hoop": 1
+   },
+   "setting": "empty outdoor school basketball court at sunset, one hoop on a pole, fence, empty bench",
+   "camera": {
+    "shot": "very wide",
+    "angle": "slightly high"
+   },
+   "idea": "a very wide shot: Kota is small on a big empty court and his long shadow stretches toward an empty bench",
+   "reality": [
+    "the hoop rim is about twice Kota's height",
+    "the ball is below his hand, in mid-bounce",
+    "nobody else anywhere"
+   ],
+   "prompt_scene": "A wide view of an empty outdoor school basketball court at sunset: painted lines on the ground, one hoop on a tall pole at the right with the rim about twice as high as the boy, a chain fence and a big low sun behind, an empty wooden bench at the left. Exactly one person is in the picture: Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, stands alone at the free-throw line, small in the frame, bouncing one basketball with his right hand, his head a little lowered with a quiet lonely face. His long shadow lies on the court as an outline. The rest of the court is empty, with nobody else anywhere."
+  },
+  {
+   "n": 9,
+   "text": [
+    "Aiko sits down next to Kota. \"Can I listen?\" she asks.",
+    "\"At my old school, they said I was too small,\" Kota says softly."
+   ],
+   "route": "klein",
+   "outfit": "school",
+   "story_sentence": "Kota sits sad hugging his basketball while Aiko sits beside him and listens kindly.",
+   "named": [
+    {
+     "id": "KOTA",
+     "ref": "KOTA",
+     "face_visible": true,
+     "where": "right side of the bench",
+     "action": "hugs the basketball on his lap with both arms",
+     "emotion": "sad, head lowered, eyes down",
+     "props": [
+      "basketball"
+     ]
+    },
+    {
+     "id": "AIKO",
+     "ref": "AIKO",
+     "face_visible": true,
+     "where": "left side of the bench, turned toward him",
+     "action": "holds a small closed notebook on her knees",
+     "emotion": "gentle, listening",
+     "props": [
+      "notebook"
+     ]
+    }
+   ],
+   "extras": {
+    "min": 0,
+    "max": 0,
+    "who": []
+   },
+   "people_total": {
+    "min": 2,
+    "max": 2
+   },
+   "props": {
+    "basketball": 1,
+    "notebook": 1,
+    "bench": 1
+   },
+   "setting": "wooden bench beside the outdoor court at sunset, chain fence and treetops behind",
+   "camera": {
+    "shot": "medium",
+    "angle": "eye-level"
+   },
+   "idea": "the low sun sits between the two heads like a shared lamp, and Kota's feet dangle because the bench is too big for him",
+   "reality": [
+    "Kota's feet do not reach the ground",
+    "Aiko's knees and face point toward Kota",
+    "both sit on the bench seat"
+   ],
+   "prompt_scene": "Two children sit side by side on a wooden bench beside an outdoor basketball court at sunset, with a chain fence, treetops and a low sun behind them. On the right, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, hugs one basketball on his lap with both arms; his head is lowered, his eyes look down and he is sad; his feet dangle above the ground. On the left, Aiko, the girl with the high ponytail tied with a big bow from image 2, sits turned toward him with a small closed notebook on her knees and a gentle listening smile. Exactly two children are in the picture and nobody else: the boy holds the ball, the girl holds the notebook."
+  },
+  {
+   "n": 10,
+   "text": [
+    "\"So I practiced alone every day,\" says Kota. \"I never had a team.\"",
+    "Kenta runs over, smiling. \"You do now! Come practice with us!\""
+   ],
+   "route": "klein",
+   "outfit": "school",
+   "story_sentence": "Kenta holds out his hand to Kota, inviting him to practice, while Kota looks up surprised and Aiko smiles.",
+   "named": [
+    {
+     "id": "KOTA",
+     "ref": "KOTA",
+     "face_visible": true,
+     "where": "middle, seated on the bench",
+     "action": "sits with the basketball on his lap and looks up at Kenta",
+     "emotion": "surprised, eyes sparkling",
+     "props": [
+      "basketball"
+     ]
+    },
+    {
+     "id": "KENTA",
+     "ref": "KENTA",
+     "face_visible": true,
+     "where": "left, standing",
+     "action": "leans toward Kota and holds out his open right hand",
+     "emotion": "big friendly smile",
+     "props": []
+    },
+    {
+     "id": "AIKO",
+     "ref": "AIKO",
+     "face_visible": true,
+     "where": "right, seated on the same bench",
+     "action": "sits and watches the two boys",
+     "emotion": "happy smile",
+     "props": []
+    }
+   ],
+   "extras": {
+    "min": 0,
+    "max": 0,
+    "who": []
+   },
+   "people_total": {
+    "min": 3,
+    "max": 3
+   },
+   "props": {
+    "basketball": 1,
+    "bench": 1,
+    "hoop": 1
+   },
+   "setting": "bench beside the outdoor court at sunset, hoop on a pole and low sun behind",
+   "camera": {
+    "shot": "full",
+    "angle": "slightly low"
+   },
+   "idea": "Kenta's open hand is at the exact centre of the picture, reaching across the gap between standing and sitting",
+   "reality": [
+    "the standing boy is higher than the two seated children",
+    "Kenta's hand is open, palm up, toward Kota",
+    "Kota's eyes look at Kenta's face"
+   ],
+   "prompt_scene": "At sunset beside an outdoor basketball court, a boy offers his hand to another boy who sits on a wooden bench, while a girl watches. In the middle, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, sits on the bench with one basketball on his lap and looks up, surprised, with sparkling eyes. On the left, Kenta, the boy with swept-back spiky hair and a pencil behind his ear from image 2, stands leaning toward Kota and holds out his open right hand to him with a big friendly smile. On the right, Aiko, the girl with the high ponytail tied with a big bow from image 3, sits on the same bench and smiles at the two boys. A hoop on a tall pole and a low sun are in the background. Exactly three children are in the picture and nobody else."
+  }
+ ]
+}

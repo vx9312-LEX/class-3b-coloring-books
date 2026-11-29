@@ -15,6 +15,7 @@ import time
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import prompt as prompt_mod          # noqa: E402
 import refs as refs_mod              # noqa: E402
+import spec_v2                       # noqa: E402
 
 NOTES = {
     "chars": ("The reference images are character design sheets. Draw the characters named below exactly as they "
@@ -46,20 +47,29 @@ def main():
     a = ap.parse_args()
 
     t = a.target
-    name = f"scene_{int(t):02d}" if t.isdigit() else ("cover_art" if t == "cover" else t.replace(":", "_").lower())
-    if t == "cover":
-        a.size = a.cover_size
-    seed = a.seed if a.seed is not None else (int(t) * 101 if t.isdigit() else 7)
-    w, h = (int(v) for v in a.size.split("x"))
     out = pathlib.Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
-
-    text = prompt_mod.build(t)
-    ref_paths, who, mode = ([], "", "none") if a.no_refs else refs_mod.build_refs(t, prompt_mod.story, out / f"refs_{name}")
-    if ref_paths:
-        if t == "cover" and mode == "chars":
-            mode = "cover"
-        text = NOTES[mode].format(who=who) + text if mode in ("chars", "cover") else NOTES[mode] + text
+    v2 = spec_v2.build(t)
+    if v2:                                    # page or layer with a v2 spec: one reference image per character
+        name, text, seed, mode = v2["name"], v2["text"], (a.seed if a.seed is not None else v2["seed"]), "v2-" + v2["kind"]
+        ref_paths, used = ([], []) if a.no_refs else refs_mod.single_refs(v2["ref_ids"], out / f"refs_{name}")
+        if used != v2["ref_ids"]:
+            print(f"note: references used {used} instead of {v2['ref_ids']}")
+    else:
+        base = t.split("~")[0]
+        variant = int(t.split("~")[1]) if "~" in t else 0
+        name = (f"scene_{int(base):02d}" if base.isdigit() else ("cover_art" if base == "cover" else base.replace(":", "_").lower())) \
+            + (f"_s{variant}" if variant else "")
+        if base == "cover":
+            a.size = a.cover_size
+        seed = a.seed if a.seed is not None else ((int(base) * 101 if base.isdigit() else 7) + 2000 * variant)
+        text = prompt_mod.build(base)
+        ref_paths, who, mode = ([], "", "none") if a.no_refs else refs_mod.build_refs(base, prompt_mod.story, out / f"refs_{name}")
+        if ref_paths:
+            if base == "cover" and mode == "chars":
+                mode = "cover"
+            text = NOTES[mode].format(who=who) + text if mode in ("chars", "cover") else NOTES[mode] + text
+    w, h = (int(v) for v in a.size.split("x"))
 
     models = pathlib.Path(a.models).expanduser()
     cmd = [a.sd,
@@ -72,8 +82,8 @@ def main():
     for r in ref_paths:
         cmd += ["-r", str(r)]
     if a.dry_run:
-        print("REFS:", [str(r) for r in ref_paths], "| MODE:", mode)
-        print("PROMPT START:", text[:420].replace(chr(10), " / "))
+        print("NAME:", name, "| SEED:", seed, "| MODE:", mode, "| REFS:", [pathlib.Path(r).name for r in ref_paths])
+        print("PROMPT:", text if mode.startswith("v2") else text[:420].replace(chr(10), " / "))
         return
     t0 = time.time()
     res = subprocess.run(cmd)
