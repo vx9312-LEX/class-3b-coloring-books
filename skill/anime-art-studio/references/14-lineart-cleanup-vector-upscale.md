@@ -108,7 +108,7 @@ black = remove_small_holes(black, max_size=int(0.00005 * dpi * dpi))            
 Ready tool: `python scripts/lineart.py hollow in.png out.png --dpi 300` whitens the core of big fills and leaves a 6 px border (commit 70ac62a reports it tested). The variant below separates "how wide counts as a fill" (max_line_in) from the rim thickness, so outlines up to 0.06 in wide are left alone.
 Idea: a fill is any black area that survives an opening with a disc wider than the thickest real line. Replace it by its own rim.
 ```python
-def hollow(black, dpi=300, max_line_in=0.06, rim_in=0.02, min_fill_in2=0.02):   # rim 6 px = 1.4 pt at 300 DPI; 0.012 gave 0.72 pt, under the print floor
+def hollow(black, dpi=300, max_line_in=0.06, rim_in=0.02, min_fill_in2=0.02):   # rim 0.02 in = 6 px = 1.4 pt; a 0.012 in rim is only 0.72 pt
     b = black.astype(np.uint8)
     d = int(max_line_in * dpi) | 1                                  # disc wider than any outline
     fill = cv2.morphologyEx(b, cv2.MORPH_OPEN, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (d, d)))
@@ -135,7 +135,7 @@ k = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * t + 1, 2 * t + 1)); thick 
 # uniform weight w px: redraw the skeleton
 kw = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (w, w)); uniform = cv2.dilate(sk.astype(np.uint8), kw)
 ```
-- Working targets for the printed page: take them from the age-band table in 07 (our 8-12 band: outer 0.6-1.0 mm = 1.7-2.8 pt = 14-24 px at 600 DPI, inner 0.35-0.5 mm = 1.0-1.4 pt = 8-12 px). Floor 0.75 pt (about 6 px at 600 DPI), as in 07. All of these are rules of thumb (unverified): confirm on a proof print.
+- Working targets for the printed page: take them from the age-band table in 07 (the row it marks as our books: outer 0.6-1.0 mm = 1.7-2.8 pt = 14-24 px at 600 DPI, inner 0.35-0.5 mm = 1.0-1.4 pt = 8-12 px). Floor 0.75 pt (about 6 px at 600 DPI), as in 07. All of these are rules of thumb (unverified): confirm on a proof print.
 - Dilation closes small white gaps (eye highlights, between fingers). Check tiny-white-island count before and after; if it drops near faces, thicken less.
 - Uniform re-weighting from the skeleton destroys tapered anime strokes and solid shapes; use it only for mechanical elements (frames, emblems). Prefer plain dilation for characters.
 - Skeletonising 22 MP takes long and much RAM: do it at 300 DPI.
@@ -217,31 +217,34 @@ Using a GPL program to produce an SVG does not put the SVG under GPL; copying GP
 - Extractor on already clean line art: no gain; expect softer, greyer lines, and edge filters such as XDoG can double thick lines (unverified for the neural tools). Use extractors only on colour or shaded sources.
 - Extractor at 512 px (Anime2Sketch default) then enlarged 8x: mushy faces. Feed 1024 px or more.
 - Hollowing with too small a disc: thick outlines are treated as fills and become double lines ("tram lines"). Keep max_line_in above the thickest real outline. `lineart.py hollow` has the same trap: with its default 6 px border a long outline about 12 px wide (2.9 pt at 300 DPI) or more is split in two, so set `--border-px` above half the thickest outline (synthetic check).
-- Non-commercial terms hidden outside the licence file: APISR ships a GPL-3.0 LICENSE but its README restricts it to academic use. Read the README as well as the licence field.
 - Closing gaps with a big morphological kernel: fingers fuse, eyes fill in.
 - Flood fill leaking through a 1 px gap: one colour floods the background; detect by region area.
 - AI upscaler tiling seams and invented eye detail on covers; always view at 100 %.
-- Non-commercial model slipping in through a "best anime upscaler" list or a ComfyUI/chaiNNer preset: read the model card licence every time.
+- Non-commercial model slipping in through a "best anime upscaler" list or a ComfyUI/chaiNNer preset: read the model card licence every time, and the README too (APISR has a GPL-3.0 LICENSE file but a README disclaimer of academic use only).
 - Vector trace of a full page: thousands of nodes, slow PDF, rounded eye corners, no visible gain over 600 DPI 1-bit.
 - Saving a 1-bit page as JPEG or as 8-bit grey with anti-aliasing: grey fringes print as halftone dots. Save PNG mode "1" with dpi metadata.
 
 ## Sources
-- tools/process.py and tools/build_cover.py in this repository — the tested final pass, QC numbers, cover upscale path and fallback — checked 2026-11-29
-- https://github.com/Mukosame/Anime2Sketch — sketch extractor for illustrations, CPU allowed, default load_size 512, artifact-free weight — MIT — checked 2026-11-29
-- https://github.com/zhenglinpan/AniLines-Anime-Lineart-Extractor — basic/detail modes, binarize option, 1080p advice, comparison with other extractors — MIT (repo; weights licence not stated separately) — checked 2026-11-29
-- https://github.com/ljsabc/MangaLineExtraction_PyTorch — structural line extraction from screentoned manga — MIT — checked 2026-11-29
-- https://github.com/carolineec/informative-drawings — photo to line drawing, anime_style pretrained model — MIT — checked 2026-11-29
+- tools/process.py, tools/build_cover.py, tools/ci_draw.py, .github/workflows/draw.yml and skill scripts/lineart.py in this repository — the tested final pass and QC numbers; the cover upscale command, model file and fallback (code only, no finished cover run); the hollow tool — checked 2026-11-29
+- https://github.com/Mukosame/Anime2Sketch (README, test.py, data.py, model.py) — sketch extractor for illustrations, CPU by default, load_size 512 squashed to a square, `--model improved` artifact-free weight — MIT (repo; weights licence not stated separately) — checked 2026-11-29
+- https://github.com/zhenglinpan/AniLines-Anime-Lineart-Extractor (README, infer.py) — basic/detail modes, binarize option, 1080p advice, comparison with other extractors — MIT (repo; weights licence not stated separately) — checked 2026-11-29
+- https://github.com/ljsabc/MangaLineExtraction_PyTorch (README, model_torch.py) — structural line extraction from screentoned manga, erika.pth in releases, CPU fallback — MIT (repo; weights licence not stated separately) — checked 2026-11-29
+- https://github.com/carolineec/informative-drawings (README, test.py) — photo to line drawing, anime_style pretrained model, `.cuda()` calls and `--size 256` default — MIT — checked 2026-11-29
 - https://github.com/lllyasviel/sketchKeras — early U-Net sketch extractor — Apache-2.0 — checked 2026-11-29
 - https://github.com/bobbens/sketch_simplification — rough sketch cleanup models; README states code and models are for non-commercial use only — NOT commercial — checked 2026-11-29
-- https://github.com/hepesu/LineFiller — trapped-ball plus flood-fill segmentation, merge step — MIT — checked 2026-11-29
+- https://github.com/hepesu/LineFiller (README, inference.py) — trapped-ball passes with radius 3, 2, 1, then flood fill and a merge step — MIT — checked 2026-11-29
 - https://github.com/xinntao/Real-ESRGAN — anime 6B model, animevideov3, tile and outscale options — BSD-3-Clause — checked 2026-11-29
-- https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan — portable Vulkan build and model names — MIT — checked 2026-11-29
-- https://github.com/nagadomi/waifu2x , https://github.com/nagadomi/nunif , https://github.com/nihui/waifu2x-ncnn-vulkan — waifu2x original, current PyTorch version, ncnn port — MIT — checked 2026-11-29
-- https://github.com/Kiteretsu77/APISR — anime super-resolution for degraded sources — GPL-3.0 — checked 2026-11-29
+- https://github.com/xinntao/Real-ESRGAN-ncnn-vulkan — portable Vulkan build and model names — MIT (LICENSE file and README badge; the GitHub licence field shows no SPDX id) — checked 2026-11-29
+- https://github.com/leejet/stable-diffusion.cpp (docs/models/esrgan.md) — standalone `sd-cli -M upscale --upscale-model FILE -i INPUT` — MIT — checked 2026-11-29
+- https://github.com/nagadomi/waifu2x , https://github.com/nagadomi/nunif , https://github.com/nihui/waifu2x-ncnn-vulkan — waifu2x original, current PyTorch version, ncnn port (noise -1..3, scale 1-32, `-g -1` = CPU) — MIT — checked 2026-11-29
+- https://github.com/Kiteretsu77/APISR — anime super-resolution for degraded sources — GPL-3.0 licence file, README disclaimer "released for academic use only": NOT commercial — checked 2026-11-29
 - https://github.com/bloc97/Anime4K — real-time anime video upscaling shaders — MIT — checked 2026-11-29
-- https://github.com/OpenModelDB/open-model-database — per-model licence field; data/models/4x-AnimeSharp.json lists CC-BY-NC-SA-4.0 — database GPL-3.0, models vary — checked 2026-11-29
-- https://github.com/visioncortex/vtracer — raster to SVG, bw preset, filter-speckle, simplify, linear-time pipeline versus potrace — MIT — checked 2026-11-29
-- https://github.com/tatarize/potrace — pure Python potrace port (`pip install potracer`), turdsize/alphamax parameters — GPL-2.0 — checked 2026-11-29
-- https://github.com/autotrace/autotrace — tracer with centre-line mode — GPL-2.0 — checked 2026-11-29
+- https://github.com/OpenModelDB/open-model-database — per-model licence field; data/models/4x-AnimeSharp.json, 4x-AnimeSharp-lite.json, 2x-AnimeSharpV3.json, 2x-AnimeSharpV4.json, 4x-UltraSharp.json and 4x-UltraSharpV2.json all list CC-BY-NC-SA-4.0 — database GPL-3.0, models vary — checked 2026-11-29
+- https://github.com/visioncortex/vtracer (README on master and at tag 0.6.15, crates/vtracer-py) and https://pypi.org/project/vtracer/ — raster to SVG; 0.6.x flags and `convert_image_to_svg_py` signature; 1.0 alpha positional CLI, `--simplify`, `Config` API; linear pipeline versus potrace — MIT — checked 2026-11-29
+- https://github.com/tatarize/potrace — pure Python potrace port (`pip install potracer`), turdsize/alphamax parameters, about 500x slower than C — GPL-2.0-or-later — checked 2026-11-29
+- https://potrace.sourceforge.net/potrace.1.html — potrace `-s`, `-t`, `-a`, `-O`, `-o` flags and PNM/BMP input — GPL-2.0-or-later (a paid non-GPL edition exists) — checked 2026-11-29
+- https://github.com/autotrace/autotrace — tracer with `-centerline` mode — program GPL-2.0-or-later, library LGPL-2.1-or-later — checked 2026-11-29
 - https://github.com/BachiLi/diffvg — differentiable vector rasteriser — Apache-2.0 — checked 2026-11-29
-- Not verified today (general knowledge): exact speed of the extractors and upscalers on a 4-core CPU runner; line-weight targets per age; svglib licence; hollowing, gap-closing and trapped-ball snippets have not yet been run on our pages.
+- https://pypi.org/project/svglib/ — SVG to reportlab drawing — LGPL-3.0-or-later — checked 2026-11-29
+- https://scikit-image.org/docs/stable/api/skimage.morphology.html — `max_size` replaces `min_size` / `area_threshold` from 0.26 — BSD-3-Clause — checked 2026-11-29
+- Not verified today: exact speed of the extractors and upscalers on a 4-core CPU runner; that the MIT repo licences also cover the extractor weights; informative-drawings style names other than anime_style; line-weight targets per age and the 0.75 pt floor; the cover upscale on a real cover (run still queued); behaviour of neural extractors on clean line art. The snippets of sections 2-7 and 10 ran without error on a synthetic page on 2026-11-29 (OpenCV 5.1, scikit-image 0.26, NumPy 2.5); hollowing, gap-closing and trapped-ball code has not yet been run on our pages.

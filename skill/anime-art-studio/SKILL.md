@@ -140,6 +140,7 @@ violates and fix that first (a bad page is usually a design or composition probl
 - `references/NN-*.md` - the knowledge, one topic per file (format: `references/_FORMAT.md`).
 - `journal/YYYY-MM-DD.md` - dated learning journal and attempt log.
 - `LAWS-ar.md` - the laws in Arabic, as the owner stated them.
+- `workflows/gate_review.js` - multi-agent gate for a batch of images (two blind readers + a judge per image).
 - `scripts/scene_gate.py` - the approval gate (template / judge / summary).
 - `scripts/find.py` - search the skill. `scripts/build_index.py` - rebuild INDEX.md.
   `scripts/log_lesson.py` - record a four-part lesson card. `scripts/lineart.py` - check / clean / hollow line art.

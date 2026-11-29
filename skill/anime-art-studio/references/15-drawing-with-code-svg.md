@@ -142,16 +142,16 @@ cv2.line(img, (int(tip[0]), int(tip[1])), end, 0, 17, cv2.LINE_AA)      # interi
 
 ### 8. Code-drawn layouts as control images
 The problem this targets: our local model (FLUX.2 klein 4B) duplicates, swaps or merges characters in scenes of 3 or more.
-- stable-diffusion.cpp passes reference images with `-r IMAGE` (repeatable), and for the FLUX.2 klein family feeds them as reference latents; its README lists ControlNet support only for SD 1.5, so there is no pose/scribble ControlNet path for klein there. A layout therefore acts as a soft reference, not as a hard constraint. [source]
-- Layout recipe to try (unverified on our pipeline, run one A/B before relying on it):
-  1. Canvas at the generation size (for example 832 x 1088). White background.
+- stable-diffusion.cpp passes reference images with `-r IMAGE` (repeatable; `tools/ci_draw.py` already does this), and for FLUX.2 klein feeds them as VAE reference latents. ControlNet there exists only for SD 1.5, SDXL and Z-Image, not for FLUX.2 (details in file 13), so a layout acts as a soft reference, not as a hard constraint. [source]
+- Layout recipe to try (unverified on our pipeline, run one A/B before relying on it; file 13 section 4 has the mannequin code):
+  1. Canvas at the scene's generation size (ours: 816 x 1024). White background. File 13 suggests passing it at about 512 px on the long side to save reference tokens.
   2. One simple mannequin per character (circle head, bean torso, stick limbs), correct relative heights, drawn with 6-8 px black lines. Give each a single distinguishing cue that matches the prompt (long hair blob, cap, tiny creature shape).
   3. Horizon line and 2-3 big background boxes (door, tree, table).
-  4. Prompt in the same left-to-right order as the layout: "Turn this rough layout into clean black-and-white line art. Left: ...; centre: ...; right: ... Exactly three characters. Keep each figure's position and size."
+  4. Prompt in the same left-to-right order as the layout, with the wording of file 13: "Image 1 is a rough layout: copy only the positions, sizes and poses from it, not its drawing style. Left: ...; centre: ...; right: ... Exactly three characters."
   5. Pass the layout first and the character sheets after it: `-r layout.png -r mina_sheet.png -r daichi_sheet.png`.
-- Expected failure modes: the model traces the stick figures literally (use softer grey blobs instead of lines), or ignores the layout (raise the image guidance with `--img-cfg-scale`, or lower the count of other references).
-- Cheaper alternative that code makes reliable: generate each character alone (one model run each, klein's strong case), then composite them in code onto a code-drawn or model-drawn background, with a 6-10 px white halo around each figure so the contours do not fuse. This removes attribute leakage completely; the cost is that characters cannot overlap or touch naturally. [knowledge]
-- With Gemini-class edit models, a labelled layout (coloured boxes with names) plus "remove all labels and boxes in the final image" works as a positioning aid; always check that no label text survives. [knowledge]
+- Expected failure modes: the model traces the stick figures literally (use softer grey blobs instead of lines), or ignores the layout (first lower the count of other references). `--img-cfg-scale` is the image-guidance knob (default: same as `--cfg-scale`, 1.0 in our runs); the edit guide says any value other than 1 uses three predictions per step (positive, negative with image, negative without image), which at our cfg 1.0 should mean roughly triple the run time (inferred, not measured). Its effect on klein 4B and its behaviour in our pinned build (`master-1154-3d0df00`) are unverified: read `sd-cli --help` first. [source]
+- Alternative that code makes reliable: generate each character alone (one model run each, klein's strong case), then composite them in code onto a code-drawn or model-drawn background, with a thin white halo around each figure so the contours do not fuse (full recipe: file 13 section 5). Characters drawn in separate runs cannot swap attributes; the cost is that they cannot overlap or touch naturally. [knowledge]
+- With Gemini-class edit models, a labelled layout (coloured boxes with names) plus "remove all labels and boxes in the final image" can serve as a positioning aid (unverified by us); always check that no label text survives. [knowledge]
 
 ### 9. LLM-written SVG
 Works well for: single props, icons, badges, simple animals from basic shapes, decorative frames, diagrams. Fails for: anatomy, hands, hair flow, consistent characters, anything needing more than about 60 well-placed paths.
@@ -169,12 +169,13 @@ Sanitise every generated SVG before use: strip `<script>`, `<foreignObject>`, ex
 ### 10. Research models for vector generation (status 2026-11-29)
 | Project | What it does | Licence | Verdict for us |
 |---|---|---|---|
-| StarVector (1B, 8B) | Image-to-SVG as code generation | Apache-2.0 repo | Its own README says it does not work on natural images or illustrations; icons, logos, diagrams only. Not for anime pages. |
-| OmniSVG 1.1 (4B, 8B) | Text/image/character-reference to SVG on a Qwen-VL base | Apache-2.0 repo; check the weight cards separately | README reports 17 GB (4B) and 26 GB (8B) GPU memory. Not runnable here. |
+| StarVector (1B, 8B) | Image-to-SVG as code generation | Apache-2.0 (repo and 1B weight card) | Its own README says it does not work on natural images or illustrations; icons, logotypes, diagrams and charts only. Not for anime pages. |
+| OmniSVG 1.1 (4B, 8B) | Text-to-SVG and image-to-SVG, fine-tuned from Qwen2.5-VL | Apache-2.0 (repo and both weight cards); the MMSVG training set is CC BY-NC-SA 4.0 and the cards do not say what that means for commercial output | README reports 17 GB (4B; its model card says 16 GB) and 26 GB (8B) GPU memory. Not runnable here. |
 | Chat2SVG | LLM template + diffusion-guided refinement | No licence file | No licence = no permission. Read the paper for ideas only. |
-| SVGDreamer / SVGDreamer++ | Text-to-SVG by score distillation through a differentiable rasteriser | MIT (uses diffvg, Apache-2.0, plus a diffusion model with its own licence) | GPU optimisation, minutes per image, many overlapping paths. Not for colouring pages. |
-| HiVG, LLM4SVG, SVGFusion | Newer tokenisation / LLM approaches | MIT repos | Research code; GPU-bound; unverified quality for line art. |
-| PyTorch-SVGRender | Toolbox bundling many of the above | MPL-2.0 | Reference only. |
+| SVGDreamer (follow-up paper: SVGDreamer++) | Text-to-SVG by score distillation through a differentiable rasteriser | MIT (uses diffvg, Apache-2.0, plus Stable Diffusion 2.1 base under its own licence) | Per-image GPU optimisation (run time not stated in the README: unverified), many overlapping paths. Not for colouring pages. |
+| HiVG, LLM4SVG | Newer tokenisation / LLM approaches | MIT repos | Research code; HiVG links 3B weights, LLM4SVG's weights link is still pending in its README. Hardware needs and line-art quality unverified. |
+| SVGFusion | Text-to-SVG by diffusion in a vector latent space (paper) | MIT licence file, but the repo holds no code (README: release "coming soon"; last push 2024-12) | Nothing to run. |
+| PyTorch-SVGRender | Toolbox of the optimisation-based methods (SVGDreamer, VectorFusion, DiffSketcher, LIVE, CLIPasso, CLIPDraw and others, built on diffvg) | MPL-2.0 | Reference only. |
 | IconShop | Text-to-icon transformer | No licence file | Not usable. |
 Practical conclusion: for vector output today, a strong general LLM writing SVG with a render-and-fix loop, or tracing a clean 1-bit raster (file 14), beats installing any of these on our hardware. Re-check yearly; search GitHub topics `text-to-svg` and `svg-generation`.
 
@@ -183,7 +184,7 @@ Practical conclusion: for vector output today, a strong general LLM writing SVG 
 |---|---|---|---|
 | DiceBear | MIT | Per style: 44 styles CC0 1.0 (for example Lorelei, Notionists, Open Peeps, Thumbs, Shapes), 14 styles CC BY 4.0 (for example Adventurer, Big Smile, Micah, Personas: credit required), 4 under the artist's own "free for personal and commercial use" terms (Avataaars, Bottts and their neutral variants), 1 MIT | Best model of a layered parts system: seed -> choose part per slot -> recolour -> stack. |
 | boring-avatars | MIT | generated geometry | Abstract; good pattern ideas. |
-| Multiavatar | custom licence (not auto-detected) | custom | Read the licence before any use. |
+| Multiavatar | custom "Multiavatar License v1.0" | same licence | Commercial use is allowed, but repackaging the avatar designs or using them as the product itself is forbidden. |
 Do not ship these avatars as our characters: none is anime-styled, CC BY ones need credit lines, and a book of someone else's avatar art is not an original book. What to copy is the architecture: slots (head, eyes, brows, mouth, hair front, hair back, accessory), each with 5-10 hand-tuned variants, chosen by a seed, with compatibility rules (hats hide hair-front).
 
 ### 12. Honest limits of code drawing
@@ -191,14 +192,14 @@ Do not ship these avatars as our characters: none is anime-styled, CC BY ones ne
 - Complexity explodes: a convincing hand is 40+ tuned curves per pose; clothing folds and hair flow are worse. Time spent quickly exceeds one 45-minute model run.
 - No occlusion reasoning: overlaps must be hand-ordered and manually clipped.
 - Style mismatch: perfect vector geometry beside slightly organic model line art is visible. Fix by using the same line weights, round caps, and optionally a 1-2 px seeded wobble on code lines.
-- Where code is strictly better: exactness, repeatability, text, symmetry, tiling, zero cost, zero licence risk (our own code = our own art), instant iteration.
+- Where code is strictly better: exactness, repeatability, text, symmetry, tiling, zero model time, no third-party model or artwork licence to track (fonts excepted), instant iteration.
 
 ## Pitfalls
 - **Lettering over busy geometry**: unreadable. Knock out a white banner first. [tested]
-- **FreeType DLL load failure in Pillow under very long Windows paths**: `ImageFont.truetype` raises ImportError. Use a short working path or reportlab text. [tested]
+- **FreeType DLL load failure in Pillow under very long Windows paths**: `ImageFont.truetype` raises ImportError once the venv sits so deep that the module's full path reaches about 252 characters; the working directory does not matter. Put the venv in a shorter directory (untested) or use reportlab text. [tested]
 - **Open regions**: a 1 px gap makes two areas one, and digital colourers' fill buckets leak. Count connected components before and after; a sudden drop means a gap opened. [tested]
-- **Hairline strokes**: anything under 0.5 mm (12 px) can break up in print. Clamp widths.
-- **Too much black**: sunbursts and dense patterns can exceed what a colouring page should carry; keep solid black under roughly 15% of the page area and measure it (`(img == 0).mean()`).
+- **Hairline strokes**: file 07 puts the print floor at 0.75 pt (0.26 mm, about 6 px at 600 DPI; marked unverified there) and our inner lines at 0.35-0.5 mm (8-12 px). Clamp code-drawn line widths to the inner-line weight or above.
+- **Too much black**: code layers must pass the gates of file 07: ink coverage 4-12%, flagged above 22% (`(img == 0).mean()`), and solid black (anything wider than 2 mm) under 0.6 in² per page. Our test page had only 10% ink yet scored 8.9 in² of solid black from its filled wedges, 2.4 mm border and fat lettering. [tested]
 - **Evenly spaced "random" lines**: without jitter in angle, length and width, speed lines look like a ruler diagram.
 - **Perfect symmetry**: mirrored faces look robotic; always add one asymmetric element.
 - **SVG stroke scaling**: scaling a group scales stroke widths too; set widths after layout or use `vector-effect="non-scaling-stroke"` (not honoured by every renderer).
@@ -210,22 +211,24 @@ Do not ship these avatars as our characters: none is anime-styled, CC BY ones ne
 
 ## Sources
 - https://github.com/cduck/drawsvg — SVG writing API, optional Cairo raster extras — MIT — checked 2026-11-29
-- https://github.com/mozman/svgwrite — marked UNMAINTAINED by author — MIT per package metadata (GitHub detects none) — checked 2026-11-29
-- https://github.com/pygobject/pycairo — Cairo bindings — LGPL-2.1 or MPL-1.1 (dual; from general knowledge, GitHub shows no single detected licence) — checked 2026-11-29
-- https://github.com/kyamagu/skia-python — Skia bindings — BSD-3-Clause — checked 2026-11-29
+- https://github.com/mozman/svgwrite — marked UNMAINTAINED by author, README says inactive — MIT (LICENSE.TXT read; GitHub detects none) — checked 2026-11-29
+- https://github.com/pygobject/pycairo and https://pypi.org/pypi/pycairo/1.29.2/json — Cairo bindings, Windows wheels on PyPI — LGPL-2.1-only OR MPL-1.1 (COPYING file and PyPI metadata) — checked 2026-11-29
+- https://github.com/skia-python/skia-python (moved from kyamagu/skia-python) and https://pypi.org/pypi/skia-python/144.1/json — Skia bindings, Windows wheels about 11 MB — BSD-3-Clause — checked 2026-11-29
 - https://github.com/mathandy/svgpathtools — path analysis — MIT — checked 2026-11-29
 - https://github.com/fonttools/fonttools — glyph outline extraction — MIT — checked 2026-11-29
 - https://github.com/Kozea/CairoSVG and https://github.com/deeplook/svglib — SVG conversion — LGPL-3.0 — checked 2026-11-29
 - https://github.com/visioncortex/vtracer — raster-to-SVG tracing — MIT — checked 2026-11-29
-- https://github.com/tatarize/potrace — pure-Python Potrace port — GPL-2.0 — checked 2026-11-29
-- https://github.com/joanrod/star-vector — image-to-SVG model, stated limits (icons/logos/diagrams only) — Apache-2.0 — checked 2026-11-29
-- https://github.com/OmniSVG/OmniSVG — model sizes, 17 GB / 26 GB GPU memory table — Apache-2.0 (weights: check model cards) — checked 2026-11-29
+- https://github.com/tatarize/potrace — pure-Python Potrace port (PyPI name `potracer`) — GPL-2.0 (package metadata: GPLv2+) — checked 2026-11-29
+- https://github.com/joanrod/star-vector and https://huggingface.co/starvector/starvector-1b-im2svg — image-to-SVG model, stated limits (icons/logotypes/diagrams/charts only) — Apache-2.0 — checked 2026-11-29
+- https://github.com/OmniSVG/OmniSVG , https://huggingface.co/OmniSVG/OmniSVG1.1_4B , https://huggingface.co/OmniSVG/OmniSVG1.1_8B — tasks, Qwen2.5-VL bases, 16-17 GB / 26 GB GPU memory — Apache-2.0 code and weights; MMSVG dataset CC BY-NC-SA 4.0 — checked 2026-11-29
 - https://github.com/kingnobro/Chat2SVG — template-then-refine method — no licence (not usable) — checked 2026-11-29
-- https://github.com/ximinng/SVGDreamer — score-distillation text-to-SVG — MIT — checked 2026-11-29
+- https://github.com/kingnobro/IconShop — text-to-icon transformer — no licence (not usable) — checked 2026-11-29
+- https://github.com/ximinng/SVGDreamer — score-distillation text-to-SVG on Stable Diffusion 2.1 base — MIT — checked 2026-11-29
 - https://github.com/ximinng/HiVG , https://github.com/ximinng/LLM4SVG — newer LLM/tokenisation approaches — MIT — checked 2026-11-29
-- https://github.com/ximinng/PyTorch-SVGRender — toolbox of vector-generation methods — MPL-2.0 — checked 2026-11-29
+- https://github.com/ximinng/SVGFusion — licence and README only, no code released — MIT — checked 2026-11-29
+- https://github.com/ximinng/PyTorch-SVGRender — toolbox of optimisation-based vector methods — MPL-2.0 — checked 2026-11-29
 - https://github.com/BachiLi/diffvg — differentiable rasteriser used by the optimisation methods — Apache-2.0 — checked 2026-11-29
-- https://arxiv.org/html/2604.20730 — render-in-the-loop SVG generation (search-result summary only, paper not read in full) — checked 2026-11-29
+- https://arxiv.org/abs/2604.20730 — "Render-in-the-Loop" SVG generation with intermediate renders; the abstract claims gains over open-weight baselines on MMSVGBench (abstract only, no numbers checked) — checked 2026-11-29
 - https://www.dicebear.com/licenses/ — per-style art licences (44 CC0, 14 CC BY 4.0, 4 artist terms, 1 MIT) — code MIT — checked 2026-11-29
 - https://github.com/boringdesigners/boring-avatars — geometric avatar generator — MIT — checked 2026-11-29
 - https://github.com/multiavatar/Multiavatar — avatar generator — custom licence, read before use — checked 2026-11-29

@@ -125,6 +125,10 @@ When subagents or a workflow tool are available, run per image:
 3. Judge (sees image, spec, character sheets and both reports): fills the review file (template: `scripts/scene_gate.py template`), including the lesson card.
 Then run `scene_gate.py judge` yourself; the script, not the reviewer, decides the verdict.
 Two readers with different lenses catch different things; identical readers mostly repeat each other.
+A ready workflow script does all of this for a batch: `workflows/gate_review.js`
+(args: `{root, book, names: ["scene_09", "scene_09_s2", "scene_03_kota"], model}`; it writes one review file
+per image, runs the gate tool, and logs lesson cards for the batch). Seed variants (`_s2`) of the same page are
+reviewed side by side so the best candidate that passes can be promoted.
 
 ## Pitfalls
 - Reading the image with the prompt still in mind: you will see what you asked for. Read first, compare second.

@@ -130,39 +130,39 @@ from PIL import Image
 def auto_qc(path, expected_people, sheets):                  # sheets = {"KOTA": "refs/kota.png", ...}
     im = Image.open(path).convert("RGB")
     heads = detect_heads(im)
-    rating, feats, chars = get_wd14_tags(im)
+    rating, feats, chars = get_wd14_tags(im, character_threshold=0.30)   # default 0.85 would hide weak look-alike hits
     text = pytesseract.image_to_string(im, config="--psm 11").strip()   # psm 11 = sparse text
     flags = []
     if len(heads) != expected_people:                 flags.append(f"HEADCOUNT {len(heads)}!={expected_people}")
     if len([c for c in text if c.isalnum()]) >= 3:     flags.append(f"TEXT '{text[:20]}'")
-    if any(feats.get(t, 0) > 0.35 for t in ("signature", "watermark", "speech_bubble", "english_text")):
-                                                      flags.append("TEXT tag")
+    if any(t in feats for t in ("signature", "watermark", "artist_name", "speech_bubble", "sound_effects", "english_text")):
+                                                      flags.append("TEXT tag")   # feats only holds tags above 0.35
     if chars:                                         flags.append(f"LOOKALIKE? {max(chars, key=chars.get)}")
     if rating.get("general", 0) < 0.90:                flags.append(f"RATING {rating}")
-    crops = [im.crop(tuple(map(int, b))) for b, _, _ in heads]
+    crops = [im.crop(tuple(map(int, b))) for b, _, _ in heads]   # bare heads; body crops are better (see notes)
     for i, a in enumerate(crops):                     # two heads that look like the same person
         for b in crops[i + 1:]:
-            if ccip_difference(a, b) < 0.20:          flags.append("DUP? two similar heads")
+            if ccip_difference(a, b) < 0.20:          flags.append("DUP? two similar heads")   # library default cut: 0.178
     return flags
 ```
-Threshold notes: the imgutils README example shows about 0.17 for the same character and 0.39-0.44 for different ones, so 0.20-0.25 is a starting cut; CCIP is designed for single-character images, so pass body crops (expand the head box about 2x wide, 3x down) rather than bare heads, and calibrate on our approved pages before trusting it. The "general >= 0.90" rating cut is our own strict choice for a children's book. WD tag names (`signature`, `speech_bubble`, `multiple_boys`, `2girls`, `solo`) follow the public tag vocabulary. [source for the 0.17/0.4 example; the rest knowledge, uncalibrated]
+Threshold notes: the imgutils README example shows about 0.17 for the same character and 0.39-0.44 for different ones, and the library's own cut for the default model is `ccip_default_threshold()` = 0.178 (`ccip_same(a, b)` applies it), picked at the best F1 on its own test data [source]. The 0.20 in the sketch is our own looser alarm. CCIP is built for images that hold a single character, so pass body crops (expand the head box about 2x wide, 3x down) rather than bare heads, and calibrate on our approved pages before trusting it. `get_wd14_tags` defaults are 0.35 for general tags and 0.85 for character tags [source]; the sketch lowers the character cut to 0.30 on purpose. The "general >= 0.90" rating cut is our own strict choice for a children's book and will raise false alarms: the README's school-uniform example scores general 0.49 / sensitive 0.52. The tag names used here (`signature`, `watermark`, `artist_name`, `speech_bubble`, `sound_effects`, `english_text`, `multiple_boys`, `2girls`, `solo`) exist in the tagger's `selected_tags.csv` [source]. Every threshold here is uncalibrated on our pages. [knowledge]
 
-The `chars` output is the most useful free LOOKALIKE alarm: the tagger was trained to name existing characters, so any named hit above about 0.3 means "redesign", and an empty result means only "not obviously one of the characters it knows". [knowledge]
+The `chars` output is the most useful free LOOKALIKE alarm: the tagger was trained to name existing characters, so any named hit above about 0.3 means "redesign", and an empty result means only "not one of the characters it knows". It knows few: its card says tags with fewer than 600 Danbooru images were dropped and the data ends at image id 7220105 [source], so newer characters and ones with little fan art there are invisible to it, and a line drawing without colour gives it less to go on. [knowledge]
 
 #### Print-craft numbers already in our pipeline [tested]
 - Solid black: distance transform > 0.04 in inside ink (stroke wider than 0.08 in); flag when the estimated area exceeds 0.6 in2.
 - Grey shading: raw pixels between 70 and 200 that survive a 5x5 opening; flag above 1% of the page.
 - Ink coverage: flag above 22%.
 - Specks: black components under 0.0004 in2 are removed. White islands under 0.005 in2 are counted as too small to colour; regions of at least 0.05 in2 are counted as colourable.
-- OCR command line: `tesseract page.png - --psm 11 -l eng` (add `jpn` when the traineddata is installed; sound-effect lettering usually comes out as kana-like shapes).
+- Not in the pipeline yet and never run by us: OCR command line `tesseract page.png - --psm 11 -l eng` (psm 11 = sparse text per the Tesseract docs [source]; add `jpn` when the traineddata is installed; sound-effect lettering usually comes out as kana-like shapes [knowledge]).
 
 ### 6. The QC log that feeds learning
-Keep the readable Markdown table (`pages/qc_log.md`) and add a machine-readable twin, one JSON line per attempt, e.g. `pages/qc_log.jsonl`:
+Keep the readable Markdown table (`pages/qc_log.md`) and add a machine-readable twin, one JSON line per attempt, e.g. `pages/qc_log.jsonl` (not created yet; the values below are an invented example). The four-part lesson card of file 17 (`scripts/log_lesson.py`) stays the required record; this file is only for counting.
 
 ```json
 {"book":2,"scene":"09","attempt":2,"date":"2026-11-29","model":"klein-4b-sdcpp","seed":23,
  "prompt_ver":"p3","refs":["KOTA_crop","AIKO_crop"],"n_named":2,"n_people_expected":2,
- "minutes":41,"verdict":"FAIL","codes":["SWAP","LEAK"],
+ "minutes":41,"verdict":"FAIL","codes":["SWAP"],
  "notes":"Aiko holds ball; Kota has notebook","auto_flags":["HEADCOUNT ok"],
  "fix_tried":"prop bound inside each character sentence + left/right","fix_worked":null}
 ```
@@ -175,11 +175,11 @@ Rules for the log:
 - Record auto-check disagreements (auto said fail, human said pass, and the reverse) to tune thresholds; drop a check that is wrong more than about 1 time in 3.
 - Record resource facts in the same place (credits exhausted, minutes per image) because they decide which model gets which scene.
 
-Lessons already promoted from our log: "appears only once" + "no sound-effect lettering" (Book 1 scene 4); outline emblems (Mina sheet); description follows approved sheet (Mina, Pip); single-crop references (scene 3); no classmates boilerplate (scene 8); cast limit on klein (scenes 3, 10, 12). [tested]
+Status of the lessons from our log on 2026-11-29: in the prompt since Book 1: "appears only once" + "no sound-effect lettering" (scene 4; they did not stop DUP on their own). Applied: outline emblems (Mina sheet); description follows the approved sheet (Mina, Pip). Built into prompt v2 and queued as experiment batch E1, no result logged yet: one reference image per character (scene 3), no classmates boilerplate (scene 8), bound character sentences (scenes 9, 12). Planning rule: cast limit on klein (scenes 3, 10, 12). [tested for the failures; the v2 fixes are not yet]
 
 ## Pitfalls
 - Approving from a thumbnail: duplicated characters and six-finger hands are invisible at small size. Check at 100%.
-- Re-rolling seeds on a prompt-caused failure: scenes 9 and 12 would swap roles on any seed; hours of runner time lost.
+- Re-rolling seeds on a prompt- or reference-caused failure: each try costs 33-60 min of runner time, and the swaps in scenes 9 and 12 came from prompts that already named the right character, so a new seed alone is unlikely to help. Not tested by us (one seed per logged scene). [knowledge]
 - Trusting "no detection" from photo-trained hand/pose/NSFW models as a pass. On line art a miss is normal; only a positive detection is information.
 - Using aesthetic or preference scores on 1-bit pages: they favour colour, detail and shading, the opposite of a good colouring page.
 - Negative wording that names the thing ("no crowd of classmates", "no black hair") can summon it on models without a true negative prompt; describe the wanted state instead ("the court is empty", "hair as outline"). Short "no text / no shading" phrases did work for us; long negative descriptions are the risk. [knowledge, partly tested]
@@ -187,10 +187,11 @@ Lessons already promoted from our log: "appears only once" + "no sound-effect le
 - Keeping a LOOKALIKE because it is "only similar": for a commercial children's book, redesign. The tagger alarm is a hint, the human eye and a reverse image search by the user are the real test.
 - Head detectors count faces on posters, balls with faces, mascots and reflections; back-of-head characters may be missed. Compare with the scene spec by eye when the count is off by one.
 - OCR false positives on fences, grass, hair strands and brick patterns; require 3+ alphanumeric characters and look at the location before rejecting.
-- CCIP/DINO thresholds copied from colour-anime examples do not transfer to line art; calibrate on 5-10 approved pages per book.
+- CCIP/DINO thresholds from colour-anime data (CCIP default 0.178) may not transfer to line art (untested); calibrate on 5-10 approved pages per book.
 - Hollowing large fills can open outlines; re-run the flood-fill/closed-region check after any post-processing.
-- Licences of weights differ from licences of code (imgutils, PaddleOCR, DWPose, open_clip checkpoints): read the model card of the exact file you download.
-- Not verified in this pass: imgutils weight licences, exact imgutils function names for hand and text detection, LAION NSFW detector licence, MediaPipe model-card terms, GitHub Actions concurrency limits for the matrix approach.
+- Licences of weights differ from licences of code (imgutils code is MIT but its CCIP and hand weights are tagged OpenRAIL; also PaddleOCR, DWPose, open_clip checkpoints): read the model card of the exact file you download.
+- A hand or pose model with a fixed skeleton always reports 5 fingers and 2 arms; it cannot find the extra ones. Count them by eye (file 17 count table).
+- Not verified in this pass: any imgutils / WD tagger / CCIP / OCR result or threshold on our own line art (none of these tools is installed in our `.venv`); whether dghs-imgutils installs on Python 3.13; the exact OpenRAIL and deepghs/paddleocr licence texts; weight licences of DWPose, PickScore, EasyOCR, PaddleOCR and anime-face-detector; the training data of NudeNet and Falconsai; the KDP 0.75 pt line floor; every prompt-v2 fix (batch E1 has no logged result yet).
 
 ## Sources
 - book2/pages/qc_log.md and pages/qc_log.md (this repo) - all [tested] failure cases, timings and promoted prompt rules - checked 2026-11-29

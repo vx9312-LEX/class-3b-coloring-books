@@ -7,10 +7,10 @@ Level: 1
 1. Write the question as one testable sentence with a constraint list (CPU only, 16 GB RAM, commercial use, 1-bit line art) before searching anything. [knowledge]
 2. Search this skill first (`INDEX.md`, `scripts/find.py`, the `journal`) - a lesson we already paid for beats any new source. [tested]
 3. On GitHub, combine one narrow phrase with qualifiers (`in:name,description`, `stars:>N`, `pushed:>DATE`, `topic:`); never rely on bare keywords. [tested]
-4. Avoid `OR` with common words and avoid `in:readme` on generic terms: both returned unrelated mega-lists (shell, docker, iOS) in our runs. [tested]
-5. Rank a repo by five signals in this order: licence fits -> runs on our hardware -> pushed in the last 12 months -> docs with real examples -> stars. Stars come last. [knowledge]
-6. Treat `no-license` as "all rights reserved, do not use" and `NOASSERTION` as "custom licence, open the LICENSE file and read it". [source]
-7. Check the licence of the code AND of the model weights separately; they are often different (Apache code, non-commercial weights). [source]
+4. Avoid `OR` with common words and `in:readme` on generic terms (both returned unrelated mega-lists: shell, docker, iOS); exclude a word with `NOT word`, never `-word`. [tested]
+5. Rank a repo by five signals in this order: licence fits -> runs on our hardware -> pushed in the last 12 months -> docs with real examples -> project health (releases, answered issues). Stars only break ties. [knowledge]
+6. Treat `no-license` as "no rights granted: read and link only", but first look for a licence in the README and sub-folders (`tree --match LICENSE`); treat `NOASSERTION` as "unrecognised licence text: open the LICENSE file and read it". [source]
+7. Check the licence of the code AND of every model file separately; they often differ (Apache code with non-commercial weights; an MIT tool whose default download is a pay-for-commercial-use model). [source]
 8. Shortlist at most 3 candidates per question, read their README plus one docs/example file each, then stop searching. [knowledge]
 9. Extract findings as numbered imperative rules with a confidence mark, never as a summary paragraph. [knowledge]
 10. Test every borrowed rule on one small image (one character, low step count or lowest resolution) before using it on a book page. [tested]
@@ -80,8 +80,9 @@ It caches answers for 24 h, so repeating a query is free.
 | `size:<50000` | Repo size in KB | small tools only |
 | `sort=stars` / `sort=updated` | Helper flag `--sort` | `--sort updated` to see what is alive |
 
-Known limits [source: GitHub docs]: queries are capped at 256 characters and 5 boolean operators; only the first
-1000 results are reachable; search has its own stricter rate limit (about 30 requests/min signed in, 10 anonymous).
+Known limits [source: GitHub REST docs, fetched 2026-11-29]: a query may hold at most 256 characters (not counting
+operators and qualifiers) and five `AND`/`OR`/`NOT` operators; only the first 1,000 results are reachable; search has
+its own rate limit of 30 requests/min signed in and 10 anonymous (REST code search: 10/min, sign-in required).
 Code search (`path:`, `symbol:`) is a different engine and is not exposed by the helper - use `tree --match` + `file`.
 
 Query recipes that worked or failed in our runs (2026-11-29):
