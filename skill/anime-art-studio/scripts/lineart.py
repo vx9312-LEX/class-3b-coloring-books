@@ -24,24 +24,35 @@ def load_gray(p):
     return g
 
 
-def check(p, dpi):
+def metrics(p, dpi=300):
+    """Numbers a coloring page is judged by (used by `check` and by scene_gate.py)."""
     g = load_gray(p)
     black = g < 128
     dist = cv2.distanceTransform(black.astype(np.uint8), cv2.DIST_L2, 5)
     deep = dist > 0.04 * dpi                     # stroke wider than ~0.08 in = a fill, not a line
-    solid_in2 = deep.sum() / dpi / dpi * 4
     mid = ((g > 70) & (g < 200)).astype(np.uint8)
     mid = cv2.morphologyEx(mid, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8))
     n, lab, st, _ = cv2.connectedComponentsWithStats((~black).astype(np.uint8), 4)
     areas = st[1:, cv2.CC_STAT_AREA] / dpi / dpi
-    widths = 2 * dist[black & (dist > 0)]
-    typical = float(np.median(widths)) if widths.size else 0.0
-    print(f"size: {g.shape[1]}x{g.shape[0]} px at {dpi} dpi = {g.shape[1]/dpi:.2f} x {g.shape[0]/dpi:.2f} in")
-    print(f"ink coverage: {black.mean():.3f}   (0.08-0.18 is typical for kids' pages; >0.22 = too busy)")
-    print(f"solid black: {solid_in2:.2f} sq in   (aim < 0.6; larger = fills a child cannot colour)")
-    print(f"grey/shading: {mid.mean():.4f}   (aim < 0.01; real line art is black or white)")
-    print(f"colourable regions (>=0.05 sq in): {(areas >= 0.05).sum()}   tiny (<0.005 sq in): {(areas < 0.005).sum()}")
-    print(f"typical line width: {typical:.1f} px = {typical / dpi * 72:.2f} pt   (ages 3-5: 3-6 pt, 6-10: 1.5-3 pt)")
+    inside = dist[black & (dist > 0)]
+    # across a stroke of width w the distance to the edge averages about w/4, so w ~ 4 x median
+    typical = 4 * float(np.median(inside)) if inside.size else 0.0
+    return {"width_px": int(g.shape[1]), "height_px": int(g.shape[0]), "dpi": dpi,
+            "ink_coverage": round(float(black.mean()), 3),
+            "solid_black_in2": round(float(deep.sum()) / dpi / dpi * 4, 2),
+            "grey": round(float(mid.mean()), 4),
+            "regions": int((areas >= 0.05).sum()), "tiny_regions": int((areas < 0.005).sum()),
+            "line_px": round(typical, 1), "line_pt": round(typical / dpi * 72, 2)}
+
+
+def check(p, dpi):
+    m = metrics(p, dpi)
+    print(f"size: {m['width_px']}x{m['height_px']} px at {dpi} dpi = {m['width_px']/dpi:.2f} x {m['height_px']/dpi:.2f} in")
+    print(f"ink coverage: {m['ink_coverage']:.3f}   (0.08-0.18 is typical for kids' pages; >0.22 = too busy)")
+    print(f"solid black: {m['solid_black_in2']:.2f} sq in   (aim <= 0.6; larger = fills a child cannot colour)")
+    print(f"grey/shading: {m['grey']:.4f}   (aim <= 0.01; real line art is black or white)")
+    print(f"colourable regions (>=0.05 sq in): {m['regions']}   tiny (<0.005 sq in): {m['tiny_regions']}")
+    print(f"typical line width: {m['line_px']:.1f} px = {m['line_pt']:.2f} pt   (ages 3-5: 3-6 pt, 6-10: 1.5-3 pt)")
 
 
 def clean(src, dst, w_in, h_in, dpi):

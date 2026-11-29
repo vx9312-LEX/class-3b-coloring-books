@@ -11,7 +11,7 @@ Level: 5
 5. Delete every boilerplate sentence that mentions people who should not be in the picture; "other classmates" in a shared block produced a crowd in a scene meant to be solitary. [tested]
 6. On klein 4B keep named characters to 1-2 per image (3 only with one of them from behind or far away); 4+ named characters fail. [tested]
 7. FLUX.2 has no negative prompt, and distilled klein at cfg 1.0 ignores one anyway: describe the wanted state positively ("the court is empty", "hair is white with outline only"). [source]
-8. Short "no X" bans are acceptable only for Gemini and GPT image, and only for things that are not drawable nouns you fear (text, watermark); for objects, describe the empty space instead. [source]
+8. Short "no X" bans are acceptable only for GPT image (documented) and Gemini (unverified: its docs only show positive "keep everything else the same" wording), and only for things that are not drawable nouns you fear (text, watermark); for objects, describe the empty space instead. [source]
 9. Keep klein prompts 40-90 words of scene text; style block at most 35 words; cut adjectives before cutting spatial facts. [knowledge]
 10. Refer to reference images by order and role ("the boy from the first image", "Image 1: ... Image 2: ..."), and say what each one is for. [source]
 11. Never send a multi-character lineup sheet as the reference for a scene: klein copies its layout as a sticker collage. Send one cropped sheet per character, max 4 for klein, 1-3 for Qwen-Image-Edit. [tested]
@@ -49,10 +49,10 @@ Identity anchors: pick 3-4 things that survive in line art (hair silhouette, one
 |---|---|---|---|---|---|
 | FLUX.2 klein 4B (ours, sd.cpp CPU) | prose, subject first | 40-90 words scene + style | none; cfg 1.0, 4 steps | up to 4; refer by order | Apache-2.0, commercial OK |
 | FLUX.2 klein 9B | same | same | none | up to 4 | FLUX Non-Commercial: NOT for our books |
-| FLUX.2 dev/pro/flex | prose or JSON | 30-80 words typical, 80+ for complex | not supported | dev ~6, pro 8 at 1 MP, flex 10 | dev weights non-commercial; pro/flex via paid API |
+| FLUX.2 dev/pro/flex | prose or JSON | 30-80 words typical, 80+ for complex | not supported | dev ~6; pro 8 at 1 MP output (7 at 2 MP); flex 10 per the prompting guide, but the overview page says 8 via API / 10 in playground for pro and flex | dev weights non-commercial; pro/flex via paid API |
 | Qwen-Image | prose; exact text in quotes | medium-long OK | supported (true_cfg 4.0, 50 steps); use " " if nothing to remove | - | Apache-2.0 |
-| Qwen-Image-Edit-2509 | prose; who is left/right | medium | supported (true_cfg 4.0, 40 steps) | best with 1-3 | Apache-2.0 |
-| Gemini image (via Figma) | descriptive paragraph + intent | long is fine | short bans OK; positive is better | up to 14 total; 4-5 characters kept consistent | service terms; SynthID watermark in every image |
+| Qwen-Image-Edit-2509 | prose; who is left/right | medium | supported (true_cfg 4.0, 40 steps; card example passes a single space) | best with 1-3 | Apache-2.0 |
+| Gemini image (via Figma) | descriptive paragraph + intent | long is fine | positive wording documented; short bans unverified | up to 14 total; 4 (Flash) or 5 (Pro) characters kept consistent; not the Lite model | service terms; SynthID watermark in every image |
 | GPT image | labelled segments | long is fine | explicit exclusions OK | index them: "Image 1 ... Image 2 ..." | service terms |
 | SDXL anime (Animagine XL 4.0, Illustrious, NoobAI) | danbooru-style tags | under ~75 tokens per chunk | negative prompt is standard | needs IP-Adapter/ControlNet | see section 2.5 |
 
@@ -60,17 +60,17 @@ Identity anchors: pick 3-4 things that survive in line art (hair silhouette, one
 - Official position: klein has no prompt upsampling, so the prompt you write is the prompt it gets; write descriptive prose. [source: BFL overview]
 - Word order = priority (section 1). [source]
 - Lengths from the BFL FLUX.2 guide: 10-30 words short, 30-80 medium (usually ideal), 80+ long for complex scenes. For klein 4B stay in the medium band for the scene part; a third-party klein guide (fal) advises staying under about 100 words because longer prompts confuse it, which matches our results with the long boilerplate block. [source + tested]
-- Negative prompts: BFL says FLUX.2 does not support them and to describe what you want instead (their example: describe an empty scene instead of "no people"). In our runner klein runs at `--cfg-scale 1.0 --steps 4`, where any negative text is mathematically unused. [source + knowledge]
+- Negative prompts: BFL says FLUX.2 does not support them and to describe what you want instead (their example: describe an empty scene instead of "no people"). The fal guide does describe a `negative_prompt` parameter on fal's hosted endpoint; that conflicts with BFL and does not apply to our local runner. In our runner klein runs at `--cfg-scale 1.0 --steps 4`, where any negative text is mathematically unused. [source + knowledge]
 - In practice short closure sentences ("Nobody else is in the picture.") have not hurt, but the positive form does the work: "The court is empty except for Kota." [tested: scene 01 passed with closure; scene 08 failed because of a positive mention of classmates]
-- Multi-reference: klein accepts up to 4 references. Refer to them by order and role. [source]
+- Multi-reference: klein accepts up to 4 references (BFL overview; the model card gives no number). Refer to them by order and role. [source]
 - Style words go after the scene, as one compact sentence. Commit to one style; mixing "anime line art" with "painterly" gives mud. [source: fal guide, knowledge]
 - No weight syntax like `(word:1.3)`; it is read as literal text. [knowledge]
 - JSON prompts are documented for FLUX.2 (fields: scene, subjects[description, position, action], style, lighting, composition ...). Useful to keep `story.json` structured, but flatten to prose for klein 4B: untested here, and JSON spends tokens on punctuation. [source + unverified for klein]
-- Text encoder note: klein 4B uses a small Qwen3-family language model as text encoder (not CLIP), so it understands sentences and spatial words, but it is small: one idea per sentence, no nested clauses. [knowledge, unverified against the model card]
+- Text encoder note: klein 4B uses a Qwen3 4B language model as text encoder (not CLIP): our runner loads `Qwen3-4B-Q4_K_M.gguf` via `--llm`, and third-party write-ups say the same; the BFL model card does not name the encoder (unverified at the primary source). It understands sentences and spatial words; "one idea per sentence, no nested clauses" is our working habit, not a documented limit. [tested setup + knowledge]
 
 sd.cpp call shape we use (see `tools/ci_draw.py`):
 ```
-sd-cli --diffusion-model flux-2-klein-4b-<quant>.gguf ... -p "<prompt>" \
+sd-cli --diffusion-model flux-2-klein-4b-<quant>.gguf --llm Qwen3-4B-Q4_K_M.gguf ... -p "<prompt>" \
   --cfg-scale 1.0 --sampling-method euler --steps 4 -r kota.png -r aiko.png
 ```
 
@@ -87,19 +87,21 @@ image) ...
 - Qwen-Image defaults from the model card: 50 steps, true_cfg_scale 4.0, negative prompt a single space when there is nothing to remove. Because true CFG is on, a real negative prompt works here ("grey shading, gradients, solid black fill, extra people"). [source]
 - The card appends a quality suffix (", Ultra HD, 4K, cinematic composition."). Do not use it for line art; it pushes toward rendered, shaded images. [source + knowledge]
 - Native sizes: 1328x1328, 1140x1472 (3:4), 1056x1584 (2:3), 1664x928 (16:9). [source]
-- Qwen-Image-Edit-2509: multi-image input, best with 1-3 images; supports person+person, person+scene, person+object; understands keypoint/pose, depth and edge maps natively. The card's example simply names each subject and where it stands (left / right, facing each other). [source]
+- Qwen-Image-Edit-2509: multi-image input, best with 1-3 images; the card lists person+person, person+product and person+scene; it claims native ControlNet-style input (keypoint, depth, edge maps), but only keypoint and sketch examples are shown. The card's example simply names each subject and where it stands (left / right, facing each other). [source]
 - Use for: putting two approved character sheets into one scene, or re-posing a character from a stick-figure pose map.
 
 #### 2.3 Gemini image (through Figma, ~10/day)
-- Google's guidance: describe the scene in rich detail rather than listing keywords; state the purpose of the image; use multi-turn edits to refine. [source]
+- Google's guidance: describe the scene in rich detail, in full sentences. [source] Stating the purpose of the image and refining over several turns were not found on the page when re-checked (unverified).
+- Which Gemini image model Figma calls is not confirmed; the limits below depend on it (unverified).
 - For edits, name the single thing to change and say everything else stays exactly the same. [source]
 - Refer to inputs as "the first image", "the second image". To protect a face or emblem, describe it and say it must remain unchanged. [source]
-- Limits: up to 14 reference images in total; character consistency for up to 4 characters (Flash-class) or 5 (Pro-class). So Gemini is the right tool for our 3-5 character scenes that klein cannot do. [source]
+- Limits: up to 14 reference images in total; character consistency for up to 4 characters (Flash-class) or 5 (Pro-class); the Lite model is not built for multiple references. So Gemini is the right tool for our 3-5 character scenes that klein cannot do. [source]
 - Sticker/illustration template from the docs: style + subject + visual qualities (bold outlines, flat shading) + background colour. [source]
-- Every output carries an invisible SynthID watermark; it does not affect print. [source]
+- Every output carries a SynthID watermark [source]; it is invisible, so it should not show in print [knowledge].
 - Spend the daily quota only on scenes klein failed for structural reasons (3+ named characters, hand-to-hand interaction). [tested workflow]
 
 #### 2.4 GPT image
+- All of this comes from an OpenAI cookbook page written for gpt-image-1.5 and now marked archived; newer models may differ.
 - Structure: scene, subject, key details, constraints; say the intended use ("a printable children's coloring book page") because it sets the polish level. [source]
 - Explicit exclusions are respected ("no watermark, no extra text"). Put literal text in quotes. [source]
 - Edits: "change only X" + "keep everything else the same", and repeat the keep-list on every turn to limit drift. [source]
@@ -108,14 +110,15 @@ image) ...
 - We have no tested results with GPT image in this project. [unverified]
 
 #### 2.5 Tag-based SDXL anime checkpoints
-- Format is tags, not sentences. Animagine XL 4.0's documented order: subject count tag (`1girl`, `1boy`, `2girls`), [character], [series], rating, then everything else, ending with quality tags `masterpiece, high score, great score, absurdres`. We skip character and series tags entirely (originality rule). [source]
+- Format is tags, not sentences. Animagine XL 4.0's documented order: subject tag (`1girl`, `1boy`, `1other`), [character], [series], rating, then everything else, ending with quality tags `masterpiece, high score, great score, absurdres`. We skip character and series tags entirely (originality rule). [source]
+- Children's product: these checkpoints are trained on unfiltered fan-art boards and can produce adult content. Always put the card's safest rating tag in the prompt (exact word not re-checked; `safe` is unverified), and inspect every output by eye. [knowledge]
 - Documented negative: `lowres, bad anatomy, bad hands, text, error, missing finger, extra digits, fewer digits, cropped, worst quality, low quality, low score, bad score, average score, signature, watermark, username, blurry`. [source]
-- Settings: CFG 4-7 (5), 25-28 steps, Euler a; sizes 1024x1024, 832x1216, 896x1152, 1216x832. [source]
+- Settings: CFG 4-7 (5), 25-28 steps (28), Euler a; sizes include 1024x1024, 832x1216, 896x1152, 1216x832. [source]
 - Count tags are the strongest counting tool in this family: `2boys`, `1girl 1boy`, `solo`, plus `multiple boys` is to be avoided. Add `solo` to forbid extras. [knowledge]
 - Line-art tags: `monochrome, lineart, greyscale` is wrong for us (invites grey); use `monochrome, lineart, white background, simple background, no shading` and negative `greyscale, shading, gradient, screentone, color`. [knowledge]
 - CLIP sees 75 tokens per chunk; tags past the first chunk weaken. Put count, subject and line-art tags first. [knowledge]
 - Multi-character attribute binding is weak in plain tags (the Animagine card itself warns multi-character scenes need careful prompting). Needs regional prompting; not worth it on our hardware. [source + knowledge]
-- Licences: Animagine XL 4.0 is CreativeML Open RAIL++-M (commercial use allowed, keep licence notice). Illustrious XL v1.0 is listed under an SDXL-type licence with no commercial terms on the card: read the linked licence before use. NoobAI XL is under the Fair AI Public License 1.0-SD: copyleft-style conditions on derivative models/services; the card does not spell out image-output terms, so treat as unverified and avoid for paid books until read in full. [source]
+- Licences: Animagine XL 4.0 is CreativeML Open RAIL++-M; its card lists commercial use as permitted. Illustrious XL v1.0 carries only the label "sdxl-license" with no commercial terms on the card: read the linked licence before use (unverified). NoobAI XL carries only the label "fair-ai-public-license-1.0-sd"; the card does not reproduce the terms, so anything about its conditions is unverified: avoid for paid books until the full text is read. [source]
 - These checkpoints are trained on fan-art tag sets: never use artist tags or character tags, and check output for accidental resemblance to known characters. [knowledge]
 
 ### 3. Counting people
@@ -242,17 +245,17 @@ Portrait format. No lettering anywhere.
 - Trusting references to carry identity: without the written anchors the model blends sheets; with a lineup sheet it copies the sheet layout.
 - Changing five things between retries: at 35-60 minutes per image you learn nothing. One change, same seed.
 - Assuming a licence from the family name: klein 4B is Apache-2.0 but klein 9B and FLUX.2 dev weights are non-commercial.
-- Unverified items in this file: the official klein prompting page returned 404 on the check date (its content here comes from the BFL overview, the FLUX.2 guide, a search summary and a third-party guide); klein's exact text encoder; JSON prompts on klein 4B; all GPT image advice in our own pipeline.
+- Unverified items in this file: the official klein prompting page returned 404 twice on the check date (its content here comes from the BFL overview, the FLUX.2 guide, a search summary and a third-party guide); klein's text encoder at the primary source; JSON prompts on klein 4B; which Gemini model Figma uses and whether Gemini honours short bans; Illustrious and NoobAI licence terms; all GPT image advice in our own pipeline.
 
 ## Sources
 - https://docs.bfl.ai/guides/prompting_guide_flux2 — subject+action+style+context, early words weigh more, 10-30/30-80/80+ word bands, no negative prompts, JSON schema, hex colours, reference limits (pro 8 at 1 MP, flex 10, dev ~6), repeat character description per panel — checked 2026-11-29
-- https://docs.bfl.ai/flux_2/flux2_overview — klein: no prompt upsampling, up to 4 references, 4-step distilled; klein 4B Apache-2.0, klein 9B FLUX Non-Commercial — checked 2026-11-29
-- https://docs.bfl.ai/guides/prompting_guide_flux2_klein — official klein guide (prose, word order); page returned 404 when fetched, only search summary seen — checked 2026-11-29
-- https://huggingface.co/black-forest-labs/FLUX.2-klein-4B — Apache-2.0 (commercial OK), 4 steps, guidance 1.0, text-to-image + multi-reference editing, prompt-style sensitivity — checked 2026-11-29
-- https://fal.ai/learn/devs/flux-2-klein-prompt-guide — third-party: keep under ~100 words, subject-environment-style order, "first/second/third image" wording, one aesthetic, one change per iteration with fixed seed — checked 2026-11-29
+- https://docs.bfl.ai/flux_2/flux2_overview — klein: no prompt upsampling, up to 4 references, 4-step distilled; klein 4B Apache-2.0, klein 9B FLUX Non-Commercial; pro/flex 8 references via API, 10 in playground — checked 2026-11-29
+- https://docs.bfl.ai/guides/prompting_guide_flux2_klein — official klein guide (prose, word order); page returned 404 when fetched, only search summary seen (unverified) — checked 2026-11-29
+- https://huggingface.co/black-forest-labs/FLUX.2-klein-4B — Apache-2.0 (commercial OK), example code uses 4 steps and guidance 1.0, text-to-image + multi-reference editing; no reference limit and no text encoder named — checked 2026-11-29
+- https://fal.ai/learn/devs/flux-2-klein-prompt-guide — third-party: prompts over 100 words confuse, subject-environment-style order, "first/second image" wording, one aesthetic, fixed seed while changing the prompt; also describes a negative_prompt parameter (conflicts with BFL) — checked 2026-11-29
 - https://huggingface.co/Qwen/Qwen-Image — Apache-2.0; 50 steps, true_cfg 4.0, blank negative, quality suffix, native resolutions — checked 2026-11-29
-- https://huggingface.co/Qwen/Qwen-Image-Edit-2509 — Apache-2.0; 1-3 input images optimal, person+person/scene/object, native keypoint/depth/edge control, 40 steps — checked 2026-11-29
-- https://aistudio.google.com/docs/image-generation (moved from ai.google.dev/gemini-api/docs/image-generation) — describe the scene, templates, single-change edits, "first/second image", 14 references, 4-5 consistent characters, SynthID — service terms apply — checked 2026-11-29
+- https://huggingface.co/Qwen/Qwen-Image-Edit-2509 — Apache-2.0; 1-3 input images optimal, person+person/product/scene, claimed keypoint/depth/edge control, 40 steps, true_cfg 4.0 — checked 2026-11-29
+- https://aistudio.google.com/docs/image-generation (moved from ai.google.dev/gemini-api/docs/image-generation) — describe the scene, templates, single-change edits, "first/second image", 14 references, 4 (Flash) / 5 (Pro) consistent characters, SynthID — service terms apply — checked 2026-11-29
 - https://developers.openai.com/cookbook/examples/multimodal/image-gen-1.5-prompting_guide — order scene/subject/details/constraints, labelled segments, explicit exclusions, "change only X / keep everything else", index input images (page marked archived) — service terms apply — checked 2026-11-29
 - https://huggingface.co/cagliostrolab/animagine-xl-4.0 — tag order, quality tags, negative prompt, CFG/steps/sizes, multi-character caveat — CreativeML Open RAIL++-M (commercial allowed) — checked 2026-11-29
 - https://huggingface.co/OnomaAIResearch/Illustrious-XL-v1.0 — tags or natural language, native 1536 px — "sdxl-license" label, commercial terms not on card (verify) — checked 2026-11-29

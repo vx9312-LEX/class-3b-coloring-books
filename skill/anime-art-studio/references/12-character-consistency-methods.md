@@ -62,7 +62,7 @@ Exactly two people in the picture, nobody else. Clean outlines, white background
 - Repeat one or two identifying words in brackets after each name; it re-binds name to look inside the scene sentence. [knowledge]
 - Qwen's own example gives no "image 1 / image 2" syntax; it describes subjects by content and position ("the X on the left, the Y on the right"). Position wording is the portable part. [source]
 - Cost on CPU: every reference adds image tokens, so time grows with reference count and size. Keep refs small (about 640 px tall, sides multiples of 16) and send only characters that appear in the scene. [knowledge]
-- stable-diffusion.cpp passes references as extra latents with increasing index (`ref_latents=[...]`, `ref_index_mode="increase"` in its klein edit script), resized to at most about 1 MP. So order matters and "image 1/2" follows the order you pass them. [source]
+- stable-diffusion.cpp passes references as extra latents with increasing index (`ref_latents=[...]`, `ref_index_mode="increase"` in its klein edit script), resized to at most about 1 MP; the legacy CLI takes a reference with `-r`. So order matters and "image 1/2" follows the order you pass them. [source]
 
 ### 4. Separate reference per character vs combined sheet
 | Situation | Use | Why |
@@ -107,8 +107,8 @@ Character LoRA adaptation [knowledge]:
 Where to train without owning a GPU:
 | Place | Free? | Fits | Caveat |
 |---|---|---|---|
-| Kaggle notebooks | Free weekly GPU quota (commonly about 30 h, 16 GB cards) [knowledge, verify current quota] | SDXL LoRA with sd-scripts comfortably; klein 4B is about 13 GB so it is tight and needs quantisation/low-VRAM options (unverified) | Session time limits; save checkpoints often |
-| Google Colab free | Free T4 when available [knowledge] | SDXL/SD1.5 LoRA | Disconnects; no guarantee |
+| Kaggle notebooks | Free weekly GPU quota (reported as about 30 h on 16 GB T4 cards; the quota floats and Kaggle publishes no fixed number - read it in account settings) (unverified) | SDXL LoRA with sd-scripts comfortably; klein 4B is about 13 GB so it is tight and needs quantisation/low-VRAM options (unverified) | Session time limits; save checkpoints often |
+| Google Colab free | Free T4 when available [knowledge] (unverified) | SDXL/SD1.5 LoRA | Disconnects; no guarantee |
 | Rented 24 GB GPU | About 0.5-1 USD per LoRA | klein 4B, Qwen | Needs a card; ask the user first |
 | GitHub Actions CPU | Free | Nothing practical | Do not attempt training on CPU |
 Running a LoRA afterwards: stable-diffusion.cpp loads LoRAs, so a trained klein 4B character LoRA can be used on the same free CPU runner (verify the flag with `--help`; LoRA on quantised GGUF can cost extra time). [knowledge]
@@ -118,7 +118,7 @@ Running a LoRA afterwards: stable-diffusion.cpp loads LoRAs, so a trained klein 
 |---|---|---|---|
 | IP-Adapter (general) | SD1.5 / SDXL | Apache-2.0 | Copies style/overall look more than exact design; needs the SD/SDXL stack; anime SDXL checkpoints have their own licences (check each) |
 | IP-Adapter FaceID, InstantID | SDXL | Apache-2.0 | Need InsightFace face models (research/non-commercial); built for real faces, weak on anime line art |
-| PuLID / PuLID-Flux | SDXL / FLUX.1 dev | Apache-2.0 | Same InsightFace dependency; FLUX.1 dev is non-commercial; sd.cpp supports it only for FLUX.1 and only v0.9.x |
+| PuLID / PuLID-Flux | SDXL / FLUX.1 dev | Apache-2.0 | Same InsightFace dependency; FLUX.1 dev is non-commercial; sd.cpp supports it only for FLUX.1 (dev/schnell), only PuLID v0.9.x weights, only through its DGL scripts |
 | UNO, EasyControl, OminiControl | FLUX.1 | Apache-2.0 | Subject adapters for FLUX.1 dev (non-commercial base), GPU only |
 Verdict: with FLUX.2 / Qwen-Edit / Gemini, native multi-reference editing replaces adapters. Adapters only make sense if you move to an SDXL anime model on a GPU, and then general IP-Adapter + character LoRA + ControlNet lineart is the usual stack. [knowledge]
 
@@ -126,10 +126,10 @@ Verdict: with FLUX.2 / Qwen-Edit / Gemini, native multi-reference editing replac
 | Repo | Idea | Base | Licence | Useful lesson |
 |---|---|---|---|---|
 | HVision-NKU/StoryDiffusion | Consistent self-attention: frames in a batch share attention | SD1.5/SDXL, wants 20+ GB GPU | Apache-2.0 | Needs 3+ prompts per batch (5-6 better): identity is stabler when frames are generated together |
-| NVlabs/consistory | Training-free shared attention + anchor images | SDXL | Custom NVIDIA licence (not verified; assume non-commercial) | "Anchor" idea: first 2 good images become references for the rest |
+| NVlabs/consistory | Training-free shared attention + anchor images | SDXL | NVIDIA source licence: non-commercial research/evaluation only, NVIDIA processors only | "Anchor" idea: first 2 good images become references for the rest |
 | FireRedTeam/StoryMaker | Face + clothes + body consistency, multi-person | SDXL + InsightFace | No licence file (all rights reserved) | Shows outfit must be conditioned, not just face |
 | donahowe/AutoStudio, TheaterGen | LLM plans a layout (boxes per character), then each subject is generated in its box | SD1.5/SDXL | No licence file | Layout-first planning = our compositing route |
-| byliutao/1Prompt1Story | All frames in one concatenated prompt, re-weighted | SDXL | MIT | Keep the identity text identical and first |
+| byliutao/1Prompt1Story | All frames in one concatenated prompt, re-weighted | SDXL (unverified) | MIT | Keep the identity text identical and first |
 | UCSC-VLAA/story-iter (Story-Adapter) | Iterative: draw all pages, then redraw each using ALL previous pages as references | SDXL + IP-Adapter | MIT | A second pass with approved pages as refs fixes outliers |
 | Murray-Wang/CharaConsist | Point-tracking attention for fine details and background consistency | FLUX.1 | No licence file | Details (emblems, clips) drift first; check them explicitly |
 | TencentARC/SEED-Story, xichenpan/ARLDM | Trained story models | custom | custom / MIT | Not applicable without training data |
@@ -216,13 +216,14 @@ Quick picker: 1 char = rank 1. 2 chars = rank 1 with left/right binding. 3+ char
 - https://huggingface.co/blog/black-forest-labs/flux-2-klein-lora - LoRA numbers: train on base 4B, 15-40 images, 750-1800 steps, edit LoRA 50-200 pairs with control_path, pick by samples - checked 2026-11-29
 - https://huggingface.co/Qwen/Qwen-Image-Edit-2511 - multi-image input, improved multi-person consistency, 40 steps / true_cfg 4.0 - Apache-2.0 - checked 2026-11-29
 - https://huggingface.co/black-forest-labs/FLUX.1-Kontext-dev - single-image editing with character reference - FLUX.1 dev Non-Commercial License for the weights (card says outputs may be used commercially; we still avoid it) - checked 2026-11-29
-- https://github.com/leejet/stable-diffusion.cpp (docs/models/flux2.md, docs/dgl/flux2/flux2-klein-4b-edit.dgl, docs/models/pulid.md) - klein 4B files, reference latents with increasing index, PuLID only for FLUX.1 - MIT - checked 2026-11-29
+- https://github.com/leejet/stable-diffusion.cpp (docs/models/flux2.md, docs/dgl/flux2/flux2-klein-4b-edit.dgl, docs/models/pulid.md) - klein 4B files, reference latents with increasing index, `-r` reference flag, PuLID only for FLUX.1 - MIT - checked 2026-11-29
 - https://github.com/ostris/ai-toolkit - trainer supporting FLUX.2 klein base, Qwen-Image-Edit, Kontext - MIT - checked 2026-11-29
 - https://github.com/kohya-ss/sd-scripts - LoRA training scripts - Apache-2.0 - checked 2026-11-29
 - https://github.com/Nerogar/OneTrainer - GUI trainer - AGPL-3.0 - checked 2026-11-29
-- https://github.com/tencent-ailab/IP-Adapter , https://github.com/instantX-research/InstantID , https://github.com/ToTheBeginning/PuLID , https://github.com/bytedance/UNO - adapters - code Apache-2.0; face variants depend on InsightFace models (non-commercial, from general knowledge) - checked 2026-11-29
+- https://github.com/tencent-ailab/IP-Adapter , https://github.com/instantX-research/InstantID , https://github.com/ToTheBeginning/PuLID , https://github.com/bytedance/UNO - adapters - code Apache-2.0; face variants depend on InsightFace models - checked 2026-11-29
+- https://github.com/deepinsight/insightface - README licence section: code MIT, but the pretrained models are for non-commercial research purposes only - checked 2026-11-29
 - https://github.com/HVision-NKU/StoryDiffusion - consistent self-attention, 3+ prompts, 20+ GB GPU - Apache-2.0 - checked 2026-11-29
-- https://github.com/NVlabs/consistory - anchor images, shared attention - custom licence, not verified - checked 2026-11-29
+- https://github.com/NVlabs/consistory - anchor images, shared attention - NVIDIA licence, non-commercial research/evaluation only - checked 2026-11-29
 - https://github.com/FireRedTeam/StoryMaker - face+clothes consistency, uses InsightFace - no licence file - checked 2026-11-29
 - https://github.com/donahowe/AutoStudio - layout-planned multi-subject generation - no licence file - checked 2026-11-29
 - https://github.com/byliutao/1Prompt1Story - single concatenated prompt - MIT - checked 2026-11-29

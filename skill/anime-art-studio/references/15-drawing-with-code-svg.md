@@ -1,0 +1,231 @@
+# Drawing with Code: SVG, Bezier Construction and Code-Drawn Control Layouts
+Tags: svg, bezier, code drawing, procedural, vector, drawsvg, svgwrite, pycairo, skia, pillow, opencv, reportlab, matplotlib, speed lines, border, frame, pattern, screentone, lettering, title, avatar generator, dicebear, starvector, omnisvg, chat2svg, svgdreamer, llm svg, parametric face, chibi, control image, layout, reference image, 1-bit, 600 dpi
+Read this when: a page element is geometric or repeated (border, pattern, speed lines, title, simple prop, mascot, layout guide) and you are deciding whether to draw it with code instead of spending an image-model run on it.
+Level: 6
+
+## Rules (the short version)
+1. Split every page into "geometry" and "drawing": code draws geometry (borders, frames, panels, speed lines, patterns, lettering, page numbers, simple props); image models draw characters and organic scenes. [tested]
+2. Never ask an image model for text, a border or a page frame; composite them in code afterwards. They are free, exact and identical on all 30 pages. [tested]
+3. Code-drawn characters only pass at "icon/chibi/mascot" level (head plus simple body, front or 3/4 view). For a story-scene character, use an image model; a code face next to model-drawn pages looks like an emoji. [tested]
+4. Work in one unit system: page in inches, 600 px per inch, line weights in millimetres converted with `px = mm / 25.4 * 600` (1.0 mm = 24 px, 1.5 mm = 35 px). [tested]
+5. Draw strokes as closed shapes with round joins and round caps; every colourable region must be fully closed. Verify by counting white connected components after thresholding. [tested]
+6. Keep the smallest colourable gap at or above 2 mm (47 px at 600 DPI) for ages 4-8, 1 mm (24 px) for older kids; reject any region smaller than that automatically. [knowledge]
+7. Use cubic Beziers with few nodes: a head outline is 4-6 segments, a hair clump 2-3. More nodes means wobble, not detail. [knowledge]
+8. Mirror instead of redrawing: build the left half of a face/prop, reflect it, then break symmetry on purpose (hair parting, head tilt of 3-8 degrees, one raised brow). [knowledge]
+9. Make every random element seeded (`random.Random(seed)`), and store the seed in the page manifest, so a page can be rebuilt bit-for-bit. [tested]
+10. Rasterise directly at final size (5100 x 6600 px for 8.5 x 11 in) with anti-aliasing, then threshold at 127 to 1-bit; do not draw small and upscale. A full page takes about 1 s and about 100 KB as PNG. [tested]
+11. For the PDF, prefer true vector for code-drawn layers (reportlab paths) and 1-bit raster for model-drawn art; vector lines stay sharp at any printer resolution. [knowledge]
+12. When an LLM writes SVG, give it a grid, a viewBox, a shape budget and a named-parts list, then render and look at the result before accepting; iterate 2-3 times. Never trust unrendered SVG. [knowledge]
+13. Use code-drawn layouts (coloured blobs, stick figures, labelled boxes) as a reference image to pin "who stands where" for 3+ character scenes; treat this as an experiment until it is proven on our model. [knowledge]
+14. Do not adopt a research text-to-SVG model for production: the open ones need 17-26 GB of GPU memory or are licence-unclear, and their output is icon-grade. [source]
+15. Check the licence of the art, not only of the code: avatar libraries are often MIT code with CC BY or custom-licensed artwork. [source]
+16. Convert title text to outlines and use only fonts with an embedding-friendly licence (SIL OFL fonts are safe for printed books). [knowledge]
+
+## Details
+
+### 1. Decision table: code, model, or both
+| Element | Best tool | Why |
+|---|---|---|
+| Page border, rounded frame, panel gutters | Code | Exact, identical on every page, zero model time |
+| Title / "This book belongs to" / page numbers / captions | Code | Models misspell; code is always right |
+| Speed lines, focus lines, sunburst, sparkles, stars, bubbles | Code | Pure geometry, seeded randomness |
+| Repeating patterns (dots, scales, waves, checks, clouds, seigaiha-like arcs) | Code | Tiling must be exact |
+| Screentone dots (cover or grey interior only) | Code | Not for 1-bit colouring pages: dots are not colourable |
+| Simple props: ball, star wand, kite, balloon, cupcake, house front, signpost | Code or LLM-written SVG | 5-25 shapes each |
+| Mazes, dot-to-dot, colour-by-number grids, spot-the-difference frames | Code | Logic-driven; models cannot do them |
+| Mascot / chibi head, emoji-like faces, stickers | Code (parametric) | Acceptable at icon level |
+| Story character in a pose, hands, clothing folds, hair with flow | Image model | Code cannot match the gesture and line rhythm |
+| Multi-character scene | Image model, optionally guided by a code-drawn layout | See section 8 |
+| Bonus activity pages (bookmarks, certificates, name tags) | Code + a pasted model-drawn character | Cheap extra pages |
+
+Rule of thumb: if you can describe it completely with fewer than about 30 primitives, code it. If the charm comes from line rhythm, weight variation or anatomy, generate it.
+
+### 2. Library choice (licences checked 2026-11-29)
+| Library | Licence | Use it for | Notes for our 8 GB Windows laptop |
+|---|---|---|---|
+| OpenCV (`opencv-python-headless`) | Apache-2.0 | Direct raster drawing at 600 DPI, polylines, fillPoly, thresholding, region counting | Already installed; fastest path. [tested] |
+| Pillow | MIT-CMU (HPND) | 1-bit conversion, saving with DPI, text with `stroke_width` | In our venv `ImageFont.truetype` fails ("DLL load failed ... filename or extension is too long") because the project path is very long. Fix: run from a short path, or draw text with reportlab/OpenCV. [tested] |
+| reportlab | BSD | True-vector paths and outlined text straight into the PDF | Already installed; `canvas.beginPath()`, `curveTo`, text render mode 2 for outline lettering. [knowledge] |
+| drawsvg 2.x | MIT | Writing SVG with a pleasant API (Path, Group, Use, clip paths) | Writing SVG is pure Python. PNG export needs Cairo via the optional extras, which is awkward on Windows. [source] |
+| svgwrite | MIT (per package metadata; GitHub shows no detected licence) | Legacy SVG writing | Marked UNMAINTAINED by its author. Prefer drawsvg or plain f-strings. [source] |
+| Plain Python f-strings | none | Writing SVG with zero dependencies | SVG is text; a 30-line helper is enough (snippet below). [knowledge] |
+| pycairo | LGPL-2.1 or MPL-1.1 (dual) | High-quality anti-aliased vector raster, PDF/SVG surfaces | Wheels exist for Windows; LGPL is fine for a tool you only run. Not verified on this machine. [knowledge] |
+| skia-python | BSD-3-Clause | Best path quality, path ops (union/difference), stroke-to-fill | Self-contained wheels, roughly 30-40 MB. Not verified on this machine. [knowledge] |
+| matplotlib (`matplotlib.path`, `PathPatch`) | PSF-style (BSD-compatible) | Quick Bezier previews, saving SVG/PDF without Cairo | Heavy import; set `figsize` in inches and `dpi=600`, turn the axes off. [knowledge] |
+| svgpathtools | MIT | Measuring, offsetting, splitting, intersecting paths | Useful for "is this region closed?" in vector space. [source] |
+| fontTools | MIT | Extracting glyph outlines as Bezier paths for custom lettering | Lets you warp, arc or inflate letters as shapes. [source] |
+| CairoSVG / svglib | LGPL-3.0 | SVG to PNG / SVG to reportlab drawing | CairoSVG needs the Cairo DLL; svglib is pure Python but covers only part of SVG. [source] |
+| vtracer | MIT | Raster to SVG tracing (the reverse direction) | See file 14. Potrace and its Python ports are GPL-2.0: fine to run, do not bundle. [source] |
+
+Default stack for this project: draw with OpenCV at 600 DPI (or reportlab vector for the PDF layer), write SVG with f-strings only when an editable vector file is wanted.
+
+### 3. Page maths at 600 DPI
+- 8.5 x 11 in = 5100 x 6600 px. Safe margin 0.375 in = 225 px (0.25 in minimum outside, more on the gutter side; follow the print spec in file 07).
+- Line weights: outer contour 1.2-1.6 mm (28-38 px), inner detail 0.7-1.0 mm (17-24 px), border 2-2.5 mm (47-59 px). Use at most three weights per page.
+- A uint8 page is 34 MB in RAM; a 4x supersample would be 540 MB, so on 8 GB draw at 1x with `cv2.LINE_AA` and threshold. Edges are clean at 600 DPI. [tested]
+- Test page (sunburst + parametric face + border + lettering): 1.1 s total, 102 KB 1-bit PNG. [tested]
+
+### 4. Bezier construction basics
+- A cubic segment is `P0, C1, C2, P3`. For a smooth join, the handle leaving a node must point exactly opposite the handle arriving at it.
+- Circle from four cubics: handle length = 0.5523 x radius. Ellipse: scale the same construction.
+- Sample a cubic to a polyline for OpenCV with 48-64 points per segment; fewer shows facets at 600 DPI on long curves.
+- Tapered ("inked") stroke: do not use a constant-width stroke. Build a closed shape from the centre line offset by `+w(t)` and `-w(t)` along the normal, with `w(t) = w_max * sin(pi*t)^0.6`, and fill it. This is what gives a manga-pen look; it is also why speed lines are drawn as thin filled triangles.
+- Keep a parts library as functions returning point arrays (`head(u)`, `eye(u, style)`, `hair_clump(p0, p1, bulge)`), all scaled by one unit `u`. Compose with translate/rotate/mirror matrices.
+
+Minimal sampler (used in our test page):
+```python
+def bez(p0, p1, p2, p3, n=64):
+    t = np.linspace(0, 1, n)[:, None]
+    p0, p1, p2, p3 = map(np.array, (p0, p1, p2, p3))
+    return (1-t)**3*p0 + 3*(1-t)**2*t*p1 + 3*(1-t)*t**2*p2 + t**3*p3
+cv2.polylines(img, [np.round(pts).astype(np.int32)], False, 0, 28, cv2.LINE_AA)
+```
+Dependency-free SVG writer:
+```python
+def svg(w_in, h_in, body, px=600):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w_in}in" height="{h_in}in" '
+            f'viewBox="0 0 {w_in*px} {h_in*px}"><g fill="none" stroke="#000" '
+            f'stroke-linecap="round" stroke-linejoin="round">{body}</g></svg>')
+path = lambda d, w=28, fill="none": f'<path d="{d}" stroke-width="{w}" fill="{fill}"/>'
+```
+
+### 5. Parametric anime/chibi face (unit `u` = half head width)
+Front view, child-friendly chibi proportions. All offsets are from the head centre `(cx, cy)`; y grows downward.
+| Part | Construction | Parameter range |
+|---|---|---|
+| Cranium | Upper half-ellipse, radii `u` x `1.05u`, centred at `cy + 0.05u` | fixed |
+| Jaw | Two mirrored cubics from the cheek `(cx -/+ u, cy + 0.05u)` to the chin `(cx, cy + 1.05u)`; controls at `(cx - u, cy + jaw*u)` and `(cx - 0.45u, cy + 1.02u)` | `jaw` 0.45 (pointed, older) to 0.70 (round, younger) |
+| Eye line | `cy + 0.28u` (eyes sit below the middle of the head; lower = younger) | 0.15u to 0.35u |
+| Eye spacing | Eye centres at `cx -/+ 0.42u`; the gap between eyes is about one eye width | 0.38u to 0.48u |
+| Eye size | Ellipse half-width `0.24u`, half-height `0.34u` | height 0.22u (calm, older) to 0.40u (cute) |
+| Upper lash | Arc over the top 140 degrees of the eye, 2x line weight, slightly wider than the eye | tilt -10 to +10 degrees for droopy / sharp |
+| Highlight | Closed circle `0.28 x eye width`, upper-left of the iris, same side in both eyes (do not mirror it) | 1-2 highlights |
+| Brow | One cubic `1.6-1.9` eye-heights above the eye centre | angle carries the emotion |
+| Nose | Omit, or a 0.05u tick at `cy + 0.52u` | |
+| Mouth | Cubic 0.32u wide at `cy + 0.72u`; `smile` sag 0.10u | -0.08u (sad) to 0.18u (big smile); open mouth = closed D-shape |
+| Ears | Small C-curves at `cx -/+ u`, from the eye line to the nose line | hidden by hair for speed |
+| Hair | 5-9 closed clumps hung from a hairline at `cy - 0.45u`, each a 2-cubic leaf shape, overhanging the head outline by 0.08-0.15u | vary widths 1 : 1.6 : 0.8, never equal |
+
+Expression presets = brow angle + lid cut + mouth curve: happy (brows flat-high, smile 0.15u), surprised (brows +0.15u, mouth small O, eyes taller), determined (inner brow ends down 15 degrees, flat mouth), sleepy (lid line cuts the eye at 50%). For the craft behind these numbers see file 02.
+
+What our test showed: the construction is correct and print-clean, but the result reads as a generic emoji, with no hair flow, no neck and no weight variation. Adequate for stickers, badges, "draw the missing face" activity pages and layout guides; not adequate as a story character. [tested]
+
+3/4 view shortcut: shift all features 0.18u toward the turn side, shrink the far eye width to 70%, move the chin 0.12u toward the turn side, flatten the far cheek. Beyond that (profile, tilt up/down), stop coding and use a model.
+
+### 6. Geometry recipes
+**Speed / focus lines (radial).** `n = 40-70` wedges around a vanishing point; each wedge is a filled triangle with its tip at radius `r_in * U(1.0, 1.35)` and base at `r_out` beyond the page edge, half-angle `U(0.5, 1.4)` degrees; jitter the angle by +/-30% of the step. Then fill a white circle or the character silhouette to knock out the centre. For a colouring book keep 30-50% of the ring white so the page does not turn into black ink. [tested]
+```python
+tip = (cx + r0*cos(a), cy + r0*sin(a))
+base = [(cx + R*cos(a-h), cy + R*sin(a-h)), (cx + R*cos(a+h), cy + R*sin(a+h))]
+cv2.fillPoly(img, [np.int32([tip, *base])], 0, cv2.LINE_AA)
+```
+**Parallel motion lines.** Same idea with tapered horizontal slivers, lengths `U(0.3, 1.0) x` page width, vertical spacing drawn from a random gap list so they never look evenly ruled.
+
+**Borders and frames.** Rounded rectangle at the safe margin, 2-2.5 mm stroke; a second 0.8 mm line 3 mm inside reads as "designed". Corner ornaments: draw one corner (star, leaf, cloud) and mirror it four times. Themed edge (waves, scallops, bunting): repeat one cubic motif an integer number of times: `count = round(side_length / motif_length)`, then rescale the motif to fit exactly.
+
+**Patterns.** Build one tile, repeat it on a grid, clip to the target shape (mask with `cv2.bitwise_or` or SVG `clipPath`). Half-drop (offset alternate columns by half a tile) hides the grid. Keep each cell at least 5 mm for young colourers. Overlapping-arc scales: circles of radius `r` on a grid `(2r, r)` with alternate rows offset by `r`, drawn top to bottom so each row hides the lower half of the one above.
+
+**Sparkles and stars.** A four-point sparkle is four cubics pinched toward the centre (controls at 0.15 of the radius). A five-point star: outer radius `R`, inner `0.42R` (0.382R is the geometric star; 0.42-0.5 looks friendlier and is easier to colour). Scatter with Poisson-disc style rejection so none touch.
+
+**Panels.** Manga-style page split: gutters 4-5 mm, 2 mm panel outline, slight diagonals (2-6 degrees) for action. Generate each panel's art at the panel's aspect ratio, then paste; the frame is drawn last, on top.
+
+**Speech bubbles.** Ellipse plus a tail: a triangle whose base is 15-20 degrees of the ellipse, unioned (fill white, then stroke the outer contour only). Shout bubble: 14-20 spikes alternating between radius `R` and `U(1.2, 1.45)R`.
+
+### 7. Title lettering
+- Outline ("colour-me") lettering is the standard for colouring books: thick black contour, white inside. Stroke at least 1.2 mm, letter height at least 12 mm, tracking loosened 3-6% so neighbouring outlines do not merge.
+- Pillow: `draw.text(xy, s, font=f, fill=255, stroke_width=28, stroke_fill=0)`. reportlab (vector): `t = c.beginText(); t.setTextRenderMode(2); c.setLineWidth(...); c.setFillColorRGB(1,1,1)`. OpenCV fallback when FreeType is unavailable: draw the text twice, first black at thickness `T`, then white at `T - 2*line` (works, but the built-in Hershey fonts look technical, not playful). [tested]
+- Always put lettering on a knocked-out white panel or banner: in our test, lettering laid directly over speed lines was unreadable. [tested]
+- Playful effects by code: arc baseline (place each glyph on a circle, rotate to the tangent), bounce (alternate +/-3% baseline shift and +/-4 degrees rotation, seeded), drop shadow as a second outline offset 2 mm down-right.
+- Fonts: use SIL Open Font Licence families (most of the Google Fonts catalogue) and read each font's own licence file; OFL allows use in commercial printed books and embedding in PDFs. System fonts shipped with Windows are licensed for documents you print but are a grey area for embedding/redistribution, so avoid them for the book. Never imitate a franchise logo style. [knowledge]
+
+### 8. Code-drawn layouts as control images
+The problem this targets: our local model (FLUX.2 klein 4B) duplicates, swaps or merges characters in scenes of 3 or more.
+- stable-diffusion.cpp passes reference images with `-r IMAGE` (repeatable), and for the FLUX.2 klein family feeds them as reference latents; its README lists ControlNet support only for SD 1.5, so there is no pose/scribble ControlNet path for klein there. A layout therefore acts as a soft reference, not as a hard constraint. [source]
+- Layout recipe to try (unverified on our pipeline, run one A/B before relying on it):
+  1. Canvas at the generation size (for example 832 x 1088). White background.
+  2. One simple mannequin per character (circle head, bean torso, stick limbs), correct relative heights, drawn with 6-8 px black lines. Give each a single distinguishing cue that matches the prompt (long hair blob, cap, tiny creature shape).
+  3. Horizon line and 2-3 big background boxes (door, tree, table).
+  4. Prompt in the same left-to-right order as the layout: "Turn this rough layout into clean black-and-white line art. Left: ...; centre: ...; right: ... Exactly three characters. Keep each figure's position and size."
+  5. Pass the layout first and the character sheets after it: `-r layout.png -r mina_sheet.png -r daichi_sheet.png`.
+- Expected failure modes: the model traces the stick figures literally (use softer grey blobs instead of lines), or ignores the layout (raise the image guidance with `--img-cfg-scale`, or lower the count of other references).
+- Cheaper alternative that code makes reliable: generate each character alone (one model run each, klein's strong case), then composite them in code onto a code-drawn or model-drawn background, with a 6-10 px white halo around each figure so the contours do not fuse. This removes attribute leakage completely; the cost is that characters cannot overlap or touch naturally. [knowledge]
+- With Gemini-class edit models, a labelled layout (coloured boxes with names) plus "remove all labels and boxes in the final image" works as a positioning aid; always check that no label text survives. [knowledge]
+
+### 9. LLM-written SVG
+Works well for: single props, icons, badges, simple animals from basic shapes, decorative frames, diagrams. Fails for: anatomy, hands, hair flow, consistent characters, anything needing more than about 60 well-placed paths.
+Prompt skeleton:
+```
+Write one SVG. viewBox="0 0 1000 1000". Black strokes only, stroke-width 14,
+stroke-linecap and stroke-linejoin round, fill white for every closed shape, no gradients,
+no text, no filters. Max 25 elements. Every shape must be closed so a child can colour it;
+no gap smaller than 30 units. Subject: <prop>. First list the parts with their bounding
+boxes on the 1000-grid, then output the SVG, back-to-front order.
+```
+Then: render, look, and send back specific corrections ("the handle floats 40 units left of the cup; attach it at x=640"). Having the model plan bounding boxes first and view its own render is the same idea the research systems use (Chat2SVG builds a primitive template and then refines it; a 2026 "render-in-the-loop" paper reports gains from letting the generator see its partial canvas). [source]
+Sanitise every generated SVG before use: strip `<script>`, `<foreignObject>`, external `href`/`xlink:href`, `<image>` and event attributes; keep only path, circle, ellipse, rect, line, polyline, polygon, g.
+
+### 10. Research models for vector generation (status 2026-11-29)
+| Project | What it does | Licence | Verdict for us |
+|---|---|---|---|
+| StarVector (1B, 8B) | Image-to-SVG as code generation | Apache-2.0 repo | Its own README says it does not work on natural images or illustrations; icons, logos, diagrams only. Not for anime pages. |
+| OmniSVG 1.1 (4B, 8B) | Text/image/character-reference to SVG on a Qwen-VL base | Apache-2.0 repo; check the weight cards separately | README reports 17 GB (4B) and 26 GB (8B) GPU memory. Not runnable here. |
+| Chat2SVG | LLM template + diffusion-guided refinement | No licence file | No licence = no permission. Read the paper for ideas only. |
+| SVGDreamer / SVGDreamer++ | Text-to-SVG by score distillation through a differentiable rasteriser | MIT (uses diffvg, Apache-2.0, plus a diffusion model with its own licence) | GPU optimisation, minutes per image, many overlapping paths. Not for colouring pages. |
+| HiVG, LLM4SVG, SVGFusion | Newer tokenisation / LLM approaches | MIT repos | Research code; GPU-bound; unverified quality for line art. |
+| PyTorch-SVGRender | Toolbox bundling many of the above | MPL-2.0 | Reference only. |
+| IconShop | Text-to-icon transformer | No licence file | Not usable. |
+Practical conclusion: for vector output today, a strong general LLM writing SVG with a render-and-fix loop, or tracing a clean 1-bit raster (file 14), beats installing any of these on our hardware. Re-check yearly; search GitHub topics `text-to-svg` and `svg-generation`.
+
+### 11. Procedural avatar generators (study the method, mind the art licence)
+| Project | Code licence | Art licence | Note |
+|---|---|---|---|
+| DiceBear | MIT | Per style: 44 styles CC0 1.0 (for example Lorelei, Notionists, Open Peeps, Thumbs, Shapes), 14 styles CC BY 4.0 (for example Adventurer, Big Smile, Micah, Personas: credit required), 4 under the artist's own "free for personal and commercial use" terms (Avataaars, Bottts and their neutral variants), 1 MIT | Best model of a layered parts system: seed -> choose part per slot -> recolour -> stack. |
+| boring-avatars | MIT | generated geometry | Abstract; good pattern ideas. |
+| Multiavatar | custom licence (not auto-detected) | custom | Read the licence before any use. |
+Do not ship these avatars as our characters: none is anime-styled, CC BY ones need credit lines, and a book of someone else's avatar art is not an original book. What to copy is the architecture: slots (head, eyes, brows, mouth, hair front, hair back, accessory), each with 5-10 hand-tuned variants, chosen by a seed, with compatibility rules (hats hide hair-front).
+
+### 12. Honest limits of code drawing
+- No gesture: code lines are mathematically smooth and evenly weighted, so figures look stiff; a model (or a human) gives rhythm and taper for free.
+- Complexity explodes: a convincing hand is 40+ tuned curves per pose; clothing folds and hair flow are worse. Time spent quickly exceeds one 45-minute model run.
+- No occlusion reasoning: overlaps must be hand-ordered and manually clipped.
+- Style mismatch: perfect vector geometry beside slightly organic model line art is visible. Fix by using the same line weights, round caps, and optionally a 1-2 px seeded wobble on code lines.
+- Where code is strictly better: exactness, repeatability, text, symmetry, tiling, zero cost, zero licence risk (our own code = our own art), instant iteration.
+
+## Pitfalls
+- **Lettering over busy geometry**: unreadable. Knock out a white banner first. [tested]
+- **FreeType DLL load failure in Pillow under very long Windows paths**: `ImageFont.truetype` raises ImportError. Use a short working path or reportlab text. [tested]
+- **Open regions**: a 1 px gap makes two areas one, and digital colourers' fill buckets leak. Count connected components before and after; a sudden drop means a gap opened. [tested]
+- **Hairline strokes**: anything under 0.5 mm (12 px) can break up in print. Clamp widths.
+- **Too much black**: sunbursts and dense patterns can exceed what a colouring page should carry; keep solid black under roughly 15% of the page area and measure it (`(img == 0).mean()`).
+- **Evenly spaced "random" lines**: without jitter in angle, length and width, speed lines look like a ruler diagram.
+- **Perfect symmetry**: mirrored faces look robotic; always add one asymmetric element.
+- **SVG stroke scaling**: scaling a group scales stroke widths too; set widths after layout or use `vector-effect="non-scaling-stroke"` (not honoured by every renderer).
+- **Renderer differences**: the same SVG renders differently in browsers, Cairo, Skia and svglib (clipping, text, filters). Stick to paths and basic shapes, convert text to paths, then check the actual PNG.
+- **Supersampling a full page on 8 GB**: 4x of 5100 x 6600 is over 500 MB per channel; draw at 1x with anti-aliasing instead.
+- **Layout traced literally**: stick-figure lines surviving into the final art means the reference was too strong or too line-like.
+- **Assuming "MIT" covers the artwork**: check style/art licences separately (DiceBear is the standard example).
+- **Unlicensed research repos**: no licence file means all rights reserved, however open the paper sounds.
+
+## Sources
+- https://github.com/cduck/drawsvg — SVG writing API, optional Cairo raster extras — MIT — checked 2026-11-29
+- https://github.com/mozman/svgwrite — marked UNMAINTAINED by author — MIT per package metadata (GitHub detects none) — checked 2026-11-29
+- https://github.com/pygobject/pycairo — Cairo bindings — LGPL-2.1 or MPL-1.1 (dual; from general knowledge, GitHub shows no single detected licence) — checked 2026-11-29
+- https://github.com/kyamagu/skia-python — Skia bindings — BSD-3-Clause — checked 2026-11-29
+- https://github.com/mathandy/svgpathtools — path analysis — MIT — checked 2026-11-29
+- https://github.com/fonttools/fonttools — glyph outline extraction — MIT — checked 2026-11-29
+- https://github.com/Kozea/CairoSVG and https://github.com/deeplook/svglib — SVG conversion — LGPL-3.0 — checked 2026-11-29
+- https://github.com/visioncortex/vtracer — raster-to-SVG tracing — MIT — checked 2026-11-29
+- https://github.com/tatarize/potrace — pure-Python Potrace port — GPL-2.0 — checked 2026-11-29
+- https://github.com/joanrod/star-vector — image-to-SVG model, stated limits (icons/logos/diagrams only) — Apache-2.0 — checked 2026-11-29
+- https://github.com/OmniSVG/OmniSVG — model sizes, 17 GB / 26 GB GPU memory table — Apache-2.0 (weights: check model cards) — checked 2026-11-29
+- https://github.com/kingnobro/Chat2SVG — template-then-refine method — no licence (not usable) — checked 2026-11-29
+- https://github.com/ximinng/SVGDreamer — score-distillation text-to-SVG — MIT — checked 2026-11-29
+- https://github.com/ximinng/HiVG , https://github.com/ximinng/LLM4SVG — newer LLM/tokenisation approaches — MIT — checked 2026-11-29
+- https://github.com/ximinng/PyTorch-SVGRender — toolbox of vector-generation methods — MPL-2.0 — checked 2026-11-29
+- https://github.com/BachiLi/diffvg — differentiable rasteriser used by the optimisation methods — Apache-2.0 — checked 2026-11-29
+- https://arxiv.org/html/2604.20730 — render-in-the-loop SVG generation (search-result summary only, paper not read in full) — checked 2026-11-29
+- https://www.dicebear.com/licenses/ — per-style art licences (44 CC0, 14 CC BY 4.0, 4 artist terms, 1 MIT) — code MIT — checked 2026-11-29
+- https://github.com/boringdesigners/boring-avatars — geometric avatar generator — MIT — checked 2026-11-29
+- https://github.com/multiavatar/Multiavatar — avatar generator — custom licence, read before use — checked 2026-11-29
+- https://github.com/leejet/stable-diffusion.cpp (docs/guides/edit.md, docs/models/flux2.md, README) — `-r` reference images, `--img-cfg-scale`, klein reference-latent handling, ControlNet listed for SD 1.5 only — MIT — checked 2026-11-29
+- Own test 2026-11-29: OpenCV 5.1 + Pillow 13, 5100 x 6600 px page (sunburst, parametric face, border, lettering) in 1.1 s, 102 KB 1-bit PNG; Pillow FreeType import failure on the long project path; lettering-over-speed-lines readability failure.

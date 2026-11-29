@@ -178,5 +178,37 @@
   ],
   "specks_removed": 247,
   "file": "scene_21.png"
+ },
+ "scene_14.png": {
+  "solid_black_in2": 6.26,
+  "largest_cores_px": [
+   90910,
+   44056,
+   1965
+  ],
+  "raw_gray_frac": 0.0006,
+  "ink_coverage": 0.135,
+  "tiny_white_islands": 96,
+  "colorable_regions": 88,
+  "flags": [
+   "large solid black areas"
+  ],
+  "specks_removed": 116,
+  "file": "scene_14.png"
+ },
+ "scene_15.png": {
+  "solid_black_in2": 0.26,
+  "largest_cores_px": [
+   2732,
+   2292,
+   526
+  ],
+  "raw_gray_frac": 0.001,
+  "ink_coverage": 0.11,
+  "tiny_white_islands": 132,
+  "colorable_regions": 61,
+  "flags": [],
+  "specks_removed": 69,
+  "file": "scene_15.png"
  }
 }

@@ -11,7 +11,7 @@ Level: 3
 5. Bind each prop and each emotion to a character by position AND by appearance in the same sentence ("the boy on the LEFT with the spiky hair and headband holds the basketball and grins"); never list characters first and actions later. [tested]
 6. For a contact interaction (handshake, hug, high-five, pass) describe the contact point once, as a single shared object: "their two right hands clasp in the centre of the picture" - not one action per character. [knowledge]
 7. Keep interaction pages to exactly 2 characters and say so twice ("exactly two children ... no other people"); 3+ characters on klein gives duplicates, hybrids and role swaps. [tested]
-8. Tilt shoulders and hips in opposite directions and put the weight on one leg for any standing pose; parallel shoulders/hips reads as a stiff mannequin. [source]
+8. Tilt shoulders and hips in opposite directions and put the weight on one leg for any standing pose; parallel shoulders/hips reads as a stiff mannequin. [knowledge]
 9. For sports, draw the frame just BEFORE or just AFTER contact (ball leaving the fingertips, foot about to land), not the mid-contact instant - those are the clearest silhouettes and the easiest for the model. [knowledge]
 10. Feet off the ground need a ground cue: a small oval shadow outline or a ground line beneath the figure, otherwise a jump reads as floating or as standing. [knowledge]
 11. Pick the camera by story purpose (table in Details): low angle = power/triumph, high angle = small/worried, over-shoulder = conversation/facing a challenge, birds-eye = layout/teamwork, eye-level = default calm. Use at most one non-eye-level angle per 3-4 pages. [knowledge]
@@ -56,9 +56,9 @@ Hide/simplify toolkit [knowledge]: long sleeves over the knuckles; wristbands/gl
 Wording that helps: "each hand has five fingers" can help on Gemini; on klein, long negative-style lists ("no extra fingers, no deformed hands") tend to be ignored or to pull the concept in - describe the correct pose instead. [knowledge, unverified per model - A/B it when it matters] Official Gemini guidance is to phrase prompts positively (say what is present). [source]
 
 ### 3. Gesture and line of action
-- The line of action is one continuous curve from head through spine to the weight-bearing or leading foot. Use only a straight, a C-curve or an S-curve. [source] C = a single strong push/lean/stretch (jump, throw, reaching, bowing, sadness slump). S = relaxed standing or twisting (contrapposto, turning to look back, dribbling with a twist). Straight = rigid/at attention/shock. [knowledge]
-- Opposing tilts: when weight is on one leg, that hip rises and the shoulder on the same side drops; chest and pelvis tilt opposite ways. [source] In prompts: "weight on her left leg, right knee relaxed, shoulders tilted".
-- Stretch vs pinch: one side of the torso stretches (long smooth curve), the other pinches (short, folded). Asymmetry = life. [source]
+- The line of action is one continuous curve from head through spine to the weight-bearing or leading foot. Use only a straight, a C-curve or an S-curve (Proko's rule; line-of-action.com is stricter and says the main line should be a simple curve, not an S or squiggle - so prefer C when in doubt). [source] C = a single strong push/lean/stretch (jump, throw, reaching, bowing, sadness slump). S = relaxed standing or twisting (contrapposto, turning to look back, dribbling with a twist). Straight = rigid/at attention/shock. [knowledge]
+- Opposing tilts: when weight is on one leg, that hip rises and the shoulder on the same side drops; chest and pelvis tilt opposite ways. [knowledge - classic contrapposto; not found on the cited pages] In prompts: "weight on her left leg, right knee relaxed, shoulders tilted".
+- Stretch vs pinch: one side of the torso stretches (long smooth curve), the other pinches (short, folded). Asymmetry = life. [knowledge]
 - Exaggerate: push the lean 10-20 degrees beyond what feels natural; AI models regress toward upright neutral poses, so prompts need stronger words ("leaning far forward", "fully stretched", "mid-air") than the pose you actually want. [knowledge]
 - Head leads: the head tilts/turns toward the intention (the hoop, the friend, the ball) slightly before the body. Eye direction must be stated: "looking up at the hoop", "looking at each other". [knowledge]
 - Balance: for a standing pose a vertical from the pit of the neck falls over the supporting foot (or between both feet). Off-balance = moving. Use that deliberately: running and jumping figures SHOULD be off balance. [knowledge]
@@ -123,7 +123,7 @@ General recipe [tested for binding; knowledge for the rest]:
 2. Then ONE sentence for the shared contact, naming the meeting point in the frame.
 3. Then counts: "exactly two children, each with two arms, no other people, no background figures".
 4. Make the two silhouettes different (height, hair shape, clothing) so attributes cannot blend; a hybrid third character (scene 10) is a sign the descriptions were too similar or too many people were requested.
-5. With reference-editing models, pass one reference image per character and refer to them explicitly ("the boy from image 1 on the left, the girl from image 2 on the right"). Gemini is documented as able to hold several characters consistent in a group, but official tips also warn it is not always right - always QC. [source]
+5. With reference-editing models, pass one reference image per character and refer to them explicitly ("the boy from image 1 on the left, the girl from image 2 on the right"). Google's Nano Banana Pro tips say it can keep multiple characters consistent even together in a group and accepts several input images (6 to 14, varies by surface), but also that consistency across edits may vary and blending can leave artifacts - always QC. [source] Whether the Gemini reached through Figma is that model, and how many references it accepts there, is (unverified).
 
 | Interaction | Camera/framing that works | Contact wording | Safer alternative |
 |---|---|---|---|
@@ -157,7 +157,7 @@ Sequencing [knowledge]: vary shot size page to page (wide -> medium -> close) mo
 
 Foreshortening (a fist or foot coming at the camera) is the highest-impact and highest-risk device: allow it on at most 1-2 pages, on Gemini rather than klein, and word it by size: "his open hand reaches toward the camera and appears very large in the foreground; his body is smaller behind it". [knowledge]
 
-Model notes: official Gemini guidance says to steer the camera with photographic/cinematic terms and gives low-angle perspective as an example, and to describe the scene in full sentences rather than keyword lists. [source] FLUX.2 klein's own card warns that prompt following depends heavily on prompting style [source] - on klein keep the camera phrase first and short, and expect high/low angles to be milder than asked. [knowledge]
+Model notes: official Gemini guidance says to steer the camera with photographic/cinematic terms and gives low-angle perspective as an example, and to be specific. [source] Writing full sentences instead of keyword lists is a sensible habit but is not stated on the cited page (unverified). FLUX.2 klein's own card warns that prompt following depends heavily on prompting style [source] - on klein keep the camera phrase first and short, and expect high/low angles to be milder than asked. [knowledge]
 
 ### 8. Manga motion effects for line art
 Vocabulary [source for purpose; knowledge for numbers]:
@@ -178,7 +178,7 @@ Colouring-book adaptation [knowledge]:
 
 Prompt wording: "a few simple manga speed lines behind him, long clean separate strokes, wide gaps, no hatching, no shading"; "small star-shaped impact burst outline where their hands meet"; "three curved motion lines following the ball". Ask for effects LAST in the prompt. If the output has more than ~15 lines, grey tone, or lines over the face, strip them in post or regenerate without effects and add by code.
 
-Code-drawn effects (deterministic, 1-bit; run after line-art cleanup, before final threshold) [knowledge - verify line weights against your page at 600 DPI]:
+Code-drawn effects (deterministic, 1-bit; run after line-art cleanup, before final threshold) [knowledge - this snippet has NEVER been executed (unverified); test on a blank page first. Note: R is the distance to the farthest corner, so with inner=0.62 and a centred subject on a portrait page the lines show only at the top, bottom and corners, none on the left/right sides - lower `inner` to ~0.45 if you want a full ring]:
 ```python
 import numpy as np, cv2
 def focus_lines(img, center, n=18, inner=0.62, weight=6, seed=7):
@@ -210,7 +210,7 @@ Placement rules [knowledge]: speed lines sit BEHIND the mover, on the side it ca
 |---|---|---|
 | 1 character, simple action, <= 2 hands | FLUX.2 klein 4B on the runner | free, clean line art, enough adherence [tested] |
 | 2 characters, no contact | klein with LEFT/RIGHT paragraphs + refs | works if silhouettes differ; QC for swaps [tested] |
-| 2 characters with contact (hug, handshake, pass) | Gemini image (daily quota) | best prompt adherence; spend the ~10/day here [tested for adherence generally] |
+| 2 characters with contact (hug, handshake, pass) | Gemini image (daily quota) | better multi-character adherence than klein in our pages [tested for adherence generally]; spend the limited daily quota here (exact daily number unverified) |
 | 3+ characters, any action | Gemini, or split the scene, or composite single-character renders | klein duplicates/merges characters [tested] |
 | Extreme angle/foreshortening | Gemini | klein softens angles [knowledge, unverified] |
 | Effects only | code | deterministic, 1-bit |
@@ -230,17 +230,20 @@ Placement rules [knowledge]: speed lines sit BEHIND the mover, on the side it ca
 - Motion ghosts read as extra limbs to both readers and QC: never ask for afterimages or motion blur.
 - Prompt overload: camera + two characters + contact + effects + background detail in one klein prompt degrades everything. Drop the background to "plain" and add effects in post.
 - Negative lists ("no extra fingers") are not a fix; pose simplification and hiding are. [knowledge]
-- Unverified in this file: per-model behaviour of finger-count phrases, klein's handling of strong angles, and the exact effect line weights at 600 DPI - test on one page before relying on them.
+- Unverified in this file: per-model behaviour of finger-count phrases, klein's handling of strong angles, every number that is not from a source (line counts, 3 mm gaps, 6 px weight, shot-mix percentages, lean angles, hand proportions - all craft judgement, never measured on our pages), and the never-run effects snippet - test on one page before relying on them.
+- Commercial-use terms for Gemini images made through Figma have NOT been checked (unverified): read Google's and Figma's current terms before a Gemini page goes into a book for sale.
 
 ## Sources
-- https://huggingface.co/black-forest-labs/FLUX.2-klein-4B — model card: unified text-to-image and multi-reference editing, 4-step distilled, limitation that prompt following depends on prompting style — licence Apache-2.0, commercial use allowed (the 9B klein variants are under a non-commercial licence: do NOT use those for the books) — checked 2026-11-29
-- https://blog.google/products/gemini/image-generation-prompting-tips/ — Gemini app image tips: describe characters/setting fully; consistency is good but not guaranteed — Gemini image is a hosted service, output use governed by Google's terms (via Figma: also Figma's terms; re-check before publishing) — checked 2026-11-29 (search summary, page not read in full)
-- https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/capabilities/gemini-image-generation-best-practices — steer the camera with photographic terms (low-angle example), positive phrasing, multiple reference images for character consistency — checked 2026-11-29 (search summary)
-- https://blog.google/products/gemini/prompting-tips-nano-banana-pro/ — several characters can be kept consistent in a group; complex edits can produce artifacts — checked 2026-11-29 (search summary)
-- https://www.proko.com/course-lesson/how-to-draw-gesture/notes — gesture: find the longest action line first; stretch vs pinch — tutorial, not a tool — checked 2026-11-29 (search summary)
-- https://www.creativebloq.com/art/traditional-art/gesture-drawing — only three marks (straight, C, S); action line then shoulders and hips — checked 2026-11-29 (search summary)
-- https://line-of-action.com/article/gesture-basics-1-line-of-action/ — line of action basics; weight on one foot tilts shoulders against hips — checked 2026-11-29 (search summary)
-- https://tips.clip-studio.com/en-us/articles/3372 and https://help.clip-studio.com/en-us/manual_en/540_comic/Speed_lines_and_Focus_lines.htm — speed lines vs focus lines, more/closer lines = more speed, even lines = constant speed — Clip Studio Paint is paid proprietary software; cited for concepts only, not required — checked 2026-11-29 (search summary)
-- https://medibangpaint.com/en/use/2022/10/mangatutorialforbeginners13 — beginner focus/effect line tutorial — concepts only — checked 2026-11-29 (search summary)
+- https://huggingface.co/black-forest-labs/FLUX.2-klein-4B — model card: unified text-to-image and multi-reference editing, 4-step distilled, limitation that prompt following depends on prompting style — licence Apache-2.0, commercial use allowed; card example uses 4 steps, guidance 1.0, 1024x1024 — checked 2026-11-29 (page read)
+- https://huggingface.co/black-forest-labs/FLUX.2-klein-9B — the 9B klein model is under the FLUX Non-Commercial License: do NOT use it for the books — checked 2026-11-29 (page read)
+- https://blog.google/products/gemini/image-generation-prompting-tips/ — Gemini app image tips (subject, composition, action, location, style); character consistency is a feature but "may not always get it right" — Gemini image is a hosted service, output use governed by Google's terms (via Figma: also Figma's terms; NOT checked, unverified) — checked 2026-11-29 (page read)
+- https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/capabilities/gemini-image-generation-best-practices — photographic/cinematic composition terms (low-angle example), describe what you want instead of what you don't, be specific; says nothing about reference images or character consistency — checked 2026-11-29 (page read)
+- https://blog.google/products/gemini/prompting-tips-nano-banana-pro/ — multiple characters kept consistent even in a group; 6-14 input images depending on surface; consistency across edits may vary, blending can produce artifacts — checked 2026-11-29 (page read)
+- https://www.proko.com/course-lesson/how-to-draw-gesture/notes — gesture: find the longest action line first; nothing more complex than C, S or straight — tutorial, not a tool — checked 2026-11-29 (page read)
+- https://www.creativebloq.com/art/traditional-art/gesture-drawing — gesture drawing overview; page exists but the body could not be read, so it supports no specific claim here (unverified) — checked 2026-11-29
+- https://line-of-action.com/article/gesture-basics-1-line-of-action/ — line of action runs down the spine, more curve = more force, find it in the first seconds, avoid S shapes and squiggles; does not cover shoulder/hip tilt — checked 2026-11-29 (page read)
+- https://tips.clip-studio.com/en-us/articles/3372 — "Speed Effects with the Special Rule": more and closer lines = more speed, equal thickness and spacing = constant speed, converging lines pull the eye to a point — Clip Studio Paint is paid proprietary software; cited for concepts only, not required — checked 2026-11-29 (page read)
+- https://help.clip-studio.com/en-us/manual_en/540_comic/Speed_lines_and_Focus_lines.htm — manual page on drawing speed and focus lines — concepts only — checked 2026-11-29 (page read)
+- https://medibangpaint.com/en/use/2022/10/mangatutorialforbeginners13 — beginner focus/effect line tutorial — concepts only — checked 2026-11-29 (page read)
 - Project log book2/pages/qc_log.md — scenes 02, 09, 10 failures (duplicate character, volleyball-like ball, role swap, hybrid extra character); single-character Kota sheet pass on klein — own tests
-- OpenCV (Apache-2.0), NumPy (BSD-3-Clause), Pillow (MIT-CMU/HPND) — used for the code-drawn effects; all allow commercial use
+- OpenCV (Apache-2.0), NumPy (BSD-3-Clause), Pillow (MIT-CMU/HPND) — used for the code-drawn effects; all allow commercial use (licences from memory, not re-checked today)

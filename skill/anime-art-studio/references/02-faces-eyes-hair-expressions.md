@@ -6,7 +6,7 @@ Level: 2
 ## Rules (the short version)
 1. Give every cast member ONE head-only identifier that survives black-and-white: a hair silhouette nobody else has, plus one accessory or mark (goggles, bow, hairpin, bandage, glasses). Colour is not an identifier on a coloring page. [tested]
 2. Write the head as a fixed "head block" (hair shape, eye shape, brow, accessory) and paste it word-for-word into every prompt for that character; change only the expression clause. [tested]
-3. Put the eye line at or below the vertical middle of the head; lower eyes + bigger eyes + shorter chin = younger. For 6-10 year olds: eye line at 55-60% down from the crown, eye height 1/5 to 1/4 of face height. [source]
+3. Put the eye line at or below the vertical middle of the head; lower eyes + bigger eyes + shorter chin = younger. [source] For 6-10 year olds: eye line at 55-60% down from the crown, eye height 1/5 to 1/4 of face height (our working numbers, not measured). [knowledge]
 4. Space the eyes one eye-width apart (up to 1.25 for a cute/young look); nose halfway between eye top and chin, mouth just above halfway from nose to chin. [source]
 5. An expression is three levers, not one word: brow angle, eyelid/iris exposure, mouth shape. Name all three in the prompt ("brows angled down toward the nose, wide open eyes, small firm closed mouth") instead of only "determined". [knowledge]
 6. Draw hair as 5-9 large clumps with a clear outer silhouette, each clump tapering to a point; no individual strands. Prompt "hair drawn as a few large chunky clumps, no fine strands". Fine strands turn to mud at 1-bit. [tested]
@@ -22,7 +22,7 @@ Level: 2
 ## Details
 
 ### 1. Head construction (front, 3/4, side)
-Build: a circle for the skull, a vertical centre line, a horizontal eye line, then hang the jaw below. [source]
+Build: a circle for the skull, a vertical centre line, a horizontal eye line, then hang the jaw below. [knowledge]
 
 | Landmark | Position (0% = crown, 100% = chin), stylised child | Teen/adult anime |
 |---|---|---|
@@ -31,7 +31,7 @@ Build: a circle for the skull, a vertical centre line, a horizontal eye line, th
 | Eye line (centre of eye) | 55-60% | 50-55% |
 | Nose tip | 75-78% | 72-75% |
 | Mouth | 84-87% | 82-85% |
-| Ear | top level with brow/eye top, bottom level with nose | same |
+| Ear | top about level with the eye top, bottom at or just below the nose | same |
 
 - The percentages are my working numbers derived from the relative rules in the tutorials (eyes below the midline, nose halfway from eye top to chin, mouth just above halfway from nose to chin). Treat as a starting grid, not a law. [knowledge]
 - Face width at the eye line is roughly 4 to 5 eye-widths: eye, gap, eye plus a narrow margin each side. A wider gap and wider face read younger and softer. [knowledge]
@@ -109,7 +109,7 @@ Coloring-book eye spec (our house style): thick upper line, thin lower line only
 |---|---|---|---|---|
 | Happy | relaxed arcs | open, or closed upward arcs "^ ^" | open D smile | small sparkles or flowers nearby |
 | Delighted/cute | raised | two thick upward half-circles [source] | open smile | blush ovals on cheeks |
-| Excited/amazed | high | wide, star or sparkle highlights [source] | big open smile | four-point sparkles around head |
+| Excited/amazed | high | wide, star or sparkle highlights [source, flagged uncited there] | big open smile | four-point sparkles around head |
 | Determined | inner ends down | wide, small highlight | firm small line or clenched grin | short burst lines behind head |
 | Angry (comic) | sharp V | narrowed or white blank | shout or gritted band | cross-shaped vein mark on forehead [source] |
 | Sad | inner ends up | lower lid raised, big wobbly highlights | small downturned curve | tear bead at eye corner [source] |
@@ -122,14 +122,14 @@ Coloring-book eye spec (our house style): thick upper line, thin lower line only
 | Dizzy | loose | spiral eyes [source] | wobbly open | small stars circling |
 | Sleepy | relaxed | half-lidded or closed lines | small yawn "o" | "z z z", nose bubble (comic sleep) [source] |
 | Smug/proud | one raised | half-lidded | sideways grin or cat mouth | single sparkle near chin |
-| Thinking | one lowered | looking up and aside | small flat line, hand on chin | "..." bubble [source] |
+| Thinking | one lowered | looking up and aside | small flat line, hand on chin | "..." bubble (the source reads it as silence, uncited; thinking is our use) |
 | Idea | raised | wide | open smile | light bulb above head |
-| Scared | inner up, tight | small irises, wide whites | wavy open with trembling outline | shiver lines around the body [source] |
+| Scared | inner up, tight | small irises, wide whites | wavy open with trembling outline | shiver lines around the body (the source lists trembling for anger/shock; fear is our use) |
 
 Manpu rules for children's coloring pages:
 - Keep to the gentle set: sparkle, sweat drop, blush, tear bead, question/exclamation mark, light bulb, music note, heart, zzz, motion/shock lines. Skip nosebleeds and similar adult-coded symbols entirely. [knowledge]
 - Symbols are closed outline shapes with white inside, floating near (not overlapping) the head; a sweat drop is a teardrop outline about 1/6 of head height. [knowledge]
-- Symbols combine: sweat drop + blush lines = flustered; sweat drop + vein = irritated but holding back. Combination clarifies the feeling. [source]
+- Symbols combine: sweat drop + blush lines = flustered; sweat drop + vein = irritated but holding back. Combination clarifies the feeling. [source: search summary only (unverified)]
 - Prompt form: "a single large cartoon sweat drop outline beside her temple" / "three small four-pointed sparkle outlines around his head" / "short straight shock lines radiating from the side of the head". Give the count; models over-produce symbols. [knowledge]
 
 ### 6. Hair
@@ -191,9 +191,9 @@ Why this works: no two share silhouette, fringe, or accessory, so even when a mo
 
 ### 8. Prompt vocabulary and templates
 Model behaviour to respect:
-- FLUX.2 klein: no automatic prompt enhancement, so write everything out; plain prose; most important thing first; the guides suggest staying near or under ~100 words; no weight syntax, use phrases like "prominently" instead. [source]
+- FLUX.2 klein: no automatic prompt enhancement, so write everything out; plain prose; most important thing first; the guides suggest staying near or under ~100 words; no weight syntax, use phrases like "prominently" instead. [source; "no prompt enhancement" is from a search summary of the BFL guide (unverified); the ~100-word limit comes from a third-party guide, not BFL]
 - klein 4B is a step-distilled model run at about 4 steps with guidance 1.0; at guidance 1.0 a negative prompt has little or no effect in most local runners, so phrase everything POSITIVELY ("mouth closed" rather than "no teeth"). Unverified on our sd.cpp build: test before relying on negatives. [knowledge]
-- Reference editing: describe what should change, not what the reference already shows; refer to inputs by number ("the girl from image 1"); klein accepts up to 4 references. [source]
+- Reference editing: describe what should change, not what the reference already shows; refer to inputs by number ("the girl from image 1"); klein is reported to accept up to 4 references (BFL help pages via search summary, a hosted-API limit; unverified for our local sd.cpp build; the model card gives no number). [source]
 - Gemini image (via Figma): accepts longer, structured descriptions and follows per-character clauses better; still paste the same head block verbatim. [tested: best adherence in our project]
 
 Single head / expression sheet template:
@@ -265,13 +265,13 @@ Automated checks that are realistic on an 8 GB laptop (Pillow/OpenCV, CPU): [kno
 - The percent grid in section 1 is a working approximation, not measured from a canonical source; adjust to the approved reference sheets, which always win.
 
 ## Sources
-- https://www.animeoutline.com/how-to-draw-anime-face-structure/ — relative placement of eyes (below head midline, one eye apart), nose, mouth, ears, brows — tutorial, no tool — checked 2026-11-29
-- https://design.tutsplus.com/tutorials/how-to-draw-anime-heads-and-faces--cms-31884 — circle + centre line + eye line construction; listed in search results, not read in full — checked 2026-11-29
-- https://en.wikipedia.org/wiki/Manga_iconography — meanings of eye symbols, sweat drops, blush hatching, vein mark, gloom lines, cat mouth, fang, sleep bubble; several entries there are flagged as uncited — text CC BY-SA — checked 2026-11-29
+- https://www.animeoutline.com/how-to-draw-anime-face-structure/ — relative placement of eyes (below head midline, one eye apart), nose, mouth, ears, brows; gives no hairline position and no percentages — tutorial, no tool — checked 2026-11-29
+- https://design.tutsplus.com/tutorials/how-to-draw-anime-heads-and-faces--cms-31884 — circle + centre line + eye line construction; listed in search results, not read (unverified) — checked 2026-11-29
+- https://en.wikipedia.org/wiki/Manga_iconography — meanings of eye symbols, sweat drops, blush hatching, vein mark, gloom lines, cat mouth, fang, sleep bubble; the star-eyes-as-excitement and ellipsis entries are flagged as uncited there — text CC BY-SA — checked 2026-11-29
 - https://www.japanesewithanime.com/2020/03/sweat-drop.html — small vs large sweat drop usage and combining symbols (via search summary) — checked 2026-11-29
-- https://huggingface.co/black-forest-labs/FLUX.2-klein-4B — klein 4B: Apache 2.0, commercial use allowed for the open weights, distilled (example 4 steps, guidance 1.0), multi-reference editing, prompt following depends on prompt style — model licence Apache-2.0 (the 9B variant is under a non-commercial licence: do NOT use it for the books) — checked 2026-11-29
+- https://huggingface.co/black-forest-labs/FLUX.2-klein-4B — klein 4B: Apache 2.0, commercial use allowed for the open weights, distilled (example 4 steps, guidance 1.0), multi-reference editing (no maximum stated), prompt following depends on prompt style; says nothing on negative prompts or prompt upsampling — model licence Apache-2.0 (the 9B variant is under a non-commercial licence: do NOT use it for the books) — checked 2026-11-29
 - https://fal.ai/learn/devs/flux-2-klein-prompt-guide — subject-first ordering, about 100 words, no weight syntax, numbered image references; its claim that negative prompts work applies to that hosted API and is not confirmed for our local distilled setup — checked 2026-11-29
-- https://docs.bfl.ai/guides/prompting_guide_flux2_klein — official klein prompting guide (no prompt upsampling, prose, describe the change in edits, up to 4 references); page returned 404 on direct fetch today, content taken from search summary only — checked 2026-11-29
+- https://docs.bfl.ai/guides/prompting_guide_flux2_klein — official klein prompting guide (no prompt upsampling, prose, describe the change in edits, up to 4 references); page returned 404 on direct fetch today, content taken from search summary only (unverified) — checked 2026-11-29
 - https://github.com/nagadomi/lbpcascade_animeface — OpenCV LBP cascade for anime faces and the detectMultiScale parameters — NO licence file shown (treat as not cleared for redistribution; internal QC only) — checked 2026-11-29
 - https://github.com/hysts/anime-face-detector — anime face + 28-point landmark detector, near-frontal faces, needs PyTorch and Python 3.12+ — MIT — checked 2026-11-29
 - Project experience (Book 2 pages, 2026) — multi-character failure modes, 1-bit behaviour of fine lines and black fills, verbatim head-block practice — [tested] marks refer to this

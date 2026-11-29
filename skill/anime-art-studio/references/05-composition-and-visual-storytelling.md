@@ -5,12 +5,12 @@ Level: 4
 
 ## Rules (the short version)
 1. One page = one story beat = one focal point. If the beat needs "and then", it is two pages. [knowledge]
-2. Budget characters by model: klein 4B = 1-2 named characters (3 is a gamble, 7 failed); Gemini = up to 3-4; anything bigger becomes two pages or a hero + faceless/back-view group. [tested]
+2. Budget characters by model: klein 4B = 1-2 named characters (3 is a gamble: scene 01 passed with 3 named + 2 back views, scenes 10 and 12 failed; 7 failed); Gemini = up to 3-4 (unverified - no Book 2 QC row tests it); anything bigger becomes two pages or a hero + faceless/back-view group. [tested for klein only]
 3. Never put "other classmates / people in the background" in a shared boilerplate; state the head count in every prompt ("exactly two children, nobody else in the picture"). [tested]
 4. Bind every prop and emotion to its owner in the same sentence as the name, and give each character a fixed screen position (left / right / centre). [tested]
 5. Put the most important thing first in the prompt: subject + action, then shot size and angle, then setting, then style lock. FLUX.2 weights early words more. [source]
 6. FLUX.2 has no negative prompt: describe what you want ("an empty court, only Kota on it") instead of "no crowd". [source]
-7. Say the shot size and the camera height explicitly; without it the model centres the subject at eye level every time and the book looks flat. [source]
+7. Say the shot size and the camera height explicitly; otherwise pages tend to come out centred at eye level and the book looks flat (unverified - no source states this default; the guides only say to specify composition). [knowledge]
 8. Plan all 30 shots in a table before generating; never use the same shot size more than 2 pages in a row, and never the same size + angle + character count on facing pages. [knowledge]
 9. Target mix for 30 pages: about 5 wide, 9 full-figure, 10 medium, 4 close-up, 2 special (bird's-eye, low hero angle, back view, object-only). [knowledge]
 10. Squint test: shrink the page to 150 px wide. If you cannot tell who is doing what, the staging failed regardless of line quality. [knowledge]
@@ -76,10 +76,12 @@ Observed in our own runs (Book 2 QC log):
 
 | Cast on page | klein 4B (CPU runner) | Gemini image | Staging advice |
 |---|---|---|---|
-| 1 | Reliable. Character sheets and solo scene passed. | Reliable | Use for emotion beats, openers, any page that must be on-model. |
-| 2 | Usable but props/emotions swap (scene 09) and marks leak (bandage moved to the wrong boy, scenes 06/10). | Reliable | Fixed left/right slots, different heights, different silhouettes, one prop each. |
-| 3 | Expect duplicates or a hybrid extra person (scene 10). | Usually fine | Triangle arrangement; make one a back view or half-cropped. |
-| 4+ | Failed (scene 03: 7 characters -> duplicates, wrong outfits, no background). | Risky above 4 | Split into two pages, or hero + anonymous group (see below). |
+| 1 | Best case: 4 of 5 solo character sheets passed (those ran on the sd.cpp v0 runner). No solo story scene has passed yet - scene 08 drew the hero well but added a crowd from the boilerplate. | Reliable (unverified) | Use for emotion beats, openers, any page that must be on-model. |
+| 2 | Usable but props/emotions swap (scene 09) and marks leak (bandage moved to the wrong boy, scenes 06/10). | Reliable (unverified) | Fixed left/right slots, different heights, different silhouettes, one prop each. |
+| 3 | Gamble: scene 01 passed (3 named + 2 back-view classmates); scenes 10 and 12 gave a hybrid extra person, role swap and clothing leakage. | Usually fine (unverified) | Triangle arrangement; make one a back view or half-cropped. |
+| 4+ | Failed (scene 03: 7 characters -> duplicates, wrong outfits, no background). | Risky above 4 (unverified) | Split into two pages, or hero + anonymous group (see below). |
+
+The QC log records the intended cast size only for scenes 01 and 03; the row placement of scenes 06, 09, 10 and 12 is our reading of the notes. The whole Gemini column is expectation, not a logged result.
 
 "Whole class" tricks that keep the count low: [knowledge]
 - Hero in front, the group as simplified back-view heads along the bottom edge.
@@ -142,7 +144,7 @@ Variety checks to run on the table (automatable from a CSV): [knowledge]
 - Energy alternates: a 4-5 page is followed by a 1-3 page (a "breather"), except in the climax run.
 - The hero is recognisable on at least 26 of 30 pages (2-4 pages may be object, hands or back view).
 - For a coloring book, difficulty also varies: mix pages with ~15-25 large regions and pages with ~40-60 regions; do not put the three densest pages together.
-- Route by model: with ~10 Gemini images a day, give Gemini the 3-4 character pages and the cover; give klein the solo and two-shot pages.
+- Route by model: with ~10 Gemini images a day (project assumption, quota unverified), give Gemini the 3-4 character pages and the cover; give klein the solo and two-shot pages.
 
 Minimal checker idea (Python, reads the shot list CSV):
 ```python
@@ -160,14 +162,14 @@ for i in range(len(rows) - 2):
 - Traditional picture books are planned as a 32-page dummy thought of in double-page spreads, with thumbnails for every page before any final art; the thumbnail stage is where composition, pacing and eye direction get solved. [source]
 - The page turn is the main dramatic tool: pose a question or start an action on one page and hold the answer until after the turn. [source]
 - In a coloring-story book printed single-sided (art on the right, text or blank on the left - recommended so markers do not bleed through), every art page is a page turn. So end each page's caption on a small hook and let the next picture answer it. [knowledge]
-- Vary time: a slow moment can take two pages (wide, then close-up of the same instant); a montage ("they practised all week") can be one page with 3 small vignettes - but vignettes mean 3 small drawings of the same character, which klein tends to treat as three different people; build vignette pages by compositing three solo images in code. [knowledge + tested failure mode: duplicates]
+- Vary time: a slow moment can take two pages (wide, then close-up of the same instant); a montage ("they practised all week") can be one page with 3 small vignettes - but vignettes mean 3 small drawings of the same character, which klein is likely to treat as three different people (inferred from its duplicate-character failures, not tested on a vignette page); build vignette pages by compositing three solo images in code. [knowledge]
 - First and last image should rhyme (same place or pose, changed feeling). It is the cheapest way to make a book feel finished. [knowledge]
 
 ### 8. Text placement
 - Decide per book, not per page: (a) caption band inside the art page, (b) text on the facing left page, or (c) text under a shorter picture. Keep it identical through the book. [knowledge]
 - If (a): reserve a clean band of 15-20 % of page height at the bottom (or top) and tell the model "the bottom fifth of the image is empty white space". Check the band in post (mean pixel value near white) and white-out strays before placing type. [knowledge]
 - Children's read-aloud text: 1-3 short sentences per page, 16-24 pt for ages 4-8, generous line spacing (about 130-150 % of the font size), left-aligned or centred, never over line art. [knowledge]
-- Set all text with reportlab from the manuscript so it stays editable, sharp and correctly spelled; AI-drawn lettering is unreliable and cannot be translated. For an Arabic edition, shape and reorder the text (arabic-reshaper + python-bidi) before drawing it. [knowledge; licences of those two libraries not checked here]
+- Set all text with reportlab from the manuscript so it stays editable, sharp and correctly spelled; AI-drawn lettering is unreliable and cannot be translated. For an Arabic edition, shape and reorder the text (arabic-reshaper + python-bidi) before drawing it. [knowledge; arabic-reshaper is MIT, python-bidi is LGPL-3.0 - fine as build tools, see Sources]
 - Speech balloons, if used: add them in code as white ellipses with a tail, placed in the quiet space, top-left balloon read first (LTR), at most 2 per page, tails pointing at the mouth without crossing a face. [knowledge]
 - Safe area: search snippets of the printer's help pages give, for 24-150 pages, an inside (binding) margin of 0.375 in and outside margins of at least 0.25 in without bleed or 0.375 in with bleed, and bleed of 0.125 in beyond the trim. Keep text at least 0.5 in from every edge to be comfortable. These numbers came from search snippets only - confirm in the printer's own margin table before final layout. [source, unverified]
 
@@ -216,7 +218,7 @@ Worked examples (fixing our own failures):
 - Two-shot that swapped roles (scene 09) -> "Exactly two children. On the left, Kota (spiky hair, sweatband) hugs a basketball to his chest and looks down sadly. On the right, Aiko (ponytail) holds an open notebook in both hands and smiles at him. Medium shot at eye level, a gap of floor between them." [tested problem, untested fix]
 - Seven-character scene (scene 03) -> split: page A "wide shot, Kota in front facing right, three classmates seen from behind in the lower foreground as simple back-view shapes"; page B "medium two-shot" of the two who speak. Or send it to Gemini with at most 4 named characters. [knowledge]
 
-Useful phrases: "rule of thirds, subject on the left third", "off-centre composition", "diagonal composition", "plenty of empty space above the character", "the whole figure fits inside the frame with a margin, nothing cropped", "characters do not overlap", "each character appears once". Words to keep out of prompts: "crowd", "classmates", "team", "people" (as plurals with no number), "collage", "character sheet", "multiple views" - they invite duplicates. When a reference sheet is passed as an input image, say what it is for ("use image 1 only for Kota's design; draw one single new scene") or the layout of the sheet is copied (scene 03). [tested + source: state each reference's role]
+Useful phrases: "rule of thirds, subject on the left third", "off-centre composition", "diagonal composition", "plenty of empty space above the character", "the whole figure fits inside the frame with a margin, nothing cropped", "characters do not overlap", "each character appears once". Words to keep out of prompts: "crowd", "classmates", "team", "people" (as plurals with no number), "collage", "character sheet", "multiple views" - they invite duplicates. When a reference sheet is passed as an input image, say what it is for ("use image 1 only for Kota's design; draw one single new scene") or the layout of the sheet is copied (scene 03). A reference sheet's outfit also overrides the outfit text (scene 21: school uniform drawn in a jersey scene), so use a sheet that shows the right clothes. [tested + source: state each reference's role]
 
 Negative wording note: "no shading / no text" style clauses seem to work as style descriptions in our pipeline, but FLUX.2 officially has no negative prompt, so for objects and people always state the positive ("empty benches", "alone") as well. [source + knowledge]
 
@@ -239,7 +241,7 @@ Automatable proxies with OpenCV: ink ratio (black pixels / all pixels; 4-12 % is
 - Role swap and attribute leakage: prop or bandage lands on the other child. Put position + name + prop + emotion in one sentence; give the pair very different silhouettes; prefer Gemini or compositing for critical two-shots. [tested]
 - Hybrid extra character: a blend of two descriptions appears as a third person when 3+ are described. Reduce to 2, or make the third a back view. [tested]
 - Thirty medium shots at eye level: each page is fine, the book is boring. Caught only by the shot list, never by per-page QC.
-- Everything centred: the model's default. Ask for the third-line placement and looking room.
+- Everything centred: a common result when no framing is given (unverified as a model default). Ask for the third-line placement and looking room.
 - Background competing with the hero: equal line weight and detail everywhere. Ask for thinner, simpler background outlines; thin the background in post if needed.
 - Tangents and merges: a background line running exactly along a head or arm contour makes one ambiguous shape. Regenerate or erase a gap.
 - Cropped feet or top of hair in "full-body" shots: add "whole figure visible with a margin above the head and below the shoes" and generate on a slightly taller canvas, then crop.
@@ -250,12 +252,12 @@ Automatable proxies with OpenCV: ink ratio (black pixels / all pixels; 4-12 % is
 
 ## Sources
 - book2/pages/qc_log.md (this repository) - all [tested] claims: klein 4B results for 1 / 2 / 3 / 7 characters, the crowd boilerplate, role swap, attribute leakage, sticker-sheet layout, black fills - checked 2026-11-29
-- https://docs.bfl.ai/guides/prompting_guide_flux2 - most important elements first, 30-80 words as the usual range, no negative prompts, explicit spatial placement, per-subject description/position/action, state the role of each reference image - model licence not stated on that page (see note below) - checked 2026-11-29
+- https://docs.bfl.ai/guides/prompting_guide_flux2 - most important elements first, 30-80 words as the usual range, no negative prompts, explicit spatial placement, per-subject description/position/action, state the role of each reference image - model licence not stated on that page (see note below) - page opened and confirmed 2026-11-29
 - https://docs.bfl.ai/guides/prompting_guide_t2i_advanced - foreground / midground / background layering in prompts - seen via search snippet only - checked 2026-11-29
-- https://fal.ai/learn/devs/flux-2-klein-prompt-guide - model defaults to centred compositions unless framing is stated; subjects need spatial relationships - third-party guide, search snippet only - checked 2026-11-29
-- https://ai.google.dev/gemini-api/docs/image-generation and https://blog.google/products-and-platforms/products/gemini/image-generation-prompting-tips/ - shot type first in the prompt template; framing terms such as wide shot, close-up, low angle - search snippets only - checked 2026-11-29
+- https://fal.ai/learn/devs/flux-2-klein-prompt-guide - third-party guide: lists missing composition and missing spatial relationships as common mistakes, subject first in the prompt, prompts over 100 words confuse the model. It does NOT say the model defaults to centred compositions. It describes a negative_prompt parameter, which conflicts with the vendor guide above; we follow the vendor guide - page opened 2026-11-29
+- https://ai.google.dev/gemini-api/docs/image-generation (now redirects to https://aistudio.google.com/docs/image-generation, not opened) and https://blog.google/products-and-platforms/products/gemini/image-generation-prompting-tips/ - shot type first in the prompt template; framing terms such as wide shot, close-up, low angle - search snippets only - checked 2026-11-29
 - https://writersrumpus.com/2013/11/22/3-ways-to-pace-your-picture-book/ - 32-page dummy, thinking in spreads, thumbnails, page turn used to delay an answer - checked 2026-11-29
 - https://www.highlightsfoundation.org/?p=12445 - picture-book dummy and testing page turns - search snippet only - checked 2026-11-29
 - Printer margin/bleed numbers (0.375 in inside, 0.25 / 0.375 in outside, 0.125 in bleed, 24-page minimum) - from search-result snippets of the print-on-demand help centre; the page itself was NOT opened under this skill's research rules, so verify in the printer's own table before layout - 2026-11-29
-- Licence notes (not verified in this session; confirm in the model/tool reference file of this skill before relying on them): FLUX.2 klein 4B weights are understood to be Apache-2.0 (commercial use allowed) while the larger klein 9B and FLUX.2 dev weights use a non-commercial licence; Gemini image output use is governed by the provider's terms of service; OpenCV (Apache-2.0), Pillow (MIT-CMU/HPND), reportlab open-source edition (BSD).
+- Licence notes - checked 2026-11-29: FLUX.2 klein 4B weights are Apache-2.0, commercial use allowed (https://huggingface.co/black-forest-labs/FLUX.2-klein-4B); klein 9B and FLUX.2 dev weights are under the FLUX Non-Commercial License (their model cards on the same site) - do not use them for the books. GitHub licence fields: opencv/opencv Apache-2.0, mpcabd/python-arabic-reshaper MIT, MeirKriheli/python-bidi LGPL-3.0 (copyleft applies to the library, not to PDFs made with it). Unverified: Pillow (GitHub shows no standard licence id; believed MIT-CMU), reportlab open-source edition (believed BSD), and the Gemini terms for commercial use of generated images.
 - Everything marked [knowledge] is general illustration, film-staging and manga craft knowledge, not tied to one source.

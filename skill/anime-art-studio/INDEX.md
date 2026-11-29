@@ -4,61 +4,95 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 
 | Level | File | Topic | Read this when | Rules | Lines |
 |---|---|---|---|---|---|
-| 1 | [01-drawing-foundations.md](references/01-drawing-foundations.md) | Drawing Foundations for Anime/Manga (line, form, proportion, perspective) | you need to describe a figure correctly in a prompt, judge whether a generated drawing is "well drawn", or decide which fundamental a failed image is breaking. | 15 | 264 |
+| 1 | [01-drawing-foundations.md](references/01-drawing-foundations.md) | Drawing Foundations for Anime/Manga (line, form, proportion, perspective) | you need to describe a figure correctly in a prompt, judge whether a generated drawing is "well drawn", or decide which fundamental a failed image is breaking. | 15 | 269 |
+| 1 | [20-research-and-source-hubs.md](references/20-research-and-source-hubs.md) | Research Playbook and Source Hubs | you need to find a tool, model, workflow or technique you do not already have a rule for, or you suspect a rule in this skill is out of date. | 15 | 290 |
 | 2 | [02-faces-eyes-hair-expressions.md](references/02-faces-eyes-hair-expressions.md) | Anime Faces: Head, Eyes, Hair, Expressions | you are designing a character's head, writing the face/hair part of a prompt, choosing an expression for a scene, or a generated face/hairstyle looks wrong and you need the name of the defect and its fix. | 14 | 277 |
-| 3 | [03-hands-poses-action.md](references/03-hands-poses-action.md) | Hands, Poses, Action, Interactions, Camera Angles and Motion Effects | a page needs a character doing something (not just standing), two characters touching or exchanging an object, a non-eye-level camera, or manga motion effects, and you must decide the pose, the prompt wording and the QC checks. | 17 | 246 |
+| 3 | [03-hands-poses-action.md](references/03-hands-poses-action.md) | Hands, Poses, Action, Interactions, Camera Angles and Motion Effects | a page needs a character doing something (not just standing), two characters touching or exchanging an object, a non-eye-level camera, or manga motion effects, and you must decide the pose, the prompt wording and the QC checks. | 17 | 249 |
 | 3 | [04-character-design-and-casts.md](references/04-character-design-and-casts.md) | Character Design and Casts an AI Model Will Not Confuse | you are inventing a character, writing or fixing a character description for prompts, planning a cast for a book, building a reference sheet, or a page came back with swapped/merged/duplicated characters. | 15 | 243 |
-| 4 | [05-composition-and-visual-storytelling.md](references/05-composition-and-visual-storytelling.md) | Composition and Visual Storytelling for Single-Image Story Scenes | you are about to write the prompt for a story scene, plan the 30-scene shot list of a book, or judge whether a generated page "reads" at a glance. | 16 | 261 |
-| 4 | [06-anime-styles-old-and-modern.md](references/06-anime-styles-old-and-modern.md) | Anime and Manga Style Families (Old and Modern) - Describing Them Without Names | you must pick a visual style for a book or page, or turn "make it look like X era/genre" into a prompt that names no artist, studio or franchise. | 15 | 247 |
-| 5 | [07-coloring-page-craft-and-print.md](references/07-coloring-page-craft-and-print.md) | Coloring-Page Craft and Print Production | you are about to prompt, clean, check or assemble black-and-white coloring pages for print, or a page "looks fine" but you need to prove it is colorable and printable. | 15 | 223 |
-| 5 | [10-image-models-and-licences.md](references/10-image-models-and-licences.md) | Image Models and Licences (late 2026 landscape) | you must pick (or re-pick) an image model for a page, sheet or cover, or check whether a model's licence lets us sell the book. | 14 | 192 |
-| 5 | [11-prompting-playbook.md](references/11-prompting-playbook.md) | Prompting Playbook: Image Models, Model by Model | you are about to write or debug a prompt for any image model, or a page came back with the wrong number of people, swapped roles, leaked attributes or grey shading. | 16 | 260 |
-| 5 | [12-character-consistency-methods.md](references/12-character-consistency-methods.md) | Character Consistency Methods (same character on every page) | a character must look identical across many pages, a multi-character scene keeps failing (duplicates, swapped roles, mixed-up hair/clothes), or you are choosing between references, a LoRA, an adapter or compositing. | 15 | 233 |
+| 4 | [05-composition-and-visual-storytelling.md](references/05-composition-and-visual-storytelling.md) | Composition and Visual Storytelling for Single-Image Story Scenes | you are about to write the prompt for a story scene, plan the 30-scene shot list of a book, or judge whether a generated page "reads" at a glance. | 16 | 263 |
+| 4 | [06-anime-styles-old-and-modern.md](references/06-anime-styles-old-and-modern.md) | Anime and Manga Style Families (Old and Modern) - Describing Them Without Names | you must pick a visual style for a book or page, or turn "make it look like X era/genre" into a prompt that names no artist, studio or franchise. | 15 | 249 |
+| 5 | [07-coloring-page-craft-and-print.md](references/07-coloring-page-craft-and-print.md) | Coloring-Page Craft and Print Production | you are about to prompt, clean, check or assemble black-and-white coloring pages for print, or a page "looks fine" but you need to prove it is colorable and printable. | 15 | 224 |
+| 5 | [08-colour-covers-and-thumbnails.md](references/08-colour-covers-and-thumbnails.md) | Colour Covers, Picture-Book Colour and Thumbnails | you are making or judging a colour front/back cover, colouring a line-art page, choosing a palette or fonts, or preparing colour art for 300 DPI print. | 15 | 264 |
+| 5 | [09-lessons-from-our-drawings.md](references/09-lessons-from-our-drawings.md) | Lessons From Our Own Drawings | before writing any scene or reference-sheet prompt, and when a generated page fails QC. | 18 | 108 |
+| 5 | [10-image-models-and-licences.md](references/10-image-models-and-licences.md) | Image Models and Licences (late 2026 landscape) | you must pick (or re-pick) an image model for a page, sheet or cover, or check whether a model's licence lets us sell the book. | 14 | 200 |
+| 5 | [11-prompting-playbook.md](references/11-prompting-playbook.md) | Prompting Playbook: Image Models, Model by Model | you are about to write or debug a prompt for any image model, or a page came back with the wrong number of people, swapped roles, leaked attributes or grey shading. | 16 | 263 |
+| 5 | [12-character-consistency-methods.md](references/12-character-consistency-methods.md) | Character Consistency Methods (same character on every page) | a character must look identical across many pages, a multi-character scene keeps failing (duplicates, swapped roles, mixed-up hair/clothes), or you are choosing between references, a LoRA, an adapter or compositing. | 15 | 234 |
+| 5 | [16-quality-control-and-failure-fixes.md](references/16-quality-control-and-failure-fixes.md) | Quality Control and Failure Fixes for Generated Art | a generated page, character sheet or cover has to be accepted, rejected or repaired, or when you are deciding which automated checks to add and how to log results so the next prompt is better. | 18 | 217 |
+| 5 | [17-scene-self-reading-gate.md](references/17-scene-self-reading-gate.md) | The Laws and the Scene Self-Reading Gate | BEFORE generating any page (to write its spec) and AFTER generating it (to decide pass / fix / redo). Nothing is approved, shown as finished, or put in a book without passing this gate. | 12 | 139 |
 | 6 | [13-control-pose-layout-inpainting.md](references/13-control-pose-layout-inpainting.md) | Controlling Layout and Fixing Errors (ControlNet, pose, regions, inpainting, outpainting) | a page has the wrong number of people, swapped roles, a bad hand/face, or the wrong shape, and you must decide whether to re-prompt, give the model a layout picture, composite in code, or repair a region. | 15 | 202 |
 | 6 | [14-lineart-cleanup-vector-upscale.md](references/14-lineart-cleanup-vector-upscale.md) | Line-art cleanup, extraction, vectorising and upscaling | a generated image is nearly right but has grey shading, colour, solid black fills, specks, broken or thin lines, or is too small, and you must turn it into a print-ready page without regenerating it. | 16 | 239 |
+| 6 | [15-drawing-with-code-svg.md](references/15-drawing-with-code-svg.md) | Drawing with Code: SVG, Bezier Construction and Code-Drawn Control Layouts | a page element is geometric or repeated (border, pattern, speed lines, title, simple prop, mascot, layout guide) and you are deciding whether to draw it with code instead of spending an image-model run on it. | 16 | 231 |
 
 ## Tags
 
-- **1-bit**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md
+- **1-bit**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md, 15-drawing-with-code-svg.md
 - **1980s**: 06-anime-styles-old-and-modern.md
 - **1990s**: 06-anime-styles-old-and-modern.md
 - **2000s**: 06-anime-styles-old-and-modern.md
-- **600 dpi**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md
+- **300 dpi**: 08-colour-covers-and-thumbnails.md
+- **600 dpi**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md, 15-drawing-with-code-svg.md
 - **accessories**: 02-faces-eyes-hair-expressions.md
 - **adult**: 01-drawing-foundations.md
+- **aesthetic score**: 16-quality-control-and-failure-fixes.md
 - **age band**: 07-coloring-page-craft-and-print.md
 - **age group**: 06-anime-styles-old-and-modern.md
-- **anatomy**: 01-drawing-foundations.md
+- **anatomy**: 01-drawing-foundations.md, 17-scene-self-reading-gate.md
 - **anima**: 10-image-models-and-licences.md
 - **animagine**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **apply**: 17-scene-self-reading-gate.md
+- **approval**: 17-scene-self-reading-gate.md
+- **arithmetic**: 17-scene-self-reading-gate.md
 - **attention couple**: 13-control-pose-layout-inpainting.md
 - **attribute binding**: 11-prompting-playbook.md
-- **attribute leakage**: 04-character-design-and-casts.md
+- **attribute bleeding**: 09-lessons-from-our-drawings.md
+- **attribute leakage**: 04-character-design-and-casts.md, 16-quality-control-and-failure-fixes.md
+- **avatar generator**: 15-drawing-with-code-svg.md
+- **awesome list**: 20-research-and-source-hubs.md
+- **back cover**: 08-colour-covers-and-thumbnails.md
 - **background**: 05-composition-and-visual-storytelling.md
+- **barcode**: 08-colour-covers-and-thumbnails.md
 - **basketball**: 03-hands-poses-action.md
+- **bezier**: 15-drawing-with-code-svg.md
 - **binarize**: 14-lineart-cleanup-vector-upscale.md
 - **birds-eye**: 03-hands-poses-action.md
 - **blank back**: 07-coloring-page-craft-and-print.md
 - **bleed-through**: 07-coloring-page-craft-and-print.md
+- **blind read-back**: 17-scene-self-reading-gate.md
+- **boilerplate**: 09-lessons-from-our-drawings.md
+- **border**: 15-drawing-with-code-svg.md
 - **bounding box**: 13-control-pose-layout-inpainting.md
 - **camera angle**: 01-drawing-foundations.md, 03-hands-poses-action.md, 05-composition-and-visual-storytelling.md
 - **canny**: 13-control-pose-layout-inpainting.md
 - **caption**: 05-composition-and-visual-storytelling.md
 - **cast**: 04-character-design-and-casts.md
 - **cast readability**: 02-faces-eyes-hair-expressions.md
+- **ccip**: 16-quality-control-and-failure-fixes.md
+- **cel shading**: 08-colour-covers-and-thumbnails.md
 - **character**: 12-character-consistency-methods.md
 - **character count**: 05-composition-and-visual-storytelling.md
 - **character design**: 04-character-design-and-casts.md
-- **chibi**: 01-drawing-foundations.md, 06-anime-styles-old-and-modern.md
+- **chat2svg**: 15-drawing-with-code-svg.md
+- **checklist**: 16-quality-control-and-failure-fixes.md
+- **chibi**: 01-drawing-foundations.md, 06-anime-styles-old-and-modern.md, 15-drawing-with-code-svg.md
 - **child**: 01-drawing-foundations.md
+- **child safety**: 16-quality-control-and-failure-fixes.md
 - **children**: 04-character-design-and-casts.md
 - **cleanup**: 14-lineart-cleanup-vector-upscale.md
-- **clip**: 12-character-consistency-methods.md
+- **clip**: 12-character-consistency-methods.md, 16-quality-control-and-failure-fixes.md
+- **clones**: 17-scene-self-reading-gate.md
 - **closed regions**: 07-coloring-page-craft-and-print.md
+- **cmyk**: 08-colour-covers-and-thumbnails.md
+- **code drawing**: 15-drawing-with-code-svg.md
 - **code-drawn sketch**: 13-control-pose-layout-inpainting.md
 - **colab**: 10-image-models-and-licences.md
+- **color**: 08-colour-covers-and-thumbnails.md
 - **coloring book**: 04-character-design-and-casts.md, 06-anime-styles-old-and-modern.md, 07-coloring-page-craft-and-print.md
 - **coloring page**: 05-composition-and-visual-storytelling.md, 11-prompting-playbook.md
+- **coloring pages**: 09-lessons-from-our-drawings.md
+- **colorization**: 08-colour-covers-and-thumbnails.md
+- **colour**: 08-colour-covers-and-thumbnails.md
+- **colourisation**: 08-colour-covers-and-thumbnails.md
+- **comfyui**: 20-research-and-source-hubs.md
 - **commercial use**: 10-image-models-and-licences.md
 - **composite**: 13-control-pose-layout-inpainting.md
 - **compositing**: 12-character-consistency-methods.md
@@ -66,51 +100,70 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **consistency**: 12-character-consistency-methods.md
 - **construction**: 01-drawing-foundations.md
 - **contrapposto**: 03-hands-poses-action.md
+- **control image**: 15-drawing-with-code-svg.md
 - **controlnet**: 13-control-pose-layout-inpainting.md
 - **counting**: 11-prompting-playbook.md
-- **cover**: 11-prompting-playbook.md
+- **counts**: 17-scene-self-reading-gate.md
+- **cover**: 08-colour-covers-and-thumbnails.md, 11-prompting-playbook.md
 - **cpu**: 10-image-models-and-licences.md, 13-control-pose-layout-inpainting.md
+- **creativity**: 17-scene-self-reading-gate.md
+- **crowd**: 17-scene-self-reading-gate.md
 - **danbooru tags**: 06-anime-styles-old-and-modern.md
 - **decision table**: 10-image-models-and-licences.md
 - **depth**: 13-control-pose-layout-inpainting.md
 - **despeckle**: 14-lineart-cleanup-vector-upscale.md
+- **detect**: 17-scene-self-reading-gate.md
 - **dgl**: 13-control-pose-layout-inpainting.md
-- **dino**: 12-character-consistency-methods.md
+- **dicebear**: 15-drawing-with-code-svg.md
+- **diffusion**: 20-research-and-source-hubs.md
+- **dino**: 12-character-consistency-methods.md, 16-quality-control-and-failure-fixes.md
+- **drawsvg**: 15-drawing-with-code-svg.md
 - **dribble**: 03-hands-poses-action.md
-- **duplicates**: 04-character-design-and-casts.md
+- **duplicate character**: 16-quality-control-and-failure-fixes.md
+- **duplicates**: 04-character-design-and-casts.md, 09-lessons-from-our-drawings.md, 17-scene-self-reading-gate.md
 - **dynamic pose**: 03-hands-poses-action.md
+- **esrgan**: 08-colour-covers-and-thumbnails.md
 - **expression**: 02-faces-eyes-hair-expressions.md
 - **expression sheet**: 04-character-design-and-casts.md
 - **extra fingers**: 03-hands-poses-action.md
-- **extra people**: 13-control-pose-layout-inpainting.md
+- **extra people**: 13-control-pose-layout-inpainting.md, 16-quality-control-and-failure-fixes.md
+- **extras**: 17-scene-self-reading-gate.md
 - **eyebrows**: 02-faces-eyes-hair-expressions.md
 - **eyes**: 02-faces-eyes-hair-expressions.md, 06-anime-styles-old-and-modern.md
 - **face**: 02-faces-eyes-hair-expressions.md
+- **face count**: 16-quality-control-and-failure-fixes.md
 - **face defects**: 02-faces-eyes-hair-expressions.md
 - **face qc**: 02-faces-eyes-hair-expressions.md
 - **faces**: 13-control-pose-layout-inpainting.md
 - **failure modes**: 03-hands-poses-action.md
+- **failure taxonomy**: 16-quality-control-and-failure-fixes.md
+- **failures**: 09-lessons-from-our-drawings.md
 - **fingers**: 03-hands-poses-action.md
 - **flat design**: 06-anime-styles-old-and-modern.md
+- **flat fill**: 08-colour-covers-and-thumbnails.md
 - **flood fill**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md
-- **flux**: 10-image-models-and-licences.md
+- **flux**: 10-image-models-and-licences.md, 20-research-and-source-hubs.md
 - **flux tools**: 13-control-pose-layout-inpainting.md
 - **flux.2**: 10-image-models-and-licences.md
 - **flux.3**: 10-image-models-and-licences.md
 - **flux2**: 11-prompting-playbook.md, 12-character-consistency-methods.md
-- **flux2 klein**: 13-control-pose-layout-inpainting.md
+- **flux2 klein**: 09-lessons-from-our-drawings.md, 13-control-pose-layout-inpainting.md
 - **focal point**: 05-composition-and-visual-storytelling.md
 - **focus lines**: 03-hands-poses-action.md
-- **fonts**: 07-coloring-page-craft-and-print.md
+- **fonts**: 07-coloring-page-craft-and-print.md, 08-colour-covers-and-thumbnails.md
 - **foreground**: 05-composition-and-visual-storytelling.md
 - **foreshortening**: 01-drawing-foundations.md, 03-hands-poses-action.md
+- **frame**: 15-drawing-with-code-svg.md
+- **freshness**: 20-research-and-source-hubs.md
 - **fundamentals**: 01-drawing-foundations.md
 - **gap closing**: 14-lineart-cleanup-vector-upscale.md
 - **gaps**: 07-coloring-page-craft-and-print.md
-- **gemini**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **gate**: 17-scene-self-reading-gate.md
+- **gemini**: 09-lessons-from-our-drawings.md, 10-image-models-and-licences.md, 11-prompting-playbook.md
 - **gesture**: 03-hands-poses-action.md
 - **gguf**: 10-image-models-and-licences.md
 - **github actions**: 10-image-models-and-licences.md
+- **github search**: 20-research-and-source-hubs.md
 - **gligen**: 13-control-pose-layout-inpainting.md
 - **gpt image**: 10-image-models-and-licences.md
 - **gpt-image**: 11-prompting-playbook.md
@@ -124,10 +177,15 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **head construction**: 02-faces-eyes-hair-expressions.md
 - **head ratio**: 06-anime-styles-old-and-modern.md
 - **head units**: 01-drawing-foundations.md
+- **hex**: 08-colour-covers-and-thumbnails.md
 - **high angle**: 03-hands-poses-action.md
 - **high-five**: 03-hands-poses-action.md
 - **hollow fills**: 14-lineart-cleanup-vector-upscale.md
+- **hubs**: 20-research-and-source-hubs.md
+- **hue**: 08-colour-covers-and-thumbnails.md
 - **hug**: 03-hands-poses-action.md
+- **human reality**: 17-scene-self-reading-gate.md
+- **idea line**: 17-scene-self-reading-gate.md
 - **illustrious**: 10-image-models-and-licences.md, 11-prompting-playbook.md
 - **img2img**: 13-control-pose-layout-inpainting.md
 - **impact burst**: 03-hands-poses-action.md
@@ -139,14 +197,21 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **jumping**: 03-hands-poses-action.md
 - **kaggle**: 10-image-models-and-licences.md
 - **kawaii**: 06-anime-styles-old-and-modern.md
-- **kdp**: 07-coloring-page-craft-and-print.md
+- **kdp**: 07-coloring-page-craft-and-print.md, 08-colour-covers-and-thumbnails.md
 - **klein**: 10-image-models-and-licences.md, 11-prompting-playbook.md, 12-character-consistency-methods.md
 - **kodomo**: 06-anime-styles-old-and-modern.md
 - **kontext**: 10-image-models-and-licences.md, 12-character-consistency-methods.md
+- **laws**: 17-scene-self-reading-gate.md
 - **layers**: 12-character-consistency-methods.md
-- **layout**: 13-control-pose-layout-inpainting.md
+- **layout**: 13-control-pose-layout-inpainting.md, 15-drawing-with-code-svg.md
 - **leak**: 07-coloring-page-craft-and-print.md
+- **learned**: 17-scene-self-reading-gate.md
+- **lesson card**: 17-scene-self-reading-gate.md
+- **lessons**: 09-lessons-from-our-drawings.md
+- **lettering**: 15-drawing-with-code-svg.md
 - **licence**: 10-image-models-and-licences.md, 14-lineart-cleanup-vector-upscale.md
+- **licence check**: 20-research-and-source-hubs.md
+- **licences**: 16-quality-control-and-failure-fixes.md
 - **license**: 10-image-models-and-licences.md
 - **line art**: 07-coloring-page-craft-and-print.md, 11-prompting-playbook.md
 - **line extraction**: 14-lineart-cleanup-vector-upscale.md
@@ -155,7 +220,9 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **line weight**: 01-drawing-foundations.md, 06-anime-styles-old-and-modern.md, 07-coloring-page-craft-and-print.md
 - **lineart**: 13-control-pose-layout-inpainting.md, 14-lineart-cleanup-vector-upscale.md
 - **lineart_anime**: 13-control-pose-layout-inpainting.md
-- **look-alike**: 04-character-design-and-casts.md
+- **llm svg**: 15-drawing-with-code-svg.md
+- **look-alike**: 04-character-design-and-casts.md, 16-quality-control-and-failure-fixes.md
+- **lookalike**: 17-scene-self-reading-gate.md
 - **lora**: 12-character-consistency-methods.md
 - **low angle**: 03-hands-poses-action.md
 - **manga conventions**: 05-composition-and-visual-storytelling.md
@@ -163,13 +230,15 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **manpu**: 02-faces-eyes-hair-expressions.md
 - **margins**: 07-coloring-page-craft-and-print.md
 - **mascot**: 06-anime-styles-old-and-modern.md
+- **matplotlib**: 15-drawing-with-code-svg.md
 - **midground**: 05-composition-and-visual-storytelling.md
 - **model sheet**: 04-character-design-and-casts.md
+- **model tracker**: 20-research-and-source-hubs.md
 - **models**: 10-image-models-and-licences.md
 - **modern anime**: 06-anime-styles-old-and-modern.md
 - **motion effects**: 03-hands-poses-action.md
 - **mouth**: 02-faces-eyes-hair-expressions.md
-- **multi-character**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **multi-character**: 09-lessons-from-our-drawings.md, 10-image-models-and-licences.md, 11-prompting-playbook.md
 - **multi-reference**: 12-character-consistency-methods.md
 - **nano banana**: 10-image-models-and-licences.md, 11-prompting-playbook.md
 - **natural language prompt**: 06-anime-styles-old-and-modern.md
@@ -177,7 +246,11 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **negative space**: 05-composition-and-visual-storytelling.md
 - **no-gpu**: 12-character-consistency-methods.md
 - **noobai**: 10-image-models-and-licences.md
-- **opencv**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md
+- **nsfw filter**: 16-quality-control-and-failure-fixes.md
+- **numbers**: 17-scene-self-reading-gate.md
+- **ocr**: 16-quality-control-and-failure-fixes.md
+- **omnisvg**: 15-drawing-with-code-svg.md
+- **opencv**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md, 15-drawing-with-code-svg.md
 - **openpose**: 13-control-pose-layout-inpainting.md
 - **originality**: 04-character-design-and-casts.md
 - **outpainting**: 13-control-pose-layout-inpainting.md
@@ -185,13 +258,20 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **pacing**: 05-composition-and-visual-storytelling.md
 - **page ratio**: 13-control-pose-layout-inpainting.md
 - **page turn**: 05-composition-and-visual-storytelling.md
+- **palette**: 08-colour-covers-and-thumbnails.md
+- **parametric face**: 15-drawing-with-code-svg.md
 - **pass**: 03-hands-poses-action.md
+- **pattern**: 15-drawing-with-code-svg.md
 - **pdf**: 07-coloring-page-craft-and-print.md
 - **perspective**: 01-drawing-foundations.md
-- **pillow**: 14-lineart-cleanup-vector-upscale.md
+- **physics**: 17-scene-self-reading-gate.md
+- **pillow**: 14-lineart-cleanup-vector-upscale.md, 15-drawing-with-code-svg.md
+- **pose keypoints**: 16-quality-control-and-failure-fixes.md
 - **potrace**: 14-lineart-cleanup-vector-upscale.md
 - **practice ladder**: 01-drawing-foundations.md
 - **preflight**: 07-coloring-page-craft-and-print.md
+- **print-on-demand**: 08-colour-covers-and-thumbnails.md
+- **procedural**: 15-drawing-with-code-svg.md
 - **prompt**: 11-prompting-playbook.md
 - **prompt anchor**: 12-character-consistency-methods.md
 - **prompt description**: 04-character-design-and-casts.md
@@ -199,73 +279,111 @@ Auto-built by `scripts/build_index.py` - do not edit by hand. Levels follow CURR
 - **prompt wording**: 03-hands-poses-action.md, 05-composition-and-visual-storytelling.md
 - **prompt words**: 01-drawing-foundations.md
 - **prompting**: 11-prompting-playbook.md
-- **proportions**: 01-drawing-foundations.md, 06-anime-styles-old-and-modern.md
+- **proportions**: 01-drawing-foundations.md, 06-anime-styles-old-and-modern.md, 17-scene-self-reading-gate.md
+- **protocol**: 20-research-and-source-hubs.md
 - **pulid**: 12-character-consistency-methods.md
-- **qc**: 07-coloring-page-craft-and-print.md
+- **pycairo**: 15-drawing-with-code-svg.md
+- **qc**: 07-coloring-page-craft-and-print.md, 09-lessons-from-our-drawings.md, 16-quality-control-and-failure-fixes.md
 - **qc checklist**: 01-drawing-foundations.md
+- **qc log**: 16-quality-control-and-failure-fixes.md
+- **qualifiers**: 20-research-and-source-hubs.md
+- **quality control**: 16-quality-control-and-failure-fixes.md
 - **quiet space**: 05-composition-and-visual-storytelling.md
 - **qwen controlnet union**: 13-control-pose-layout-inpainting.md
 - **qwen-image**: 10-image-models-and-licences.md, 11-prompting-playbook.md
 - **qwen-image-edit**: 10-image-models-and-licences.md, 11-prompting-playbook.md, 12-character-consistency-methods.md
+- **ranking**: 20-research-and-source-hubs.md
+- **real life**: 17-scene-self-reading-gate.md
 - **real-esrgan**: 14-lineart-cleanup-vector-upscale.md
 - **reference editing**: 13-control-pose-layout-inpainting.md
-- **reference image**: 12-character-consistency-methods.md
+- **reference image**: 12-character-consistency-methods.md, 15-drawing-with-code-svg.md
 - **reference images**: 10-image-models-and-licences.md, 11-prompting-playbook.md
+- **reference sheets**: 09-lessons-from-our-drawings.md
 - **regional prompting**: 13-control-pose-layout-inpainting.md
-- **reportlab**: 07-coloring-page-craft-and-print.md
+- **reportlab**: 07-coloring-page-craft-and-print.md, 15-drawing-with-code-svg.md
+- **research**: 20-research-and-source-hubs.md
 - **retro**: 06-anime-styles-old-and-modern.md
-- **role swap**: 03-hands-poses-action.md, 04-character-design-and-casts.md
+- **review**: 17-scene-self-reading-gate.md
+- **rgb**: 08-colour-covers-and-thumbnails.md
+- **role swap**: 03-hands-poses-action.md, 04-character-design-and-casts.md, 16-quality-control-and-failure-fixes.md
 - **rule of thirds**: 05-composition-and-visual-storytelling.md
 - **running**: 03-hands-poses-action.md
+- **saturation**: 08-colour-covers-and-thumbnails.md
+- **scale**: 17-scene-self-reading-gate.md
 - **scene brief**: 05-composition-and-visual-storytelling.md
 - **scikit-image**: 14-lineart-cleanup-vector-upscale.md
 - **scoring**: 12-character-consistency-methods.md
+- **screentone**: 15-drawing-with-code-svg.md
 - **scribble**: 13-control-pose-layout-inpainting.md
 - **sdxl**: 10-image-models-and-licences.md, 11-prompting-playbook.md
 - **seed**: 12-character-consistency-methods.md
+- **seed selection**: 16-quality-control-and-failure-fixes.md
 - **segmentation**: 14-lineart-cleanup-vector-upscale.md
+- **self-reading**: 17-scene-self-reading-gate.md
 - **shading**: 06-anime-styles-old-and-modern.md
 - **shape language**: 04-character-design-and-casts.md
 - **shojo**: 06-anime-styles-old-and-modern.md
 - **shonen**: 06-anime-styles-old-and-modern.md
+- **shortlist**: 20-research-and-source-hubs.md
 - **shot list**: 05-composition-and-visual-storytelling.md
 - **shot size**: 05-composition-and-visual-storytelling.md
 - **signature feature**: 04-character-design-and-casts.md
 - **silhouette**: 02-faces-eyes-hair-expressions.md, 04-character-design-and-casts.md, 05-composition-and-visual-storytelling.md
 - **simple forms**: 01-drawing-foundations.md
 - **sketch**: 14-lineart-cleanup-vector-upscale.md
+- **skia**: 15-drawing-with-code-svg.md
 - **solid black**: 07-coloring-page-craft-and-print.md
+- **solid black fill**: 16-quality-control-and-failure-fixes.md
 - **sparkle**: 02-faces-eyes-hair-expressions.md
-- **speed lines**: 03-hands-poses-action.md, 05-composition-and-visual-storytelling.md
+- **speed lines**: 03-hands-poses-action.md, 05-composition-and-visual-storytelling.md, 15-drawing-with-code-svg.md
+- **spine**: 08-colour-covers-and-thumbnails.md
 - **stable-diffusion.cpp**: 10-image-models-and-licences.md, 13-control-pose-layout-inpainting.md
 - **staging**: 05-composition-and-visual-storytelling.md
+- **stale knowledge**: 20-research-and-source-hubs.md
+- **starvector**: 15-drawing-with-code-svg.md
 - **stick figure**: 13-control-pose-layout-inpainting.md
 - **story generation**: 12-character-consistency-methods.md
+- **story match**: 17-scene-self-reading-gate.md
+- **stray text**: 16-quality-control-and-failure-fixes.md
 - **strength**: 13-control-pose-layout-inpainting.md
+- **strict rules**: 17-scene-self-reading-gate.md
 - **style**: 06-anime-styles-old-and-modern.md
 - **style block**: 06-anime-styles-old-and-modern.md
+- **style drift**: 16-quality-control-and-failure-fixes.md
 - **style family**: 06-anime-styles-old-and-modern.md
 - **super-deformed**: 06-anime-styles-old-and-modern.md
-- **svg**: 14-lineart-cleanup-vector-upscale.md
+- **svg**: 14-lineart-cleanup-vector-upscale.md, 15-drawing-with-code-svg.md
+- **svgdreamer**: 15-drawing-with-code-svg.md
+- **svgwrite**: 15-drawing-with-code-svg.md
 - **sweat drop**: 02-faces-eyes-hair-expressions.md
 - **t2i-adapter**: 13-control-pose-layout-inpainting.md
 - **tags**: 11-prompting-playbook.md
 - **teen**: 01-drawing-foundations.md
 - **templates**: 11-prompting-playbook.md
+- **tested**: 09-lessons-from-our-drawings.md
 - **text placement**: 05-composition-and-visual-storytelling.md
 - **threshold**: 07-coloring-page-craft-and-print.md, 14-lineart-cleanup-vector-upscale.md
+- **thumbnail**: 08-colour-covers-and-thumbnails.md
+- **title**: 15-drawing-with-code-svg.md
+- **title-safe**: 08-colour-covers-and-thumbnails.md
 - **training**: 12-character-consistency-methods.md
 - **trapped ball**: 14-lineart-cleanup-vector-upscale.md
 - **turnaround**: 04-character-design-and-casts.md
 - **two characters**: 03-hands-poses-action.md
+- **typography**: 08-colour-covers-and-thumbnails.md
 - **upscale**: 14-lineart-cleanup-vector-upscale.md
-- **vector**: 14-lineart-cleanup-vector-upscale.md
+- **upscaling**: 08-colour-covers-and-thumbnails.md
+- **value**: 08-colour-covers-and-thumbnails.md
+- **variety**: 17-scene-self-reading-gate.md
+- **vector**: 14-lineart-cleanup-vector-upscale.md, 15-drawing-with-code-svg.md
 - **vtracer**: 14-lineart-cleanup-vector-upscale.md
 - **waifu2x**: 14-lineart-cleanup-vector-upscale.md
 - **webtoon**: 06-anime-styles-old-and-modern.md
-- **z-image**: 10-image-models-and-licences.md
+- **when**: 17-scene-self-reading-gate.md
+- **z-image**: 09-lessons-from-our-drawings.md, 10-image-models-and-licences.md
 - **z-image controlnet**: 13-control-pose-layout-inpainting.md
 - **zerogpu**: 10-image-models-and-licences.md
 
 ## Learning journal
 
+- [2026-11-29](journal/2026-11-29.md)

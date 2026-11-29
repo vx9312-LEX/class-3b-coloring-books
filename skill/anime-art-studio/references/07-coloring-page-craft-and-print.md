@@ -17,7 +17,7 @@ Level: 5
 11. Do not use bleed for coloring interiors: a no-bleed 8.5 x 11 in PDF is simpler and nothing important gets trimmed. [knowledge]
 12. Place art at >= 300 DPI effective (we place 600 DPI 1-bit); never let the PDF tool downsample or JPEG-compress line art. [source]
 13. Embed every font (TTF with an open licence, registered in reportlab); no system fonts, no transparency, no encryption. [tested]
-14. Page count must be even and >= 24 for black ink on white paper; pad with useful pages (name page, colour test, bonus) rather than blanks at the end. [source]
+14. Page count must be >= 24; make it even yourself (KDP rounds an odd count up with a blank page, which would break our blank-back plan); pad with useful pages (name page, colour test, bonus) rather than blanks at the end. [source]
 15. Run a PDF preflight script (page size, fonts, image DPI, margins, blank backs) and fix every line before upload. [tested]
 
 ## Details
@@ -139,7 +139,7 @@ def leak_test(black, dpi, gap_mm=0.8):
 ### 9. Page layout and bleed-through
 - Layout used and passing preflight: 8.5 x 11 in, no bleed; art box 7.0 x 8.75 in; margins inside 0.6 in, others 0.5 in; thin rounded frame 0.07 in outside the art, drawn by reportlab; caption below. [tested]
 - Front matter: title, copyright, "belongs to" (+ blank back), colour test page (+ blank back), then each scene on an odd page with a blank even page behind it. [tested]
-- Alcohol markers always bleed through ~90 gsm book paper; water-based markers ghost; crayons and pencils do not. The blank back protects the next picture; advise a scrap sheet behind the page. [knowledge]
+- Alcohol markers always bleed through 74-90 gsm book paper; water-based markers ghost; crayons and pencils do not. The blank back protects the next picture; advise a scrap sheet behind the page. [knowledge]
 - A grey or black-filled back page is a known alternative that hides bleed, but it costs ink quality risk and gives nothing to the buyer; plain blank is the safe default. [knowledge]
 - Keep important details (faces, hands) at least 0.25 in further from the gutter than the minimum: thick books do not open flat. [knowledge]
 - Perforated pages are not available in print-on-demand paperbacks; do not promise them. [knowledge]
@@ -148,19 +148,19 @@ def leak_test(black, dpi, gap_mm=0.8):
 | Item | Value | Mark |
 |---|---|---|
 | Trim | 8.5 x 11 in (612 x 792 pt) is a standard size | [tested] |
-| Minimum pages | 24, black ink on white paper; total must be even | [source] |
+| Minimum pages | 24; KDP rounds an odd count up to even by adding a blank page, so deliver an even count | [source] |
 | Inside margin | 0.375 in (24-150 p), 0.5 (151-300), 0.625 (301-500), 0.75 (501-700), 0.875 (701-828) | [source] |
 | Outside/top/bottom | >= 0.25 in without bleed, >= 0.375 in with bleed | [source] |
 | Bleed file size | add 0.125 in width and 0.25 in height (8.625 x 11.25) | [source] |
 | Image resolution | >= 300 DPI; about 600 DPI suggested as a practical ceiling; keep the file well under 650 MB | [source] |
-| Line weight | >= 0.75 pt (0.01 in, 0.3 mm) | [source] |
-| Grey fills | if used at all, >= 10 % tint (lighter may vanish); we use none | [source] |
+| Line weight | >= 0.75 pt (0.01 in, 0.3 mm) (unverified today: not found in the 2026-11-29 search, from memory of the KDP image guide) | [knowledge] |
+| Grey fills | if used at all, >= 10 % tint (lighter may vanish); we use none (unverified today, same as line weight) | [knowledge] |
 | Fonts | embedded, fully if possible; flatten transparency; no encryption or locks | [source] |
-| Spine width | pages x 0.002252 in (white paper), x 0.0025 (cream); spine text only above 79 pages | [source] |
-| Cover | one PDF: back + spine + front, 0.125 in bleed all round; barcode zone 2.0 x 1.2 in, lower right of back, kept empty | [tested]/[source] |
+| Spine width | pages x 0.002252 in (white paper), x 0.0025 (cream); spine text only above 79 pages (one KDP page says 80: treat 80+ as the safe rule) | [source] |
+| Cover | one PDF: back + spine + front, 0.125 in bleed all round; barcode zone 2.0 x 1.2 in, lower right of back, >= 0.25 in from spine and trim, kept empty white | [tested]/[source] |
 - Cover width formula we verify: `0.125 + 8.5 + spine + 8.5 + 0.125` by 11.25 in. [tested]
-- Sources found on the barcode corner disagree in one indexed copy (left vs right); follow the official cover template for the exact title. [source]
-- Paper for black-ink interiors is uncoated, roughly 90 gsm; exact weight not verified here. [knowledge]
+- KDP's own help pages disagree on the barcode corner (one says lower left, one lower right of the back cover); lower right matches the cover template, so download the official template for the exact title and follow it. [source]
+- Paper for black-ink interiors is uncoated, 50-61 lb (74-90 gsm) depending on the printing location; plan for the thin end. [source]
 
 ### 11. PDF assembly with reportlab
 ```python
@@ -178,9 +178,9 @@ for n, png in enumerate(scene_pngs, 1):          # 600 DPI 1-bit PNGs, 4200 x 52
     c.showPage(); c.showPage()                   # picture page + blank back
 c.save()
 ```
-- Effective DPI = image pixels / placed inches; 4200 px over 7.0 in = 600. reportlab does not resample, it embeds the pixels. [tested]
+- Effective DPI = image pixels / placed inches; 4200 px over 7.0 in = 600. reportlab does not resample, it embeds the pixels (as 8-bit RGB, see below). [tested]
 - Set `initialFontName` to an embedded font, otherwise blank pages can still reference a non-embedded base font. [tested]
-- Whether reportlab keeps a mode "1" PNG as 1-bit inside the PDF or expands it was not measured; if the interior PDF gets large (> ~100 MB), check with `pdfimages -list` or PyMuPDF and consider img2pdf for lossless 1-bit embedding. Unverified. [knowledge]
+- reportlab does NOT keep a mode "1" PNG as 1-bit: `ImageReader.getRGBData` converts every mode other than L/RGB/CMYK to 8-bit RGB (read in our installed reportlab 5.1.2, `lib/utils.py`). Pixels and sharpness are unchanged and the stream is Flate-compressed, but the PDF is larger than a true 1-bit embed. Resulting file size not measured (unverified); if the interior gets large (> ~100 MB), convert to mode "L" first (a third of the raw data) or use img2pdf for lossless 1-bit embedding. [source]
 - Hollow (outline) lettering for colourable titles: text render mode 2/1 with a stroke width ~1.6 pt and white fill. [tested]
 - Preflight (`tools/verify.py`, PyMuPDF): page count even and 24+, every page 612 x 792 pt, fonts embedded, images >= 300 DPI, rendered ink box respects 0.375 / 0.25 in margins with odd/even inside swapped, blank pages exactly where expected, cover size and empty barcode box. [tested]
 
@@ -218,6 +218,7 @@ c.save()
 - https://github.com/pierceboggan/coloring-book — app-style generator, little print content — MIT — checked 2026-11-29
 - https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6 — trim, bleed, margin bands (read via search summary, not opened directly) — checked 2026-11-29
 - https://kdp.amazon.com/en_US/help/topic/G201857950 — submission guidelines: 300 DPI, fonts, flattening, page minimums (via search summary) — checked 2026-11-29
-- https://kdp.amazon.com/en_US/help/topic/G202145060 — line weight 0.75 pt, 10 % grey fill, 600 DPI ceiling (via search summary) — checked 2026-11-29
+- https://kdp.amazon.com/en_US/help/topic/G202145060 — 600 DPI ceiling / 650 MB confirmed via search summary; line weight 0.75 pt and 10 % grey fill not re-confirmed (unverified) — checked 2026-11-29
+- https://kdp.amazon.com/en_US/help/topic/G201834180 — paper weights 50-61 lb (74-90 gsm) for black ink (via search summary) — checked 2026-11-29
 - Tools: OpenCV (Apache-2.0), Pillow (MIT-CMU/HPND), NumPy (BSD-3), reportlab open-source edition (BSD), PyMuPDF (AGPL-3.0 or paid licence; used only as a local checker, its licence does not attach to the book files), img2pdf (LGPL-3.0), SciPy (BSD-3) — all usable for commercial book production; licences from general knowledge, re-confirm on each project page — checked 2026-11-29
 - Fonts: Andika, Bangers (SIL Open Font License 1.1: embedding in sold books allowed) — from general knowledge — checked 2026-11-29
