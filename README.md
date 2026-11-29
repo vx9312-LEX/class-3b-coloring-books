@@ -18,3 +18,13 @@ python -m venv .venv && .venv/Scripts/pip install pillow numpy reportlab pymupdf
 .venv/Scripts/python tools/build_cover.py
 .venv/Scripts/python tools/verify.py
 ```
+
+## Book 2: "Kota, the Super Little Hoop Star"
+Lives in `book2/` with the same folder layout, and uses the same design and tools. Run any tool with `BOOK_DIR` pointing at the book folder:
+```
+BOOK_DIR=book2 .venv/Scripts/python tools/prompt.py 7
+BOOK_DIR=book2 .venv/Scripts/python tools/build_interior.py
+BOOK_DIR=book2 .venv/Scripts/python tools/build_cover.py
+BOOK_DIR=book2 .venv/Scripts/python tools/verify.py
+```
+Series: "Class 3-B Friendship Stories" (Book 1 = The Peace Dove of Class 3-B).

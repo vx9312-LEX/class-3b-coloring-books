@@ -5,10 +5,12 @@ Usage: python tools/prompt.py 7        -> prompt for scene 7
 The style block is copied word-for-word into every prompt so all pages match.
 """
 import json
+import os
 import pathlib
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+REPO = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(os.environ["BOOK_DIR"]).resolve() if os.environ.get("BOOK_DIR") else REPO
 story = json.loads((ROOT / "story" / "story.json").read_text(encoding="utf-8"))
 
 
@@ -27,6 +29,9 @@ def build(arg: str) -> str:
     who = "\n".join("- " + chars[k] for k in sc["chars"])
     extra = ("Any other classmates are 8-year-old children in the same school uniforms "
              "with simple, varied hairstyles. Each named character appears only once in the picture. No sound-effect lettering or symbols that look like writing.")
+    outfit = story.get("outfits", {}).get(sc.get("outfit", ""), "")
+    if outfit:
+        extra += "\n" + outfit
     return (f"{style}\n\nCharacters (draw exactly as described):\n{who}\n{extra}\n\n"
             f"Scene: {sc['image']}")
 

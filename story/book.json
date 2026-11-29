@@ -1,8 +1,41 @@
 {
   "title": "The Peace Dove of Class 3-B",
   "subtitle": "An Anime & Manga Story Coloring Book for Kids Ages 6-10 About Friendship and Peace at School",
-  "subtitle_lines": ["An Anime & Manga Story Coloring Book for Kids Ages 6-10", "About Friendship and Peace at School"],
+  "subtitle_lines": [
+    "An Anime & Manga Story Coloring Book for Kids Ages 6-10",
+    "About Friendship and Peace at School"
+  ],
   "author": "Little Dove Studio",
   "year": 2026,
-  "note": "author is a placeholder pen name - change it here before publishing, then rebuild interior + cover"
+  "note": "author is a placeholder pen name - change it here before publishing, then rebuild interior + cover",
+  "title_lines": [
+    "THE PEACE DOVE",
+    "OF CLASS 3-B"
+  ],
+  "title_art": {
+    "scene": 6,
+    "crop": [
+      2780,
+      3245,
+      2270,
+      2765
+    ]
+  },
+  "back_heading": [
+    "CAN TWO FRIENDS",
+    "BRING THEIR CLASS BACK TOGETHER?"
+  ],
+  "back_blurb": [
+    "When a mysterious mess splits Class 3-B into two angry teams,",
+    "best friends Kenta and Aiko decide to do something brave:",
+    "listen to everyone. With a feather, tiny footprints and a lot of",
+    "kindness, they solve the mystery and help their whole class",
+    "make peace, with a little help from a white dove named Olive."
+  ],
+  "cover_thumb_scenes": [
+    5,
+    20,
+    28
+  ],
+  "series": "Class 3-B Friendship Stories (Book 1)"
 }

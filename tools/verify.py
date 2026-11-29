@@ -5,13 +5,15 @@ Cover: exact full size from the KDP formula, fonts embedded, image DPI, barcode 
 nothing important within 0.125 in of the trim.
 """
 import json
+import os
 import pathlib
 import sys
 
 import fitz
 import numpy as np
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+REPO = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(os.environ["BOOK_DIR"]).resolve() if os.environ.get("BOOK_DIR") else REPO
 SPINE_PER_PAGE = 0.002252
 problems = []
 

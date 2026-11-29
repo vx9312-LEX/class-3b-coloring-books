@@ -7,6 +7,7 @@ Usage: python tools/build_cover.py
 """
 import io
 import json
+import os
 import math
 import pathlib
 
@@ -21,8 +22,9 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-FONTS = ROOT / "print" / "fonts"
+REPO = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(os.environ["BOOK_DIR"]).resolve() if os.environ.get("BOOK_DIR") else REPO
+FONTS = REPO / "print" / "fonts"
 for name, f in (("Andika", "Andika-Regular.ttf"), ("Andika-Bold", "Andika-Bold.ttf"),
                 ("Bangers", "Bangers-Regular.ttf")):
     pdfmetrics.registerFont(TTFont(name, str(FONTS / f)))
@@ -114,8 +116,11 @@ def build():
         c.drawCentredString(front_cx * I, CH / 2 * I, "[colour cover art pending]")
 
     # ---------- front text (all >= 0.375 in inside the trim) ----------
-    outlined(c, "THE PEACE DOVE", front_cx * I, (CH - BLEED - 1.55) * I, "Bangers", 86, sw=5)
-    outlined(c, "OF CLASS 3-B", front_cx * I, (CH - BLEED - 2.75) * I, "Bangers", 96, fill=SUN, sw=5)
+    maxw = (TRIM_W - 0.9) * I
+    for k, (line, size, fill) in enumerate(zip(BOOK["title_lines"], (86, 96), (white, SUN))):
+        while pdfmetrics.stringWidth(line, "Bangers", size) > maxw:
+            size -= 1
+        outlined(c, line, front_cx * I, (CH - BLEED - 1.55 - k * 1.2) * I, "Bangers", size, fill=fill, sw=5)
     # subtitle ribbon near the bottom
     rx0, rx1 = front_x0 + 0.55, front_x0 + TRIM_W - 0.55
     ry0 = BLEED + 0.95
@@ -136,16 +141,10 @@ def build():
     # ---------- back cover ----------
     bx0, bx1 = BLEED + 0.6, back_x1 - 0.6
     bcx = (bx0 + bx1) / 2
-    outlined(c, "CAN TWO FRIENDS", bcx * I, (CH - BLEED - 1.15) * I, "Bangers", 46, sw=3.5)
-    outlined(c, "BRING THEIR CLASS BACK TOGETHER?", bcx * I, (CH - BLEED - 1.8) * I, "Bangers", 40,
-             fill=SUN, sw=3.5)
-    blurb = [
-        "When a mysterious mess splits Class 3-B into two angry teams,",
-        "best friends Kenta and Aiko decide to do something brave:",
-        "listen to everyone. With a feather, tiny footprints and a lot of",
-        "kindness, they solve the mystery and help their whole class",
-        "make peace, with a little help from a white dove named Olive.",
-    ]
+    h1, h2 = BOOK["back_heading"]
+    outlined(c, h1, bcx * I, (CH - BLEED - 1.15) * I, "Bangers", 46, sw=3.5)
+    outlined(c, h2, bcx * I, (CH - BLEED - 1.8) * I, "Bangers", 40, fill=SUN, sw=3.5)
+    blurb = BOOK["back_blurb"]
     c.setFillColor(white); c.setStrokeColor(NAVY); c.setLineWidth(2.5)
     c.roundRect((bx0 - 0.15) * I, (CH - BLEED - 4.25) * I, (bx1 - bx0 + 0.3) * I, 2.05 * I, 0.2 * I, stroke=1, fill=1)
     c.setFillColor(NAVY); c.setFont("Andika", 15.5)
@@ -153,7 +152,7 @@ def build():
     for line in blurb:
         c.drawCentredString(bcx * I, y * I, line); y -= 0.32
     # look-inside thumbnails (interior scene pages)
-    thumbs = [ROOT / "pages" / "final" / f"page_{p:02d}.png" for p in (5 + 2 * 5, 5 + 2 * 20, 5 + 2 * 28)]  # scenes 5, 20, 28
+    thumbs = [ROOT / "pages" / "final" / f"page_{p:02d}.png" for p in [5 + 2 * n for n in BOOK["cover_thumb_scenes"]]]
     tw, th = 2.05, 2.05 * 11 / 8.5
     gap = ((bx1 - bx0) - 3 * tw) / 2
     ty = CH - BLEED - 4.55 - th

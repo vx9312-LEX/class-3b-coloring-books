@@ -6,6 +6,7 @@ raw PNG -> trim white border -> smooth upscale to the art box -> threshold (pure
 Usage: python tools/process.py pages/raw/scene_07.png [more files...]
 """
 import json
+import os
 import pathlib
 import sys
 
@@ -13,7 +14,8 @@ import cv2
 import numpy as np
 from PIL import Image
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+REPO = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(os.environ["BOOK_DIR"]).resolve() if os.environ.get("BOOK_DIR") else REPO
 ART_W_IN, ART_H_IN = 7.0, 8.75          # art box on the page (4:5)
 SPECK_MAX_IN2 = 0.0004                   # black specks smaller than this are removed
 

@@ -6,6 +6,7 @@ right-hand page with a blank back.  Usage: python tools/build_interior.py [--fin
 """
 import io
 import json
+import os
 import math
 import pathlib
 import sys
@@ -20,8 +21,9 @@ from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-FONTS = ROOT / "print" / "fonts"
+REPO = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(os.environ["BOOK_DIR"]).resolve() if os.environ.get("BOOK_DIR") else REPO
+FONTS = REPO / "print" / "fonts"
 for name, f in (("Andika", "Andika-Regular.ttf"), ("Andika-Bold", "Andika-Bold.ttf"),
                 ("Bangers", "Bangers-Regular.ttf")):
     pdfmetrics.registerFont(TTFont(name, str(FONTS / f)))
@@ -63,11 +65,15 @@ def centered(c, text, y, font, size):
 
 def dove_image():
     """Dove-with-olive-branch line drawing, re-smoothed to high resolution."""
-    src = ART / "scene_06.png"
+    ta = BOOK.get("title_art")
+    if not ta:
+        return None
+    src = ART / f"scene_{ta['scene']:02d}.png"
     if not src.exists():
         return None
     im = np.array(Image.open(src).convert("L"))
-    crop = im[2780:3245, 2270:2765]
+    y0, y1, x0, x1 = ta["crop"]
+    crop = im[y0:y1, x0:x1]
     g = cv2.GaussianBlur(crop, (0, 0), 2.0)
     g = cv2.resize(g, None, fx=3, fy=3, interpolation=cv2.INTER_CUBIC)
     bw = np.where(g < 128, 0, 255).astype(np.uint8)
@@ -85,10 +91,12 @@ def title_page(c):
         w = 2.8 * inch
         c.drawImage(img, cx - w / 2, ytop(6.9), w, w / ar)
     c.setFillGray(0)
-    hollow_text(c, "THE PEACE DOVE", cx, ytop(2.0), "Bangers", 64, 2.2)
-    hollow_text(c, "OF CLASS 3-B", cx, ytop(3.0), "Bangers", 64, 2.2)
-    centered(c, BOOK["subtitle_lines"][0], ytop(3.7), "Andika-Bold", 17)
-    centered(c, BOOK["subtitle_lines"][1], ytop(4.0), "Andika-Bold", 17)
+    for k, line in enumerate(BOOK["title_lines"]):
+        size = fit_size([line], "Bangers", 64, W - ML - MR - 0.4 * inch)
+        hollow_text(c, line, cx, ytop(2.0 + k * 1.0), "Bangers", size, 2.2)
+    ss = fit_size(BOOK["subtitle_lines"], "Andika-Bold", 17, W - ML - MR - 0.3 * inch)
+    centered(c, BOOK["subtitle_lines"][0], ytop(3.7), "Andika-Bold", ss)
+    centered(c, BOOK["subtitle_lines"][1], ytop(4.0), "Andika-Bold", ss)
     centered(c, "30 story scenes to color", ytop(7.3), "Andika", 16)
     centered(c, BOOK["author"], ytop(9.9), "Andika-Bold", 16)
 

@@ -3,3 +3,4 @@ tools/bin/
 __pycache__/
 pages/preview/
 *.pyc
+book2/pages/preview/

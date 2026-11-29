@@ -4,6 +4,7 @@ Usage: python tools/fetch.py scene_01=URL[@nodeId] scene_02=URL ...
 Each new download of the same name keeps the old file as name.vN.png (attempt history).
 """
 import json
+import os
 import pathlib
 import subprocess
 import sys
@@ -11,7 +12,8 @@ import urllib.request
 
 from PIL import Image
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+REPO = pathlib.Path(__file__).resolve().parent.parent
+ROOT = pathlib.Path(os.environ["BOOK_DIR"]).resolve() if os.environ.get("BOOK_DIR") else REPO
 RAW = ROOT / "pages" / "raw"
 PREV = ROOT / "pages" / "preview"
 MAN = RAW / "manifest.json"
