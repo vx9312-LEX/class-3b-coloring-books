@@ -1,0 +1,159 @@
+{
+ "n": 26,
+ "text": [
+  "On Saturday, both schools meet at the park court.",
+  "They mix up the teams so everyone plays with new friends!"
+ ],
+ "route": "composite",
+ "outfit": "jersey",
+ "story_sentence": "At the park on Saturday the two schools play one mixed game: Kota passes the ball to Mina, Aiko and Pip run side by side laughing, and big Daichi playfully guards tiny Sho, star and wave shirts all mixed together.",
+ "named": [
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "centre front, left of Mina, the largest pair on the page",
+   "action": "passes the one basketball with both hands toward Mina; the ball is in mid-air halfway between them",
+   "emotion": "bright happy smile",
+   "props": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "MINA",
+   "ref": "MINA",
+   "face_visible": true,
+   "where": "centre front, right of Kota",
+   "action": "holds both hands open in front of her chest, ready to catch Kota's pass",
+   "emotion": "warm, delighted smile",
+   "props": []
+  },
+  {
+   "id": "AIKO",
+   "ref": "AIKO_J",
+   "face_visible": true,
+   "where": "left, further back, running beside Pip",
+   "action": "runs side by side with Pip, arms pumping",
+   "emotion": "laughing",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": "PIP",
+   "face_visible": true,
+   "where": "left, further back, running beside Aiko, his head at her shoulder",
+   "action": "runs side by side with Aiko, arms pumping",
+   "emotion": "laughing, shyness gone",
+   "props": []
+  },
+  {
+   "id": "SHO",
+   "ref": "SHO_J",
+   "face_visible": true,
+   "where": "right, further back, in front of Daichi",
+   "action": "hops with both arms waving high, asking for the ball",
+   "emotion": "giggling, huge excited eyes",
+   "props": []
+  },
+  {
+   "id": "DAICHI",
+   "ref": "DAICHI_J",
+   "face_visible": true,
+   "where": "right, further back, just behind Sho",
+   "action": "guards Sho gently with his big arms spread wide",
+   "emotion": "giggling, kind wide grin",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 6,
+  "max": 6
+ },
+ "props": {
+  "basketball": 1,
+  "hoop": 1,
+  "bench": 1,
+  "water bottle": 3,
+  "bicycle": 1,
+  "kite": 1
+ },
+ "setting": "outdoor park basketball court on a sunny Saturday seen from a little above: one hoop on a pole, simple painted lines, round leafy trees, a park bench with three water bottles, a bicycle leaning on the low fence and a kite caught in a tree",
+ "camera": {
+  "shot": "wide",
+  "angle": "high"
+ },
+ "idea": "seen from above, star and wave emblems are shuffled together like mixed sweets: Kota's pass goes to the captain who once blocked him, a ponytail and the tiniest Riverside boy run in step, and a kite is stuck in a tree for sharp eyes to find",
+ "reality": [
+  "Mina is the tallest child and Daichi the broadest; Kota and Sho are the smallest of the star team and Pip is the tiniest of all (his head reaches Aiko's shoulder)",
+  "the pass is a gentle arc and the ball, about one child-head wide, is the only ball on the page",
+  "the pairs further back are smaller and higher on the page because they stand further away on the same court; every child wears a team T-shirt"
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "An empty outdoor park basketball court on a sunny Saturday, seen from a little above. Simple painted court lines on smooth ground, one basketball hoop with a plain backboard on a pole at the top right, round leafy trees along the back, a park bench at the left edge with three water bottles on it, a bicycle leaning on a low fence, and a diamond kite caught in the branches of one tree. The court is empty, with no people and no animals."
+  },
+  {
+   "id": "kota_mina",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J",
+    "MINA"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children playing basketball, seen from a little above. On the left, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in a team shirt with a star outline, passes one basketball with both hands and smiles brightly; the ball flies in mid-air halfway between them. On the right, Mina, the tall girl with long straight loose hair from image 2, in a team shirt with three curved wave lines in outline, holds both hands open in front of her chest to catch it, smiling warmly. The boy's head reaches her shoulder."
+  },
+  {
+   "id": "aiko_pip",
+   "kind": "figure",
+   "refs": [
+    "AIKO_J",
+    "PIP"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children run side by side toward the right, seen from a little above, arms pumping and laughing together. On the left, Aiko, the girl with the high ponytail tied with a big bow from image 1, in a team shirt with a star outline, runs with her ponytail flying behind her. On the right, Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in a team shirt with three curved wave lines in outline, runs beside her, his head at her shoulder."
+  },
+  {
+   "id": "daichi_sho",
+   "kind": "figure",
+   "refs": [
+    "SHO_J",
+    "DAICHI_J"
+   ],
+   "people": 2,
+   "prompt": "Exactly two children play a gentle game of guarding, seen from a little above, both giggling. In front, Sho, the smallest boy, with one tall tuft of messy hair from image 1, in a team shirt with a star outline, hops up with both arms waving high, asking for the ball. Just behind him, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 2, NOT spiky, in a team shirt with a star outline, spreads his big arms wide to guard him, grinning kindly. The small boy's head reaches the big boy's chest."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "aiko_pip",
+   "x": 0.03,
+   "y": 0.3,
+   "h": 0.28
+  },
+  {
+   "layer": "daichi_sho",
+   "x": 0.6,
+   "y": 0.27,
+   "h": 0.31
+  },
+  {
+   "layer": "kota_mina",
+   "x": 0.2,
+   "y": 0.5,
+   "h": 0.42
+  }
+ ],
+ "prompt_scene": ""
+}

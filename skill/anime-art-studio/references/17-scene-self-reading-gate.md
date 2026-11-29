@@ -79,7 +79,7 @@ Write the answers down. Only then open the spec and compare. If the one-sentence
 
 ### 4. The human-reality checklist (measure against real life)
 Mark each item pass / fail / na with a note. One fail = the page is not approved.
-- H1 Proportions fit the age: drawn children 4-5.5 heads tall in this style; adults 6.5-7.5 heads and clearly taller.
+- H1 Proportions fit the age AND the approved sheets: each child matches its approved character sheet within about half a head (our house style is about 3.2-3.6 heads for 8-year-olds, set by the approved sheets); adults 6.5-7.5 heads; an adult is clearly taller (a child's head top near her chest). Calibrated 2026-11-29: the earlier fixed 4-5.5 band failed pages for matching the approved design.
 - H2 Relative heights match the character sheets and life: a child of about 8 stands roughly four-fifths of an adult woman's height, head top near her chest or shoulder; the tall kid is visibly taller than the small ones.
 - H3 Joints bend the right way: elbows and knees fold in the natural direction; no arm longer than mid-thigh when hanging; left and right hands on the correct sides (thumbs toward the body's midline when palms face back).
 - H4 Contact is real: hands actually wrap or touch what they hold; feet meet the ground; a seated body rests on the seat; a handshake has two right hands meeting.

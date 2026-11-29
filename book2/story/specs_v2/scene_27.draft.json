@@ -1,0 +1,79 @@
+{
+ "n": 27,
+ "text": [
+  "After the game, everyone shares snacks on a big blanket.",
+  "Look! A white dove lands on the hoop. It's Olive, the class dove!"
+ ],
+ "route": "klein",
+ "outfit": "jersey",
+ "story_sentence": "After the game four friends share snacks on a big blanket; Nana points up in delight because Olive the white dove has landed on the hoop, and everyone looks up while Kota holds out a rice ball to share.",
+ "named": [
+  {
+   "id": "NANA",
+   "ref": "NANA",
+   "face_visible": true,
+   "where": "left of centre, middle ground, kneeling on the blanket (Mina's back view is further left in front)",
+   "action": "points up at the dove on the rim with her whole right arm stretched out",
+   "emotion": "delighted, mouth open, eyes wide",
+   "props": []
+  },
+  {
+   "id": "KOTA",
+   "ref": "KOTA_J",
+   "face_visible": true,
+   "where": "right of Nana, middle ground, sitting cross-legged on the blanket",
+   "action": "holds a rice ball in each hand, one held out toward Nana to share, and looks up where she points",
+   "emotion": "happy wonder, open smile",
+   "props": [
+    "rice ball",
+    "rice ball"
+   ]
+  },
+  {
+   "id": "MINA",
+   "ref": false,
+   "face_visible": false,
+   "where": "foreground left, seated on the blanket, seen from behind, large and partly cut by the page edge",
+   "action": "sits with her head tilted up toward the hoop; tall girl with long straight loose hair down her back, wave team T-shirt",
+   "emotion": "curious (shown by the tilted head)",
+   "props": []
+  },
+  {
+   "id": "PIP",
+   "ref": false,
+   "face_visible": false,
+   "where": "foreground right, seated on the blanket, seen from behind, much smaller than Mina",
+   "action": "sits with his head tilted up toward the hoop; tiny boy with short messy hair, wave team T-shirt",
+   "emotion": "curious (shown by the tilted head)",
+   "props": []
+  }
+ ],
+ "extras": {
+  "min": 0,
+  "max": 0,
+  "who": []
+ },
+ "people_total": {
+  "min": 4,
+  "max": 4
+ },
+ "props": {
+  "picnic blanket": 1,
+  "rice ball": 2,
+  "plate": 1,
+  "hoop": 1,
+  "dove": 1
+ },
+ "setting": "edge of the park court: a big plain picnic blanket with a wide border, one plate of sandwiches on it; the hoop on its pole rises high at the upper right with Olive, a small round white dove with a little crest feather, sitting on the rim; round trees behind",
+ "camera": {
+  "shot": "wide",
+  "angle": "low"
+ },
+ "idea": "Olive sits on the rim exactly where the ball usually goes, as if she had scored, every head on the blanket tilts up along one diagonal toward her, and Kota still holds out a rice ball to share",
+ "reality": [
+  "the rim is far above the seated children (more than twice a standing child's height); the dove is small, about the size of a rice ball, perched on top of the rim",
+  "Nana wears her school uniform (helper, no jersey); Kota, Mina and Pip wear team T-shirts; seated Mina is still clearly bigger than seated Pip",
+  "Nana's pointing arm, Kota's gaze and the two tilted heads in front all lead to the dove"
+ ],
+ "prompt_scene": "Low view across a plain picnic blanket beside a park court under trees, a hoop at the upper right; four children. Nana, the girl with wavy shoulder-length hair, a wide hairband and freckles from image 1, in her school uniform, kneels at the left and points up at the hoop with her arm out, delighted. Beside her, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 2, in his star shirt, sits holding two rice balls, one held out to share, looking up. Sandwiches lie on a plate. In front, from behind: a tall long-haired girl and a tiny messy-haired boy sit, heads up. A small white dove sits on the rim. Exactly four children are in the picture."
+}
