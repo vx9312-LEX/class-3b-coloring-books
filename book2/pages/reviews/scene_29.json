@@ -1,0 +1,228 @@
+{
+ "image": "book2/pages/raw/scene_29.png",
+ "scene": 29,
+ "model": "FLUX.2 klein 4B (sd.cpp), v2 specs with anatomy sentence; 03 and 04 composited from layers",
+ "expected": {
+  "story_sentence": "Back at school, children from both teams kneel around a giant paper banner and press their hands on it around a drawing of two shaking hands.",
+  "named": {
+   "KOTA": {
+    "signature": "tall upswept crest of three big sharp spikes, white sweatband on forehead, wristband on each wrist, school shirt with striped necktie",
+    "action": "kneels on the far side facing us, presses his open left hand flat on the paper next to the blank centre; right hand on his knee",
+    "emotion": "big grin, looking at Mina",
+    "outfit": "school uniform (white shirt, striped necktie, shorts)",
+    "props": []
+   },
+   "MINA": {
+    "signature": "tall girl, long straight hair loose down her back, straight bangs, one small upward strand",
+    "action": "kneels beside Kota facing us, presses her open right hand flat beside Kota's hand; left hand on her knee",
+    "emotion": "warm grin, looking at Kota",
+    "outfit": "wave team shirt (three curved lines, outline)",
+    "props": []
+   },
+   "PIP": {
+    "signature": "the smallest child, short low messy hair, seen from behind",
+    "action": "near side left, kneels, leans forward and presses one hand flat on the paper",
+    "emotion": "eager (leaning far forward)",
+    "outfit": "wave team T-shirt",
+    "props": []
+   },
+   "AIKO": {
+    "signature": "high ponytail with a big ribbon bow, sailor-collar blouse, seen from behind",
+    "action": "near side right, kneels and presses one hand flat on the paper",
+    "emotion": "happy (bow and ponytail tipped)",
+    "outfit": "sailor-collar school blouse",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 4,
+   "max": 4
+  },
+  "props": {
+   "banner": 1,
+   "paint tray": 1,
+   "desk": 2
+  },
+  "setting": "classroom floor with two desks pushed against the back wall, giant blank paper banner flat in the middle, flat paint tray beside it (handshake drawing, hand outlines and dove footprints added in code)",
+  "idea": "Kota's small hand and Mina's long hand press side by side right next to the drawn handshake, school uniforms and wave jerseys alternate around the paper, the page-4 poster has become something the two teams made together, with tiny dove footprints across one corner"
+ },
+ "blind_readback": "4 children kneel around a large blank paper on a classroom floor: back-left spiky-haired boy with headband, tie and wristbands grinning; back-right very-long-haired girl in a swirl-graphic tee smiling at him; front-left short-haired boy and front-right ponytail girl in a sailor-collar top, both seen from behind with faces hidden. Two desks, three trays. Main flaw: front-left boy seems to have three feet.",
+ "observed": {
+  "people_total": 4,
+  "named_counts": {
+   "KOTA": 1,
+   "MINA": 1,
+   "PIP": 1,
+   "AIKO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KOTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Sweatband, spiky crest (drawn as a tall crown-like spike block), wristbands, shirt and striped tie all present. His left hand (viewer right) is on the paper touching Mina's hand as asked; his right hand is also flat on the paper instead of on his knee. Open grin, but his eyes look forward/down rather than clearly at Mina."
+   },
+   "MINA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Long straight loose hair with ahoge, tall, wave/swirl graphic on her T-shirt (a filled swirl, not three outline lines). Right hand pressed beside Kota's; left hand flat on the floor by the paint tray instead of on her knee. Grins and looks at Kota."
+   },
+   "PIP": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "Short messy hair from behind, right hand on the paper edge, but he wears a plain T-shirt (no wave jersey) and is not the smallest: he is drawn the same size as Aiko. He also has four shoes (two orphan soles)."
+   },
+   "AIKO": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "High ponytail with scrunchie and sailor collar with a bow at the back of the collar (the big hair bow is missing). Her visible hand rests on her knee; she does not press a hand on the banner."
+   }
+  },
+  "props": {
+   "banner": 1,
+   "paint tray": 1,
+   "desk": 2
+  },
+  "hands": {
+   "visible": 6,
+   "wrong": 1,
+   "note": "Kota 2, Mina 2, Pip 1, Aiko 1. At the centre Kota's left hand and Mina's right hand touch and their fingertips overlap, so Kota's digits there cannot be counted cleanly (counted wrong). Others show thumb plus fingers acceptably. Two extra trays sit on the desks (not counted as the paint tray)."
+  },
+  "limb_errors": [
+   "Pip (front left, back view): four shoes - two extra soles lie side by side at bottom centre, attached to no leg (orphan feet).",
+   "Kota: his viewer-left leg reads as a thin shin running from a raised sole down beside his wrist, knee unclear (weak but plausible kneel).",
+   "Mina: her far shin is drawn vertical right next to her right arm and reads like a second arm or strap."
+  ],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and approved sheets",
+   "result": "pass",
+   "note": "Children about 3.3-3.6 heads, house style. Mina reads a little older, but she is the 9-year-old tall captain, so this fits her sheet."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "fail",
+   "note": "Mina is taller than Kota as specified, but Pip, who must be the smallest of the four even kneeling, is drawn the same size as Aiko."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "fail",
+   "note": "Pip has two extra orphan feet; Kota's and Mina's folded far legs read as stick-like shapes beside their arms."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "fail",
+   "note": "Two orphan shoes under Pip belong to no body; Kota's and Mina's centre fingertips overlap and merge."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "All four kneel on the floor; nobody floats."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Desks, banner and paint tray are a plausible size."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "Paper lies flat, hair and tie hang down."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Mina looks at Kota; Kota looks forward toward the paper and her side rather than clearly at her; back views face the paper. Weak pass."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "pass",
+   "note": "Two open grins and leaning-in bodies read eager and happy."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "pass",
+   "note": "The spec deliberately mixes school uniforms (Kota, Aiko) with visiting team shirts (Mina, Pip); a classroom craft activity fits. Pip's shirt is plain instead of a jersey (recorded under roles)."
+  },
+  {
+   "id": "H11",
+   "item": "group looks real and varied",
+   "result": "pass",
+   "note": "Four clearly different silhouettes: spiky crest + band, very long hair, short messy, ponytail. No copies."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Nothing unsafe; modest clothing."
+  }
+ ],
+ "variety": {
+  "camera": "high angle, full shot (previous page: back-row medium at sunset)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": true,
+  "note": "Kota's small hand and Mina's longer hand meet beside the blank centre, ready for the code-stamped handshake and dove footprints; uniform/jersey alternation is only partial because Pip wears a plain T-shirt."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.096,
+  "solid_black_in2": 0.0,
+  "grey": 0.0,
+  "regions": 67,
+  "tiny_regions": 88,
+  "line_px": 8.8,
+  "line_pt": 2.11
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "Putting two kneeling children with their backs to us in the foreground of a high-angle shot made klein draw too many shoe soles, because from above the folded legs of a back-view kneeler show only soles and the model scatters extra soles to fill the near edge of the page.",
+  "apply": "For back-view kneelers in the near foreground, write the feet explicitly (his two shoe soles show behind him, side by side, one per leg) or seat them cross-legged with feet hidden under the body, and keep the lowest tenth of the page as empty floor so the model does not fill it with loose shoes; also give the back-view boy his jersey mark and say he is clearly smaller than the girl beside him.",
+  "detect": "Count shoes per back-view figure in a zoomed crop of the bottom edge: more than two soles, or a sole whose shin cannot be traced back to a knee, is an orphan foot and fails H3/H4; compare the two back-view head sizes to check the size order.",
+  "when": "Any high-angle or top-down page with seated or kneeling children seen from behind near the camera, especially group-around-a-table or floor-activity scenes with four or more children."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "limb error: Pip (front left, back view): four shoes - two extra soles lie side by side at bottom centre, attached to no leg (orphan feet).",
+   "limb error: Kota: his viewer-left leg reads as a thin shin running from a raised sole down beside his wrist, knee unclear (weak but plausible kneel).",
+   "limb error: Mina: her far shin is drawn vertical right next to her right arm and reads like a second arm or strap.",
+   "PIP: wrong outfit (Short messy hair from behind, right hand on the paper edge, but he wears a plain T-shirt (no wave jersey) and is not the smallest: he is drawn the same size as Aiko. He also has four shoes (two orphan soles).)",
+   "AIKO: wrong action (High ponytail with scrunchie and sailor collar with a bow at the back of the collar (the big hair bow is missing). Her visible hand rests on her knee; she does not press a hand on the banner.)",
+   "1 hand(s) with a wrong finger count (Kota 2, Mina 2, Pip 1, Aiko 1. At the centre Kota's left hand and Mina's right hand touch and their fingertips overlap, so Kota's digits there cannot be counted cleanly (counted wrong). Others show thumb plus fingers acceptably. Two extra trays sit on the desks (not counted as the paint tray).)",
+   "real-life check H2 failed: Mina is taller than Kota as specified, but Pip, who must be the smallest of the four even kneeling, is drawn the same size as Aiko.",
+   "real-life check H3 failed: Pip has two extra orphan feet; Kota's and Mina's folded far legs read as stick-like shapes beside their arms.",
+   "real-life check H4 failed: Two orphan shoes under Pip belong to no body; Kota's and Mina's centre fingertips overlap and merge."
+  ],
+  "fix": [],
+  "incomplete": [],
+  "warnings": []
+ }
+}

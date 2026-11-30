@@ -1,0 +1,315 @@
+{
+ "image": "book2/pages/raw/scene_04.png",
+ "scene": 4,
+ "model": "FLUX.2 klein 4B (sd.cpp), v2 specs with anatomy sentence; 03 and 04 composited from layers",
+ "expected": {
+  "story_sentence": "Ms. Hoshi presents a poster about a friendly game with another school while the five team players cheer and the two helpers, Yumi with a clipboard and Nana with pom-poms, are ready to help.",
+  "named": {
+   "MS_HOSHI": {
+    "signature": "adult woman, long straight hair in a low side ponytail on her shoulder, cardigan over blouse, long skirt",
+    "action": "lifts her left arm toward the upper right and presents the poster with an open palm-up hand, right hand at her waist",
+    "emotion": "bright proud smile, looking up at the poster",
+    "outfit": "cardigan, blouse, long skirt",
+    "props": []
+   },
+   "YUMI": {
+    "signature": "chin-length straight bob with blunt bangs, big round glasses",
+    "action": "hugs one flat clipboard to her chest with both arms",
+    "emotion": "shy happy smile, looking up at the poster",
+    "outfit": "sailor-collar school uniform",
+    "props": [
+     "clipboard"
+    ]
+   },
+   "KOTA": {
+    "signature": "tall upswept crest of three big spikes, white sweatband on forehead, a wristband on each wrist",
+    "action": "presses his right fist against his own chest, basketball tucked under his left arm, chin up",
+    "emotion": "proud confident grin, looking up at the poster",
+    "outfit": "white short-sleeve shirt, striped tie, shorts, high-top sneakers",
+    "props": [
+     "basketball"
+    ]
+   },
+   "DAICHI": {
+    "signature": "tallest and broadest kid, short thick crew cut with three chunky rounded tufts, bandage on one knee",
+    "action": "throws both fists high above his head",
+    "emotion": "laughing, wide open grin",
+    "outfit": "untucked white shirt, striped tie, shorts, sneakers",
+    "props": []
+   },
+   "KENTA": {
+    "signature": "short spiky hair swept back in five points, two pointed bangs, thick eyebrows, small square bandage on left cheek, pencil behind right ear; same height as Aiko",
+    "action": "bumps his right fist against Aiko's right fist at shoulder height, left hand on hip",
+    "emotion": "grinning at Aiko",
+    "outfit": "white shirt, striped tie, shorts, knee socks, sneakers",
+    "props": []
+   },
+   "AIKO": {
+    "signature": "high ponytail with big ribbon bow, pointed bangs, olive-leaf hair clip; same height as Kenta",
+    "action": "bumps her right fist against Kenta's fist at shoulder height, left hand relaxed at her side",
+    "emotion": "grinning at Kenta",
+    "outfit": "sailor-collar blouse, pleated skirt, knee socks, strap shoes",
+    "props": []
+   },
+   "NANA": {
+    "signature": "wavy shoulder-length hair, wide headband, small flower hairpin, freckles",
+    "action": "kneels upright and shakes two pom-poms, one raised high and one held low",
+    "emotion": "laughing",
+    "outfit": "sailor-collar blouse, pleated skirt",
+    "props": [
+     "pom-pom",
+     "pom-pom"
+    ]
+   },
+   "SHO": {
+    "signature": "smallest boy, messy hair with one tall tuft, gap-tooth grin, cardigan tied around waist, one untied shoelace",
+    "action": "crouches low with knees deeply bent and pumps both fists in front of his chest",
+    "emotion": "shouting with joy, mouth wide open",
+    "outfit": "white shirt, striped tie, shorts, cardigan at waist",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 8,
+   "max": 8
+  },
+  "props": {
+   "basketball": 1,
+   "poster": 1,
+   "chalkboard": 1,
+   "clipboard": 1,
+   "pom-pom": 2
+  },
+  "setting": "front of the classroom: wide chalkboard drawn white inside a black outline, one big poster high in the top centre (code stamps two right hands shaking under a basketball, star left, wave right), teacher's desk far left, tall window far right, open wooden floor in front",
+  "idea": "a class-photo staging under the poster's two shaking hands: the two helpers hold their tools up front and beside the teacher (two pom-poms, one clipboard), and among the cheering players only Kota thumps his own chest instead of cheering with a friend"
+ },
+ "blind_readback": "8 people: 1 adult woman (teacher-like) and 7 children. From left: the teacher presenting with a raised hand; a kneeling freckled girl with a headband cheering with pom-poms (one pom-pom has no hand holding it); a bob-haired girl with glasses holding a notebook; a crouching spiky-haired boy pumping both fists; a headband boy with tall spiky hair holding a ball; a stocky black-haired boy with both fists raised; a small, crudely drawn spiky-haired boy half hidden at back right; and a ponytail girl with a bow fist-bumping him. The setting is a classroom with a blank whiteboard, a blank hanging sign, and a window with a curtain. There is no text.",
+ "observed": {
+  "people_total": 8,
+  "named_counts": {
+   "MS_HOSHI": 1,
+   "YUMI": 1,
+   "KOTA": 1,
+   "DAICHI": 1,
+   "KENTA": 0,
+   "AIKO": 1,
+   "NANA": 1,
+   "SHO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [
+   "SHO wears a wristband on each wrist (Kota's signature)",
+   "SHO has a bandage/scratch mark on his cheek (Kenta's signature)"
+  ],
+  "roles": {
+   "MS_HOSHI": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Raised open hand toward the upper right, other hand on hip; smiling. But she looks out at the viewer more than up at the poster, and is barely taller than Daichi."
+   },
+   "YUMI": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Holds the clipboard/notebook against her chest with ONE visible hand, not hugged with both arms; looks at the viewer, not the poster. Shy smile is right."
+   },
+   "KOTA": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Ball under his arm and confident grin are right, but his free hand is on his hip: no fist pressed to his chest, which was the page's idea. Wristbands not visible on him (hands hidden)."
+   },
+   "DAICHI": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Both fists high, laughing, knee bandage, tallest and broadest child. Hair is a solid black bowl cut rather than crew cut with rounded tufts (solid fill; acceptable identity via build and bandage)."
+   },
+   "KENTA": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "The boy at back right who fist-bumps Aiko does not read as Kenta: no pencil behind the ear, no clear cheek bandage, much smaller than Aiko (spec: same height), body squeezed into a thin sliver behind Daichi, crude smudged face with moustache-like squiggles. Counted as an unidentifiable child, Kenta = 0."
+   },
+   "AIKO": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "High ponytail with bow, hair clip, sailor uniform (long sleeves instead of short), fist bump toward the small boy, smiling at him. The fists come close but contact is unclear."
+   },
+   "NANA": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": false,
+    "note": "Kneels and laughs with headband, flower pin and freckles, but only one arm exists: the second pom-pom floats behind her head with no hand. Both pom-poms are high; none is held low."
+   },
+   "SHO": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Crouches deeply, pumps both fists, shouts with joy, cardigan at waist, untied laces. But carries Kota's wristbands and a cheek mark (signature misuse)."
+   }
+  },
+  "props": {
+   "basketball": 1,
+   "poster": 1,
+   "chalkboard": 1,
+   "clipboard": 1,
+   "pom-pom": 2
+  },
+  "hands": {
+   "visible": 10,
+   "wrong": 0,
+   "note": "Teacher's raised open hand has thumb + 4 fingers; other hands are fists or simplified mitten shapes, none clearly wrong. Nana's missing arm is a limb error, not a hand error."
+  },
+  "limb_errors": [
+   "NANA: left arm missing; the second pom-pom floats behind her head with no arm or hand attached",
+   "Back-right boy (meant as Kenta): only one arm and one leg shown, torso a thin sliver squeezed behind Daichi; crude, smudged face"
+  ],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age",
+   "result": "pass",
+   "note": "Children about 3.3-3.5 heads, inside the house band; teacher's legs hidden, torso a little short but not measurable enough to fail."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "fail",
+   "note": "Spec reality: Ms. Hoshi clearly the tallest and Kenta the same height as Aiko. Daichi's head top is almost level with the teacher's, and the back-right boy is clearly smaller than Aiko. Yumi's head at the teacher's chest is right."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend correctly",
+   "result": "fail",
+   "note": "Nana has no left arm; the second pom-pom has no anatomical connection."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "fail",
+   "note": "The second pom-pom floats with no hand; the fist bump fists come near but do not clearly touch. Ball and clipboard holds and feet on the floor are fine."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Standing children are planted; kneel and crouch are stable."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Basketball about one child head wide; pom-poms plausible."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "Static scene; hair, ties and curtain hang naturally."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "Spec reality: every face looks at the poster or a friend. Teacher, Yumi, Kota, Daichi, Nana and Sho all look at the viewer; nobody looks up at the poster. Only the fist-bump pair look at each other."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "pass",
+   "note": "Joy reads clearly in open mouths and raised fists."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "pass",
+   "note": "School uniforms in a classroom, shoes on."
+  },
+  {
+   "id": "H11",
+   "item": "group looks real",
+   "result": "pass",
+   "note": "Varied heights, builds and hair; glasses, bow, flower pin, knee bandage; no copies."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Nothing unsafe or immodest; the moustache-like squiggle on the back-right boy's face is odd but not harmful."
+  }
+ ],
+ "variety": {
+  "camera": "eye-level wide shot (page 3 was eye-level full shot of Kota spinning the ball)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": false,
+  "note": "The poster is still blank (handshake/star/wave stamp not applied), and Kota has his hand on his hip instead of thumping his own chest, so neither half of the idea line is visible. The helpers-in-front staging did survive."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.135,
+  "solid_black_in2": 0.06,
+  "grey": 0.0,
+  "regions": 57,
+  "tiny_regions": 374,
+  "line_px": 8.8,
+  "line_pt": 2.11
+ },
+ "code_fixable": [
+  "Daichi's solid black hair -> lineart.py hollow",
+  "Stamp the handshake/star/wave design onto the blank poster (planned code step)"
+ ],
+ "lesson": {
+  "learned": "Compositing pair layers fixed the identity duplicates of earlier pages (8 distinct people, no clones), but signature props leaked between layers (Sho got Kota's wristbands and a Kenta-like cheek mark) because each pair layer's model invents accessories, and the smallest-scaled layer (Kenta-Aiko at h 0.29) came out with a crude, shrunken Kenta because the model drew him small inside his own layer and the downscale lost his face detail.",
+  "apply": "Before compositing, read each figure layer on its own and reject it if a character has another's signature (wristbands, cheek bandage) or a missing limb; put 'no wristbands, no bandage on his face' into Sho's layer prompt and 'exactly two arms, each hand holds one pom-pom' into Nana's; generate the Kenta-Aiko pair larger (fill most of the layer height with both figures equal) and keep its compose scale at or above 0.35; and always ask for 'looking up at a poster above to the right' in each layer, not 'looking up'.",
+  "detect": "The blind reader called the back-right boy 'small, crude, smudged' and could not name a pencil or bandage; the inspector found Nana's floating pom-pom and that nobody looks at the poster; a zoom on Sho's wrists showed the double wristbands - per-layer zoom crops at 2x catch all of these before composite.",
+  "when": "Every composited page with four or more named children, especially when a pair layer is scaled below about a third of the page height or when the layer contains a character whose signature accessory (wristbands, bandages, pencil) is close to another character's."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "KENTA is missing",
+   "signature feature on the wrong person: SHO wears a wristband on each wrist (Kota's signature)",
+   "signature feature on the wrong person: SHO has a bandage/scratch mark on his cheek (Kenta's signature)",
+   "limb error: NANA: left arm missing; the second pom-pom floats behind her head with no arm or hand attached",
+   "limb error: Back-right boy (meant as Kenta): only one arm and one leg shown, torso a thin sliver squeezed behind Daichi; crude, smudged face",
+   "YUMI: wrong action (Holds the clipboard/notebook against her chest with ONE visible hand, not hugged with both arms; looks at the viewer, not the poster. Shy smile is right.)",
+   "KOTA: wrong action (Ball under his arm and confident grin are right, but his free hand is on his hip: no fist pressed to his chest, which was the page's idea. Wristbands not visible on him (hands hidden).)",
+   "KENTA: wrong action (The boy at back right who fist-bumps Aiko does not read as Kenta: no pencil behind the ear, no clear cheek bandage, much smaller than Aiko (spec: same height), body squeezed into a thin sliver behind Daichi, crude smudged face with moustache-like squiggles. Counted as an unidentifiable child, Kenta = 0.)",
+   "KENTA: wrong emotion (The boy at back right who fist-bumps Aiko does not read as Kenta: no pencil behind the ear, no clear cheek bandage, much smaller than Aiko (spec: same height), body squeezed into a thin sliver behind Daichi, crude smudged face with moustache-like squiggles. Counted as an unidentifiable child, Kenta = 0.)",
+   "NANA: wrong action (Kneels and laughs with headband, flower pin and freckles, but only one arm exists: the second pom-pom floats behind her head with no hand. Both pom-poms are high; none is held low.)",
+   "NANA: wrong prop (Kneels and laughs with headband, flower pin and freckles, but only one arm exists: the second pom-pom floats behind her head with no hand. Both pom-poms are high; none is held low.)",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H2 failed: Spec reality: Ms. Hoshi clearly the tallest and Kenta the same height as Aiko. Daichi's head top is almost level with the teacher's, and the back-right boy is clearly smaller than Aiko. Yumi's head at the teacher's chest is right.",
+   "real-life check H3 failed: Nana has no left arm; the second pom-pom has no anatomical connection.",
+   "real-life check H4 failed: The second pom-pom floats with no hand; the fist bump fists come near but do not clearly touch. Ball and clipboard holds and feet on the floor are fine.",
+   "real-life check H8 failed: Spec reality: every face looks at the poster or a friend. Teacher, Yumi, Kota, Daichi, Nana and Sho all look at the viewer; nobody looks up at the poster. Only the fist-bump pair look at each other.",
+   "the page's idea line is not visible (law 7)"
+  ],
+  "fix": [
+   "fix in code: Daichi's solid black hair -> lineart.py hollow",
+   "fix in code: Stamp the handshake/star/wave design onto the blank poster (planned code step)"
+  ],
+  "incomplete": [],
+  "warnings": []
+ }
+}

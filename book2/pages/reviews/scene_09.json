@@ -1,0 +1,199 @@
+{
+ "image": "book2/pages/raw/scene_09.png",
+ "scene": 9,
+ "model": "FLUX.2 klein 4B (sd.cpp), v2 specs with anatomy sentence; 03 and 04 composited from layers",
+ "expected": {
+  "story_sentence": "Kota sits sad hugging his basketball and speaks softly while Aiko sits beside him on the bench and listens kindly.",
+  "named": {
+   "KOTA": {
+    "signature": "tall upswept crest of three big sharp spikes with short sides, white sweatband across the forehead, a wristband on each wrist; white short-sleeved collared shirt, striped necktie, shorts, high-top sneakers; small boy (same height as Sho)",
+    "action": "right side of the bench; hugs the basketball on his lap with both arms, speaking softly, his feet dangling above the ground",
+    "emotion": "sad, head lowered, eyes down, mouth a little open",
+    "outfit": "school uniform (shirt, necktie, shorts)",
+    "props": [
+     "basketball"
+    ]
+   },
+   "AIKO": {
+    "signature": "long straight hair in one high ponytail tied with a big ribbon bow, three-point bangs, olive-leaf hair clip on the left of the bangs; sailor-collar blouse with neckerchief bow, pleated skirt, knee socks, strap shoes; taller than Kota",
+    "action": "left side of the bench, a little apart, turned toward Kota; holds a small closed notebook with a plain blank cover on her knees with both hands, feet resting on the ground",
+    "emotion": "gentle, listening smile, eyes on Kota",
+    "outfit": "school uniform (sailor blouse, pleated skirt)",
+    "props": [
+     "notebook"
+    ]
+   }
+  },
+  "people_total": {
+   "min": 2,
+   "max": 2
+  },
+  "props": {
+   "basketball": 1,
+   "notebook": 1,
+   "bench": 1,
+   "sun": 1
+  },
+  "setting": "wooden bench beside the outdoor school court at sunset, a tall wire fence drawn as a few big open squares and two rounded treetops behind, big low sun",
+  "idea": "the low sun sits between the two heads like a shared lamp, and Kota's feet dangle above the ground while taller Aiko's feet rest on it, because the bench is too big for him"
+ },
+ "blind_readback": "Two children sit on one wooden bench in front of a grid fence with two round trees and a circle sun above. Left: a girl with a long bowed side ponytail and leaf clip, in a sailor school uniform, smiling, holding a closed book on her lap, looking at the boy. Right: a boy with a headband and tall spiky hair, short-sleeve shirt with tie, shorts and sneakers, frowning down at a ball in his lap. No text visible. Oddities: exaggerated crown-like hair spike, girl's second leg not clearly drawn.",
+ "observed": {
+  "people_total": 2,
+  "named_counts": {
+   "KOTA": 1,
+   "AIKO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KOTA": {
+    "action_ok": true,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Right of bench, sweatband, spiky crest (a many-spiked crown, not three spikes), shirt+tie+shorts, high-tops, one wristband visible. Holds the ball on his lap with two hands rather than hugging it with both arms (acceptable). Face has heavy angry V-brows and a closed pout: reads cross/sulky, not sad, and the mouth is closed so he is not speaking. His feet are planted at the same level as Aiko's shoe, not dangling."
+   },
+   "AIKO": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Left of bench, high ponytail with big bow, leaf clip, sailor uniform (long sleeves instead of short, minor), gentle smile, eyes on Kota, closed blank-cover book held with both hands on her lap. Only one leg drawn (see limb_errors)."
+   }
+  },
+  "props": {
+   "basketball": 1,
+   "notebook": 1,
+   "bench": 1,
+   "sun": 1
+  },
+  "hands": {
+   "visible": 4,
+   "wrong": 0,
+   "note": "Aiko: both hands on the book, simple but believable. Kota: top hand on the ball shows 4 fingers with the thumb hidden behind the curve (plausible); lower hand under the wristband shows fingers and thumb gripping."
+  },
+  "limb_errors": [
+   "Aiko has only one leg: a single knee, knee sock and strap shoe come out from under the skirt, which drapes oddly off the front-left of the seat; no second leg, knee or shoe anywhere and the pose gives no reason to hide it (confirmed in zoom)."
+  ],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and approved sheets",
+   "result": "pass",
+   "note": "Both about 3.4-3.7 heads standing-equivalent, within the house style."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "fail",
+   "note": "Spec/sheets: Kota is small and Aiko taller. Here Kota is the larger figure (bigger head, broader build, spikes make him tower), and both children's feet reach the same level, so the 'too small' height difference is reversed."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend correctly, limbs correct",
+   "result": "fail",
+   "note": "Aiko is drawn with one leg only. Kota's knees and elbows are fine."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "Both sit on the seat; hands touch book and ball; feet at ground level. (Spec reality fact 'Kota's feet do not reach the ground' is NOT met - his sneakers stand on the ground line.)"
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Both seated and stable."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "fail",
+   "note": "Ball is about 125-135 px against Kota's ~180 px head, about 0.7 of a head, smaller than a youth basketball should be; its seams read vaguely (could be a volleyball). Bench and book believable."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "Static scene; ponytail and skirt hang down."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Aiko looks at Kota; Kota looks down at the ball, as the spec's reality line asks. Aiko's face points to Kota; her single knee points forward-right."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "pass",
+   "note": "Emotions read clearly in face and body (Aiko calm smile; Kota hunched, head low) - but Kota's face reads angry/sulky rather than the asked sad (recorded under roles)."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "pass",
+   "note": "School uniforms after school on a bench by the court fence; shoes on."
+  },
+  {
+   "id": "H11",
+   "item": "group variety",
+   "result": "pass",
+   "note": "Two clearly different children."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Nothing unsafe; modest clothing."
+  }
+ ],
+ "variety": {
+  "camera": "full shot, eye level, two children seated side by side (page 8: very wide high view, one standing boy)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": false,
+  "note": "Half of the idea survived: the outline sun sits up between the two heads (slightly left of centre). The other half, Kota's feet dangling while taller Aiko's rest on the ground, is missing: Kota's sneakers are planted lower than Aiko's shoe, and he looks the bigger child."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.133,
+  "solid_black_in2": 0.04,
+  "grey": 0.0,
+  "regions": 123,
+  "tiny_regions": 91,
+  "line_px": 12.0,
+  "line_pt": 2.88
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "Writing 'his feet dangle above the ground' and 'taller Aiko' in the prompt did not change body size, because the 4B model draws each named reference at its own sheet scale and puts every seated child's feet at the bench-foot line by default; and a seated girl turned three-quarter with a skirt is drawn with one leg because the model merges the two legs into one when they overlap in depth.",
+  "apply": "For a height-contrast idea, state measurable geometry instead of adjectives (e.g. 'Kota's head top is level with Aiko's eyes; a clear empty gap the size of a shoe between Kota's sneakers and the ground; draw the ground line'), seat the girl facing the viewer with both knees and both shoes side by side ('two knees, two knee socks, two shoes'), and add 'a basketball as wide as his head' for ball size; if dangling feet fail again, composite Kota's layer raised on the bench.",
+  "detect": "Count legs and shoes per seated person in a zoomed lower-half crop, compare the shoe heights of the two children against the bench legs, and compare head sizes of the two named children against the story's height order; a single knee sock under a skirt is the signal for a missing leg.",
+  "when": "Every seated or bench scene, every page whose idea depends on a size or height difference between named children (Kota small vs taller friends), and every three-quarter seated girl in a skirt with this klein 4B route."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "limb error: Aiko has only one leg: a single knee, knee sock and strap shoe come out from under the skirt, which drapes oddly off the front-left of the seat; no second leg, knee or shoe anywhere and the pose gives no reason to hide it (confirmed in zoom).",
+   "KOTA: wrong emotion (Right of bench, sweatband, spiky crest (a many-spiked crown, not three spikes), shirt+tie+shorts, high-tops, one wristband visible. Holds the ball on his lap with two hands rather than hugging it with both arms (acceptable). Face has heavy angry V-brows and a closed pout: reads cross/sulky, not sad, and the mouth is closed so he is not speaking. His feet are planted at the same level as Aiko's shoe, not dangling.)",
+   "real-life check H2 failed: Spec/sheets: Kota is small and Aiko taller. Here Kota is the larger figure (bigger head, broader build, spikes make him tower), and both children's feet reach the same level, so the 'too small' height difference is reversed.",
+   "real-life check H3 failed: Aiko is drawn with one leg only. Kota's knees and elbows are fine.",
+   "real-life check H6 failed: Ball is about 125-135 px against Kota's ~180 px head, about 0.7 of a head, smaller than a youth basketball should be; its seams read vaguely (could be a volleyball). Bench and book believable.",
+   "the page's idea line is not visible (law 7)"
+  ],
+  "fix": [],
+  "incomplete": [],
+  "warnings": []
+ }
+}

@@ -1,79 +1,254 @@
 {
-  "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/pages/raw/scene_03.png",
-  "scene": 3,
-  "model": "FLUX.2 klein 4B (sd.cpp), v2 specs with anatomy sentence; 03 and 04 composited from layers",
-  "expected": {
-    "story_sentence": "Kota spins the basketball on one finger and laughs while four friends around him cheer, all looking up at the ball.",
-    "named": {
-      "KOTA": {"signature": "tall upswept crest of three big sharp spikes, white sweatband on forehead, a wristband on each wrist", "action": "spins one basketball on the tip of his right index finger raised above his head; left hand on hip", "emotion": "laughing, head tipped back, eyes on the ball", "outfit": "school uniform: white short-sleeved collared shirt, striped tie, shorts, high-tops", "props": ["basketball"]},
-      "SHO": {"signature": "messy hair with one tall spiky tuft, cardigan tied around waist, gap-tooth grin, smallest boy", "action": "small low jump with both fists raised, feet tucked together, small oval shadow outline under him", "emotion": "thrilled, eyes up at the ball", "outfit": "school uniform: shirt, tie, shorts, cardigan at waist", "props": []},
-      "NANA": {"signature": "wavy shoulder-length hair, wide headband, small flower hairpin, freckles", "action": "claps her hands in front of her chest", "emotion": "laughing, eyes up at the ball", "outfit": "short-sleeved sailor blouse, pleated skirt", "props": []},
-      "KENTA": {"signature": "hair swept up and back in five sharp points, square bandage on left cheek, pencil behind right ear", "action": "raises one fist high, other fist at his side", "emotion": "cheering, mouth open, eyes up at the ball", "outfit": "school uniform: shirt, diagonal-striped tie, shorts, knee socks, sneakers", "props": []},
-      "AIKO": {"signature": "high ponytail with big ribbon bow, three-point bangs, olive-leaf hair clip on the left", "action": "claps both hands in front of her chest, hands in full view", "emotion": "happy, eyes up at the ball", "outfit": "short-sleeved sailor blouse with neckerchief, pleated skirt, knee socks, strap shoes", "props": []}
-    },
-    "people_total": {"min": 5, "max": 5},
-    "props": {"basketball": 1},
-    "setting": "school yard in spring: open flat ground, big leafy tree at the left edge, low fence and school building with large windows behind, two small clouds",
-    "idea": "the spinning ball, ringed by two curved spin lines like a little planet, is the highest point on the page, and four friends' gazes all point up at it from both sides"
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/pages/raw/scene_03.png",
+ "scene": 3,
+ "model": "FLUX.2 klein 4B (sd.cpp), v2 specs with anatomy sentence; 03 and 04 composited from layers",
+ "expected": {
+  "story_sentence": "Kota spins the basketball on one finger and laughs while four friends around him cheer, all looking up at the ball.",
+  "named": {
+   "KOTA": {
+    "signature": "tall upswept crest of three big sharp spikes, white sweatband on forehead, a wristband on each wrist",
+    "action": "spins one basketball on the tip of his right index finger raised above his head; left hand on hip",
+    "emotion": "laughing, head tipped back, eyes on the ball",
+    "outfit": "school uniform: white short-sleeved collared shirt, striped tie, shorts, high-tops",
+    "props": [
+     "basketball"
+    ]
+   },
+   "SHO": {
+    "signature": "messy hair with one tall spiky tuft, cardigan tied around waist, gap-tooth grin, smallest boy",
+    "action": "small low jump with both fists raised, feet tucked together, small oval shadow outline under him",
+    "emotion": "thrilled, eyes up at the ball",
+    "outfit": "school uniform: shirt, tie, shorts, cardigan at waist",
+    "props": []
+   },
+   "NANA": {
+    "signature": "wavy shoulder-length hair, wide headband, small flower hairpin, freckles",
+    "action": "claps her hands in front of her chest",
+    "emotion": "laughing, eyes up at the ball",
+    "outfit": "short-sleeved sailor blouse, pleated skirt",
+    "props": []
+   },
+   "KENTA": {
+    "signature": "hair swept up and back in five sharp points, square bandage on left cheek, pencil behind right ear",
+    "action": "raises one fist high, other fist at his side",
+    "emotion": "cheering, mouth open, eyes up at the ball",
+    "outfit": "school uniform: shirt, diagonal-striped tie, shorts, knee socks, sneakers",
+    "props": []
+   },
+   "AIKO": {
+    "signature": "high ponytail with big ribbon bow, three-point bangs, olive-leaf hair clip on the left",
+    "action": "claps both hands in front of her chest, hands in full view",
+    "emotion": "happy, eyes up at the ball",
+    "outfit": "short-sleeved sailor blouse with neckerchief, pleated skirt, knee socks, strap shoes",
+    "props": []
+   }
   },
-  "blind_readback": "5 children (3 boys, 2 girls) in school uniforms in a school yard. Front center: a boy with huge spiky hair and a headband spins a basketball on his raised finger, other hand on hip, smiling up. Far left: a boy with a sweater tied at his waist jumps in the air with both fists up, shouting happily; there is a shadow under him. Behind the center boy: a girl with long wavy hair, mostly hidden, with only one eye and a cheek showing. Center-right: a ponytail girl with a bow, in a sailor uniform, claps with her hands together and smiles. Far right: a spiky-haired boy with a pencil behind his ear raises both fists with a fierce shout. Background: a big tree, a school building with a railing, and one cloud. No text.",
-  "observed": {
-    "people_total": 5,
-    "named_counts": {"KOTA": 1, "SHO": 1, "NANA": 1, "KENTA": 1, "AIKO": 1},
-    "lookalike_pairs": [],
-    "signature_misuse": [
-      "Kota's wristband-on-each-wrist signature is also on Sho (wristbands on both raised wrists) and on Kenta (wristband on his raised right wrist)"
-    ],
-    "roles": {
-      "KOTA": {"action_ok": true, "emotion_ok": true, "outfit_ok": true, "prop_ok": true, "note": "Ball on right index fingertip above head, left hand on hip, open-mouth laugh with eyes up at the ball; sweatband, three-spike crest, both wristbands, shirt, tie, shorts, high-tops all present. Head is only slightly tipped back."},
-      "SHO": {"action_ok": true, "emotion_ok": true, "outfit_ok": true, "prop_ok": true, "note": "Jumping with both fists up, knees tucked, cardigan at waist, tall tuft; eyes toward the ball. The shadow is a solid black oval, not an outline, and the jump is fairly high, but it reads safe."},
-      "NANA": {"action_ok": false, "emotion_ok": false, "outfit_ok": true, "prop_ok": true, "note": "Kota's raised arm slices straight down through her face and his hair spikes cover the rest: only one eye, freckles and a mouth fragment show. Her clapping hands are not visible at all, her emotion cannot be read, and her headband/flower pin are not readable. She is identifiable only by wavy hair, freckles and skirt."},
-      "KENTA": {"action_ok": false, "emotion_ok": false, "outfit_ok": true, "prop_ok": true, "note": "Raises BOTH fists (spec: one high, one at side). Face is a fierce, frowning shout looking forward at the viewer, not happy cheering with eyes up at the ball. Pencil sits behind his LEFT ear (spec: right); no cheek bandage visible. A faint ghost contour runs from his left sleeve down to the waist."},
-      "AIKO": {"action_ok": true, "emotion_ok": true, "outfit_ok": true, "prop_ok": true, "note": "Claps hands in front of chest, smiling, ponytail with bow and leaf clip present. Sleeves are long instead of short. She looks toward Kota's face rather than up at the ball."}
-    },
-    "props": {"basketball": 1},
-    "hands": {"visible": 9, "wrong": 0, "note": "Kota: pointing fist + hand on hip (digits ambiguous but not clearly wrong); Sho: 2 fists; Kenta: 2 fists (right one a bit lumpy); Aiko: 2 pressed palms (1 counted as a pair-visible). Nana: no hands visible."},
-    "limb_errors": [
-      "Nana's face is cut vertically by Kota's raised arm and covered by his hair spikes; face reads broken, no arms visible (composite layer placed directly in front of her face)",
-      "Kenta: faint ghost outline from his left sleeve down to the waist (leftover duplicate contour from compositing)"
-    ],
-    "text_marks": [],
-    "setting_ok": true,
-    "story_match": false
+  "people_total": {
+   "min": 5,
+   "max": 5
   },
-  "human_reality": [
-    {"id": "H1", "item": "proportions fit the age and approved sheets", "result": "pass", "note": "About 3.7-4.1 heads, within about half a head of the 3.6 house style; borderline but not off-model."},
-    {"id": "H2", "item": "relative heights match sheets and life", "result": "fail", "note": "Spec reality: Kota (small, Sho's height) must read as nearer, not bigger, with friends only a little smaller. Kota's layer is about 1.4x the friends' height (h 0.6 vs 0.42), so the small new kid reads as the biggest child; Sho is as big as Kenta and Nana."},
-    {"id": "H3", "item": "joints bend the right way", "result": "pass", "note": "Elbows and knees natural, including Sho's tucked jump."},
-    {"id": "H4", "item": "contact is real", "result": "pass", "note": "Ball on fingertip, hand on hip, Aiko's palms meet, standing feet on the ground."},
-    {"id": "H5", "item": "balance", "result": "pass", "note": "Standing figures stable; Sho is airborne with a ground shadow."},
-    {"id": "H6", "item": "object scale", "result": "pass", "note": "Ball about one child head wide."},
-    {"id": "H7", "item": "physics", "result": "pass", "note": "One curved spin line suggests spin; ties do not react to Sho's jump (minor)."},
-    {"id": "H8", "item": "gaze and attention", "result": "fail", "note": "Spec: everyone's eyes go up to the ball. Kenta looks forward at the viewer, Aiko looks at Kota's face, Nana's gaze is unreadable; only Kota and Sho look at the ball."},
-    {"id": "H9", "item": "emotion reads in face and body", "result": "fail", "note": "Kenta's face is an angry frowning shout, not joyful cheering; Nana's face is hidden so no emotion reads."},
-    {"id": "H10", "item": "behaviour and clothing fit place and time", "result": "pass", "note": "School uniforms in the school yard, shoes on."},
-    {"id": "H11", "item": "group looks like a real group", "result": "fail", "note": "One of the five is effectively erased behind the hero; the three boys share spiky hair, the same build and the hero's wristbands; no height variety reads correctly (small Kota looks biggest)."},
-    {"id": "H12", "item": "safe and gentle for children", "result": "pass", "note": "Cheerful, modest, safe."}
+  "props": {
+   "basketball": 1
+  },
+  "setting": "school yard in spring: open flat ground, big leafy tree at the left edge, low fence and school building with large windows behind, two small clouds",
+  "idea": "the spinning ball, ringed by two curved spin lines like a little planet, is the highest point on the page, and four friends' gazes all point up at it from both sides"
+ },
+ "blind_readback": "5 children (3 boys, 2 girls) in school uniforms in a school yard. Front center: a boy with huge spiky hair and a headband spins a basketball on his raised finger, other hand on hip, smiling up. Far left: a boy with a sweater tied at his waist jumps in the air with both fists up, shouting happily; there is a shadow under him. Behind the center boy: a girl with long wavy hair, mostly hidden, with only one eye and a cheek showing. Center-right: a ponytail girl with a bow, in a sailor uniform, claps with her hands together and smiles. Far right: a spiky-haired boy with a pencil behind his ear raises both fists with a fierce shout. Background: a big tree, a school building with a railing, and one cloud. No text.",
+ "observed": {
+  "people_total": 5,
+  "named_counts": {
+   "KOTA": 1,
+   "SHO": 1,
+   "NANA": 1,
+   "KENTA": 1,
+   "AIKO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [
+   "Kota's wristband-on-each-wrist signature is also on Sho (wristbands on both raised wrists) and on Kenta (wristband on his raised right wrist)"
   ],
-  "variety": {
-    "camera": "eye-level full shot (previous page: low-angle wide layup)",
-    "same_as_previous_page": false,
-    "distinct_silhouettes": true
+  "roles": {
+   "KOTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Ball on right index fingertip above head, left hand on hip, open-mouth laugh with eyes up at the ball; sweatband, three-spike crest, both wristbands, shirt, tie, shorts, high-tops all present. Head is only slightly tipped back."
+   },
+   "SHO": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Jumping with both fists up, knees tucked, cardigan at waist, tall tuft; eyes toward the ball. The shadow is a solid black oval, not an outline, and the jump is fairly high, but it reads safe."
+   },
+   "NANA": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Kota's raised arm slices straight down through her face and his hair spikes cover the rest: only one eye, freckles and a mouth fragment show. Her clapping hands are not visible at all, her emotion cannot be read, and her headband/flower pin are not readable. She is identifiable only by wavy hair, freckles and skirt."
+   },
+   "KENTA": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Raises BOTH fists (spec: one high, one at side). Face is a fierce, frowning shout looking forward at the viewer, not happy cheering with eyes up at the ball. Pencil sits behind his LEFT ear (spec: right); no cheek bandage visible. A faint ghost contour runs from his left sleeve down to the waist."
+   },
+   "AIKO": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Claps hands in front of chest, smiling, ponytail with bow and leaf clip present. Sleeves are long instead of short. She looks toward Kota's face rather than up at the ball."
+   }
   },
-  "creativity": {
-    "survived": false,
-    "note": "The ball is the highest point, but it has one partial spin arc instead of a two-line 'little planet' ring, and the four friends' gazes do not all point up at it (Kenta at viewer, Aiko at Kota, Nana hidden), so the idea of converging gazes is lost."
+  "props": {
+   "basketball": 1
   },
-  "lineart": {},
-  "code_fixable": [
-    "Sho's solid black oval shadow -> hollow to an outline (lineart.py hollow)",
-    "Faint ghost contour under Kenta's raised left arm -> erase in code",
-    "Incomplete page border (no left side, half bottom line) -> remove or complete in code"
+  "hands": {
+   "visible": 9,
+   "wrong": 0,
+   "note": "Kota: pointing fist + hand on hip (digits ambiguous but not clearly wrong); Sho: 2 fists; Kenta: 2 fists (right one a bit lumpy); Aiko: 2 pressed palms (1 counted as a pair-visible). Nana: no hands visible."
+  },
+  "limb_errors": [
+   "Nana's face is cut vertically by Kota's raised arm and covered by his hair spikes; face reads broken, no arms visible (composite layer placed directly in front of her face)",
+   "Kenta: faint ghost outline from his left sleeve down to the waist (leftover duplicate contour from compositing)"
   ],
-  "lesson": {
-    "learned": "Compositing separate figure layers fixed identity (all five children appear once each, no clones), but placing the hero layer at 0.6 height directly over the friends' layer made his raised arm slice Nana's face and made small Kota the biggest child, because the compose step has no occlusion or relative-height check and the hero layer was scaled 1.4x the friends.",
-    "apply": "In compose specs, keep the hero layer at most about 1.1-1.15x the friends' layer height and shift it down rather than scaling it up, leave a clear horizontal gap so no raised arm or hair crest of the front figure overlaps any face box of a figure behind, and keep wristbands out of non-hero prompts ('no wristbands' for Sho and Kenta); prompt Kenta with 'one fist up, other hand down at his side, happy grin, eyes looking up-left'.",
-    "detect": "Before judging, run face detection or bounding boxes on each layer's face region after compositing and flag any overlap with a front layer's opaque pixels; measure each figure's head-top-to-feet height and compare with the character sheets' height order (Kota = Sho, smallest); zoom on every wrist for the hero's wristband signature.",
-    "when": "Every composited group page (scenes 03, 04 and any later team or crowd page) where a front hero has a raised arm, tall hair or a prop above his head and friends stand directly behind him, and any page where the hero's signature accessory is a common item (wristband, sweatband) that the model adds to other kids."
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and approved sheets",
+   "result": "pass",
+   "note": "About 3.7-4.1 heads, within about half a head of the 3.6 house style; borderline but not off-model."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match sheets and life",
+   "result": "fail",
+   "note": "Spec reality: Kota (small, Sho's height) must read as nearer, not bigger, with friends only a little smaller. Kota's layer is about 1.4x the friends' height (h 0.6 vs 0.42), so the small new kid reads as the biggest child; Sho is as big as Kenta and Nana."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "Elbows and knees natural, including Sho's tucked jump."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "Ball on fingertip, hand on hip, Aiko's palms meet, standing feet on the ground."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Standing figures stable; Sho is airborne with a ground shadow."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Ball about one child head wide."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "One curved spin line suggests spin; ties do not react to Sho's jump (minor)."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "Spec: everyone's eyes go up to the ball. Kenta looks forward at the viewer, Aiko looks at Kota's face, Nana's gaze is unreadable; only Kota and Sho look at the ball."
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "fail",
+   "note": "Kenta's face is an angry frowning shout, not joyful cheering; Nana's face is hidden so no emotion reads."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place and time",
+   "result": "pass",
+   "note": "School uniforms in the school yard, shoes on."
+  },
+  {
+   "id": "H11",
+   "item": "group looks like a real group",
+   "result": "fail",
+   "note": "One of the five is effectively erased behind the hero; the three boys share spiky hair, the same build and the hero's wristbands; no height variety reads correctly (small Kota looks biggest)."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "Cheerful, modest, safe."
   }
+ ],
+ "variety": {
+  "camera": "eye-level full shot (previous page: low-angle wide layup)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": false,
+  "note": "The ball is the highest point, but it has one partial spin arc instead of a two-line 'little planet' ring, and the four friends' gazes do not all point up at it (Kenta at viewer, Aiko at Kota, Nana hidden), so the idea of converging gazes is lost."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.102,
+  "solid_black_in2": 0.02,
+  "grey": 0.0,
+  "regions": 42,
+  "tiny_regions": 223,
+  "line_px": 8.0,
+  "line_pt": 1.92
+ },
+ "code_fixable": [
+  "Sho's solid black oval shadow -> hollow to an outline (lineart.py hollow)",
+  "Faint ghost contour under Kenta's raised left arm -> erase in code",
+  "Incomplete page border (no left side, half bottom line) -> remove or complete in code"
+ ],
+ "lesson": {
+  "learned": "Compositing separate figure layers fixed identity (all five children appear once each, no clones), but placing the hero layer at 0.6 height directly over the friends' layer made his raised arm slice Nana's face and made small Kota the biggest child, because the compose step has no occlusion or relative-height check and the hero layer was scaled 1.4x the friends.",
+  "apply": "In compose specs, keep the hero layer at most about 1.1-1.15x the friends' layer height and shift it down rather than scaling it up, leave a clear horizontal gap so no raised arm or hair crest of the front figure overlaps any face box of a figure behind, and keep wristbands out of non-hero prompts ('no wristbands' for Sho and Kenta); prompt Kenta with 'one fist up, other hand down at his side, happy grin, eyes looking up-left'.",
+  "detect": "Before judging, run face detection or bounding boxes on each layer's face region after compositing and flag any overlap with a front layer's opaque pixels; measure each figure's head-top-to-feet height and compare with the character sheets' height order (Kota = Sho, smallest); zoom on every wrist for the hero's wristband signature.",
+  "when": "Every composited group page (scenes 03, 04 and any later team or crowd page) where a front hero has a raised arm, tall hair or a prop above his head and friends stand directly behind him, and any page where the hero's signature accessory is a common item (wristband, sweatband) that the model adds to other kids."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "signature feature on the wrong person: Kota's wristband-on-each-wrist signature is also on Sho (wristbands on both raised wrists) and on Kenta (wristband on his raised right wrist)",
+   "limb error: Nana's face is cut vertically by Kota's raised arm and covered by his hair spikes; face reads broken, no arms visible (composite layer placed directly in front of her face)",
+   "limb error: Kenta: faint ghost outline from his left sleeve down to the waist (leftover duplicate contour from compositing)",
+   "NANA: wrong action (Kota's raised arm slices straight down through her face and his hair spikes cover the rest: only one eye, freckles and a mouth fragment show. Her clapping hands are not visible at all, her emotion cannot be read, and her headband/flower pin are not readable. She is identifiable only by wavy hair, freckles and skirt.)",
+   "NANA: wrong emotion (Kota's raised arm slices straight down through her face and his hair spikes cover the rest: only one eye, freckles and a mouth fragment show. Her clapping hands are not visible at all, her emotion cannot be read, and her headband/flower pin are not readable. She is identifiable only by wavy hair, freckles and skirt.)",
+   "KENTA: wrong action (Raises BOTH fists (spec: one high, one at side). Face is a fierce, frowning shout looking forward at the viewer, not happy cheering with eyes up at the ball. Pencil sits behind his LEFT ear (spec: right); no cheek bandage visible. A faint ghost contour runs from his left sleeve down to the waist.)",
+   "KENTA: wrong emotion (Raises BOTH fists (spec: one high, one at side). Face is a fierce, frowning shout looking forward at the viewer, not happy cheering with eyes up at the ball. Pencil sits behind his LEFT ear (spec: right); no cheek bandage visible. A faint ghost contour runs from his left sleeve down to the waist.)",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H2 failed: Spec reality: Kota (small, Sho's height) must read as nearer, not bigger, with friends only a little smaller. Kota's layer is about 1.4x the friends' height (h 0.6 vs 0.42), so the small new kid reads as the biggest child; Sho is as big as Kenta and Nana.",
+   "real-life check H8 failed: Spec: everyone's eyes go up to the ball. Kenta looks forward at the viewer, Aiko looks at Kota's face, Nana's gaze is unreadable; only Kota and Sho look at the ball.",
+   "real-life check H9 failed: Kenta's face is an angry frowning shout, not joyful cheering; Nana's face is hidden so no emotion reads.",
+   "real-life check H11 failed: One of the five is effectively erased behind the hero; the three boys share spiky hair, the same build and the hero's wristbands; no height variety reads correctly (small Kota looks biggest).",
+   "the page's idea line is not visible (law 7)"
+  ],
+  "fix": [
+   "fix in code: Sho's solid black oval shadow -> hollow to an outline (lineart.py hollow)",
+   "fix in code: Faint ghost contour under Kenta's raised left arm -> erase in code",
+   "fix in code: Incomplete page border (no left side, half bottom line) -> remove or complete in code"
+  ],
+  "incomplete": [],
+  "warnings": []
+ }
 }

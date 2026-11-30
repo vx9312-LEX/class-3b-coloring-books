@@ -1,32 +1,34 @@
 {
  "image": "book2/pages/raw/scene_10.png",
  "scene": 10,
- "model": "FLUX.2 klein 4B (sd.cpp), v2 specs, one reference per character; scene_03 composited from layers",
+ "model": "FLUX.2 klein 4B (sd.cpp), v2 specs with anatomy sentence; 03 and 04 composited from layers",
  "expected": {
-  "story_sentence": "Kenta holds out his hand to Kota, inviting him to practice, while Kota looks up surprised and Aiko smiles.",
+  "story_sentence": "Kenta runs up smiling and holds out his open hand to invite Kota to practice with the team, Kota, who always practiced alone, looks up from the bench in sparkling surprise with his hand rising toward Kenta's, and Aiko watches happily from the front.",
   "named": {
    "KOTA": {
-    "signature": "tall upswept crest of three big spikes, white sweatband across the forehead, wristband on each wrist; small boy",
-    "action": "sits in the middle of the bench with the basketball on his lap and looks up at Kenta",
-    "emotion": "surprised, eyes sparkling",
+    "signature": "tall upswept crest of three big sharp spikes, white sweatband across the forehead, a wristband on each wrist; small boy",
+    "action": "seated alone on the bench, one basketball on his lap, left hand on the ball, right hand lifting toward Kenta's hand, looking up at Kenta; feet dangle above the ground",
+    "emotion": "surprised, eyes sparkling, mouth a small open smile",
     "outfit": "school uniform: white short-sleeved collared shirt, striped necktie, shorts, high-top sneakers",
     "props": [
      "basketball"
     ]
    },
    "KENTA": {
-    "signature": "swept-back spiky hair in five points, small square bandage on left cheek, pencil tucked behind right ear",
-    "action": "stands on the left, leans toward Kota and holds out his open right hand, palm up",
+    "signature": "short spiky hair swept up and BACK in five points, two short pointed bangs, thick eyebrows; bare wrists and forehead (bandage and pencil deliberately left out of the prompt)",
+    "action": "standing at the left in front of the hoop pole, just arrived at a run, leaning forward with his open right hand palm up at the centre of the page; two small dust puffs behind his heels",
     "emotion": "big friendly smile",
-    "outfit": "school uniform: collared shirt, diagonal-striped tie, shorts, knee socks, sneakers",
+    "outfit": "school uniform: white short-sleeved collared shirt, loose diagonal-striped necktie, shorts, knee socks, sneakers",
     "props": []
    },
    "AIKO": {
-    "signature": "high ponytail with big ribbon bow, olive-leaf hair clip on the left of her bangs, pointed bangs",
-    "action": "sits on the right of the same bench and watches the two boys",
-    "emotion": "happy smile",
-    "outfit": "sailor-collar blouse with neckerchief bow, pleated skirt, knee socks, strap shoes",
-    "props": []
+    "signature": "high ponytail with a big ribbon bow, ponytail ending in three pointed tips; sailor-collar blouse",
+    "action": "right foreground, back view from the waist up in the right fifth of the page, facing the boys, small closed blank notebook held behind her back in her right hand",
+    "emotion": "content: relaxed shoulders, head tilted toward the boys",
+    "outfit": "school uniform: sailor-collar blouse with neckerchief bow, pleated skirt",
+    "props": [
+     "notebook"
+    ]
    }
   },
   "people_total": {
@@ -35,176 +37,199 @@
   },
   "props": {
    "basketball": 1,
+   "notebook": 1,
    "bench": 1,
-   "hoop": 1
+   "hoop": 1,
+   "sun": 1
   },
-  "setting": "bench beside the outdoor court at sunset, hoop on a pole and low sun behind",
-  "idea": "Kenta's open hand is at the exact centre of the picture, reaching across the gap between standing and sitting"
+  "setting": "the same wooden bench beside the outdoor school court at sunset, the hoop on its tall pole at the left behind Kenta, a big low sun drawn as an outline circle on the horizon behind the bench",
+  "idea": "Kenta's open hand sits at the exact centre of the page and Kota's hand has just left the ball to rise toward it; we watch over Aiko's shoulder, her little notebook held behind her back like a kind plan that worked"
  },
- "blind_readback": "Three children at an outdoor basketball court: left, a standing spiky-haired boy with a pencil behind his ear and a cheek scratch, grinning and shaking hands with a smaller seated boy in a headband (centre) who holds a basketball and looks surprised; right, a ponytailed girl with a bow in a sailor uniform sits on the same bench smiling at them. Hoop at top right, sun and cloud at top left, fence behind. No text.",
+ "blind_readback": "Three children, all in school uniforms, are on an outdoor basketball court. On the left, a boy with tall spiky hair and a tie strides forward, grinning, with his hand held out. A boy wearing a headband sits on a wooden bench with a ball on his lap and raises one hand in surprise. In the right foreground, a girl with a ponytail and bow stands with her back to us, and a spiral notebook sits at her hip with no hand holding it. Behind them are a hoop, bushes and a huge unexplained circle. There is no text.",
  "observed": {
   "people_total": 3,
   "named_counts": {
    "KOTA": 1,
-   "KENTA": 1,
+   "KENTA": 0,
    "AIKO": 1
   },
-  "lookalike_pairs": [],
-  "signature_misuse": [],
+  "lookalike_pairs": [
+   "left standing boy (in Kenta's role) and seated Kota: same tall upright crest of sharp spikes, same uniform and face style, same wristband; only Kota's headband tells them apart. The left boy is a Kota copy without the headband, not Kenta (Kenta's swept-back five-point hair is absent)"
+  ],
+  "signature_misuse": [
+   "Kota's tall upswept spiky crest drawn on the boy in Kenta's role",
+   "Kota's wristband drawn on the outstretched wrist of the boy in Kenta's role",
+   "Kota's wristband drawn on Aiko's visible (left) wrist"
+  ],
   "roles": {
    "KOTA": {
     "action_ok": false,
-    "emotion_ok": true,
+    "emotion_ok": false,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Seated in the middle with the ball on his lap and a surprised open mouth; white headband and crown of spikes make him recognisable. But he looks straight out at the viewer, not up at Kenta's face (spec reality fact), and he is already shaking hands instead of being offered a hand."
+    "note": "Seated alone on the bench with the ball on his lap, left hand on the ball, right hand raised: correct. But both sneakers stand flat on the ground (spec: feet dangle, as on page 9), and the raised hand is an upright 'wait/stop' palm at shoulder height, not a hand rising toward Kenta's. Face reads surprised-worried (knitted brows, small 'o' mouth, no smile, no sparkle) rather than sparkling happy surprise. Headband present, wristband on raised wrist; uniform correct."
    },
    "KENTA": {
     "action_ok": false,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Standing on the left with a big grin, pencil behind the visible (right) ear, bandage hatch marks on the cheek, tie, shorts, knee socks. Instead of holding out an open right hand palm up, he clasps Kota's hand in a handshake with his LEFT hand (the arm on his shirt-pocket side, toward the picture's right). Bandage is on his right cheek, not the left; the pencil sits low behind the ear and pokes out toward the neck like a stick through the head."
+    "note": "A boy stands in Kenta's place in front of the hoop pole, mid-stride, grinning, hand held out palm up near the centre: role and emotion carried. But he is not recognisable as Kenta (Kota's crest hair and a wristband, see signature misuse), the offered hand is his LEFT, not his right, and there are no dust puffs. Uniform with striped tie, knee socks and sneakers fits."
    },
    "AIKO": {
-    "action_ok": true,
+    "action_ok": false,
     "emotion_ok": true,
-    "outfit_ok": true,
-    "prop_ok": true,
-    "note": "Seated on the right of the same bench, turned toward the boys, gentle smile, ponytail with big bow, leaf clip, sailor collar, pleated skirt, knee socks, strap shoe. A small folded-paper shape under her right hand is an unrequested extra but harmless."
+    "outfit_ok": false,
+    "prop_ok": false,
+    "note": "Back view with ponytail and bow, facing the boys, right foreground: placement right. But she is drawn almost full-length to mid-shin and fills about a third of the page, not the right fifth from the waist up. Her right arm is missing; the spiral notebook floats at her right hip with no hand (spec: held behind her back in her right hand). Outfit is a plain collared shirt and skirt, not the sailor-collar blouse; she wears a wristband (Kota's). Relaxed posture reads calm, acceptable for 'content'."
    }
   },
   "props": {
    "basketball": 1,
+   "notebook": 1,
    "bench": 1,
-   "hoop": 1
+   "hoop": 1,
+   "sun": 1
   },
   "hands": {
-   "visible": 6,
-   "wrong": 1,
-   "note": "Kenta's handshake hand is his left hand meeting Kota's right hand (a handshake should be two right hands; the spec asked for his open right hand). Fingers inside the clasp cannot be counted. Kota's left hand on the ball is a black-gloved shape with a few fingertips; Aiko's hands read fine."
+   "visible": 5,
+   "wrong": 0,
+   "note": "Kenta's offered hand and Kota's two hands have thumb + 4 fingers; Aiko's one visible hand is loosely curled but plausible; Kenta's lower hand is a mitten-simple half-fist (not counted as wrong). Aiko's second hand is absent entirely (recorded as a limb error)."
   },
   "limb_errors": [
-   "Aiko: two shins drawn down from her knees merge into one single strap shoe - her second foot is missing",
-   "Kenta reaches with his left arm into a handshake with Kota's right hand (wrong-side hand)"
+   "Aiko: right arm missing below the sleeve; nothing between the sleeve and the floating notebook",
+   "Aiko: spiral notebook floats against her right hip/skirt with no hand, arm or strap holding it",
+   "Kenta: back foot/sneaker twisted so the sole faces sideways and the toe points up, reading as a rotated ankle"
   ],
   "text_marks": [],
   "setting_ok": true,
-  "story_match": true
+  "story_match": false
  },
  "human_reality": [
   {
    "id": "H1",
-   "item": "proportions fit the age",
+   "item": "proportions fit the age and approved sheets",
    "result": "pass",
-   "note": "Kenta about 4 heads tall from skull to feet; seated children consistent with 7-8 year olds."
+   "note": "Boys about 3.5-4 heads, close to the approved Kota sheet; Aiko cropped and unmeasurable but not obviously off."
   },
   {
    "id": "H2",
    "item": "relative heights",
-   "result": "pass",
-   "note": "Spec fact 'the standing boy is higher than the two seated children' holds. Kota reads smaller than Kenta and Aiko as the sheets say."
+   "result": "fail",
+   "note": "Spec reality: Kota's feet dangle above the ground as on page 9 (small boy on a big bench). Here both his sneakers are planted flat on the ground, contradicting page 9 and the story's 'too small' point. Standing Kenta's head is higher than seated Kota's: correct."
   },
   {
    "id": "H3",
-   "item": "joints bend the right way / correct-side hands",
+   "item": "joints bend correctly / hands on correct sides",
    "result": "fail",
-   "note": "Joints bend naturally, but Kenta offers his left hand into the handshake (wrong side)."
+   "note": "Aiko's right arm is missing; Kenta's back ankle is twisted; Kenta offers his left hand instead of the right-hand handshake the spec asks for."
   },
   {
    "id": "H4",
    "item": "contact is real",
    "result": "fail",
-   "note": "Handshake is left hand to right hand, not two right hands, and not the spec's open palm-up hand. Aiko's two legs end in a single shoe (one foot missing). Seating and ball on lap are fine."
+   "note": "Aiko's notebook floats at her hip with no hand. Kota's ball on lap with his left hand on top and his seat on the bench are fine."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "Kenta stands with feet planted apart; seated children rest on the bench."
+   "note": "Kenta clearly mid-stride; Kota stable on the bench; Aiko upright."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "pass",
-   "note": "Ball is about 0.65 of Kota's oversized anime head - a little small but believable in this big-head style; hoop rim is well above the children in the background."
+   "note": "Ball about one head wide; rim well above the children (somewhat low but plausible with depth); bench fits."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "pass",
-   "note": "Net hangs down, ponytail and ties hang naturally; nothing in motion."
+   "note": "Net and ties hang down. The huge semicircle is the low sun on the horizon (spec), but drawn very large and plain so it reads as an unexplained dome; not a physics error."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
-   "result": "fail",
-   "note": "Spec fact 'Kota's eyes look at Kenta's face' fails: Kota looks out at the viewer while shaking Kenta's hand. Kenta and Aiko look at Kota correctly."
+   "result": "pass",
+   "note": "Kenta looks at Kota; Kota looks up toward Kenta's side; Aiko faces the boys."
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
    "result": "pass",
-   "note": "Kenta grins and leans in; Kota surprised with open mouth; Aiko calm smile."
+   "note": "Kenta energetic and smiling with open gesture; Kota surprised with raised hand (worried more than sparkling, recorded under roles); Aiko neutral-relaxed from behind."
   },
   {
    "id": "H10",
-   "item": "behaviour and clothing fit place",
+   "item": "behaviour and clothing fit the place",
    "result": "pass",
-   "note": "School uniforms on a court-side bench after school; shoes on feet. The pencil poking toward Kenta's neck is odd but not a behaviour or clothing problem."
+   "note": "School uniforms at a school court after school, shoes on; plausible."
   },
   {
    "id": "H11",
-   "item": "group looks like a real group",
-   "result": "pass",
-   "note": "Three clearly different silhouettes: swept spikes, crown spikes with headband, long ponytail with bow; boy and girl uniforms differ; Kota visibly smaller."
+   "item": "group looks real / varied",
+   "result": "fail",
+   "note": "The two boys share the same tall crest of sharp spikes and wristbands; only the headband differs. Law 4 clone."
   },
   {
    "id": "H12",
    "item": "safe and gentle",
    "result": "pass",
-   "note": "Friendly, modest, nothing frightening."
+   "note": "Nothing unsafe or frightening; modest clothing."
   }
  ],
  "variety": {
-  "camera": "full shot, eye-level (spec asked for full shot, low angle); previous page scene 9 is a medium eye-level shot of two seated children",
+  "camera": "full shot, over-the-shoulder from behind Aiko, eye level",
   "same_as_previous_page": false,
-  "distinct_silhouettes": true
+  "distinct_silhouettes": false
  },
  "creativity": {
   "survived": false,
-  "note": "The idea line needs Kenta's OPEN hand at the exact centre of the page reaching across the gap. The picture shows a closed handshake about 38% from the left edge, so the reaching-across-the-gap moment and its centre placement are both lost; the low angle is also missing."
+  "note": "Half survived: an open hand sits near the centre with a gap to Kota's raised hand, and the over-shoulder framing is there. But Aiko's notebook is not held behind her back (it floats at her hip, arm missing), so the 'kind plan that worked' half is lost, and Kota's upright stop-palm reads as 'wait' rather than a hand rising to meet Kenta's."
  },
  "lineart": {
   "width_px": 2100,
   "height_px": 2625,
   "dpi": 300,
-  "ink_coverage": 0.13,
-  "solid_black_in2": 0.2,
+  "ink_coverage": 0.107,
+  "solid_black_in2": 0.08,
   "grey": 0.0,
-  "regions": 101,
-  "tiny_regions": 157,
-  "line_px": 11.2,
-  "line_pt": 2.69
+  "regions": 68,
+  "tiny_regions": 176,
+  "line_px": 12.0,
+  "line_pt": 2.88
  },
  "code_fixable": [],
  "lesson": {
-  "learned": "Asking for 'holds out his open right hand to him' made the model draw the most common gesture it knows between two boys - a finished handshake - and because Kenta stands on the left facing right it used the arm nearest the other boy, which is his LEFT hand; the same hand-to-hand pull turned Kota's eyes to the viewer and the side-on seated girl lost a foot.",
-  "apply": "For an offered-hand page, describe the gap and the palm instead of the gesture word ('Kenta's right arm stretches forward, palm up, fingers open, his hand stops in empty air above the ball; Kota's two hands stay on the ball'), place the standing child where his right arm is the near arm (Kenta on the RIGHT of a seated Kota) or composite the arm as a layer, write 'Kota tilts his head back and looks up at Kenta's face', and seat the girl more frontally with 'two feet, two shoes side by side on the ground'.",
-  "detect": "Zoom the meeting point of the two characters and ask whether the hands touch (handshake) or one open hand floats free; trace the reaching arm back to its shoulder and the shirt pocket to tell left from right; check that the reacting child's pupils point at the other child's face; count shoes for every seated child.",
-  "when": "Any page with an offer, give, help-up or handshake between two characters (book 2 scene 10, team invitations, sportsmanship pages), any page where gaze carries the story, and any seated child drawn three-quarter side-on with knees together."
+  "learned": "Naming Kota's 'tall crest of spiky hair' in the same prompt as 'Kenta's swept-back spiky hair' made klein give the more vivid tall crest (and Kota's wristband) to both boys, and asking for a notebook 'behind her back in her right hand' on a back-view figure made the model drop that arm and paste the notebook at her hip, because a hand hidden behind a back view has no visible anatomy to anchor it.",
+  "apply": "On pages where Kota and Kenta both show their faces, use the composite route (draw Kenta in a separate layer from his own reference, with no mention of spikes or crest in his layer prompt; describe his hair as 'hair combed back flat in a few soft points') and put any held prop of a back-view figure in a hand that hangs in plain view at her side ('a small notebook in her right hand hanging at her side'), never behind her back; repeat 'Kota's feet dangle above the ground' as the first fact of Kota's sentence.",
+  "detect": "Compare every boy's hair silhouette against the Kota sheet crest in a zoomed crop: if two figures have the tall upright spike crown it is a clone (law 4); count arms per figure in back views and trace each held prop to a hand, because a prop with no hand line touching it is a floating object; check that Kota's sneaker soles are above the ground line on bench pages.",
+  "when": "Every book-2 page where Kota and Kenta appear together with faces visible (scenes 10 onward), every back-view figure asked to hold something, and every bench page where Kota's small size is part of the story (pages 9, 10 and similar)."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "limb error: Aiko: two shins drawn down from her knees merge into one single strap shoe - her second foot is missing",
-   "limb error: Kenta reaches with his left arm into a handshake with Kota's right hand (wrong-side hand)",
-   "KOTA: wrong action (Seated in the middle with the ball on his lap and a surprised open mouth; white headband and crown of spikes make him recognisable. But he looks straight out at the viewer, not up at Kenta's face (spec reality fact), and he is already shaking hands instead of being offered a hand.)",
-   "KENTA: wrong action (Standing on the left with a big grin, pencil behind the visible (right) ear, bandage hatch marks on the cheek, tie, shorts, knee socks. Instead of holding out an open right hand palm up, he clasps Kota's hand in a handshake with his LEFT hand (the arm on his shirt-pocket side, toward the picture's right). Bandage is on his right cheek, not the left; the pencil sits low behind the ear and pokes out toward the neck like a stick through the head.)",
-   "1 hand(s) with a wrong finger count (Kenta's handshake hand is his left hand meeting Kota's right hand (a handshake should be two right hands; the spec asked for his open right hand). Fingers inside the clasp cannot be counted. Kota's left hand on the ball is a black-gloved shape with a few fingertips; Aiko's hands read fine.)",
-   "real-life check H3 failed: Joints bend naturally, but Kenta offers his left hand into the handshake (wrong side).",
-   "real-life check H4 failed: Handshake is left hand to right hand, not two right hands, and not the spec's open palm-up hand. Aiko's two legs end in a single shoe (one foot missing). Seating and ball on lap are fine.",
-   "real-life check H8 failed: Spec fact 'Kota's eyes look at Kenta's face' fails: Kota looks out at the viewer while shaking Kenta's hand. Kenta and Aiko look at Kota correctly.",
+   "KENTA is missing",
+   "look-alike people: left standing boy (in Kenta's role) and seated Kota: same tall upright crest of sharp spikes, same uniform and face style, same wristband; only Kota's headband tells them apart. The left boy is a Kota copy without the headband, not Kenta (Kenta's swept-back five-point hair is absent)",
+   "signature feature on the wrong person: Kota's tall upswept spiky crest drawn on the boy in Kenta's role",
+   "signature feature on the wrong person: Kota's wristband drawn on the outstretched wrist of the boy in Kenta's role",
+   "signature feature on the wrong person: Kota's wristband drawn on Aiko's visible (left) wrist",
+   "limb error: Aiko: right arm missing below the sleeve; nothing between the sleeve and the floating notebook",
+   "limb error: Aiko: spiral notebook floats against her right hip/skirt with no hand, arm or strap holding it",
+   "limb error: Kenta: back foot/sneaker twisted so the sole faces sideways and the toe points up, reading as a rotated ankle",
+   "KOTA: wrong action (Seated alone on the bench with the ball on his lap, left hand on the ball, right hand raised: correct. But both sneakers stand flat on the ground (spec: feet dangle, as on page 9), and the raised hand is an upright 'wait/stop' palm at shoulder height, not a hand rising toward Kenta's. Face reads surprised-worried (knitted brows, small 'o' mouth, no smile, no sparkle) rather than sparkling happy surprise. Headband present, wristband on raised wrist; uniform correct.)",
+   "KOTA: wrong emotion (Seated alone on the bench with the ball on his lap, left hand on the ball, right hand raised: correct. But both sneakers stand flat on the ground (spec: feet dangle, as on page 9), and the raised hand is an upright 'wait/stop' palm at shoulder height, not a hand rising toward Kenta's. Face reads surprised-worried (knitted brows, small 'o' mouth, no smile, no sparkle) rather than sparkling happy surprise. Headband present, wristband on raised wrist; uniform correct.)",
+   "KENTA: wrong action (A boy stands in Kenta's place in front of the hoop pole, mid-stride, grinning, hand held out palm up near the centre: role and emotion carried. But he is not recognisable as Kenta (Kota's crest hair and a wristband, see signature misuse), the offered hand is his LEFT, not his right, and there are no dust puffs. Uniform with striped tie, knee socks and sneakers fits.)",
+   "AIKO: wrong action (Back view with ponytail and bow, facing the boys, right foreground: placement right. But she is drawn almost full-length to mid-shin and fills about a third of the page, not the right fifth from the waist up. Her right arm is missing; the spiral notebook floats at her right hip with no hand (spec: held behind her back in her right hand). Outfit is a plain collared shirt and skirt, not the sailor-collar blouse; she wears a wristband (Kota's). Relaxed posture reads calm, acceptable for 'content'.)",
+   "AIKO: wrong outfit (Back view with ponytail and bow, facing the boys, right foreground: placement right. But she is drawn almost full-length to mid-shin and fills about a third of the page, not the right fifth from the waist up. Her right arm is missing; the spiral notebook floats at her right hip with no hand (spec: held behind her back in her right hand). Outfit is a plain collared shirt and skirt, not the sailor-collar blouse; she wears a wristband (Kota's). Relaxed posture reads calm, acceptable for 'content'.)",
+   "AIKO: wrong prop (Back view with ponytail and bow, facing the boys, right foreground: placement right. But she is drawn almost full-length to mid-shin and fills about a third of the page, not the right fifth from the waist up. Her right arm is missing; the spiral notebook floats at her right hip with no hand (spec: held behind her back in her right hand). Outfit is a plain collared shirt and skirt, not the sailor-collar blouse; she wears a wristband (Kota's). Relaxed posture reads calm, acceptable for 'content'.)",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H2 failed: Spec reality: Kota's feet dangle above the ground as on page 9 (small boy on a big bench). Here both his sneakers are planted flat on the ground, contradicting page 9 and the story's 'too small' point. Standing Kenta's head is higher than seated Kota's: correct.",
+   "real-life check H3 failed: Aiko's right arm is missing; Kenta's back ankle is twisted; Kenta offers his left hand instead of the right-hand handshake the spec asks for.",
+   "real-life check H4 failed: Aiko's notebook floats at her hip with no hand. Kota's ball on lap with his left hand on top and his seat on the bench are fine.",
+   "real-life check H11 failed: The two boys share the same tall crest of sharp spikes and wristbands; only the headband differs. Law 4 clone.",
+   "two people share a silhouette (law 4)",
    "the page's idea line is not visible (law 7)"
   ],
   "fix": [],
