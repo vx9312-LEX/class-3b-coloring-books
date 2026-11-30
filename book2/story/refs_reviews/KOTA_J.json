@@ -1,0 +1,163 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/KOTA_J.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "KOTA": {
+    "signature": "a tall upswept crest of big sharp spikes on top of his head with the sides cut short, a white sweatband across his forehead under the spikes, big eyes with a sparkle, a wristband on each wrist; small 8-year-old boy (same height as Sho); the same child as book2/story/refs/KOTA.png",
+    "action": "standing straight, full body, front view, arms away from the body, nothing in the hands",
+    "emotion": "calm friendly neutral expression",
+    "outfit": "team outfit: a plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, knee socks, sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "Independent reader who never saw the request: One boy, about 9-11, slim, slightly large anime head, standing front-on and symmetrical on plain white, no ground line. Hair: short spiky boy hair, jagged pointed bangs, one very tall central spike about a head tall above the headband with smaller spikes fanning to both sides, outline only. Head accessories: a wide plain headband above the bangs, no emblem; nothing else; both ears show. Expression: a confident, excited grin - brows angled down hard toward the centre in a determined look, large anime eyes with highlights, mouth wide open in a smile with upper teeth showing, blush hatch marks on both cheeks. Clothing: crew-neck short-sleeved T-shirt, slightly loose, with an outlined five-pointed star on the chest, double-line bands at sleeves and hem; knee-length loose shorts with waistband, centre seam and hem bands; a wristband on each wrist filled with fine stipple texture; ribbed crew socks to mid-calf; low-top laced sneakers with thick soles. Pose: feet apart, toes slightly out, arms hanging straight down a little away from the body, hands relaxed and half-curled beside the thighs. Hands: both show a clear thumb but the fingers are a vague curled bundle of about 2-3 shapes; neither hand can be counted to 5. Holding nothing. Limbs fine. Solid black: none of real size (pupils, lash lines, mouth interior mostly outlined; the stippled wristbands read mid-grey). Text: only the outlined star; no letters or numbers. Oddities: under-defined merged fingers on both hands; very tall flame-like central spike; stipple texture on the wristbands is hard to colour; arms fairly long and stiff but joints fine. Story: one boy standing alone as a front-view design sheet, grinning with determination.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "KOTA": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KOTA": {
+    "action_ok": true,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "IDENTITY: clearly the same child as refs/KOTA.png - the same tall central crest with fanned side spikes, the same wide headband over jagged bangs, the same eyes, face, blush and build, wristbands on both wrists; nothing borrowed from another character. OUTFIT: the team outfit is right - plain short-sleeved T-shirt with one big outlined five-pointed star, knee-length shorts, sneakers; collar, necktie, pocket and belt of the school uniform are gone. Small difference: ribbed crew socks to mid-calf instead of knee socks, and low-top instead of the base design's high-top sneakers (the team description only says sneakers). POSE: right - full body, front view, arms away from the body, empty hands, no props. EMOTION: wrong - hard-angled determined brows and a wide open-mouth grin with teeth showing, the same excited face as the base design, not the calm friendly neutral face the sheet asks for. WRISTBANDS: filled with fine stipple dots instead of outline-only white (reads grey, hard to colour). SOLID BLACK: none (lineart.py check: 0.00 sq in, grey 0.0000)."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 2,
+   "note": "Both hands are clearly visible (not hidden, not mitten-simple): each has a clear thumb, but the curled fingers merge into about 2-3 stroke shapes, so neither hand reads as 5 digits. Confirmed on a 3x crop of the hand area."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age",
+   "result": "pass",
+   "note": "Head-to-body ratio matches the approved base sheet refs/KOTA.png within much less than half a head (same head size and leg length); the reader's 9-11 estimate is a little old for 8 but the build is the approved house style."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "One figure alone; height next to Sho must be checked in scenes."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "Elbows and knees straight and natural; hands hang at upper-thigh level, not below mid-thigh; thumbs on the correct sides for hanging hands."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "Both soles meet the same implied floor; nothing held."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Symmetric stance, weight between both feet."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "No objects."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "Static pose; clothes hang down."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Looks straight at the viewer, right for a sheet."
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "Face and body agree (determined grin, upright stance). That it is the wrong mood for a sheet is counted once, under emotion_ok."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "Sports T-shirt, shorts, socks, laced sneakers and sweatband fit a basketball team outfit."
+  },
+  {
+   "id": "H11",
+   "item": "a group of people looks like a real group",
+   "result": "na",
+   "note": "One person only."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "Nothing unsafe; modest sports clothes."
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "Not judged: a reference sheet has no idea line."
+ },
+ "lineart": {
+  "solid_black_sq_in": 0.0,
+  "grey": 0.0,
+  "line_width_pt": 1.34,
+  "note": "line width 1.34 pt is a little under the 1.5 pt guide for ages 6-10 at this size; it scales with the final print size"
+ },
+ "code_fixable": [
+  "stipple dot texture inside both wristbands (about x248-292 y600-640 and x530-575 y600-640 on the 816x1024 image): clear the inside to white so they are outline-only"
+ ],
+ "lesson": {
+  "learned": "Redrawing Kota from his base sheet keeps identity perfectly (crest, headband, face) and the outfit swaps cleanly through words, but the base sheet's determined open-mouth grin and his description ('big determined eyes', 'wide confident grin') carry over the same way they did for Sho; and relaxed hanging hands come out as half-curled hands with 2-3 merged fingers, which is worse than a plain fist.",
+  "apply": "For the redo strip mood words from the sheet description (drop 'determined', 'wide confident grin'), state the face positively ('relaxed eyebrows, mouth closed in a small gentle smile'), whiten the mouth and brows of the seed in code if a seed is used, and ask for 'open flat hands with five separate fingers' or 'loose fists' instead of leaving the hands relaxed; write the wristbands as 'outline only, white inside'. Align the team description with what is drawn (crew socks) once approved.",
+  "detect": "Read the face before the spec: an open mouth with teeth or brows angled hard toward the centre on a sheet means not neutral; crop the hands at 3x and count digits - a thumb plus a curled bundle of fewer than 4 strokes is a wrong hand; lineart.py check reports grey 0 for stipple, so look at small bands for dot texture by eye.",
+  "when": "Every team-outfit reference sheet drawn from a base sheet with a strong expression (Kota, Sho, Daichi so far) and every sheet with hands hanging relaxed at the sides; it matters for any page where Kota must look calm or sad."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "KOTA: wrong emotion (IDENTITY: clearly the same child as refs/KOTA.png - the same tall central crest with fanned side spikes, the same wide headband over jagged bangs, the same eyes, face, blush and build, wristbands on both wrists; nothing borrowed from another character. OUTFIT: the team outfit is right - plain short-sleeved T-shirt with one big outlined five-pointed star, knee-length shorts, sneakers; collar, necktie, pocket and belt of the school uniform are gone. Small difference: ribbed crew socks to mid-calf instead of knee socks, and low-top instead of the base design's high-top sneakers (the team description only says sneakers). POSE: right - full body, front view, arms away from the body, empty hands, no props. EMOTION: wrong - hard-angled determined brows and a wide open-mouth grin with teeth showing, the same excited face as the base design, not the calm friendly neutral face the sheet asks for. WRISTBANDS: filled with fine stipple dots instead of outline-only white (reads grey, hard to colour). SOLID BLACK: none (lineart.py check: 0.00 sq in, grey 0.0000).)",
+   "2 hand(s) with a wrong finger count (Both hands are clearly visible (not hidden, not mitten-simple): each has a clear thumb, but the curled fingers merge into about 2-3 stroke shapes, so neither hand reads as 5 digits. Confirmed on a 3x crop of the hand area.)"
+  ],
+  "fix": [
+   "fix in code: stipple dot texture inside both wristbands (about x248-292 y600-640 and x530-575 y600-640 on the 816x1024 image): clear the inside to white so they are outline-only"
+  ],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

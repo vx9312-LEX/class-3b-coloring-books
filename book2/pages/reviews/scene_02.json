@@ -1,0 +1,203 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/pages/raw/scene_02.png",
+ "scene": 2,
+ "model": "FLUX.2 klein 4B (sd.cpp), v2 specs with anatomy sentence; 03 and 04 composited from layers",
+ "expected": {
+  "story_sentence": "At recess the small new boy Kota zooms past big surprised Daichi and leaps up to lay the basketball into the hoop.",
+  "named": {
+   "KOTA": {
+    "signature": "tall crest of sharp spikes, white sweatband on forehead, a wristband on each wrist; small (same height as Sho)",
+    "action": "leaps up in a layup, one knee raised, right arm stretched high, the one basketball just leaving his fingertips toward the rim far above; left arm swings down for balance",
+    "emotion": "bright, determined grin",
+    "outfit": "school uniform (white short-sleeved shirt, striped tie, shorts, high-top sneakers)",
+    "props": [
+     "basketball"
+    ]
+   },
+   "DAICHI": {
+    "signature": "tallest and broadest boy, short rounded crew cut, bandage on one knee",
+    "action": "wide guarding stance, both arms spread, open hands, twists head and shoulders round to look at Kota; both feet on the ground",
+    "emotion": "surprised, mouth open, eyebrows up",
+    "outfit": "school uniform (untucked white shirt, striped tie, shorts, sneakers)",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 2,
+   "max": 2
+  },
+  "props": {
+   "basketball": 1,
+   "hoop": 1
+  },
+  "setting": "outdoor school basketball court at recess in daylight: painted lines, one hoop with net on a tall pole at the right, low fence and school building behind, otherwise empty; low-angle wide view",
+  "idea": "a zig-zag line of small dust puffs on the ground draws the lightning path Kota took around big Daichi, whose arms are still spread to guard the spot where Kota no longer is"
+ },
+ "blind_readback": "Two boys, both in school uniform with striped ties and shorts. Left: short dark neat hair, standing wide-legged, arms spread, shouting happily, facing viewer. Right: tall spiky hair with headband, mid-jump with one hand up high and the other reaching toward the hoop pole, grinning. Basketball hoop top right, school building and fence behind. No ball drawn. Grey fills in hair and shadows. No text or logos.",
+ "observed": {
+  "people_total": 2,
+  "named_counts": {
+   "KOTA": 1,
+   "DAICHI": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KOTA": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": false,
+    "note": "Spiky crest and sweatband read as Kota, but no wristbands on either wrist. He jumps with one open empty hand up (a wave/high-five, not a layup) and the other hand reaching to the hoop pole; there is no basketball anywhere, so no layup and no 'ball leaves his fingertips'."
+   },
+   "DAICHI": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Arms spread wide and both feet on the ground, but he faces the viewer squarely and does not twist round to look at Kota; he reads as happy shouting/cheering, not surprised. Not taller or broader than Kota (about the same size), and no knee bandage. Hair is a short rounded cap with fringe, close enough to the crew-cut spec to count as Daichi."
+   }
+  },
+  "props": {
+   "basketball": 0,
+   "hoop": 1
+  },
+  "hands": {
+   "visible": 4,
+   "wrong": 0,
+   "note": "All four hands open with thumb plus four fingers at page size; Kota's hand at the pole and Daichi's right-of-page hand are a little muddy at zoom but not miscounted."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and the approved sheets",
+   "result": "pass",
+   "note": "Both boys about 3.4-3.5 heads tall, inside the house band; Kota matches his sheet's build."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "fail",
+   "note": "Spec reality: Daichi about a head taller and much broader than small Kota. Here they are the same size and build; Daichi's 'gentle giant' size is lost."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend correctly",
+   "result": "pass",
+   "note": "Elbows and knees fold naturally; hands on correct sides."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "fail",
+   "note": "Kota's left hand meets the hoop pole but the pole base stands nearer the viewer than his feet, so the touch is a depth overlap, not a believable grip. Daichi's feet do meet the ground."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Daichi stable in a wide stance; Kota clearly jumping."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "fail",
+   "note": "Rim is only about 1.25 child heights above the court (spec reality: about twice a child's height, well above Kota's stretched hand); Kota's raised hand is almost at rim level. No ball to size-check."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "fail",
+   "note": "Kota's grey oval shadow lies far right of him near the pole, not below him as the spec asks; no ball and no arc for a layup."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "Kota looks at Daichi/viewer, not at the rim or a ball; Daichi looks at the viewer, not twisted round toward Kota. The moment (a layup past Daichi) has no shared focus."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "pass",
+   "note": "Both clearly joyful; Kota's determined grin reads, though Daichi's surprise does not (recorded under roles)."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "pass",
+   "note": "School uniforms at recess on the school court, shoes on."
+  },
+  {
+   "id": "H11",
+   "item": "group looks real",
+   "result": "pass",
+   "note": "Two boys with clearly different hair silhouettes; same uniform is right for school, though their identical builds weaken it."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Nothing unsafe or frightening."
+  }
+ ],
+ "variety": {
+  "camera": "low angle, wide (looking up at the hoop)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": false,
+  "note": "There are a few dust puffs and a wavy trail between the boys, but no zig-zag lightning path around Daichi, and Daichi is not guarding an empty spot after being passed: the two simply cheer side by side. The idea line did not survive."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.131,
+  "solid_black_in2": 0.14,
+  "grey": 0.0,
+  "regions": 63,
+  "tiny_regions": 330,
+  "line_px": 8.8,
+  "line_pt": 2.11
+ },
+ "code_fixable": [
+  "Cleaned art300 version: small stray dots/blobs left in Daichi's hair after the grey hair fill was hollowed (erase in code).",
+  "Raw version: grey fills in hair and ground shadows (handled by the lineart cleanup)."
+ ],
+ "lesson": {
+  "learned": "When the prompt gives the ball only as 'the basketball just leaving his fingertips toward the rim', FLUX.2 klein drops the ball entirely and turns a layup into a jump-and-wave, because a small object in transit at the edge of a hand is the weakest token in a long two-character prompt; the same compression erased Daichi's size difference and his twisted look-back.",
+  "apply": "For action pages, name the ball as a big standalone object first and anchor it to a place in the frame (e.g. 'one large basketball, as wide as a child's head, in the air just under the rim, directly above Kota's raised right hand'), state the size gap as a number ('Daichi is a full head taller and twice as wide as Kota'), and if a second try still loses the ball, composite the ball and the two boys as separate layers like scenes 03 and 04.",
+  "detect": "Blind readers listing 'basketball: 0' or describing an empty raised hand, a shadow far from the jumper, and two children of equal size when the spec asks for a big and a small child; also measure the rim height against a child's height (should be about 2x).",
+  "when": "Every sport or play page where the story beat depends on a moving prop (shots, passes, catches) and every page that pairs a 'small hero' with a 'big' character, especially with the 4B klein model and two face-visible children."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "KOTA: wrong action (Spiky crest and sweatband read as Kota, but no wristbands on either wrist. He jumps with one open empty hand up (a wave/high-five, not a layup) and the other hand reaching to the hoop pole; there is no basketball anywhere, so no layup and no 'ball leaves his fingertips'.)",
+   "KOTA: wrong prop (Spiky crest and sweatband read as Kota, but no wristbands on either wrist. He jumps with one open empty hand up (a wave/high-five, not a layup) and the other hand reaching to the hoop pole; there is no basketball anywhere, so no layup and no 'ball leaves his fingertips'.)",
+   "DAICHI: wrong action (Arms spread wide and both feet on the ground, but he faces the viewer squarely and does not twist round to look at Kota; he reads as happy shouting/cheering, not surprised. Not taller or broader than Kota (about the same size), and no knee bandage. Hair is a short rounded cap with fringe, close enough to the crew-cut spec to count as Daichi.)",
+   "DAICHI: wrong emotion (Arms spread wide and both feet on the ground, but he faces the viewer squarely and does not twist round to look at Kota; he reads as happy shouting/cheering, not surprised. Not taller or broader than Kota (about the same size), and no knee bandage. Hair is a short rounded cap with fringe, close enough to the crew-cut spec to count as Daichi.)",
+   "basketball: 0 drawn, spec says 1",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H2 failed: Spec reality: Daichi about a head taller and much broader than small Kota. Here they are the same size and build; Daichi's 'gentle giant' size is lost.",
+   "real-life check H4 failed: Kota's left hand meets the hoop pole but the pole base stands nearer the viewer than his feet, so the touch is a depth overlap, not a believable grip. Daichi's feet do meet the ground.",
+   "real-life check H6 failed: Rim is only about 1.25 child heights above the court (spec reality: about twice a child's height, well above Kota's stretched hand); Kota's raised hand is almost at rim level. No ball to size-check.",
+   "real-life check H7 failed: Kota's grey oval shadow lies far right of him near the pole, not below him as the spec asks; no ball and no arc for a layup.",
+   "real-life check H8 failed: Kota looks at Daichi/viewer, not at the rim or a ball; Daichi looks at the viewer, not twisted round toward Kota. The moment (a layup past Daichi) has no shared focus.",
+   "the page's idea line is not visible (law 7)"
+  ],
+  "fix": [
+   "fix in code: Cleaned art300 version: small stray dots/blobs left in Daichi's hair after the grey hair fill was hollowed (erase in code).",
+   "fix in code: Raw version: grey fills in hair and ground shadows (handled by the lineart cleanup)."
+  ],
+  "incomplete": [],
+  "warnings": []
+ }
+}

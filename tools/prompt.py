@@ -40,8 +40,11 @@ def build(arg: str) -> str:
     n = int(arg)
     sc = next(s for s in story["scenes"] if s["n"] == n)
     who = "\n".join("- " + chars[k] for k in sc["chars"])
-    extra = ("Any other classmates are 8-year-old children in the same school uniforms "
-             "with simple, varied hairstyles. Each named character appears only once in the picture. No sound-effect lettering or symbols that look like writing.")
+    crowd = any(w in sc["image"].lower() for w in ("classmates", "class ", "whole class", "crowd", "families", "group of kids", "groups", "kids play"))
+    n_named = len(sc["chars"])
+    extra = (f"Exactly {n_named} named children are in the picture, each appearing once" +
+             (", plus a few other classmates who each look clearly different from every named child." if crowd else ", and nobody else.") +
+             " Every person has one head, two arms with five-fingered hands, two legs and two shoes. No lettering of any kind.")
     outfit = story.get("outfits", {}).get(sc.get("outfit", ""), "")
     if outfit:
         extra += "\n" + outfit

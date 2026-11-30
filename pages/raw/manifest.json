@@ -58,5 +58,45 @@
     "node": "3:8"
    }
   ]
+ },
+ "scene_08": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/77403fa9-cdeb-4e75-a579-dc20911aebc0.png",
+    "node": "4:3"
+   }
+  ]
+ },
+ "scene_09": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/6aa25b28-adfc-4f6d-b51f-6882fa8e07c4.png",
+    "node": "4:4"
+   }
+  ]
+ },
+ "scene_10": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/8112ffab-0ee1-42a3-8a85-d764127955df.png",
+    "node": "4:5"
+   }
+  ]
+ },
+ "scene_12": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/da2da7db-859e-4fec-b39d-6e810d3627f7.png",
+    "node": "4:6"
+   }
+  ]
+ },
+ "scene_13": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/46ad0355-48d5-4ccb-a191-3d29428d8072.png",
+    "node": "4:7"
+   }
+  ]
  }
 }

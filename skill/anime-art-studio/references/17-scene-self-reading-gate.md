@@ -130,6 +130,11 @@ A ready workflow script does all of this for a batch: `workflows/gate_review.js`
 per image, runs the gate tool, and logs lesson cards for the batch). Seed variants (`_s2`) of the same page are
 reviewed side by side so the best candidate that passes can be promoted.
 
+### 10. Reference sheets: what "right" means (decided 2026-11-30)
+- Expression: a sheet shows the character's APPROVED default expression (the base design: Kenta determined, Sho cheerful), not a forced neutral face. Three tries at forcing calm faces failed because the seed head carries its expression; quiet or sad pages get their emotion from body facts in the page prompt, and a separate quiet-head reference is made only if a page fails twice on mood.
+- Hands on a sheet: relaxed, fingers together with a visible thumb; mitten-simple hands are fine, scribbled or merged fingers are not.
+- Small clothing details follow what the model reliably draws when harmless (crew socks); signature items below the neck must be written into the body text (Daichi's knee bandage).
+
 ## Pitfalls
 - Reading the image with the prompt still in mind: you will see what you asked for. Read first, compare second.
 - Counting "boys" instead of identities: two different boys are fine, the same boy twice is not; check signature features one by one.

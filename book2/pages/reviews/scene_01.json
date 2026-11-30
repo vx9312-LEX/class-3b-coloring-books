@@ -1,0 +1,218 @@
+{
+ "image": "book2/pages/raw/scene_01.png",
+ "scene": 1,
+ "model": "FLUX.2 klein 4B (sd.cpp), v2 specs with anatomy sentence; 03 and 04 composited from layers",
+ "expected": {
+  "story_sentence": "The teacher introduces the new boy Kota, who holds a basketball and greets the class with a grin.",
+  "named": {
+   "KOTA": {
+    "signature": "tall crest of big sharp spikes, white sweatband across the forehead, wristband on each wrist (only Kota wears them)",
+    "action": "stands at the front of the class left of the teacher on the same floor line; left hand grips one basketball against his hip, right hand waves high with palm open",
+    "emotion": "confident grin",
+    "outfit": "school uniform: white short-sleeved collared shirt, striped necktie, shorts, sneakers",
+    "props": [
+     "basketball"
+    ]
+   },
+   "MS_HOSHI": {
+    "signature": "young adult teacher, long straight hair in a low side ponytail over her front shoulder, long cardigan with sleeves to the wrists",
+    "action": "stands right of Kota in three-quarter front view, right hand resting on Kota's shoulder, presenting him; other arm relaxed",
+    "emotion": "warm smile, looking down at Kota",
+    "outfit": "cardigan over a blouse, skirt",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 5,
+   "max": 5
+  },
+  "props": {
+   "basketball": 1,
+   "chalkboard": 1,
+   "desk": 3
+  },
+  "setting": "bright classroom seen from behind the last row of desks; open strip of floor between the three foreground desks and the front; white chalkboard holding only a chalk sun and a dove",
+  "idea": "we meet Kota from the class's own seats, framed by three very different heads of hair (braids, curls, buns); the chalkboard still shows the sun and dove from the first book"
+ },
+ "blind_readback": "5 people: 1 spiky-haired schoolboy with headband, tie and ball waving (face visible), 1 adult woman teacher with long ponytail and cardigan smiling (face visible), and 3 seated children seen from behind (braided-pigtail girl, two curly-haired kids who look alike). Classroom with a board showing a sun and 2 birds; 3 desks, 3 chairs; no text. Story: In a classroom, a spiky-haired boy holding a ball waves happily at the front while a smiling teacher watches and three classmates sit at their desks facing the board.",
+ "observed": {
+  "people_total": 5,
+  "named_counts": {
+   "KOTA": 1,
+   "MS_HOSHI": 1
+  },
+  "lookalike_pairs": [
+   "middle seated child (R4, curly afro) and right seated child: same round curly afro, same T-shirt, shorts, build and back-view pose; the right child should be R5 with two round hair buns but was drawn as a second curly-haired child"
+  ],
+  "signature_misuse": [],
+  "roles": {
+   "KOTA": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Identity matches (spike crest, sweatband, wristbands on both wrists, shirt and striped tie). He grins and waves (mirrored sides, acceptable). The ball sits under his arm with a simple hand cupped beneath it - vague but held. Action fails on placement: he does not stand at the front on the teacher's floor line; he stands between the desks directly behind the braided girl, his lower body hidden by her head and desk, so there is no open floor strip and he is not being presented next to the teacher. He looks out at the viewer, not at the class or teacher."
+   },
+   "MS_HOSHI": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": false,
+    "note": "Face visible, warm smile, looking left toward Kota: emotion ok. Cardigan, top and skirt ok. But she stands far from Kota on the other side of the board with no hand on his shoulder, so she does not present him; the ponytail hangs down her back, not as a side ponytail over the front shoulder. She holds an unrequested fluffy pom-pom ball in her left hand that touches the right child's hair and reads as a stray tuft of that child's afro."
+   }
+  },
+  "props": {
+   "basketball": 1,
+   "chalkboard": 1,
+   "desk": 3,
+   "pom_pom_ball_unrequested": 1
+  },
+  "hands": {
+   "visible": 6,
+   "wrong": 0,
+   "note": "Kota's waving hand shows 5 digits, correct. Kota's ball hand is a simple cupped hand under the ball (mitten-simple, not counted). Teacher's left hand around the pom-pom is partly drawn, not counted wrong. Seated children show small fists on desk edges (mitten-simple)."
+  },
+  "limb_errors": [
+   "Kota's legs and feet are completely hidden behind the braided girl and the first desk; he appears to stand inside the desk row",
+   "Teacher's right hand hidden; no feet visible for either standing figure",
+   "Small loop shape on the braided girl's head right side, next to Kota's shorts (stray mark or unclear accessory)",
+   "Knotted looped lines at the braided girl's right knee by the chair side (unidentifiable artifact)"
+  ],
+  "text_marks": [],
+  "setting_ok": false,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and approved sheets",
+   "result": "pass",
+   "note": "Children read about 3.2-3.6 heads (house chibi style); teacher about 6.5 heads from visible parts."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "fail",
+   "note": "Spec reality fact: Kota's head should reach her chest with both on the same floor line. Kota's head is about the size of the teacher's and his crown sits near her chin level while he stands nearer the camera inside the desk row; their feet are not on a shared floor line, so the scale relation is wrong/unreadable."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend correctly, hands on correct sides",
+   "result": "pass",
+   "note": "Waving arm and elbow natural, thumb on the correct side."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "fail",
+   "note": "Spec reality fact: Kota's hand really wraps the ball - here it is a vague cupped hand under the ball with the forearm over its top. No feet of standing figures touch visible floor. Teacher's hand is not on Kota's shoulder."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "na",
+   "note": "Standing figures' legs hidden; seated children stable."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Ball about one child head wide; desks slightly high but acceptable."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "Braids, ponytail and tie hang naturally."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "Kota looks out at the viewer instead of at the class or teacher; the seated class faces the board between them rather than the boy being introduced."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "pass",
+   "note": "Kota open grin and raised arm; teacher calm smile."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "fail",
+   "note": "Kota standing inside the desk row behind a seated classmate is not how a new pupil is introduced; teacher holds an unexplained pom-pom ball in class."
+  },
+  {
+   "id": "H11",
+   "item": "group looks like a real group",
+   "result": "fail",
+   "note": "Two of three seated children are near copies (same curly afro, clothes, build); the requested two-bun girl is missing."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "Friendly, modest, nothing frightening."
+  }
+ ],
+ "variety": {
+  "camera": "wide shot, slightly high back-row view toward the board",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": false
+ },
+ "creativity": {
+  "survived": false,
+  "note": "The back-row view and the chalk sun plus dove(s) survived (two doves instead of one), but the core idea - three very different heads of hair (braids, curls, buns) framing Kota - is lost: two seated heads are the same curly afro, and Kota is not framed between them at the front but standing among the desks."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.114,
+  "solid_black_in2": 0.0,
+  "grey": 0.0,
+  "regions": 73,
+  "tiny_regions": 99,
+  "line_px": 11.2,
+  "line_pt": 2.69
+ },
+ "code_fixable": [
+  "erase the small stray loop on the braided girl's head and the knotted loops at her right knee",
+  "erase the pom-pom ball in the teacher's hand (small object, but it overlaps the child's hair, so a clean erase may need care)"
+ ],
+ "lesson": {
+  "learned": "Putting three back-view extras in the foreground and the two named characters behind them made the model fill the depth between them wrongly: Kota was dropped into the desk row behind the first girl (hiding his legs and breaking the shared floor line with the teacher), and the third extra was copied from the second (curly afro twice instead of buns) because neighbouring back-view heads described in one list tend to merge into the nearest look.",
+  "apply": "For classroom-introduction pages generate the front pair (Kota plus Ms. Hoshi touching his shoulder, full bodies, feet on one floor line) as one layer and the three seated back views as a separate layer with each hairstyle given its own position and a contrasting silhouette word (\"two tall round buns like mouse ears\"), then composite with the desk row clearly lower than the standing pair's feet; drop the open-floor strip into the layout instead of hoping the prompt creates it.",
+  "detect": "Check that both standing characters' feet are visible on the same floor line above the desk tops, that the teacher's hand touches Kota, and compare the three seated head silhouettes side by side at zoom; any two round outlines of the same size are a lookalike pair, and any object in a hand not listed in the spec (like this pom-pom) is an invented prop.",
+  "when": "Any wide page with seated back-view extras in the foreground and named standing characters behind them (classroom, assembly, audience, bench scenes), especially with FLUX.2 klein 4B where more than four people in one prompt reliably produces merged looks and depth errors."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "look-alike people: middle seated child (R4, curly afro) and right seated child: same round curly afro, same T-shirt, shorts, build and back-view pose; the right child should be R5 with two round hair buns but was drawn as a second curly-haired child",
+   "limb error: Kota's legs and feet are completely hidden behind the braided girl and the first desk; he appears to stand inside the desk row",
+   "limb error: Teacher's right hand hidden; no feet visible for either standing figure",
+   "limb error: Small loop shape on the braided girl's head right side, next to Kota's shorts (stray mark or unclear accessory)",
+   "limb error: Knotted looped lines at the braided girl's right knee by the chair side (unidentifiable artifact)",
+   "KOTA: wrong action (Identity matches (spike crest, sweatband, wristbands on both wrists, shirt and striped tie). He grins and waves (mirrored sides, acceptable). The ball sits under his arm with a simple hand cupped beneath it - vague but held. Action fails on placement: he does not stand at the front on the teacher's floor line; he stands between the desks directly behind the braided girl, his lower body hidden by her head and desk, so there is no open floor strip and he is not being presented next to the teacher. He looks out at the viewer, not at the class or teacher.)",
+   "MS_HOSHI: wrong action (Face visible, warm smile, looking left toward Kota: emotion ok. Cardigan, top and skirt ok. But she stands far from Kota on the other side of the board with no hand on his shoulder, so she does not present him; the ponytail hangs down her back, not as a side ponytail over the front shoulder. She holds an unrequested fluffy pom-pom ball in her left hand that touches the right child's hair and reads as a stray tuft of that child's afro.)",
+   "MS_HOSHI: wrong prop (Face visible, warm smile, looking left toward Kota: emotion ok. Cardigan, top and skirt ok. But she stands far from Kota on the other side of the board with no hand on his shoulder, so she does not present him; the ponytail hangs down her back, not as a side ponytail over the front shoulder. She holds an unrequested fluffy pom-pom ball in her left hand that touches the right child's hair and reads as a stray tuft of that child's afro.)",
+   "wrong setting",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H2 failed: Spec reality fact: Kota's head should reach her chest with both on the same floor line. Kota's head is about the size of the teacher's and his crown sits near her chin level while he stands nearer the camera inside the desk row; their feet are not on a shared floor line, so the scale relation is wrong/unreadable.",
+   "real-life check H4 failed: Spec reality fact: Kota's hand really wraps the ball - here it is a vague cupped hand under the ball with the forearm over its top. No feet of standing figures touch visible floor. Teacher's hand is not on Kota's shoulder.",
+   "real-life check H8 failed: Kota looks out at the viewer instead of at the class or teacher; the seated class faces the board between them rather than the boy being introduced.",
+   "real-life check H10 failed: Kota standing inside the desk row behind a seated classmate is not how a new pupil is introduced; teacher holds an unexplained pom-pom ball in class.",
+   "real-life check H11 failed: Two of three seated children are near copies (same curly afro, clothes, build); the requested two-bun girl is missing.",
+   "two people share a silhouette (law 4)",
+   "the page's idea line is not visible (law 7)"
+  ],
+  "fix": [
+   "fix in code: erase the small stray loop on the braided girl's head and the knotted loops at her right knee",
+   "fix in code: erase the pom-pom ball in the teacher's hand (small object, but it overlaps the child's hair, so a clean erase may need care)"
+  ],
+  "incomplete": [],
+  "warnings": []
+ }
+}

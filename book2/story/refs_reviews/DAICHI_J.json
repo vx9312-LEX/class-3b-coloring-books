@@ -5,8 +5,8 @@
   "story_sentence": "one child standing alone as a design sheet",
   "named": {
    "DAICHI": {
-    "signature": "the tallest and broadest kid in class (stocky, chubby build); short thick hair with chunky rounded tufts falling forward over his forehead (on the approved base sheet: a messy spiky crown with a scalloped fringe of rounded locks); round friendly face; a bandage on one knee",
-    "action": "standing straight, front view, full body, arms slightly away from the body, both wrists and both knees visible, nothing in the hands",
+    "signature": "the tallest and broadest kid in class (stocky, chubby build); short thick hair with chunky tufts falling forward over his forehead (on the base sheet: a messy spiky crown with a scalloped fringe of rounded locks); round friendly face with thick brows; a bandage on one knee",
+    "action": "standing straight, front view, full body, arms away from the body, nothing in the hands",
     "emotion": "calm friendly neutral expression",
     "outfit": "a plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, knee socks, sneakers",
     "props": []
@@ -20,31 +20,35 @@
   "setting": "blank white background",
   "idea": ""
  },
- "blind_readback": "One person. A stocky, chubby young boy (reads as roughly 5 to 8 years old, chibi proportions about three heads tall, almost no visible neck) stands alone, full body from hair to shoes, upright and facing the viewer, feet about shoulder-width apart with the toes turned out, both arms hanging straight down at the sides and ending in loose closed fists at hip level; a static, symmetric stance with nothing in motion. HAIR: short, messy and spiky, drawn as outline only (white inside): about five large jagged spikes on the crown and a fringe of about five rounded scalloped locks ending above the eyebrows; a jagged zigzag tuft in front of the viewer's-left ear whose inner edge is thin, ragged and stair-stepped; a smooth side lock on the viewer's right with a small black shadow wedge at the temple; both ears exposed. HEAD ACCESSORIES: none (no hat, headband, clip, glasses, face bandage, nothing behind the ears). FACE: round with a wide jaw and full cheeks, thick eyebrows drawn as hollow outlined crescents slanting slightly down toward the nose, large anime eyes with open white irises and two round highlights, small c-shaped nose, four short blush strokes on each cheek, wide open mouth showing a band of upper teeth and a tongue curve. EXPRESSION: big open-mouthed happy grin, cheerful, energetic and confident; the brows angled slightly inward give a bold, determined look; eyes look straight ahead. CLOTHING: short-sleeved crew-neck T-shirt with a double-line ringer collar, a band cuff on each sleeve, a plain untucked hem and one large hollow five-pointed star outline centred on the chest; a narrow double-line strap-like band runs down from each shoulder and tapers to nothing at the armpit (reads as backpack straps or armhole-seam piping; no bag is visible); plain above-the-knee shorts with a fly placket, crease lines and a slanted pocket slit at each hip; plain crew socks to mid-shin; low-top lace-up sneakers with rounded toe caps and no logo; one adhesive bandage (pad plus four dots) on the knee of the viewer's-left leg just under the shorts hem. HANDS: two visible, both closed mitten-like fists, fingers not separately countable, no extra digits; the two fists differ in knuckle detail (about 3 and about 4 digit shapes discernible); a tiny dark sliver in each thumb gap. HOLDING: nothing. LIMBS: fine. SOLID BLACK: a small solid black blob (about 15 x 15 px) on the viewer's-right side of the neck where chin, neck and collar meet; a very thick black crescent under the chin merging into the collar; a small black wedge at the viewer's-right temple; tiny filled slivers in the thumb gaps and in one mouth corner; thickened black line junctions where the arms meet the shirt; no large black fills (hair, brows, irises, shirt, shorts and shoes are open white). TEXT OR SYMBOLS: the hollow star on the chest and four small dots on the bandage; no letters, numbers, signature, watermark or logo. BACKGROUND: blank white with no scenery, ground line, cast shadow or border (very faint off-white blotches that show only when the contrast is stretched); the figure is centred with wide side margins and about 22 px clear at the top and bottom. ODDITIES: ragged stair-stepped edges that look like traces of erased black fills (the hairline notch at the viewer's-left temple, the inside of both hollow eyebrows, the lower inner edge of both irises); a messy neck area (a jagged white wedge cut into the thick under-chin line on the viewer's left with a stray short tick below it, the small black blob on the right, the head sitting almost directly on the collar); a thin jagged white sliver cut into the black line between the viewer's-right arm and the shirt side just below the sleeve cuff. (The reader's report reached the judge cut off in the middle of the oddities list and contained no story sentence.)",
+ "blind_readback": "One stocky boy, about 10, stands facing front in black-and-white line art. He has spiky messy hair (several pointed tufts on top, jagged bangs in about 5-6 points, both ears showing), nothing on his head, a round full face, large dark eyes with highlights, thick slightly angled determined brows and a gentle closed-mouth smile with hatch blush on both cheeks. He wears a loose short-sleeve crew-neck T-shirt with a large plain five-point star outline on the chest, knee-length shorts with a waistband, fly line and a side seam, and a small tick or check-like mark near the lower hem on the viewer's right that could read as a swoosh logo or a letter L; ribbed crew socks to mid-shin; low-top laced sneakers. Arms hang relaxed at his sides, hands empty and loosely curled, about 5 digits each but drawn small and vague. Solid black: pupils, a dark solid band at both knees just under the shorts openings, a small dark fill inside the neckline. Background plain white, no ground line. Oddities: the logo-like tick on the shorts, the heavy black knee bands, small vague hands, big chibi-leaning head. (Independent reader report, condensed; the judge confirmed it on zoomed crops: the left fist's fingertips are a ragged jagged cluster, the right fist is a cleaner mitten curl; no bandage anywhere on either knee.)",
  "observed": {
   "people_total": 1,
   "named_counts": {
    "DAICHI": 1
   },
   "lookalike_pairs": [],
-  "signature_misuse": [],
+  "signature_misuse": [
+   "DAICHI's signature knee bandage is missing: neither knee shows a bandage (the base sheet has it on the viewer's-left knee and the description lists it)"
+  ],
   "roles": {
    "DAICHI": {
     "action_ok": true,
-    "emotion_ok": false,
+    "emotion_ok": true,
     "outfit_ok": false,
     "prop_ok": true,
-    "note": "Same child as the base sheet: head and legs are pixel-for-pixel the base (0.6% and 0.5% of pixels differ), knee bandage on the same knee. EMOTION is wrong for a design sheet: a big open-mouthed laughing grin (teeth band and tongue showing, brows angled inward) carried over from the base thumbs-up sheet - friendly, but not the calm neutral face that was asked for; story pages 7 and 14 need him frowning gently and concentrating in this outfit. OUTFIT is only partly right: the team T-shirt is correct (short sleeves, one big hollow five-pointed star on the chest) and so are the sneakers, and the shorts end just above the knee, but the socks are short crew socks ending about one third of the way up the shin, not the knee socks of the description (the legs were carried over unchanged from the school sheet). ACTION ok: stands straight, front view, arms hang down against the sides of the shirt (not clearly held away) with empty closed fists; both wrists, both knees and the knee bandage are visible. PROPS ok: nothing held and no bag; the double-line band at each armhole reads as jersey seam piping but could be mistaken for bag straps"
+    "note": "Clearly the same child as the base sheet: same spiky crown with a scalloped fringe, same round chubby face, thick determined brows, large highlighted eyes, blush hatching, stocky build; the solid black temple tuft of the base is gone (good for colouring). EMOTION ok: calm closed-mouth friendly smile (fixes the open-mouth grin of the previous attempt). ACTION ok: full body, front view, straight symmetric stance, arms hang with a small gap from the body, hands empty. OUTFIT only partly right: team T-shirt correct (short sleeves, one big hollow five-pointed star), shorts reach the knee, sneakers correct, but the socks are ribbed crew socks ending at mid-shin, not knee socks; and the knee bandage (signature) was dropped. PROPS ok: nothing held."
    }
   },
   "props": {},
   "hands": {
    "visible": 2,
    "wrong": 0,
-   "note": "both hands are empty closed mitten-like fists at hip level; the fingers are not drawn separately, so no finger count is possible and none is counted as wrong; the two fists differ a little in knuckle marks and a tiny filled sliver sits in each thumb gap"
+   "note": "both hands are loosely curled near-mitten fists, fingers not separately countable so not counted as wrong; the viewer's-left fist ends in a ragged jagged cluster of small fingertip strokes that looks messy at print size; the right fist is a cleaner curl with a thumb"
   },
   "limb_errors": [],
-  "text_marks": [],
+  "text_marks": [
+   "small tick / check-like mark near the lower hem of the shorts on the viewer's right (about x520-540, y745-757) that reads as a swoosh logo or a letter L"
+  ],
   "setting_ok": true,
   "story_match": true
  },
@@ -53,25 +57,25 @@
    "id": "H1",
    "item": "proportions fit the age",
    "result": "pass",
-   "note": "About 3.3 heads tall (skull top near y65, chin y350, soles y1000; 3.0 if the hair spikes are counted). That is below the written 4-5.5 guide, but it is identical to the approved base sheet and close to the approved KOTA sheet (about 3.4 measured the same way), so it fits this book's drawn style; he reads as a stocky child of 5 to 8. Watch on pages: with this big head he must still be drawn as the tallest child."
+   "note": "about 3.2 heads with hair (3.5 from skull top), inside the house style band and matching the base sheet; stocky build as designed"
   },
   {
    "id": "H2",
    "item": "relative heights match the sheets and life",
    "result": "na",
-   "note": "single figure, nothing to compare with; on pages he has to be the tallest and broadest child"
+   "note": "single figure"
   },
   {
    "id": "H3",
    "item": "joints bend the right way, hands on the correct sides",
    "result": "pass",
-   "note": "arms hang straight with the fists at hip level (not below mid-thigh), knees and feet point forward and slightly outward, the thumb of each fist is on the body side"
+   "note": "arms hang straight, hands at upper-thigh level, thumbs toward the body, knees and feet forward and slightly out"
   },
   {
    "id": "H4",
    "item": "contact is real",
    "result": "pass",
-   "note": "both shoes rest flat on the same base level; the hands hold nothing"
+   "note": "both soles on one base level; hands hold nothing"
   },
   {
    "id": "H5",
@@ -89,25 +93,25 @@
    "id": "H7",
    "item": "physics",
    "result": "na",
-   "note": "static figure, nothing moving"
+   "note": "static figure"
   },
   {
    "id": "H8",
    "item": "gaze and attention",
    "result": "pass",
-   "note": "eyes look straight at the viewer, which is right for a design sheet"
+   "note": "looks straight at the viewer, right for a design sheet"
   },
   {
    "id": "H9",
    "item": "emotion reads in face and body",
    "result": "pass",
-   "note": "a happy child standing still is believable; that the face is much livelier than the calm face a design sheet needs is recorded under roles (emotion), not here"
+   "note": "calm friendly smile with a relaxed upright body"
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit the place and time",
    "result": "pass",
-   "note": "T-shirt, shorts, socks and sneakers are believable sports clothes for a child and the shoes are on the feet; the sock length differing from the description is an outfit-spec issue recorded under roles"
+   "note": "believable children's sports clothes, shoes on feet; sock length vs spec recorded under roles"
   },
   {
    "id": "H11",
@@ -119,7 +123,7 @@
    "id": "H12",
    "item": "safe and gentle for children",
    "result": "pass",
-   "note": "modest clothing, friendly face, nothing dangerous; the knee bandage is an everyday detail"
+   "note": "modest clothing, friendly face, nothing dangerous"
   }
  ],
  "variety": {
@@ -133,26 +137,27 @@
  },
  "lineart": {},
  "code_fixable": [
-  "solid black blob on the right side of the neck where chin and collar meet (about 21 x 23 px at x460-481, y345-368) -> paint it white and keep only the thin lines",
-  "jagged white notch and a stray tick in the under-chin line on the left side of the neck (about x364-419, y350-370) -> close the line smoothly and erase the tick",
-  "small solid black wedge under the fringe at the right temple (about x491-508, y148-168) and the tiny filled slivers in the thumb gap of each fist -> open them to white (outline only)"
+  "solid black wedges under both shorts openings at the knees (about x305-370 and x450-515, y770-800) -> lineart.py hollow, keep only the outline",
+  "logo-like tick mark on the shorts hem at the viewer's right (about x520-540, y745-757) -> erase to white",
+  "small dark fill inside the neckline under the chin -> open to white"
  ],
  "lesson": {
-  "learned": "When an outfit-variant sheet is made by editing the whole base sheet, only the part the text clearly replaces is redrawn: the shirt became the star T-shirt and the thumbs-up arm came down, but the head and the legs stayed pixel-for-pixel the base (0.6% and 0.5% of pixels differ against 16% in the torso), so the open-mouthed laughing grin and the short socks survived although the request said calm neutral face and knee socks.",
-  "apply": "For a variant sheet, seed only what must stay the same: a head crop taken from a base whose face is already calm (mouth closed in a small smile, relaxed brows), and let the whole body be drawn new from the text; if the base face is a big grin, first make and approve one neutral-face head of the same child, and write the socks in the leg clause ('knee socks up to just below both knees, the knee bandage visible above the sock').",
-  "detect": "Put the base sheet and the new sheet side by side and count the changed pixels per region (head, torso, legs): a region with under 1% change was copied, so every word of the request about that region is unmet; then tick each word of the outfit and pose text against the picture one by one (open mouth with teeth and tongue = not neutral; sock line one third up the shin = not knee socks).",
-  "when": "Every outfit or pose variant of a reference sheet made by image editing from an existing sheet (the team T-shirt sheets now, any later gym, winter or costume sheet), above all when the base sheet has a strong expression, a gesture or a prop, because whatever stays in the seed reappears on every page that uses the sheet."
+  "learned": "Seeding the variant from a calm head and redrawing the body from text fixed the two faults of the first attempt (open-mouth grin, copied legs), but the knee bandage lived only in the copied legs of the base, so when the legs were drawn fresh the signature vanished; and 'knee socks' still came out as crew socks because the model's default for sports socks is mid-shin.",
+  "apply": "When only the head is seeded, write every signature item below the neck into the body clause as a concrete visible object with its place: 'a white adhesive bandage across the left knee, visible between the shorts hem and the sock top' and 'tall socks pulled up to just below both kneecaps'; also add 'no logos or marks on clothing' and 'no black shading under the shorts'.",
+  "detect": "Tick each signature item of the description against the picture region by region, not just the face: zoom both knees for the bandage; measure the sock top against the knee line (sock top at mid-shin = crew socks); zoom hems and chests for tick or swoosh marks; run lineart.py check (it reported 0.00 sq in here) and still look at closed dark wedges at hems.",
+  "when": "Every outfit variant sheet made from a head-only seed (all the _J team sheets, any later gym or winter sheets) and any character whose signature item sits on the body (bandage, wristband, knee pad, watch) rather than on the head."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "DAICHI: wrong emotion (Same child as the base sheet: head and legs are pixel-for-pixel the base (0.6% and 0.5% of pixels differ), knee bandage on the same knee. EMOTION is wrong for a design sheet: a big open-mouthed laughing grin (teeth band and tongue showing, brows angled inward) carried over from the base thumbs-up sheet - friendly, but not the calm neutral face that was asked for; story pages 7 and 14 need him frowning gently and concentrating in this outfit. OUTFIT is only partly right: the team T-shirt is correct (short sleeves, one big hollow five-pointed star on the chest) and so are the sneakers, and the shorts end just above the knee, but the socks are short crew socks ending about one third of the way up the shin, not the knee socks of the description (the legs were carried over unchanged from the school sheet). ACTION ok: stands straight, front view, arms hang down against the sides of the shirt (not clearly held away) with empty closed fists; both wrists, both knees and the knee bandage are visible. PROPS ok: nothing held and no bag; the double-line band at each armhole reads as jersey seam piping but could be mistaken for bag straps)",
-   "DAICHI: wrong outfit (Same child as the base sheet: head and legs are pixel-for-pixel the base (0.6% and 0.5% of pixels differ), knee bandage on the same knee. EMOTION is wrong for a design sheet: a big open-mouthed laughing grin (teeth band and tongue showing, brows angled inward) carried over from the base thumbs-up sheet - friendly, but not the calm neutral face that was asked for; story pages 7 and 14 need him frowning gently and concentrating in this outfit. OUTFIT is only partly right: the team T-shirt is correct (short sleeves, one big hollow five-pointed star on the chest) and so are the sneakers, and the shorts end just above the knee, but the socks are short crew socks ending about one third of the way up the shin, not the knee socks of the description (the legs were carried over unchanged from the school sheet). ACTION ok: stands straight, front view, arms hang down against the sides of the shirt (not clearly held away) with empty closed fists; both wrists, both knees and the knee bandage are visible. PROPS ok: nothing held and no bag; the double-line band at each armhole reads as jersey seam piping but could be mistaken for bag straps)"
+   "signature feature on the wrong person: DAICHI's signature knee bandage is missing: neither knee shows a bandage (the base sheet has it on the viewer's-left knee and the description lists it)",
+   "text or logo-like mark: small tick / check-like mark near the lower hem of the shorts on the viewer's right (about x520-540, y745-757) that reads as a swoosh logo or a letter L",
+   "DAICHI: wrong outfit (Clearly the same child as the base sheet: same spiky crown with a scalloped fringe, same round chubby face, thick determined brows, large highlighted eyes, blush hatching, stocky build; the solid black temple tuft of the base is gone (good for colouring). EMOTION ok: calm closed-mouth friendly smile (fixes the open-mouth grin of the previous attempt). ACTION ok: full body, front view, straight symmetric stance, arms hang with a small gap from the body, hands empty. OUTFIT only partly right: team T-shirt correct (short sleeves, one big hollow five-pointed star), shorts reach the knee, sneakers correct, but the socks are ribbed crew socks ending at mid-shin, not knee socks; and the knee bandage (signature) was dropped. PROPS ok: nothing held.)"
   ],
   "fix": [
-   "fix in code: solid black blob on the right side of the neck where chin and collar meet (about 21 x 23 px at x460-481, y345-368) -> paint it white and keep only the thin lines",
-   "fix in code: jagged white notch and a stray tick in the under-chin line on the left side of the neck (about x364-419, y350-370) -> close the line smoothly and erase the tick",
-   "fix in code: small solid black wedge under the fringe at the right temple (about x491-508, y148-168) and the tiny filled slivers in the thumb gap of each fist -> open them to white (outline only)"
+   "fix in code: solid black wedges under both shorts openings at the knees (about x305-370 and x450-515, y770-800) -> lineart.py hollow, keep only the outline",
+   "fix in code: logo-like tick mark on the shorts hem at the viewer's right (about x520-540, y745-757) -> erase to white",
+   "fix in code: small dark fill inside the neckline under the chin -> open to white"
   ],
   "incomplete": [],
   "warnings": [

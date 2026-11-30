@@ -1,0 +1,193 @@
+{
+ "image": "book2/pages/raw/scene_08.png",
+ "scene": 8,
+ "model": "FLUX.2 klein 4B (sd.cpp), v2 specs with anatomy sentence; 03 and 04 composited from layers",
+ "expected": {
+  "story_sentence": "Kota practices completely alone on the big empty court in the evening and feels lonely.",
+  "named": {
+   "KOTA": {
+    "signature": "tall upswept crest of three big sharp spikes, white sweatband across the forehead, wristband on each wrist; small boy",
+    "action": "at the free-throw line right of centre, bounces one basketball with his right hand, ball just below the hand in mid-bounce",
+    "emotion": "quiet, lonely, head a little lowered, shoulders low",
+    "outfit": "school uniform: white short-sleeved collared shirt, striped necktie, shorts, high-top sneakers",
+    "props": [
+     "basketball"
+    ]
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {
+   "basketball": 1,
+   "hoop": 1,
+   "bench": 1,
+   "sun": 1
+  },
+  "setting": "empty outdoor school basketball court at sunset: painted lines, one hoop on a tall pole at the right, a tall wire fence drawn as a few big open squares, big low sun (outline circle) behind the hoop, an empty wooden bench at the left",
+  "idea": "a very wide shot: Kota is small on a big empty court and his long shadow (outline only) stretches all the way across the court to the empty bench"
+ },
+ "blind_readback": "One child (spiky hair, headband, short-sleeved collared shirt with striped tie, shorts, sneakers) standing on an outdoor fenced court, frowning, holding a small ball at his hip. One hoop with a round backboard on a pole, one wooden bench, fence on two sides. No text. Notable issues: round backboard, grey filled shadows, unclear hand on ball, odd court line shapes. Story told: a spiky-haired boy in a school shirt and tie stands alone on an empty fenced court, holding a ball and frowning, as if about to practise by himself.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "KOTA": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KOTA": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": false,
+    "note": "Identity reads (spiky crest, sweatband, wristband cuff on right wrist, school shirt + striped tie + shorts + sneakers). But he stands still holding the ball against his left hip - no bounce, ball not below the hand, not in mid-air. Expression is a grumpy/determined frown with level head and normal shoulders, not quiet loneliness. Ball is about half a head wide with volleyball-like panel seams, and the holding hand is hidden/undrawn so the ball looks stuck to the hip. He stands in the middle of the painted area, not clearly at a free-throw line."
+   }
+  },
+  "props": {
+   "basketball": 1,
+   "hoop": 1,
+   "bench": 1,
+   "sun": 0
+  },
+  "hands": {
+   "visible": 1,
+   "wrong": 0,
+   "note": "Right hand (viewer's left) is a simple closed fist (mitten-simple, not counted as wrong per the count table). Left hand is hidden behind the ball - no fingers wrap it, so contact fails under H4 rather than as a digit error."
+  },
+  "limb_errors": [
+   "Left hand not drawn around the ball: forearm ends at the ball's edge, ball appears glued to the hip/wrist"
+  ],
+  "text_marks": [],
+  "setting_ok": false,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and approved sheets",
+   "result": "pass",
+   "note": "About 3.2 heads from a high angle, inside the 3.2-3.6 house band; matches the KOTA sheet build."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "na",
+   "note": "Only one person."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend correctly, hands on correct sides",
+   "result": "pass",
+   "note": "Arms hang naturally, knees straight, elbows fine."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "fail",
+   "note": "Feet meet the ground, but no hand wraps the ball; it looks stuck to the hip. Spec wanted the ball below the hand in mid-bounce."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Weight between two flat feet, standing still."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "fail",
+   "note": "Ball about half a head wide (spec: about one head) with volleyball-like seams. Backboard is a giant plain circle - the requested sunset sun merged into the backboard. Rim height roughly plausible (about 1.5-2x his height in perspective)."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "fail",
+   "note": "No bounce shown. Spec reality: low sun at the right behind the hoop, so the shadow points left toward the bench; here there is no sun, and the long shadow is a grey fill pointing down-left toward the bottom edge, away from the bench, with a raised-arm shape that does not match his lowered arms."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "Eyes look down-right at nothing; not at the ball or the hoop."
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "fail",
+   "note": "Face is a grumpy/determined frown; body neutral, head level, shoulders not dropped. Loneliness does not read."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place/time",
+   "result": "pass",
+   "note": "School uniform after school at the school court matches the spec; shoes on."
+  },
+  {
+   "id": "H11",
+   "item": "group looks like a real group",
+   "result": "na",
+   "note": "Only one person."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "Nothing unsafe or frightening."
+  }
+ ],
+ "variety": {
+  "camera": "very wide, high angle (previous page: wide, eye-level)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": false,
+  "note": "The idea was a long OUTLINE shadow stretching across the court to the empty bench. The shadow is a grey filled shape running down-left to the page bottom, away from the bench; the sunset sun is missing (turned into a round backboard), so no evening light motivates the shadow. Only the 'small boy on a big empty court' half survives. The fence is also dense vertical bars (texture field) instead of a few big open squares."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.087,
+  "solid_black_in2": 0.0,
+  "grey": 0.0,
+  "regions": 46,
+  "tiny_regions": 410,
+  "line_px": 8.0,
+  "line_pt": 1.92
+ },
+ "code_fixable": [
+  "grey filled cast shadows (boy, pole, bench) could be hollowed to outlines in code, but this does not fix the shadow direction or the REDO items"
+ ],
+ "lesson": {
+  "learned": "Placing 'a big low sun drawn as an outline circle just behind the hoop' made the 4B model fuse the sun with the backboard into one giant round backboard, because two round shapes stacked in the same spot read as one object; and a long 'shadow drawn as a thin outline' still came out as a grey fill pointing to the page bottom, because the model renders cast shadows as tone by default and does not reason about light direction.",
+  "apply": "Put the sun well away from any object (for example 'the sun half-hidden on the horizon at the far left edge, nowhere near the hoop') and name 'a flat rectangular backboard'; draw the long shadow as a code-drawn or composited outline layer instead of asking the model; for a bounce, ask for 'the ball in the air at knee height with a clear gap under his open palm-down hand'.",
+  "detect": "The blind reader's object list: if no sun is listed and the backboard is called round or huge, the sun merged; a reader or lineart check reporting grey filled shadows means the outline-shadow wording failed; a ball 'held at the hip' instead of 'in the air below the hand' means the bounce action was lost.",
+  "when": "Every sunset or evening page with a sun near a hoop or other round object, every page whose idea depends on a cast shadow, and every dribble or bounce action, especially with FLUX.2 klein 4B in very wide shots where the hero is small."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "limb error: Left hand not drawn around the ball: forearm ends at the ball's edge, ball appears glued to the hip/wrist",
+   "KOTA: wrong action (Identity reads (spiky crest, sweatband, wristband cuff on right wrist, school shirt + striped tie + shorts + sneakers). But he stands still holding the ball against his left hip - no bounce, ball not below the hand, not in mid-air. Expression is a grumpy/determined frown with level head and normal shoulders, not quiet loneliness. Ball is about half a head wide with volleyball-like panel seams, and the holding hand is hidden/undrawn so the ball looks stuck to the hip. He stands in the middle of the painted area, not clearly at a free-throw line.)",
+   "KOTA: wrong emotion (Identity reads (spiky crest, sweatband, wristband cuff on right wrist, school shirt + striped tie + shorts + sneakers). But he stands still holding the ball against his left hip - no bounce, ball not below the hand, not in mid-air. Expression is a grumpy/determined frown with level head and normal shoulders, not quiet loneliness. Ball is about half a head wide with volleyball-like panel seams, and the holding hand is hidden/undrawn so the ball looks stuck to the hip. He stands in the middle of the painted area, not clearly at a free-throw line.)",
+   "KOTA: wrong prop (Identity reads (spiky crest, sweatband, wristband cuff on right wrist, school shirt + striped tie + shorts + sneakers). But he stands still holding the ball against his left hip - no bounce, ball not below the hand, not in mid-air. Expression is a grumpy/determined frown with level head and normal shoulders, not quiet loneliness. Ball is about half a head wide with volleyball-like panel seams, and the holding hand is hidden/undrawn so the ball looks stuck to the hip. He stands in the middle of the painted area, not clearly at a free-throw line.)",
+   "sun: 0 drawn, spec says 1",
+   "wrong setting",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H4 failed: Feet meet the ground, but no hand wraps the ball; it looks stuck to the hip. Spec wanted the ball below the hand in mid-bounce.",
+   "real-life check H6 failed: Ball about half a head wide (spec: about one head) with volleyball-like seams. Backboard is a giant plain circle - the requested sunset sun merged into the backboard. Rim height roughly plausible (about 1.5-2x his height in perspective).",
+   "real-life check H7 failed: No bounce shown. Spec reality: low sun at the right behind the hoop, so the shadow points left toward the bench; here there is no sun, and the long shadow is a grey fill pointing down-left toward the bottom edge, away from the bench, with a raised-arm shape that does not match his lowered arms.",
+   "real-life check H8 failed: Eyes look down-right at nothing; not at the ball or the hoop.",
+   "real-life check H9 failed: Face is a grumpy/determined frown; body neutral, head level, shoulders not dropped. Loneliness does not read.",
+   "the page's idea line is not visible (law 7)"
+  ],
+  "fix": [
+   "fix in code: grey filled cast shadows (boy, pole, bench) could be hollowed to outlines in code, but this does not fix the shadow direction or the REDO items"
+  ],
+  "incomplete": [],
+  "warnings": []
+ }
+}
