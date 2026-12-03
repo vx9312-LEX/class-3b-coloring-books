@@ -1,0 +1,160 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/KENTA_J_fix.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "KENTA": {
+    "signature": "short spiky hair swept up and back in five large sharp points, two short pointed bangs on the forehead, thick determined eyebrows, big bright eyes, clean cheeks with no bandage or mark (bandage removed 2026-12-03), both ears plain and uncovered (in the team outfit he plays WITHOUT his pencil); same child as the leftmost boy of story/character_lineup_raw.png",
+    "action": "standing alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "the approved default expression of the base design: determined (thick angled brows, closed slight smirk)",
+    "outfit": "team outfit: plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, plain sleeves with no patch, badge or mark, knee-length shorts with no marks, white crew socks, sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "Independent reader who never saw the request: 1 person. One boy of about 9-12, slim ordinary build, slightly large anime head, full-body front view on plain white with no ground line. Hair: short spiky flame shape, large points up and to the sides (several big points up and to the right), short jagged bangs with one curved central forelock tuft; outline only. Head accessories: none; no headband, clip, glasses, bandage or pencil; nothing behind either ear; both ears plain with inner-ear lines. Face: rounded with soft pointed chin, small angular nose, large eyes with highlights looking forward, thick brows angled down to the middle, small one-sided smirk; confident and determined. Clothing: loose crew-neck short-sleeve T-shirt with ribbed collar and banded sleeve hems, untucked, one large five-pointed star outline on the chest (only emblem); plain knee-length shorts with side seam lines; mid-calf socks with cuff line; low-top lace-up sneakers. Pose: front-facing, straight and symmetrical, feet about shoulder width, arms straight down a little away from the body, closed fists. Holding nothing. Hands: two simplified mitten fists with knuckle ticks, no countable digits, nothing extra or missing. Limbs ok. Solid black: a thick black wedge under the chin inside the collar (about 25 px) with a small black notch/tick at its right end; thick brows and pupils. Text/symbols: only the star outline. Oddities: the neck wedge and its stray tick; lumpy weakly defined fists; right ear join slightly pasted-on but acceptable; faint thin lines beside each hip (pocket/side-seam lines); slightly doubled lines at the sleeve hems. Story: one boy standing alone front-on as a reference sheet.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "KENTA": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KENTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "IDENTITY: compared side by side with the leftmost boy of story/character_lineup_raw.png: same tall flame-spike hair leaning to the viewer's right with side spikes, same zigzag bangs with the curled central forelock, same round face, thick V brows, narrowed determined eyes and closed smirk. Clearly the same child; nothing borrowed from another character. TEXT WINS: cheek bandage and pencil are gone as story.json KENTA_J requires; both ears plain (reader confirmed). OUTFIT OK: crew-neck team T-shirt with one big outlined star, plain sleeves, knee shorts, socks, sneakers; no school collar, tie or belt. EMOTION OK (gate section 10, base default). ACTION OK: alone, full body, front view, arms clear of the torso, hands empty. PROPS OK: none. CHECK OF THE fix4 LIST (pixel dump): (1) collar prongs: the viewer's-left prong is GONE; the viewer's-right prong is reduced to a detached stub about 6x3 px at x429-434, y377-379 at the right end of the neck shadow (the reader saw it as 'a small black notch or tick'). (2) waistband ticks: GONE - rows y652-670 between x370 and x445 show only the waistband line. Neck shadow under the chin is a solid wedge about 80 px wide and up to 12 px thick (x370-440, y372-384); lineart.py measures it as 0.00 sq in solid black, so within limits, but the reader names it as the only black fill."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "Both hands are simple closed mitten fists beside the thighs with knuckle ticks; no separate, extra or merged fingers. Mitten-simple hands are allowed by gate section 10 (not counted)."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age AND the approved sheets",
+   "result": "pass",
+   "note": "about 4.3-5 heads, same build as earlier KENTA_J sheets and the lineup Kenta; usual anime range for an 8-year-old"
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "single figure"
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "elbows and knees natural; hands at about mid-thigh, not lower"
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "both soles on the same implied floor; nothing held"
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "symmetric stance, feet about shoulder width"
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "no objects"
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "static standing pose"
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "looks straight at the viewer"
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "determined face and square stance with fists agree"
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "team T-shirt, shorts, socks, sneakers"
+  },
+  {
+   "id": "H11",
+   "item": "a group looks like a real group",
+   "result": "na",
+   "note": "one person"
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "modest clothes, nothing frightening"
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "not applicable: a reference sheet has no idea line"
+ },
+ "lineart": {
+  "solid_black_sq_in": 0.0,
+  "grey": 0.0,
+  "line_width_pt": 1.34,
+  "note": "lineart.py check: ink 0.049, solid black 0.00 sq in, grey 0.0000, typical line 5.6 px = 1.34 pt"
+ },
+ "code_fixable": [
+  "neck: erase the detached stub left from the viewer's-right collar prong at about x427-436, y375-382 (6x3 px block at the right end of the chin shadow), and thin the solid chin-shadow wedge (x370-440, y372-384) to a normal ~6 px jaw line with sheet_fix.py --thin or an erase of its lower edge; keep the collar ring intact; verify on a pixel dump afterwards"
+ ],
+ "lesson": {
+  "learned": "An erase box that stops at the listed coordinates can leave a detached stub when the mark joins a thicker shape: the fix4 viewer's-right prong was cut at its bottom but its top 3 rows, touching the chin shadow, survived as a tick that a blind reader still noticed.",
+  "apply": "Make each erase box cover the whole connected mark up to where it meets the shape it hangs from (plus a 2-3 px margin), and after the fix run a connected-component scan of the box for any leftover blob under 50 px.",
+  "detect": "Row dump of x370-445, y370-392: a separate run of about 6 '#' at x429-434 on rows 377-379, split from the wedge by a gap of dots, is the stub.",
+  "when": "Every sheet or page returning from a code fix where a stray mark touches a filled or thick area (neck shadow, hair mass, collar)."
+ },
+ "gate": {
+  "verdict": "FIX",
+  "redo": [],
+  "fix": [
+   "fix in code: neck: erase the detached stub left from the viewer's-right collar prong at about x427-436, y375-382 (6x3 px block at the right end of the chin shadow), and thin the solid chin-shadow wedge (x370-440, y372-384) to a normal ~6 px jaw line with sheet_fix.py --thin or an erase of its lower edge; keep the collar ring intact; verify on a pixel dump afterwards"
+  ],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

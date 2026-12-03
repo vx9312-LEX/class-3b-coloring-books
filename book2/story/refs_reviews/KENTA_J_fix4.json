@@ -1,0 +1,162 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/KENTA_J_fix.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "KENTA": {
+    "signature": "short spiky hair swept up and back in five large sharp points, two short pointed bangs on the forehead, thick determined eyebrows, big bright eyes, clean cheeks with no bandage or mark (bandage removed 2026-12-03), both ears plain and uncovered (in the team outfit he plays WITHOUT his pencil); same child as the leftmost boy of story/character_lineup_raw.png",
+    "action": "standing alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "the approved default expression of the base design: determined (thick angled brows, closed slight smirk)",
+    "outfit": "team outfit: plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, plain sleeves with no patch, badge or mark, knee-length shorts with no marks, white crew socks, sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "Independent reader who never saw the request: 1 person. One boy of about 9-11, slim ordinary build, slightly large anime head, black-and-white line art, full-body front view on plain white with no ground line or shadow. Hair: tall spiky flame shape, large pointed spikes up and out to both sides, tallest swept up to the right, short pointed bangs and one curled lock over the centre of the forehead, outline only. Head accessories: none; no headband, clip, glasses, bandage or plaster; nothing behind either ear; both ears plain with an inner-ear line. Face: round youthful face, pointed chin, large eyes with dark pupils and white highlights, thick brows slanting down to the middle, small nose, small closed smirk lifting at one corner; no marks. Expression confident and determined. Clothing: short-sleeved crew-neck T-shirt with ribbed collar band and hemmed cuffs, one large five-pointed star outline on the chest, knee-length plain shorts with waistband and centre seam, crew socks with top band, low-top laced sneakers with toe cap and sole line; no other emblems. Pose: standing straight, weight even, feet slightly apart, toes a little out, arms hanging slightly away from the body, hands loose closed fists near the hips, holding nothing. Hands: two simple fists with knuckle lines, thumb line on the viewer's-left fist, viewer's-right thumb unclear; no extra or merged fingers. Solid black: pupils and thick brows. Text/symbols: only the star outline. Oddities: simple fists; arms a bit long (within normal limits); upper arms a little blocky. Limbs ok. Story: one boy standing alone front-on as a coloring reference sheet.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "KENTA": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KENTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "IDENTITY: compared side by side with the leftmost boy of story/character_lineup_raw.png: same tall flame-spike hair silhouette leaning to the viewer's right with side spikes, same zigzag bangs with the curled two-pronged centre forelock, same round face, thick V brows, narrowed determined eyes and closed smirk. Clearly the same child; nothing borrowed from another character. TEXT WINS: the base cheek bandage and the pencil are gone, as story.json KENTA_J requires; both ears plain and bare (reader confirmed). OUTFIT OK: plain crew-neck team T-shirt with one big outlined star, plain sleeves, knee shorts, crew socks, sneakers; no school collar, tie or belt. EMOTION OK (gate section 10, base default). ACTION OK: alone, full body, front view, arms clear of the torso, hands empty. PROPS OK: none. CHECK OF THE fix3 LIST: (1) right ear / side-hair re-stroke FIXED - measured outline runs are now 5-6 px on both ears and 5 px on the right side-hair line, matching the left (6 px); the right ear edge is a little stair-stepped (not anti-aliased) at 6x but invisible at print size. (2) collar hook fragments STILL PRESENT (fourth review in a row): two short vertical prongs hang below the dark neck band inside the collar ring, viewer's-left at about x380-384, y380-390 and viewer's-right at about x429-433, y377-389. (3) shorts: the heavy T mark on the fly is GONE (fly top now a clean taper), but the three tiny tick marks under the waistband are STILL there at x389-390, x403-404, x419, y662-663."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "Both hands are simple closed mitten fists beside the thighs with knuckle ticks; thumb line visible on the viewer's-left fist, the viewer's-right thumb is faint. No separate, extra or merged fingers. Mitten-simple hands are allowed by gate section 10."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age AND the approved sheets",
+   "result": "pass",
+   "note": "about 4.3 heads as in the earlier KENTA_J sheets and close to the lineup Kenta; young-child anime build (reader guessed 9-11, within the usual anime range for an 8-year-old)"
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "single figure"
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "elbows and knees natural"
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "both soles on the same implied floor; nothing held"
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "symmetric stance, feet slightly apart"
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "no objects"
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "static standing pose"
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "looks straight at the viewer"
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "determined face and square stance with fists agree"
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "team T-shirt, shorts, socks, sneakers"
+  },
+  {
+   "id": "H11",
+   "item": "a group looks like a real group",
+   "result": "na",
+   "note": "one person"
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "modest clothes, nothing frightening"
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "not applicable: a reference sheet has no idea line"
+ },
+ "lineart": {
+  "solid_black_sq_in": 0.0,
+  "grey": 0.0,
+  "line_width_pt": 1.34,
+  "note": "lineart.py check: ink 0.049, solid black 0.00 sq in, grey 0.0000, typical line 5.6 px = 1.34 pt"
+ },
+ "code_fixable": [
+  "collar: erase the two short vertical prong fragments hanging below the dark neck band inside the collar ring - viewer's-left at about x378-386, y379-391 and viewer's-right at about x427-435, y376-390 - leaving the neck band and one clean collar ring (fourth review in a row: verify on a pixel dump after the fix)",
+  "shorts: erase the three tiny tick marks under the waistband at about x387-392, x401-406 and x417-421, y660-665 (the T mark on the fly is already gone; keep the single fly seam line)"
+ ],
+ "lesson": {
+  "learned": "A pixel-level check of the fix list shows which code fixes landed: the right ear and side-hair re-stroke now measure 5-6 px like the left side, and the fly T mark is gone, but the collar prongs and waistband ticks survived again because the fix touched nearby areas without testing the exact pixels afterwards.",
+  "apply": "After each sheet_fix.py run, print a '#'/'.' pixel dump (or run-length widths) of every box on the previous code_fixable list and tick each one before sending the sheet back to the gate; give erase boxes a 2-3 px margin around the listed coordinates.",
+  "detect": "Row dump of x365-450, y372-392 shows the two prongs (x380-384 and x429-433) under the neck band; a row scan at y662-663 between x370 and x440 shows three 1-2 px runs (the ticks); run-length widths at y280-300 compare left and right ear outlines.",
+  "when": "Every reference sheet or page that returns from a code fix, especially when the same item has appeared on more than one review."
+ },
+ "gate": {
+  "verdict": "FIX",
+  "redo": [],
+  "fix": [
+   "fix in code: collar: erase the two short vertical prong fragments hanging below the dark neck band inside the collar ring - viewer's-left at about x378-386, y379-391 and viewer's-right at about x427-435, y376-390 - leaving the neck band and one clean collar ring (fourth review in a row: verify on a pixel dump after the fix)",
+   "fix in code: shorts: erase the three tiny tick marks under the waistband at about x387-392, x401-406 and x417-421, y660-665 (the T mark on the fly is already gone; keep the single fly seam line)"
+  ],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

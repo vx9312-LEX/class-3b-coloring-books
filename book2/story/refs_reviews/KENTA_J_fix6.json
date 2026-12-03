@@ -1,0 +1,156 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/KENTA_J_fix.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "KENTA": {
+    "signature": "short spiky hair swept up and back in five large sharp points, two short pointed bangs on the forehead, thick determined eyebrows, big bright eyes, clean cheeks with no bandage or mark (bandage removed 2026-12-03), both ears plain and uncovered (in the team outfit he plays WITHOUT his pencil); same child as the leftmost boy of story/character_lineup_raw.png",
+    "action": "standing alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "the approved default expression of the base design: determined (thick angled brows, closed slight smirk)",
+    "outfit": "team outfit: plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, plain sleeves with no patch, badge or mark, knee-length shorts with no marks, white crew socks, sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "Independent reader who never saw the request: 1 person. One boy of about 9-12 (about 10), slim normal build, child proportions, fairly large head, black-and-white line drawing, front-on, plain white background with no ground line. Hair: tall spiky anime hair, big pointed spikes up and outward, biggest up and to the right; short jagged fringe with one rounded forelock over the centre of the brow; reader noted a small break or notch in the hair outline at the viewer's-right temple by the ear. Head accessories: none; no band, clip, glasses or bandage; nothing behind either ear; both ears visible and empty with inner-ear curves. Expression: confident and determined, thick brows slanting to the centre, large forward-looking eyes with shine, small pointed nose, closed slight smirk lifting at the viewer's-right corner, faint under-eye lines and a small brow crease. Face symmetrical and well formed. Clothing: short-sleeved crew-neck T-shirt with ribbed collar and hem band, only emblem one large outlined five-pointed star on the chest; loose knee-length shorts with faint pocket slash lines at both hips; plain mid-calf socks; low laced sneakers with toe caps and thick soles. Pose: front, feet apart, toes slightly out, arms straight down at the sides, loose fists by the thighs, upright and centred. Holding nothing. Hands: 2 visible closed fists, simple rounded shapes with knuckle bumps, no countable digits, nothing extra or broken. Limbs ok. Solid black: only the thick eyebrows and the pupils/iris rims; no large fills. Text/symbols: only the outlined star; no letters, numbers or logos. Oddities: a tiny stray mark or break at the top of the shorts' crotch seam; the temple notch; fists without defined thumbs; slightly scribbly laces. Story: one boy standing alone front-on.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "KENTA": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KENTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "IDENTITY: compared side by side with the leftmost boy of story/character_lineup_raw.png: same tall flame-spike hair leaning to the viewer's right with side spikes, same zigzag bangs with the curled central forelock, same round face, thick V brows, narrowed determined eyes and closed smirk. Clearly the same child; nothing borrowed from another character. TEXT WINS: cheek bandage and pencil are gone as story.json KENTA_J requires; both ears plain (reader confirmed). OUTFIT OK: crew-neck team T-shirt with one big outlined star, plain sleeves, knee shorts with no marks, socks, sneakers; no school collar, tie or belt. EMOTION OK (gate section 10: base default determined smirk). ACTION OK: alone, full body, front view, arms hang clear of the torso with visible gaps, hands empty. PROPS OK: none. CHECK OF THE fix5 LIST (pixel dump x365-450, y370-391): the detached collar stub is GONE and the chin shadow wedge is now a normal ~4-6 px jaw line; collar ring intact; lineart.py solid black 0.00 sq in. READER ODDITIES CHECKED ON ZOOMS: (a) temple 'notch': zoom of x470-560, y230-330 shows the hair outline running down into the top of the ear, the normal hair-ear join, no break; (b) crotch seam: pixel dump x395-420, y690-705 shows a single light-grey anti-alias pixel at about (412,697) and a 1 px anti-alias step at the seam top; both under the 128 threshold, 1 px = 0.003 in at 300 dpi, invisible in print and not a mark a child could see or colour; recorded, not a defect; (c) laces: ordinary small lace loops; (d) fists without thumbs: mitten-simple hands allowed by gate section 10."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "Both hands are simple closed mitten fists beside the thighs with knuckle bumps; no separate, extra or merged fingers. Mitten-simple hands are allowed by gate section 10 (not counted as wrong)."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age AND the approved sheets",
+   "result": "pass",
+   "note": "about 4.3-5 heads, same build as earlier KENTA_J sheets and the lineup Kenta; usual anime range for an 8-year-old"
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "single figure"
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "elbows and knees natural; hands at about mid-thigh, not lower"
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "both soles on the same implied floor; nothing held"
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "symmetric stance, feet about shoulder width"
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "no objects"
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "static standing pose"
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "looks straight at the viewer"
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "determined face and square stance with fists agree"
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "team T-shirt, shorts, socks, sneakers"
+  },
+  {
+   "id": "H11",
+   "item": "a group looks like a real group",
+   "result": "na",
+   "note": "one person"
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "modest clothes, nothing frightening"
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "not applicable: a reference sheet has no idea line"
+ },
+ "lineart": {
+  "solid_black_sq_in": 0.0,
+  "grey": 0.0,
+  "line_width_pt": 1.34,
+  "note": "lineart.py check: ink 0.048, solid black 0.00 sq in, grey 0.0000, typical line 5.6 px = 1.34 pt (same as the earlier passing team sheets)"
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "A blind reader's 'tiny stray mark' list mixes real marks with 1 px anti-alias steps; on KENTA_J_fix the crotch-seam 'mark' was one light-grey pixel and the temple 'notch' was the normal hair-ear join, while the real fix5 defect (collar stub and chin wedge) was truly gone.",
+  "apply": "For every oddity the reader lists, zoom and pixel-dump that exact spot before turning it into a fix item; queue an erase only when a dark (<128) connected blob of several pixels is present, and record sub-threshold single pixels as notes, not defects.",
+  "detect": "Pixel dump with '#' for <128 and '+' for 128-229 around the named spot: a lone '+' with no '#' neighbours is anti-aliasing; a group of '#' cut off from the line by dots is a real stray mark.",
+  "when": "Every sheet or page where the blind reader lists small stray marks, notches or breaks, especially after a code fix."
+ },
+ "gate": {
+  "verdict": "PASS",
+  "redo": [],
+  "fix": [],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}
