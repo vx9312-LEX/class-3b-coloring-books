@@ -2,7 +2,7 @@
   "working_title": "The Peace Dove of Class 3-B",
   "style": "Black and white coloring book page for children. Clean bold black ink line art on a pure white background, in classic late-1990s / early-2000s Japanese shonen anime style: sharp angular lines and clear corners, strong confident inking with varied line weight, big spiky hair with sharp distinct locks and a unique hairstyle for each character, large sharp-cornered expressive eyes, strong facial expressions, dynamic poses and dramatic camera angles, manga speed lines and effect lines. All children are about 8 years old with childlike proportions and cute round faces, wearing school uniforms. Hair, clothes and every object are drawn as closed outlines with white inside. No shading, no gray, no hatching, no screentone, no solid black areas, no color, no text, no letters, no numbers, no writing anywhere. Clear, closed, medium-to-large coloring areas suitable for kids ages 6-10. Clean hands with five fingers. Original character designs.",
   "characters": {
-    "KENTA": "KENTA (boy, 8, hero, average height): short spiky hair swept up and back in five large sharp points, two short pointed bangs on his forehead, thick determined eyebrows, big bright eyes, exactly one small square bandage, only on the cheek on the picture's left side (the other cheek is bare), a pencil tucked behind his right ear; white short-sleeved collared shirt, loose diagonal-striped necktie, shorts, knee socks, sneakers",
+    "KENTA": "KENTA (boy, 8, hero, average height): short spiky hair swept up and back in five large sharp points, two short pointed bangs on his forehead, thick determined eyebrows, big bright eyes, clean cheeks with no bandage or mark, a pencil tucked behind the ear on the picture's right side; white short-sleeved collared shirt, loose diagonal-striped necktie, shorts, knee socks, sneakers",
     "AIKO": "AIKO (girl, 8, hero, same height as Kenta): long straight hair in one high ponytail tied with a big ribbon bow, the ponytail ends in three sharp pointed tips, straight bangs cut in three sharp points, big gentle eyes with long lashes, a small olive-leaf hair clip on the left side of her bangs; short-sleeved sailor-collar school blouse with a neckerchief bow, pleated skirt, knee socks, strap shoes",
     "DAICHI": "DAICHI (boy, 8, the tallest and broadest kid in class, a gentle giant): a messy crown of short spiky hair with a scalloped fringe over his forehead, small friendly eyes, wide grin, a bandage on one knee; untucked white short-sleeved shirt, striped necktie, shorts, sneakers",
     "YUMI": "YUMI (girl, 8, a little smaller than Aiko, bookworm): chin-length straight bob haircut with blunt straight bangs, big round glasses, shy smile; short-sleeved sailor-collar blouse with neckerchief bow, pleated skirt, knee socks",
@@ -122,7 +122,7 @@
         "After school, the Sun Team finishes the banner: a big, bright sun!",
         "They leave it by the open window to dry, next to the paper flowers."
       ],
-      "image": "Kenta and Daichi stand proudly behind a table by an open window; the table stands in front of them with all four legs drawn, and on it lies a long paper banner showing a big smiling sun drawn as outlines. Next to the banner is a box full of large paper flowers. Daichi gives a thumbs-up, Kenta has his hands on his hips. Through the window: rooftops, trees and a real setting sun with simple rays that mirrors the smiling sun on the banner. Eye-level shot."
+      "image": "Kenta and Daichi stand side by side behind a wide classroom desk that is as long as both boys together, its front edge at their waist, so only their upper bodies show above it. On the desk lies a flat paper banner with curled ends, painted with a big smiling sun, with two paint pots and a brush beside it; next to it a box full of large paper flowers. Daichi, clearly taller and broader, gives a thumbs-up; Kenta has his hands on his hips. Behind them an open window shows rooftops, trees and the real setting sun lined up above the painted sun on the banner. Eye-level shot."
     },
     {
       "n": 9,
@@ -190,7 +190,7 @@
         "Under the big tree, Kenta and Aiko sit and think.",
         "\"We are one class,\" says Aiko. \"Let's listen to everyone!\""
       ],
-      "image": "Kenta and Aiko sit on a wooden bench under a large leafy tree. Aiko holds her small notebook and pencil, speaking kindly. Kenta raises a determined fist with sparkles around it. Falling leaves around them. Medium shot, slight low angle, the tree branches framing them. Both children are drawn at the same scale: equal head size, about four heads tall, short shins no longer than one head, small child shoes. Aiko's ponytail ends in three sharp tips."
+      "image": "Kenta and Aiko sit on a wooden bench under a large leafy tree. Aiko holds her small notebook and pencil and speaks kindly to Kenta. Kenta turns his head and eyes toward Aiko and raises a determined fist with sparkles around it. Both children have short shins no longer than their head, small child shoes, and both feet pointing forward. Falling leaves around them. Medium shot, slight low angle, the tree branches framing them."
     },
     {
       "n": 14,
@@ -443,6 +443,11 @@
   ],
   "sheets": {
     "DAICHI": "standing with a wide friendly grin and one thumb up, wearing his school uniform",
-    "MS_HOSHI": "standing with a gentle smile and her hands clasped in front of her"
+    "MS_HOSHI": "standing with a gentle smile and her hands clasped in front of her",
+    "KENTA_J": "standing straight, front view, arms hanging a little away from the body, both hands in simple loose fists with the thumb resting over the fingers, both knees visible, the character's usual expression as in the reference, no props, nothing in the hands, the same body proportions as the reference, wearing the team T-shirt described",
+    "SHO_J": "standing straight, front view, arms hanging a little away from the body, both hands in simple loose fists with the thumb resting over the fingers, both knees visible, the character's usual expression as in the reference, no props, nothing in the hands, the same body proportions as the reference, wearing the team T-shirt described",
+    "DAICHI_J": "standing straight, front view, arms hanging a little away from the body, both hands in simple loose fists with the thumb resting over the fingers, both knees visible, the character's usual expression as in the reference, no props, nothing in the hands, the same body proportions as the reference, wearing the team T-shirt described",
+    "KOTA_J": "standing straight, front view, arms hanging a little away from the body, both hands in simple loose fists with the thumb resting over the fingers, both knees visible, the character's usual expression as in the reference, no props, nothing in the hands, the same body proportions as the reference, wearing the team T-shirt described",
+    "AIKO_J": "standing straight, front view, arms hanging a little away from the body, both hands in simple loose fists with the thumb resting over the fingers, both knees visible, the character's usual expression as in the reference, no props, nothing in the hands, the same body proportions as the reference, wearing the team T-shirt described"
   }
 }

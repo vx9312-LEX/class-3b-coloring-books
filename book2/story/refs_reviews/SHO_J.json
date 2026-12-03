@@ -5,10 +5,10 @@
   "story_sentence": "one child standing alone as a design sheet",
   "named": {
    "SHO": {
-    "signature": "messy hair with one tall spiky tuft on top and short spikes at the sides, huge eyes, a small 7-year-old boy (one of the two smallest kids); the same child as the fifth child from the left in story/character_lineup_raw.png. The cardigan tied at the waist and the untied shoelace belong to the school outfit and are not expected here.",
-    "action": "standing straight, full body, front view, arms away from the body, nothing in the hands",
-    "emotion": "calm friendly neutral face",
-    "outfit": "team outfit: a plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, knee socks, sneakers",
+    "signature": "messy hair with one tall spiky tuft on top and short spikes at the sides (small spiky tufts under both ears), huge excited eyes, gap-tooth grin; small 7-year-old boy, one of the two smallest kids; the same child as the fifth child from the left in story/character_lineup_raw.png. The cardigan at the waist, necktie and untied shoelace belong to the school outfit and are not expected here.",
+    "action": "standing straight alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "his approved default expression from the base design: cheerful open gap-tooth grin with big excited eyes (gate section 10: no forced neutral face)",
+    "outfit": "team outfit: a plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest and plain sleeves with no patch, badge or mark; knee-length shorts with no marks; white crew socks; sneakers",
     "props": []
    }
   },
@@ -20,7 +20,7 @@
   "setting": "blank white background",
   "idea": ""
  },
- "blind_readback": "Independent reader who never saw the request: One cheerful boy of about 8 to 10, in a clean black-and-white coloring-page line drawing, standing front-on in a symmetrical reference pose, feet apart and turned slightly out, arms hanging a little away from the body with relaxed, slightly curled hands next to the thighs. Hair: short, spiky, messy, line only; one tall flame-like spike straight up from the top of the head curving slightly right, smaller jagged spikes all round the sides, several pointed fringe locks over the forehead, small spiky tufts under both ears at the jaw line. Head accessories: none. Expression: big happy open-mouth grin with the upper teeth showing and a tongue line, large round shiny eyes looking at the viewer, short blush hatch lines on both cheeks; cheerful and energetic. Clothing: short-sleeved crew-neck T-shirt with a thick dark ring collar and thick dark sleeve-hem bands, a large outlined five-point star (empty inside) in the middle of the chest, hem loose and untucked; knee-length shorts with a few crease lines; crew socks to mid-calf with ribbed tops; low sneakers with laces tied in bows. Build: slim child with a large anime head. Holding: nothing. Hands: about 5 loosely curled digits each, bunched and hard to count exactly; no obvious extra or missing fingers. Limbs OK. Solid black: thick collar ring and sleeve bands, dark parts of the irises, dark inside of the mouth. Text or symbols: only the outline star, no letters or numbers. Background plain white, no ground line, shadow or scenery. Oddities: very tall top spike, fairly long arms with hands near mid-thigh, short neck partly hidden by the collar, loosely drawn bunched fingers.",
+ "blind_readback": "Independent reader who never saw the request: One smiling anime boy, about 7-9, slim and small with a large head (about 1/4.5 of body height), standing front-on in a stiff symmetrical reference pose on plain white, no ground line. Hair: messy spiky boy hair, outline only, one tall curving flame-like spike straight up from the crown, jagged spikes to both sides above the ears, pointed bangs with one long central lock between the eyes, short jagged spikes at the nape poking out below the jaw on both sides. Head accessories: none; both ears visible. Expression: very happy and excited, big open-mouth grin, wide round shiny eyes, raised brows, hatch blush on both cheeks; a visible gap in the upper teeth (one tooth missing) and a small pointed fang; mouth interior partly black with a white tongue. Clothing: loose short-sleeved crew-neck T-shirt with ribbed collar and sleeve hems, untucked, one large plain outlined five-point star on the chest as the only emblem; knee-length shorts with waistband, fly seam and side pocket lines; mid-calf socks; low-top canvas-style laced sneakers with thick soles. Pose: feet apart, toes slightly out, both arms hanging slightly away from the body, no action. Holding nothing. Hands: both badly drawn - mitten or claw shapes with a separate thumb and 2-3 tiny curled finger stubs bunched in a scribbly cluster; five digits cannot be counted on either hand; limbs_ok false. Solid black: inside of the open mouth, small pupils, thick lines under sleeve hems and shirt bottom. Text or symbols: only the outlined star, no letters or numbers. Oddities: malformed scribbled hands; thin long noodle-like arms without clear elbows; jaw-line hair spikes; missing-tooth gap plus fang; exaggerated top spike; stiff mannequin pose. Readback: one smiling boy of about 8 in a star T-shirt, shorts, socks and sneakers standing front-on with empty hands; fails strictly on the hands.",
  "observed": {
   "people_total": 1,
   "named_counts": {
@@ -31,17 +31,17 @@
   "roles": {
    "SHO": {
     "action_ok": true,
-    "emotion_ok": false,
+    "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "EMOTION: not the calm friendly neutral face a reference sheet needs - a wide open-mouth grin with the upper teeth and a tongue line showing, big shiny eyes and blush hatching on both cheeks; the blind reader called it 'cheerful and energetic'. It is the same open grin as his base design (only without the gap tooth), so the sheet would push every later page toward excitement, including scene 7 where he must look down and sad. This is the same failure as the previous SHO_J attempt. IDENTITY: clearly the same child as the fifth child of the base lineup - the tall flame-shaped tuft curving to one side, jagged side spikes, pointed fringe locks, small triangular tufts under both ears, the same big round eyes and round face, the same small build; nothing borrowed from another character (no headband, wristband, cheek plaster, pencil, glasses or hair clip). OUTFIT OK: plain short-sleeved crew-neck T-shirt with one big five-pointed outline star on the chest, untucked, knee-length shorts, sneakers with both laces tied; cardigan and necktie gone; one small difference: crew socks to mid-calf instead of knee socks. The collar ring and sleeve-hem bands are drawn as thick bands but are hollow enough to pass the solid-black check (lineart.py: solid black 0.00 sq in, grey 0.0000). ACTION OK: full body, strict front view, standing straight, arms hang away from the body with a clear gap, both wrists and knees visible, hands empty. PROPS OK: none."
+    "note": "IDENTITY: clearly the same child as the fifth child of the base lineup - the same tall flame-shaped tuft curving to one side, jagged side spikes, pointed fringe with a central lock, small triangular tufts under both ears, the same big round shiny eyes and round face, the same gap-tooth grin with the small fang on one side, the same small build; nothing borrowed from another character (no headband, wristband, cheek plaster, pencil, glasses, hair clip or knee bandage). EMOTION OK: his approved default from the base design (open excited gap-tooth grin), as section 10 of the gate requires; this time the gap tooth is present, which the previous attempt lost. OUTFIT OK: plain short-sleeved crew-neck T-shirt with one big outlined five-point star on the chest and plain sleeves, untucked; knee-length shorts with no marks (only fly and pocket seams); crew socks to mid-calf; laced sneakers with both laces tied; cardigan, necktie and untied shoelace gone. ACTION OK: full body, strict front view, standing straight, arms hang with a clear gap from the body, hands empty. PROPS OK: none. SOLID BLACK: only the small dark band inside the mouth and the pupils, matching the base design; lineart.py check: solid black 0.00 sq in, grey 0.0000, line 1.34 pt (slightly under the 1.5 pt aim for ages 6-10, same as the other sheets). The failure is the hands (see hands)."
    }
   },
   "props": {},
   "hands": {
    "visible": 2,
-   "wrong": 0,
-   "note": "Both hands hang relaxed and loosely curled, thumbs on the body side. Viewed at 4x: they are drawn loosely as a thumb plus a bunched finger mass with one or two finger lines, so the digits cannot be counted exactly (treated as simplified hands); nothing extra, fused into the leg or malformed. The viewer's-right hand has a small loop for the curled fingertips that looks a little rough but reads as curled fingers."
+   "wrong": 2,
+   "note": "Both hands are clearly visible beside the thighs, not hidden and not clean mitten-simple. Checked on 4x crops: each has a clear thumb, but the fingers are a scribbled cluster of 2-3 small curled stubs and stray short strokes (viewer's left hand around x 230-275, y 670-720; viewer's right hand around x 540-585, y 670-720 of the 816 x 1024 sheet). Neither hand reads as thumb + 4 fingers, and section 10 of the gate says scribbled or merged fingers are not acceptable on a sheet. This matches the blind reader's report exactly."
   },
   "limb_errors": [],
   "text_marks": [],
@@ -53,7 +53,7 @@
    "id": "H1",
    "item": "proportions fit the age AND the approved sheets",
    "result": "pass",
-   "note": "About 3.3 heads tall measured without the tall tuft (head with hair mass about 260 px, figure about 860 px on the 816 x 1024 sheet), the same as his base design in the lineup and inside the house range of about 3.2-3.6 heads."
+   "note": "About 3.3-3.5 heads tall measured without the tall tuft, the same as his base design in the lineup and inside the house range of about 3.2-3.6 heads; the reader's age read of 7-9 fits age 7."
   },
   {
    "id": "H2",
@@ -65,7 +65,7 @@
    "id": "H3",
    "item": "joints bend the right way",
    "result": "pass",
-   "note": "Elbows slightly bent, knees straight; fingertips end at about mid-thigh, which is the limit but not past it; thumbs on the body side of both hands, right for hands hanging with the palms turned back."
+   "note": "Arms hang nearly straight so the elbows are only implied, not bent the wrong way; knees straight; fingertips end around upper/mid thigh, not below mid-thigh; thumbs on the body side for hands hanging with palms back. The arms are thin and long but within the anime-child style of the base design. The hand drawing itself is counted under hands, not here."
   },
   {
    "id": "H4",
@@ -101,13 +101,13 @@
    "id": "H9",
    "item": "emotion reads in face and body",
    "result": "pass",
-   "note": "Face and body agree (open grin, bright eyes, relaxed open stance) like a real happy child; that this is not the calm mood the sheet asks for is counted once under roles (emotion_ok), not here."
+   "note": "Excited grin, bright eyes and open relaxed stance agree, like a real cheerful child; it is his approved default."
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit the place and time",
    "result": "pass",
-   "note": "T-shirt, shorts, socks and sneakers suit a team outfit; shoes on both feet and laces tied."
+   "note": "T-shirt, shorts, socks and sneakers suit a team outfit; shoes on both feet, laces tied."
   },
   {
    "id": "H11",
@@ -134,15 +134,15 @@
  "lineart": {},
  "code_fixable": [],
  "lesson": {
-  "learned": "The second Sho team sheet fixed the earlier cleaning problems (no white slivers in the lines, no solid black, clean hollow star) and kept his identity exactly, but the face is again a wide open-mouth grin with teeth and blush: the change between attempts did not remove what keeps producing the grin, so the expression is carried by the seed head and/or the description, not by the mood words.",
-  "apply": "Next attempt for SHO_J (third try, so per law 11 change the method, not the adjectives): seed from a head whose mouth is already closed (edit the seed crop in code: whiten the mouth and draw a small closed smile line, or draw a neutral head first and seed from that), remove 'huge excited eyes, gap-tooth grin' and 'strong facial expressions' from the sheet prompt, and write the face as shapes ('mouth closed in a small gentle smile, relaxed eyebrows, no blush lines'). If it is drawn with mid-calf socks again, change the description to match.",
-  "detect": "Zoom the face at 3x before reading the spec: a white open mouth with a tooth line (here about 75 px wide at about y 350-375 of the 816 x 1024 sheet) plus cheek hatching, or the words cheerful or energetic in the blind read-back, mean the face is not neutral. Compare with the previous review of the same sheet: the same emotion failure twice means the method is the cause.",
-  "when": "Every reference sheet for a character whose base design or description carries a strong expression (Sho, Kota, Daichi, Kenta), and above all for characters who must look quiet or sad on some page (Sho in scene 7)."
+  "learned": "Letting the sheet keep Sho's approved default grin (section 10) solved the emotion failure of the two earlier attempts at once, and the gap tooth came back, so identity and outfit are now fully right; what remains is the hands: hands hanging relaxed beside the thighs with curled fingers are drawn by the model as a thumb plus a scribbled bundle of 2-3 stubs, the same failure seen on the KOTA_J sheet, so it comes from the pose wording, not from this character.",
+  "apply": "For the next SHO_J attempt keep everything that passed (seed head, default grin, outfit text) and change only the hands: ask for open flat hands with the fingers straight and held together, palms facing the thighs, the thumb drawn separately, hands a short distance from the body (not 'relaxed, slightly curled'); if two more tries still give scribbled fingers, repair the hands in code (paste a clean approved hand drawing, or redraw them as clean mitten hands with one thumb line) rather than rewording again (law 11).",
+  "detect": "Crop each hand at 4x (here about x 230-275 and x 540-585, y 670-720 of the 816 x 1024 sheet) and count digit lines: a clean sheet hand shows either one smooth mitten shape plus a thumb, or thumb + 4 fingers; short stray strokes, 2-3 stubs or a scribbly cluster inside the curl means wrong. The blind reader's words 'claw', 'stubs', 'scribbly' or limbs_ok false are the same signal.",
+  "when": "Every reference sheet and every page where a child stands with hands hanging at the sides (all five team sheets SHO_J, KOTA_J, KENTA_J, DAICHI_J, AIKO_J), and above all for sheets that seed later pages, because scribbled hands on a sheet get copied into scenes."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "SHO: wrong emotion (EMOTION: not the calm friendly neutral face a reference sheet needs - a wide open-mouth grin with the upper teeth and a tongue line showing, big shiny eyes and blush hatching on both cheeks; the blind reader called it 'cheerful and energetic'. It is the same open grin as his base design (only without the gap tooth), so the sheet would push every later page toward excitement, including scene 7 where he must look down and sad. This is the same failure as the previous SHO_J attempt. IDENTITY: clearly the same child as the fifth child of the base lineup - the tall flame-shaped tuft curving to one side, jagged side spikes, pointed fringe locks, small triangular tufts under both ears, the same big round eyes and round face, the same small build; nothing borrowed from another character (no headband, wristband, cheek plaster, pencil, glasses or hair clip). OUTFIT OK: plain short-sleeved crew-neck T-shirt with one big five-pointed outline star on the chest, untucked, knee-length shorts, sneakers with both laces tied; cardigan and necktie gone; one small difference: crew socks to mid-calf instead of knee socks. The collar ring and sleeve-hem bands are drawn as thick bands but are hollow enough to pass the solid-black check (lineart.py: solid black 0.00 sq in, grey 0.0000). ACTION OK: full body, strict front view, standing straight, arms hang away from the body with a clear gap, both wrists and knees visible, hands empty. PROPS OK: none.)"
+   "2 hand(s) with a wrong finger count (Both hands are clearly visible beside the thighs, not hidden and not clean mitten-simple. Checked on 4x crops: each has a clear thumb, but the fingers are a scribbled cluster of 2-3 small curled stubs and stray short strokes (viewer's left hand around x 230-275, y 670-720; viewer's right hand around x 540-585, y 670-720 of the 816 x 1024 sheet). Neither hand reads as thumb + 4 fingers, and section 10 of the gate says scribbled or merged fingers are not acceptable on a sheet. This matches the blind reader's report exactly.)"
   ],
   "fix": [],
   "incomplete": [],

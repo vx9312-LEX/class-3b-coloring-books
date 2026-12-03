@@ -5,10 +5,10 @@
   "story_sentence": "one child standing alone as a design sheet",
   "named": {
    "KENTA": {
-    "signature": "short spiky hair swept up and back in about five large sharp points, two short pointed bangs on the forehead, thick determined eyebrows, big bright eyes, a small square bandage on one cheek (viewer's left, as in the base design) and a pencil tucked behind the opposite ear (viewer's right, as in the base design)",
-    "action": "standing straight, front view, full body, arms slightly away from the body, nothing in the hands",
-    "emotion": "calm friendly neutral face",
-    "outfit": "team outfit: plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, knee socks, sneakers",
+    "signature": "short spiky hair swept up and back in five large sharp points, two short pointed bangs on the forehead, thick determined eyebrows, big bright eyes, exactly one small square bandage only on the cheek on the picture's left side, a pencil tucked behind his right ear (viewer's right); same child as the leftmost child of story/character_lineup_raw.png",
+    "action": "standing alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "the approved default expression of the base design: determined (thick angled brows, small confident closed-mouth smile)",
+    "outfit": "team outfit: plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, plain sleeves with no patch, badge or mark, knee-length shorts with no marks, white crew socks, sneakers",
     "props": []
    }
   },
@@ -20,7 +20,7 @@
   "setting": "blank white background",
   "idea": ""
  },
- "blind_readback": "Independent reader who never saw the request: 1 person. A black-and-white coloring-page line drawing of one anime boy, about 8 to 11, standing front-on on a plain white background (no ground line). HAIR: tall spiky flame-like shonen hair, one tall main spike curving to the upper right and more spikes on both sides, short spiky bangs with one curled lock in the centre of the forehead, outline only. HEAD ACCESSORIES: a pencil tucked into the hair / behind his left ear (viewer's right), sitting rather high; an adhesive bandage on his right cheek (viewer's left); a few small hatch marks on the left cheek; no headband, glasses or clips. FACE / EXPRESSION: round young face, large eyes with highlights, thick angled-down eyebrows giving a slight frown, small closed-mouth smirk - confident and determined. CLOTHING: loose short-sleeved crew-neck T-shirt with a large outlined five-point star on the chest; a small square patch or emblem on the left sleeve (viewer's right) with tiny marks inside, possibly letter-like; knee-length shorts with pocket seams and a fly line; calf-length ribbed socks; low-top laced sneakers. BUILD: slim boy, cartoon child proportions with a large head. POSE: standing straight, feet slightly apart and turned out, arms hanging slightly away from the body, hands loosely curled near the thighs. HOLDING: nothing. HANDS: both loosely curled, thumb plus about 3-4 small simplified fingers, count ambiguous, no clear extra finger. Limbs OK. SOLID BLACK: none of significant size (pupils and lash lines dark). TEXT OR SYMBOLS: the star; the small sleeve patch with tiny unreadable marks. ODDITIES: pencil sits high in the hair; sleeve patch marks could read as a logo; hands small and vague; arms fairly long (hands near mid-thigh) but plausible. STORY: one boy standing alone like a character design sheet; anatomy generally fine.",
+ "blind_readback": "Independent reader who never saw the request: 1 person. One boy of about 10 stands facing forward in a stiff symmetric reference pose with arms at his sides. Hair: large spiky anime hair, three or four tall spikes sweeping up to the viewer's right, a fringe of shorter jagged spikes and a split curved forelock in the centre, outline only, very tall silhouette. Head accessories: a pencil on the viewer's-right side of the head drawn on top of the hair and temple line, eraser end beside the top of the ear (reads stuck to the side of the head rather than tucked behind the ear); a square bandage on the viewer's-left cheek; a short scratch mark on the viewer's-right cheek. Expression: determined and confident - thick brows angled sharply down to the centre with crease lines, big eyes with highlights, small closed smirk; cocky or eager rather than calm. Clothing: loose short-sleeved crew-neck T-shirt with a ribbed collar and a large outlined five-point star on the chest; a small unclear angular patch or tag mark on the viewer's-right sleeve (logo-like stray mark); knee-length shorts with waistband, fly line and side seams; short crew socks; low-top laced sneakers with sketchy laces. Build: slim, about 5 heads without the hair. Holding nothing. Hands: both loose half-fists at mid-thigh, a thumb plus 2-3 bunched finger curls, digits cannot be counted, fingers mushy and overlapping with scratchy extra lines; limbs_ok false (hands). Solid black: none of size. Text/symbols: the star, the small sleeve patch; no letters or numbers. Background plain white, faint grey tint at corners. Oddities: pencil pasted over the hair; vague merged fingers; arms a little long and thin; sleeve patch; sketchy laces; static pose; very tall hair; cheek scratch. Story: one boy standing alone like a character design sheet.",
  "observed": {
   "people_total": 1,
   "named_counts": {
@@ -31,21 +31,21 @@
   "roles": {
    "KENTA": {
     "action_ok": true,
-    "emotion_ok": false,
+    "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "IDENTITY: clearly the same child as the leftmost child of the base lineup - same tall flame-spike hair silhouette with the big spike to the viewer's right, same jagged fringe and curled centre forelock, same face, square plaster on the viewer's-left cheek, pencil behind the viewer's-right ear, same little scratch marks on the other cheek; nothing borrowed from another character. EMOTION WRONG: the face is again the base lineup face almost line for line - thick V-shaped eyebrows pulled down toward the nose with a crease mark between them and a one-sided smirk; the blind reader called it 'confident and determined ... slight frown ... smirk', not the calm friendly neutral face a design sheet asks for. OUTFIT OK: plain short-sleeved crew-neck T-shirt with one big outlined five-pointed star, no tie or collar left, shorts to about the knee, ribbed socks, laced sneakers; deviations: a small square patch with a tiny mark on the viewer's-right sleeve that was not asked for (logo-like, see text_marks), and the socks end at mid-calf (top about y855 against knees about y790 and ankles about y910) rather than true knee socks - the same length as on the base lineup. ACTION OK: stands straight, strict front view, full body, arms held a little away from the torso with a clear gap, hands empty. PROPS OK: none (the pencil is his signature, not a prop)."
+    "note": "IDENTITY: clearly the same child as the leftmost child of story/character_lineup_raw.png, compared side by side - same tall flame-spike hair with the big spike to the viewer's right, same jagged fringe and split centre forelock, same face, same V brows, square bandage on the viewer's-left cheek, pencil at the viewer's-right temple above the ear in the same place and angle as the base, same small scratch mark on the other cheek; nothing borrowed from another character. EMOTION OK under gate section 10: the base design's determined face (V brows, crease, closed one-sided smile) is the approved default. OUTFIT: the team outfit - crew-neck short-sleeved T-shirt with one big outlined five-pointed star, school collar/tie/belt gone, knee-length shorts, white crew socks (now matching the description), low-top laced sneakers; one deviation: a small angular patch with an inner mark on the viewer's-right sleeve (about x528-556, y448-472) although the description says plain sleeves with no patch, badge or mark - recorded under text_marks. ACTION OK: standing alone, strict front view, full body, arms with a clear gap from the torso, hands empty. PROPS OK: none (the pencil is his signature, not a prop). The pencil sits over the hair outline at the temple rather than visibly behind the ear, but the base design draws it exactly the same way, so it is not counted as a signature error."
    }
   },
   "props": {},
   "hands": {
    "visible": 2,
-   "wrong": 0,
-   "note": "both hands hang loosely curled at upper-thigh level, thumb toward the body and the fingers drawn as small squiggly curled marks; at 3x zoom the single fingers are not clearly separated, so they are treated as mitten-simple and not counted; nothing extra or malformed"
+   "wrong": 2,
+   "note": "Both hands are clearly visible at upper/mid-thigh (about x230-290 and x530-590, y640-715). At 5x zoom each shows a clear thumb and then a bundle of 2-3 overlapping squiggly finger curls with stray inner strokes; the fingers are neither separable nor drawn as a clean mitten, so they are scribbled/merged fingers, which gate section 10 explicitly rejects on a sheet. Independent reader reached the same result (digits cannot be counted, mushy, extra scratchy lines)."
   },
   "limb_errors": [],
   "text_marks": [
-   "small square patch on the viewer's-right sleeve (about x530-555, y440-470) with a tiny triangular mark inside - logo-like, not part of the plain team T-shirt"
+   "small angular patch/tag with an inner mark on the viewer's-right sleeve (about x528-556, y448-472) - logo-like, and the description explicitly asks for plain sleeves with no patch, badge or mark"
   ],
   "setting_ok": true,
   "story_match": true
@@ -55,37 +55,37 @@
    "id": "H1",
    "item": "proportions fit the age AND the approved sheets",
    "result": "pass",
-   "note": "about 4.3 heads tall measured skull-top (about y190, without the hair spikes) to chin (about y375) to soles (about y990); the base lineup Kenta measures about 3.9 the same way, so within half a head of the base design"
+   "note": "about 4.3 heads skull-top (about y190, without spikes) to chin (about y375) to soles (about y990); the base lineup Kenta measures about 3.9 the same way, within half a head of the approved base"
   },
   {
    "id": "H2",
    "item": "relative heights match the character sheets and life",
    "result": "na",
-   "note": "single figure, nobody to compare with"
+   "note": "single figure"
   },
   {
    "id": "H3",
-   "item": "joints bend the right way, arm length, hands on the correct sides",
+   "item": "joints bend the right way",
    "result": "pass",
-   "note": "elbows bend slightly outward, knees straight, hands hang at upper-thigh level (not below mid-thigh), thumbs on the body side"
+   "note": "elbows and knees natural; fingertips about y715, above mid-thigh (crotch about y725, knees about y800); thumbs toward the body for hanging hands; arms read a little long and thin but within the limit"
   },
   {
    "id": "H4",
    "item": "contact is real",
    "result": "pass",
-   "note": "both soles on the same level, nothing held; no ground line, which is right for a sheet"
+   "note": "both soles on the same implied floor; nothing held"
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "symmetrical stance with the weight between both feet"
+   "note": "symmetric stance, weight between both feet"
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "na",
-   "note": "no counted objects; the pencil behind the ear is about half a head-width long, believable"
+   "note": "no counted objects; the pencil is about half a head-width, believable"
   },
   {
    "id": "H7",
@@ -97,19 +97,19 @@
    "id": "H8",
    "item": "gaze and attention",
    "result": "pass",
-   "note": "looks straight at the viewer, right for a design sheet"
+   "note": "looks straight at the viewer, right for a sheet"
   },
   {
    "id": "H9",
    "item": "emotion reads in face and body",
    "result": "pass",
-   "note": "the frown-and-smirk face is believable and consistent with the upright stance; that it is not the calm emotion requested is recorded under roles, not here"
+   "note": "determined face and upright square stance agree"
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit the place and time",
    "result": "pass",
-   "note": "T-shirt, shorts, socks and sneakers are believable sports clothes for a child; shoes on both feet"
+   "note": "sports T-shirt, shorts, crew socks and sneakers, shoes on both feet"
   },
   {
    "id": "H11",
@@ -121,7 +121,7 @@
    "id": "H12",
    "item": "safe and gentle for children",
    "result": "pass",
-   "note": "modest sports clothes; cheek plaster and scratch are harmless; the look is cocky, not frightening"
+   "note": "modest sports clothes; bandage and scratch are harmless; the look is cocky, not frightening"
   }
  ],
  "variety": {
@@ -133,26 +133,29 @@
   "survived": null,
   "note": "not applicable: a reference sheet has no idea line"
  },
- "lineart": {},
+ "lineart": {
+  "solid_black_sq_in": 0.0,
+  "grey": 0.0,
+  "line_width_pt": 1.34,
+  "note": "lineart.py check: ink 0.050, solid black 0.00 sq in, grey 0.0000, line 1.34 pt (a little under 1.5 pt; scales with print size)"
+ },
  "code_fixable": [
-  "erase the small square sleeve patch and its tiny triangular mark on the viewer's-right sleeve (about x530-555, y440-470) so the T-shirt is plain and carries no logo-like mark",
-  "open the small solid black wedge under the chin (about x383-409, y368-377) and the thick black shadow bands under both shorts hems (about x322-379 and x441-496, y771-782) to plain outlines; lineart.py check already reports 0.00 sq in solid black, so this is tidying, not a blocker"
+  "erase the small sleeve patch and its inner mark on the viewer's-right sleeve (about x528-556, y448-472) so the sleeve is plain"
  ],
  "lesson": {
-  "learned": "The second Kenta team sheet again copied the base lineup head almost line for line: identity is perfect (hair, plaster, pencil, cheek scratch on the right sides) and the outfit change to the star T-shirt worked, but the frown-and-smirk expression came along unchanged, and the model added an unrequested sleeve patch with a logo-like mark; the black-fill problems of the first attempt (hollowed eyebrows, chin wedge) are mostly gone.",
-  "apply": "Stop seeding the team sheet with the base head as is: first make and approve one neutral-face Kenta head (eyebrows level and relaxed, no crease between them, mouth a small closed friendly smile, same hair, plaster and pencil), then seed the team sheet with that head; write 'plain sleeves with no patch, badge or emblem' and 'knee socks reaching just below the knee' into the outfit clause.",
-  "detect": "Blind reader described the face as 'confident and determined ... slight frown ... smirk' and flagged a sleeve patch with tiny marks; a 3x face crop next to the base lineup head showed the same V brows, crease and one-sided smirk; a 6x crop of the sleeve showed the square patch with a triangular mark; a distance-transform scan plus lineart.py check confirmed no solid black area of size.",
-  "when": "Every outfit or pose variant sheet of a character whose base design carries a strong built-in expression (Kenta's frown, Sho's grin, Daichi's laugh), and every T-shirt or jersey prompt where the model may invent sleeve badges, numbers or logos."
+  "learned": "With section 10 allowing Kenta's default determined face, this sheet now gets identity, emotion, outfit, pose and line quality right; what still blocks it is that 'relaxed hands hanging at the sides' again came out as a thumb plus merged squiggly finger curls on both hands (the same failure as Kota_J), and the model again invented a small sleeve patch despite 'plain sleeves with no patch, badge or mark' being in the description.",
+  "apply": "For the redo keep the same seed head and outfit words, but replace the hand wording with a concrete shape the model draws cleanly: 'hands open and flat against the outer thighs, fingers together, thumb visible' (or 'simple closed loose fists'), and add a negative 'no sleeve patch, no badge, no emblem'; if only the hands fail again, repair the two hands in code by pasting the clean mitten hands from an approved sheet rather than regenerating the whole figure. Erase any leftover sleeve patch in code before judging.",
+  "detect": "Blind reader flagged 'digits cannot be counted, mushy fingers, extra scratchy lines' and a 'stray emblem' on the sleeve; a 5x crop of both hands showed thumb + 2-3 overlapping curls with stray strokes (not a mitten), and a 6x crop of the sleeve showed the angular patch with an inner mark; side-by-side with the base lineup confirmed identity and that the pencil placement matches the base.",
+  "when": "Every full-body reference sheet with hands hanging at the sides (all five team sheets so far), and every T-shirt or jersey prompt on this model, which keeps adding sleeve badges."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "text or logo-like mark: small square patch on the viewer's-right sleeve (about x530-555, y440-470) with a tiny triangular mark inside - logo-like, not part of the plain team T-shirt",
-   "KENTA: wrong emotion (IDENTITY: clearly the same child as the leftmost child of the base lineup - same tall flame-spike hair silhouette with the big spike to the viewer's right, same jagged fringe and curled centre forelock, same face, square plaster on the viewer's-left cheek, pencil behind the viewer's-right ear, same little scratch marks on the other cheek; nothing borrowed from another character. EMOTION WRONG: the face is again the base lineup face almost line for line - thick V-shaped eyebrows pulled down toward the nose with a crease mark between them and a one-sided smirk; the blind reader called it 'confident and determined ... slight frown ... smirk', not the calm friendly neutral face a design sheet asks for. OUTFIT OK: plain short-sleeved crew-neck T-shirt with one big outlined five-pointed star, no tie or collar left, shorts to about the knee, ribbed socks, laced sneakers; deviations: a small square patch with a tiny mark on the viewer's-right sleeve that was not asked for (logo-like, see text_marks), and the socks end at mid-calf (top about y855 against knees about y790 and ankles about y910) rather than true knee socks - the same length as on the base lineup. ACTION OK: stands straight, strict front view, full body, arms held a little away from the torso with a clear gap, hands empty. PROPS OK: none (the pencil is his signature, not a prop).)"
+   "text or logo-like mark: small angular patch/tag with an inner mark on the viewer's-right sleeve (about x528-556, y448-472) - logo-like, and the description explicitly asks for plain sleeves with no patch, badge or mark",
+   "2 hand(s) with a wrong finger count (Both hands are clearly visible at upper/mid-thigh (about x230-290 and x530-590, y640-715). At 5x zoom each shows a clear thumb and then a bundle of 2-3 overlapping squiggly finger curls with stray inner strokes; the fingers are neither separable nor drawn as a clean mitten, so they are scribbled/merged fingers, which gate section 10 explicitly rejects on a sheet. Independent reader reached the same result (digits cannot be counted, mushy, extra scratchy lines).)"
   ],
   "fix": [
-   "fix in code: erase the small square sleeve patch and its tiny triangular mark on the viewer's-right sleeve (about x530-555, y440-470) so the T-shirt is plain and carries no logo-like mark",
-   "fix in code: open the small solid black wedge under the chin (about x383-409, y368-377) and the thick black shadow bands under both shorts hems (about x322-379 and x441-496, y771-782) to plain outlines; lineart.py check already reports 0.00 sq in solid black, so this is tidying, not a blocker"
+   "fix in code: erase the small sleeve patch and its inner mark on the viewer's-right sleeve (about x528-556, y448-472) so the sleeve is plain"
   ],
   "incomplete": [],
   "warnings": [

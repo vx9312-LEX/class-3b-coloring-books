@@ -2,17 +2,17 @@
  "book": "book2",
  "targets": [
   "char:KENTA_J",
-  "char:SHO_J",
-  "char:DAICHI_J",
-  "char:KOTA_J",
-  "char:AIKO_J",
   "char:KENTA_J~2",
+  "char:SHO_J",
   "char:SHO_J~2",
+  "char:DAICHI_J",
   "char:DAICHI_J~2",
+  "char:KOTA_J",
   "char:KOTA_J~2",
+  "char:AIKO_J",
   "char:AIKO_J~2"
  ],
  "size": "816x1024",
  "quant": "Q8_0",
- "run": 9
+ "run": 10
 }
