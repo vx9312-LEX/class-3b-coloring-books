@@ -4,7 +4,7 @@
   "At practice, Kota grabs the ball and runs down the court alone.",
   "He doesn't pass. Not even once."
  ],
- "route": "klein",
+ "route": "composite",
  "outfit": "jersey",
  "story_sentence": "At practice Kota dribbles fast down the empty court toward the basket all by himself and runs past his two open teammates, who raise their hands for the ball.",
  "named": [
@@ -17,25 +17,28 @@
    "emotion": "fierce, focused, eyes locked on the rim above",
    "props": [
     "basketball"
-   ]
+   ],
+   "layer": "kota"
   },
   {
    "id": "DAICHI",
-   "ref": false,
+   "ref": "DAICHI_J",
    "face_visible": false,
    "where": "left foreground, back view from the waist up, cut by the left and bottom edges",
    "action": "raises his left hand high and open at the left edge of the picture, calling for the ball; team T-shirt",
    "emotion": "eager (read from the raised hand and the body leaning toward Kota)",
-   "props": []
+   "props": [],
+   "layer": "daichi"
   },
   {
    "id": "AIKO",
-   "ref": false,
+   "ref": "AIKO_J",
    "face_visible": false,
    "where": "right foreground, back view from the waist up, cut by the right and bottom edges",
    "action": "raises her right hand high and open at the right edge of the picture, calling for the ball; team T-shirt",
    "emotion": "eager (read from the raised hand and the body leaning toward Kota)",
-   "props": []
+   "props": [],
+   "layer": "aiko"
   }
  ],
  "extras": {
@@ -66,6 +69,72 @@
  "review_notes": [
   "Draft never dressed the two back views: klein would have guessed their clothes (school uniform or a copy of Kota's). Both now wear the plain team T-shirt in the prompt.",
   "Draft had the right hand 'on the ball' in the action but the ball 'below the hand in mid-bounce' in reality; unified to the moment just after the push (hands lesson 9).",
-  "Raised hands assigned to the outer arms (Daichi left, Aiko right) so the 'gate' frames the edges and the gap stays open; Daichi's hair stated as a contrast (smooth, not spiky) so he does not borrow Kota's crest; 'down the court alone' made visible with a long empty court behind Kota; wall bars reduced to 'a few' to avoid a texture field."
+  "Raised hands assigned to the outer arms (Daichi left, Aiko right) so the 'gate' frames the edges and the gap stays open; Daichi's hair stated as a contrast (smooth, not spiky) so he does not borrow Kota's crest; 'down the court alone' made visible with a long empty court behind Kota; wall bars reduced to 'a few' to avoid a texture field.",
+  "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "An empty school gym seen from under one basket at a child's chest height: a long stretch of empty wooden floor with painted court lines running straight back into the distance, tall windows and a few wall bars on the far wall, the far basket small at the end of the court. At the very top edge hangs the bottom of a near hoop net drawn as outlines. The gym is empty, with no people and no balls."
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, runs straight toward the viewer at full speed, body leaning forward, his left sneaker flat on the floor and his right foot lifted behind him, his right arm reaching down with the open hand palm-down at hip height beside his right knee, his left arm swinging back, chin up, eyes looking up above the viewer, fierce and focused. His hands are empty."
+  },
+  {
+   "id": "daichi",
+   "kind": "figure",
+   "refs": [
+    "DAICHI_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: he stands with feet apart, his left arm raised straight up high with the open hand and spread fingers, his right arm relaxed at his side. We see the back of his head with its messy short hair and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  },
+  {
+   "id": "aiko",
+   "kind": "figure",
+   "refs": [
+    "AIKO_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: she stands with her right arm raised straight up high with the open hand and spread fingers, her left arm at her side. We see the back of her head with the high ponytail and its big ribbon bow and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "kota",
+   "x": 0.33,
+   "y": 0.28,
+   "h": 0.5
+  },
+  {
+   "layer": "daichi",
+   "x": -0.14,
+   "y": 0.42,
+   "h": 0.95
+  },
+  {
+   "layer": "aiko",
+   "x": 0.7,
+   "y": 0.5,
+   "h": 0.85
+  },
+  {
+   "shape": "ball",
+   "x": 0.39,
+   "y": 0.68,
+   "h": 0.065
+  }
  ]
 }

@@ -10,6 +10,8 @@ image border (after sealing small gaps in the outlines), so everything else is t
 silhouette (with a thin white halo) is scaled, its lines are thickened to match the background's line weight,
 and it is pasted over the background, later layers covering earlier ones. Output is pure black and white.
 compose entries: {"layer": id, "x": left, "y": top, "h": height}  as fractions of the page; "flip": true mirrors.
+                 {"shape": "ball"|"clock", "x", "y" (centre), "h" (diameter), "motion", "angle"} is drawn in code on top
+                 (a ball in flight or under a palm, a clock with one hand and no numbers: things klein gets wrong).
 """
 import argparse
 import json
@@ -96,8 +98,42 @@ def place(canvas, ink, mask, x, y, hgt, flip, target_stroke):
     return (xa, ya, xb, yb)
 
 
-def compose(bg_path, items, out_path):
-    """items: list of (path, x, y, h, flip) with x, y, h as page fractions; x/y None = auto row along the bottom."""
+def draw_shape(canvas, c, target):
+    """Objects the model gets wrong (a ball in motion, a clock) drawn in code: {"shape": "ball"|"clock",
+    "x", "y" = centre, "h" = diameter (page-height fraction), "motion": "left|right|up|down|up-left|..." for three
+    speed strokes on the trailing side, "angle": clock hand in degrees from 12 o'clock}."""
+    H, W = canvas.shape
+    cx, cy, r = c["x"] * W, c["y"] * H, c["h"] * H / 2
+    t = max(2, int(round(target)))
+    pt = lambda x, y: (int(round(x)), int(round(y)))
+    cv2.circle(canvas, pt(cx, cy), int(r + t), 0, -1, cv2.LINE_8)            # white disc covers what is behind
+    cv2.circle(canvas, pt(cx, cy), int(r), 1, t, cv2.LINE_8)
+    if c["shape"] == "ball":                                                  # basketball seams, outlines only
+        cv2.line(canvas, pt(cx - r, cy), pt(cx + r, cy), 1, max(2, t * 2 // 3), cv2.LINE_8)
+        cv2.ellipse(canvas, pt(cx, cy), (int(r * 0.35), int(r)), 0, 0, 360, 1, max(2, t * 2 // 3), cv2.LINE_8)
+        for sgn in (-1, 1):
+            cv2.ellipse(canvas, pt(cx + sgn * r * 1.25, cy), (int(r * 0.75), int(r * 0.95)), 0,
+                        90 + sgn * 90 - 40, 90 + sgn * 90 + 40, 1, max(2, t * 2 // 3), cv2.LINE_8)
+    else:                                                                     # clock: one hand, no numbers
+        a = np.radians(c.get("angle", 0))
+        cv2.line(canvas, pt(cx, cy), pt(cx + 0.7 * r * np.sin(a), cy - 0.7 * r * np.cos(a)), 1, t, cv2.LINE_8)
+        cv2.circle(canvas, pt(cx, cy), max(2, t), 1, -1)
+    m = c.get("motion")
+    if m:
+        dx = (1 if "right" in m else -1 if "left" in m else 0)
+        dy = (1 if "down" in m else -1 if "up" in m else 0)
+        n = np.hypot(dx, dy) or 1
+        ux, uy = -dx / n, -dy / n                                             # trailing side
+        px, py = -uy, ux
+        for k, off in enumerate((-0.55, 0, 0.55)):
+            sx, sy = cx + ux * r * 1.35 + px * off * r, cy + uy * r * 1.35 + py * off * r
+            L = r * (0.9 if k == 1 else 0.6)
+            cv2.line(canvas, pt(sx, sy), pt(sx + ux * L, sy + uy * L), 1, max(2, t * 2 // 3), cv2.LINE_8)
+
+
+def compose(bg_path, items, out_path, shapes=()):
+    """items: list of (path, x, y, h, flip) with x, y, h as page fractions; x/y None = auto row along the bottom.
+    shapes: code-drawn objects (see draw_shape), drawn after the figures."""
     canvas = to_bw(bg_path)
     H, W = canvas.shape
     target = stroke_px(canvas)
@@ -112,6 +148,9 @@ def compose(bg_path, items, out_path):
         box = place(canvas, ink, mask, x * W, y * H, hgt, bool(flip), target)
         report.append({"layer": pathlib.Path(path).stem, "box_frac": [round(box[0] / W, 3), round(box[1] / H, 3), round(box[2] / W, 3), round(box[3] / H, 3)],
                        "aspect_w_over_h": round(ink.shape[1] / ink.shape[0], 3)})
+    for c in shapes:
+        draw_shape(canvas, c, target)
+        report.append({"shape": c["shape"], "at": [c["x"], c["y"]], "h": c["h"]})
     out = np.where(canvas > 0, 0, 255).astype(np.uint8)
     pathlib.Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     cv2.imwrite(str(out_path), out)
@@ -135,8 +174,9 @@ def main():
     raw = ROOT / "pages" / "raw"
     path = lambda lid: raw / (picks.get(lid, f"scene_{n:02d}_{lid}") + ".png")
     comp = spec["compose"]
-    items = [(path(c["layer"]), c.get("x"), c.get("y"), c.get("h"), c.get("flip")) for c in comp[1:]]
-    compose(path(comp[0]["layer"]), items, a.out or (raw / f"scene_{n:02d}.png"))
+    items = [(path(c["layer"]), c.get("x"), c.get("y"), c.get("h"), c.get("flip")) for c in comp[1:] if "layer" in c]
+    shapes = [c for c in comp if "shape" in c]
+    compose(path(comp[0]["layer"]), items, a.out or (raw / f"scene_{n:02d}.png"), shapes)
 
 
 if __name__ == "__main__":

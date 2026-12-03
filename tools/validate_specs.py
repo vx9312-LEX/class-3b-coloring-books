@@ -155,9 +155,13 @@ def check(spec, story, v2, E, W):
         if not comp or layers.get(comp[0].get("layer"), {}).get("kind") != "background":
             E.append(f"{L}: compose must start with the background layer")
         for cpos in comp:
+            if "shape" in cpos:                     # code-drawn object (tools/composite.py draw_shape)
+                if cpos["shape"] not in ("ball", "clock") or not 0.02 <= cpos.get("h", 0) <= 0.2:
+                    E.append(f"{L}: bad code shape {cpos}")
+                continue
             if cpos.get("layer") not in layers:
                 E.append(f"{L}: compose uses unknown layer {cpos.get('layer')}")
-            if "h" in cpos and not 0.1 <= cpos["h"] <= 1.0:
+            if "h" in cpos and not 0.1 <= cpos["h"] <= 1.4:   # above 1.0 = a figure cropped by the page edge
                 E.append(f"{L}: layer height {cpos['h']} out of range")
     else:
         E.append(f"{L}: route must be 'klein' or 'composite'")

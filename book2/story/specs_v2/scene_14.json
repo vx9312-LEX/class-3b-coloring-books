@@ -4,7 +4,7 @@
   "Kota shares his secret lightning dribble with everyone.",
   "Soon even Daichi can bounce the ball between his legs!"
  ],
- "route": "klein",
+ "route": "composite",
  "outfit": "jersey",
  "story_sentence": "Big Daichi bounces the ball between his legs with his tongue out while small Kota crouches beside him and coaches him proudly, and two friends far behind clap and laugh.",
  "named": [
@@ -15,7 +15,8 @@
    "where": "left, beside Daichi, crouching lower than him",
    "action": "crouches low in a dribbling stance beside Daichi, both fists pumped, cheering him through the move he taught him",
    "emotion": "proud grin",
-   "props": []
+   "props": [],
+   "layer": "kota"
   },
   {
    "id": "DAICHI",
@@ -26,25 +27,28 @@
    "emotion": "tongue out in concentration",
    "props": [
     "basketball"
-   ]
+   ],
+   "layer": "daichi"
   },
   {
    "id": "AIKO",
-   "ref": false,
+   "ref": "AIKO_J",
    "face_visible": false,
    "where": "far behind at the right, small, on the same floor",
    "action": "claps her hands, wearing the star team T-shirt and shorts",
    "emotion": "happy",
-   "props": []
+   "props": [],
+   "layer": "aiko"
   },
   {
    "id": "KENTA",
-   "ref": false,
+   "ref": "KENTA_J",
    "face_visible": false,
    "where": "far behind at the right, small, beside Aiko",
    "action": "laughs with one fist up, wearing the star team T-shirt and shorts",
    "emotion": "laughing",
-   "props": []
+   "props": [],
+   "layer": "kenta"
   }
  ],
  "extras": {
@@ -72,5 +76,88 @@
   "Kota, crouching, is clearly lower than Daichi's head; Aiko and Kenta are much smaller because they stand far back on the same court, and their feet touch the ground",
   "there is only one ball on the page; all four children wear the star team T-shirts, shorts and sneakers"
  ],
- "prompt_scene": "Low view from knee height across an outdoor school basketball court on a sunny afternoon: painted ground lines, three cones with outlined stripes, the hoop on a tall pole far behind, a low fence. Four children in star team T-shirts and shorts. In the middle, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth and not spiky, from image 2, stands feet wide, knees bent, tongue out, bouncing one basketball between his legs with his right hand, his left hand open behind his knee to catch it; a thin dashed zig-zag outline shows the ball's path. At the left, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, crouches even lower, both fists pumped, grinning proudly. Far behind, small, Aiko, a girl with a high ponytail and big bow, claps, and Kenta, a boy with swept-back spiky hair and a bare forehead, laughs with one fist up. Exactly four children are in the picture."
+ "prompt_scene": "Low view from knee height across an outdoor school basketball court on a sunny afternoon: painted ground lines, three cones with outlined stripes, the hoop on a tall pole far behind, a low fence. Four children in star team T-shirts and shorts. In the middle, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth and not spiky, from image 2, stands feet wide, knees bent, tongue out, bouncing one basketball between his legs with his right hand, his left hand open behind his knee to catch it; a thin dashed zig-zag outline shows the ball's path. At the left, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, crouches even lower, both fists pumped, grinning proudly. Far behind, small, Aiko, a girl with a high ponytail and big bow, claps, and Kenta, a boy with swept-back spiky hair and a bare forehead, laughs with one fist up. Exactly four children are in the picture.",
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "An outdoor school basketball court on a sunny afternoon, seen from low near the ground: painted ground lines, three training cones drawn as outlines with stripes standing on the ground at the left, a basketball hoop on a tall pole standing on the ground far behind at the right, a low fence and the school building with big windows behind. The court is empty, with no people and no balls."
+  },
+  {
+   "id": "aiko",
+   "kind": "figure",
+   "refs": [
+    "AIKO_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands facing the viewer and claps her hands in front of her chest, laughing happily with her eyes on something low in front of her. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  },
+  {
+   "id": "kenta",
+   "kind": "figure",
+   "refs": [
+    "KENTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands facing the viewer, laughing with his eyes squeezed shut, his right fist raised high, his left hand on his belly. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  },
+  {
+   "id": "daichi",
+   "kind": "figure",
+   "refs": [
+    "DAICHI_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, front view: he bends forward with his feet wide apart and both knees bent, both sneakers flat on the ground; his right arm hangs down between his knees with the open hand palm-down at knee height, his left hand open low beside his left knee; he looks down at the ground between his feet with his tongue out in concentration. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, crouches low with his knees deeply bent, three-quarter view facing right, both fists pumped up in front of his chest, cheering, looking up to the right with a proud grin."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "aiko",
+   "x": 0.62,
+   "y": 0.3,
+   "h": 0.24
+  },
+  {
+   "layer": "kenta",
+   "x": 0.79,
+   "y": 0.29,
+   "h": 0.25
+  },
+  {
+   "layer": "daichi",
+   "x": 0.3,
+   "y": 0.27,
+   "h": 0.63
+  },
+  {
+   "layer": "kota",
+   "x": 0.02,
+   "y": 0.56,
+   "h": 0.4
+  },
+  {
+   "shape": "ball",
+   "x": 0.52,
+   "y": 0.86,
+   "h": 0.065
+  }
+ ],
+ "review_notes": [
+  "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+ ]
 }

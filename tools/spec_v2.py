@@ -18,12 +18,13 @@ FILE = ROOT / "story" / "scenes_v2.json"
 
 STYLE = ("Black ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s "
          "Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. "
-         "Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are "
+         "Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are "
          "white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. "
          "Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes.")
 FIGURE = ("The figures stand on a completely blank white background: full bodies visible from the top of the hair to "
           "the shoes, no ground line, no shadow, no scenery, nothing else in the picture.")
 EMPTY = "The scene is empty: there are no people and no animals anywhere in the picture."
+OBJECT = "The object is drawn alone on a completely blank white background: no people, no scenery, nothing else."
 
 
 def data():
@@ -65,7 +66,7 @@ def build(target):
     if layer:
         lay = next(l for l in spec["layers"] if l["id"] == layer)
         ref_ids = lay.get("refs", [])
-        tail = EMPTY if lay.get("kind") == "background" else FIGURE
+        tail = {"background": EMPTY, "object": OBJECT}.get(lay.get("kind"), FIGURE)
         text = ref_note(ref_ids, tags) + lay["prompt"].strip() + "\n\n" + tail + "\n\n" + style
         return {"name": name, "text": text, "ref_ids": ref_ids, "seed": seed, "kind": lay.get("kind", "figure"), "n": n}
     ref_ids = [c.get("ref", c["id"]) for c in spec.get("named", []) if c.get("ref") is not False][:4]

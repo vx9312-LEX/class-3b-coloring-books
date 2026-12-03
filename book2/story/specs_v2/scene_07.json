@@ -4,7 +4,7 @@
   "\"We're a team too!\" says Daichi. \"I can win by myself,\" Kota mutters.",
   "Practice ends early, and everyone walks away quietly."
  ],
- "route": "klein",
+ "route": "composite",
  "outfit": "jersey",
  "story_sentence": "Tall Daichi gently tells Kota they are a team, but Kota turns away hugging the ball, and two friends quietly walk out of the gym.",
  "named": [
@@ -15,7 +15,8 @@
    "where": "left foreground, standing, a full head taller than Kota",
    "action": "rests his open right hand on his own chest and looks down at Kota; his left arm hangs relaxed at his side",
    "emotion": "gentle, worried frown with kind eyes (not angry)",
-   "props": []
+   "props": [],
+   "layer": "daichi"
   },
   {
    "id": "KOTA",
@@ -26,27 +27,30 @@
    "emotion": "pouting, eyes on the floor",
    "props": [
     "basketball"
-   ]
+   ],
+   "layer": "kota"
   },
   {
    "id": "AIKO",
-   "ref": false,
+   "ref": "AIKO_J",
    "face_visible": false,
    "where": "far background, in the open double door, framed in the gap between Daichi and Kota",
    "action": "walks out through the door, seen from behind, small and far away; high ponytail with a big bow, team T-shirt and shorts",
    "emotion": "quiet, head lowered",
-   "props": []
+   "props": [],
+   "layer": "aiko"
   },
   {
    "id": "SHO",
-   "ref": false,
+   "ref": "SHO_J",
    "face_visible": false,
    "where": "far background, walking beside Aiko in the open double door",
    "action": "walks out through the door, seen from behind, the smallest far figure, one floppy messy tuft and a small towel hanging around his neck, team T-shirt and shorts",
    "emotion": "quiet, head lowered",
    "props": [
     "towel"
-   ]
+   ],
+   "layer": "sho"
   }
  ],
  "extras": {
@@ -81,5 +85,82 @@
   "Daichi's crew cut stated as smooth and rounded (lesson 10) so it does not turn spiky; 'kind eyes' keeps the frown gentle.",
   "Kenta is not in the picture and is not mentioned; 'everyone walks away' is carried by the two back views plus the empty floor."
  ],
- "prompt_scene": "Wide eye-level view of exactly four children in a quiet school gym after practice: a long empty wooden floor, an open double door in the far wall. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth, from image 1, a full head taller than the small boy, rests his open right hand on his chest and looks down at him with kind eyes and a gentle, worried frown. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 2, turns half away, hugs one basketball to his chest with both arms and pouts at the floor. Far away in the door, in the gap between them, a ponytailed girl with a big bow and a tiny boy with a floppy tuft and a towel round his neck, both in team T-shirts, walk out with lowered heads, seen from behind. Exactly four children are in the picture."
+ "prompt_scene": "Wide eye-level view of exactly four children in a quiet school gym after practice: a long empty wooden floor, an open double door in the far wall. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth, from image 1, a full head taller than the small boy, rests his open right hand on his chest and looks down at him with kind eyes and a gentle, worried frown. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 2, turns half away, hugs one basketball to his chest with both arms and pouts at the floor. Far away in the door, in the gap between them, a ponytailed girl with a big bow and a tiny boy with a floppy tuft and a towel round his neck, both in team T-shirts, walk out with lowered heads, seen from behind. Exactly four children are in the picture.",
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "An empty school gym after practice, eye-level view: a long stretch of empty wooden floor with painted lines, and in the middle of the far wall a double door with both door leaves swung wide open against the wall, showing an empty bright hallway beyond. A plain wall with a few windows high up. The gym is empty, with no people and no balls."
+  },
+  {
+   "id": "aiko",
+   "kind": "figure",
+   "refs": [
+    "AIKO_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: she walks away from the viewer with slow steps, head lowered, arms hanging at her sides. We see the back of her lowered head with the high ponytail and its big ribbon bow and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  },
+  {
+   "id": "sho",
+   "kind": "figure",
+   "refs": [
+    "SHO_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Sho from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: he walks away from the viewer with slow steps, head lowered, a small white towel hanging around the back of his neck over both shoulders, drawn as an outline. We see the back of his lowered head with the tall tuft of messy hair and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  },
+  {
+   "id": "daichi",
+   "kind": "figure",
+   "refs": [
+    "DAICHI_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands upright in a three-quarter view turned to the right, looking down to the right with a gentle, worried frown and kind eyes; his right hand rests open and flat on his own chest, fingers together, and his left arm hangs relaxed at his side. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, stands in a side view facing right, turned away, hugging one basketball tight against his chest with both arms wrapped around it like a shield, his head lowered, eyes on the floor, pouting."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "aiko",
+   "x": 0.4,
+   "y": 0.4,
+   "h": 0.22
+  },
+  {
+   "layer": "sho",
+   "x": 0.5,
+   "y": 0.43,
+   "h": 0.19
+  },
+  {
+   "layer": "daichi",
+   "x": 0.0,
+   "y": 0.27,
+   "h": 0.7
+  },
+  {
+   "layer": "kota",
+   "x": 0.6,
+   "y": 0.42,
+   "h": 0.55
+  }
+ ],
+ "review_notes": [
+  "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+ ]
 }

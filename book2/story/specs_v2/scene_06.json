@@ -4,7 +4,7 @@
   "Kenta is wide open. \"Kota, over here!\" he calls.",
   "But Kota shoots by himself, and the ball bounces off the rim."
  ],
- "route": "klein",
+ "route": "composite",
  "outfit": "jersey",
  "story_sentence": "Kota's lone shot bounces off the rim and he looks up surprised, while Kenta stands wide open in the painted circle calling to him with his arms spread.",
  "named": [
@@ -15,7 +15,8 @@
    "where": "lower left, on the floor a few steps in front of the hoop",
    "action": "has just landed from his jump shot, both feet on the floor, his right shooting arm still raised high in the follow-through, left arm low at his side",
    "emotion": "surprised, wide eyes and open mouth, staring up at the ball",
-   "props": []
+   "props": [],
+   "layer": "kota"
   },
   {
    "id": "KENTA",
@@ -24,7 +25,8 @@
    "where": "lower right, alone in the middle of the painted free-throw circle, far from Kota",
    "action": "spreads both arms wide with open hands, turned toward Kota, calling for the ball",
    "emotion": "eager, mouth open, calling to Kota",
-   "props": []
+   "props": [],
+   "layer": "kenta"
   }
  ],
  "extras": {
@@ -55,6 +57,58 @@
  "review_notes": [
   "Draft idea said the ball 'sits on the edge of the rim' while the action and reality said it bounces up and away; unified to 'bounces up and away from the front of the rim, outside the net'.",
   "Kenta's gaze was unstated ('calling'); he now turns to Kota, which also keeps his face visible from above. Rim and net are 'drawn as outlines with white inside' (the earlier run of this staging produced a black bar).",
-  "Kenta's pencil behind the ear is left out of this prompt on purpose: running and jumping with a pencil is unsafe (H12) and small marks leak to the other spiky-haired boy (lesson 13). If the KENTA_J sheet still shows it, check that it does not move to Kota and erase it in code if it reads as dangerous."
+  "Kenta's pencil behind the ear is left out of this prompt on purpose: running and jumping with a pencil is unsafe (H12) and small marks leak to the other spiky-haired boy (lesson 13). If the KENTA_J sheet still shows it, check that it does not move to Kota and erase it in code if it reads as dangerous.",
+  "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "An empty school gym seen from the side at a slightly high three-quarter view: the backboard and the round hoop rim high at the upper left, the net drawn as outlines hanging straight down and empty, a long wooden floor with the painted key and a big painted free-throw circle on the floor at the right, a plain wall with windows behind. The gym is empty, with no people and no balls."
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, has just landed after a jump shot: both sneakers flat on the floor, his right arm still raised high above his head with the wrist bent forward in the follow-through, his left arm low at his side, his head tilted back looking up to the upper left, surprised, wide eyes and a round open mouth. His hands are empty. Three-quarter view, body turned to the left."
+  },
+  {
+   "id": "kenta",
+   "kind": "figure",
+   "refs": [
+    "KENTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands with feet apart and spreads both arms wide to the sides, hands open, empty, fingers spread, calling out with his mouth wide open, eager. Three-quarter view, body and face turned to the left. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "kota",
+   "x": 0.06,
+   "y": 0.45,
+   "h": 0.48
+  },
+  {
+   "layer": "kenta",
+   "x": 0.6,
+   "y": 0.5,
+   "h": 0.42
+  },
+  {
+   "shape": "ball",
+   "x": 0.33,
+   "y": 0.1,
+   "h": 0.06,
+   "motion": "up-right"
+  }
  ]
 }

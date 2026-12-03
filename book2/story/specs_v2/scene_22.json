@@ -4,7 +4,7 @@
   "The last seconds! Kota could take the big shot...",
   "...but Sho is open. Kota passes, and Sho jumps with all his might!"
  ],
- "route": "klein",
+ "route": "composite",
  "outfit": "jersey",
  "story_sentence": "In the last seconds Kota could shoot, but he passes the ball forward to his open friend Sho, who jumps with all his might to catch it, while tall Mina's arms reach up over Kota a moment too late.",
  "named": [
@@ -17,7 +17,8 @@
    "emotion": "bright, generous smile, eyes on his friend Sho, not on the hoop",
    "props": [
     "basketball (in the air, just left his hands)"
-   ]
+   ],
+   "layer": "kota"
   },
   {
    "id": "MINA",
@@ -26,16 +27,18 @@
    "where": "left of centre, a step behind Kota on the hoop side; Kota's head top reaches about her shoulder",
    "action": "has jumped to block the shot that does not come: both long arms stretched straight up, hands high above and just behind Kota's head, touching nobody",
    "emotion": "surprised, eyebrows up, mouth a small round O, eyes turning after the ball",
-   "props": []
+   "props": [],
+   "layer": "mina"
   },
   {
    "id": "SHO",
-   "ref": false,
+   "ref": "SHO_J",
    "face_visible": false,
    "where": "right foreground, back view, the nearest and biggest figure on the page, his whole body visible from head to sneakers, no defender near him (he is open)",
    "action": "jumps off the floor toward the ball with both open hands raised in front of him; sneakers a hand-width above the floor over a small oval shadow outline",
    "emotion": "all-out effort, read from the stretched body, raised heels and spread fingers",
-   "props": []
+   "props": [],
+   "layer": "sho"
   }
  ],
  "extras": {
@@ -63,5 +66,81 @@
   "the one ball, about one child-head wide, flies in a flat line from Kota's hands toward Sho's hands, nearer to Sho; Sho jumps only a hand-width off the floor, as high as a real child can, with a shadow under his feet",
   "the hoop rim is high at the left, about twice a child's height, and nobody is near it; the clock shows no numbers, only one hand nearly at the top"
  ],
- "prompt_scene": "Seen from just behind a jumping boy: a gym court with exactly three children, the hoop high at the left, a round wall clock at the top centre with a plain face, no numbers, its one hand almost straight up. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a star-outline T-shirt, faces us and passes the one basketball forward with both arms toward the right front, smiling at his friend. Behind him at the left, Mina, the tall girl with long straight loose hair from image 2, in a T-shirt with three curved wave lines, stretches both long arms high above his head, surprised. At the right front, nearest to us, seen from behind, Sho, the smallest boy with bare messy hair in one tall tuft, jumps with open hands up to catch the ball, an oval shadow outline under him. Exactly three children are in the picture."
+ "prompt_scene": "Seen from just behind a jumping boy: a gym court with exactly three children, the hoop high at the left, a round wall clock at the top centre with a plain face, no numbers, its one hand almost straight up. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a star-outline T-shirt, faces us and passes the one basketball forward with both arms toward the right front, smiling at his friend. Behind him at the left, Mina, the tall girl with long straight loose hair from image 2, in a T-shirt with three curved wave lines, stretches both long arms high above his head, surprised. At the right front, nearest to us, seen from behind, Sho, the smallest boy with bare messy hair in one tall tuft, jumps with open hands up to catch the ball, an oval shadow outline under him. Exactly three children are in the picture.",
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "A school gym court during a game: painted floor lines on the wooden floor, a basketball backboard with hoop and net high on the wall at the left, a plain wall, open empty floor. Empty, with no people, no balls and no clock."
+  },
+  {
+   "id": "mina",
+   "kind": "figure",
+   "refs": [
+    "MINA"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Mina from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines on the chest, shorts, socks and sneakers, jumps with both feet off the ground, facing the viewer, both long arms stretched straight up above her head with open empty hands, surprised: eyebrows up, her mouth a small round O, eyes turned to her left. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, faces the viewer, standing on both feet, both arms stretched forward toward the viewer at chest height after a two-handed pass, hands open and empty, fingers spread, a bright, generous smile."
+  },
+  {
+   "id": "sho",
+   "kind": "figure",
+   "refs": [
+    "SHO_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Sho from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: he leaps off the floor with all his might, both sneakers off the ground and heels up, both arms raised up in front of him with open hands and spread fingers, reaching for something high in front of him. We see the back of his head with the tall tuft of messy hair and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "mina",
+   "x": 0.2,
+   "y": 0.08,
+   "h": 0.45
+  },
+  {
+   "layer": "kota",
+   "x": 0.3,
+   "y": 0.26,
+   "h": 0.4
+  },
+  {
+   "layer": "sho",
+   "x": 0.45,
+   "y": 0.4,
+   "h": 0.62
+  },
+  {
+   "shape": "ball",
+   "x": 0.6,
+   "y": 0.34,
+   "h": 0.07,
+   "motion": "down-right"
+  },
+  {
+   "shape": "clock",
+   "x": 0.5,
+   "y": 0.07,
+   "h": 0.1,
+   "angle": -8
+  }
+ ],
+ "review_notes": [
+  "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+ ]
 }

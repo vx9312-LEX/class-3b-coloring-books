@@ -4,7 +4,7 @@
   "Riverside is fast! Mina jumps high and blocks Kota's shot.",
   "Riverside is ahead, and Class 3-B looks worried."
  ],
- "route": "klein",
+ "route": "composite",
  "outfit": "jersey",
  "story_sentence": "Tall Mina from Riverside leaps between Kota and the hoop and blocks his shot with her open hand, while far away on the bench Nana and Yumi look worried.",
  "named": [
@@ -15,7 +15,8 @@
    "where": "right of centre, between Kota and the hoop, at the top of her jump, turned toward Kota",
    "action": "stretches her long right arm straight up, open palm just above the ball, blocking the shot; left arm out to the side for balance; a small oval shadow outline on the floor under her feet",
    "emotion": "calm and focused",
-   "props": []
+   "props": [],
+   "layer": "mina"
   },
   {
    "id": "KOTA",
@@ -26,11 +27,12 @@
    "emotion": "eyes wide with surprise",
    "props": [
     "basketball"
-   ]
+   ],
+   "layer": "kota"
   },
   {
    "id": "NANA",
-   "ref": false,
+   "ref": "NANA",
    "face_visible": false,
    "where": "far away, small, on the team bench near the floor line at the lower left, under Kota's jump",
    "action": "lets her two pom-poms droop on her lap; school uniform, wavy shoulder-length hair and a wide hairband",
@@ -38,18 +40,20 @@
    "props": [
     "pom-pom",
     "pom-pom"
-   ]
+   ],
+   "layer": "nana"
   },
   {
    "id": "YUMI",
-   "ref": false,
+   "ref": "YUMI",
    "face_visible": false,
    "where": "far away, small, beside Nana on the team bench at the lower left",
    "action": "peeks over the top of her clipboard; school uniform, chin-length bob and round glasses",
    "emotion": "worried",
    "props": [
     "clipboard"
-   ]
+   ],
+   "layer": "yumi"
   }
  ],
  "extras": {
@@ -86,5 +90,88 @@
   "Ground cue added (oval shadow outlines) so the two jumps read as jumps, not floating (poses rule 10). Mina's second hand got a job (out to the side).",
   "Frame is the instant before contact (poses rule 9): her palm just above the ball. No filled action lines; no lettering.",
   "'Riverside is ahead' has no scoreboard (numbers are banned); it is told by the block and by the two worried helpers. Nana and Yumi are far and small with their own silhouettes (hairband + pom-poms, bob + glasses + clipboard), not mistakable for the hero, and keep their school uniforms (they never wear jerseys)."
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "A school gym during a game, seen from low on the floor beside the key: the backboard, hoop rim and net high at the top right, a plain wall with tall windows, painted lines on the wooden floor. The gym is empty, with no people, no benches and no balls."
+  },
+  {
+   "id": "nana",
+   "kind": "figure",
+   "refs": [
+    "NANA"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Nana from image 1, in her school uniform, sits on a short plain wooden bench drawn as outlines, front view, shoulders low and head bowed, worried. In her two hands on her lap she holds two big round cheer pom-poms, each a fluffy ball made of many thin paper strips, hanging limp toward the floor."
+  },
+  {
+   "id": "yumi",
+   "kind": "figure",
+   "refs": [
+    "YUMI"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Yumi from image 1, in her school uniform, stands in a front view holding a flat clipboard up with both hands so that it covers her mouth, peeking over its top edge with worried eyes."
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, jumps with both feet off the ground, side view facing right, both arms stretched up toward the upper right with open hands and spread fingers, as if a ball has just left his fingertips; his hands are empty; eyes wide with surprise."
+  },
+  {
+   "id": "mina",
+   "kind": "figure",
+   "refs": [
+    "MINA"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Mina from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines on the chest, shorts, socks and sneakers, is at the top of a high jump, both feet off the ground with knees bent, three-quarter view facing left: her long right arm stretched straight up with the open hand, palm facing left, fingers spread, her left arm out to the side for balance, her long loose hair flying, calm and focused. Her hands are empty. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "nana",
+   "x": 0.03,
+   "y": 0.66,
+   "h": 0.22
+  },
+  {
+   "layer": "yumi",
+   "x": 0.2,
+   "y": 0.62,
+   "h": 0.25
+  },
+  {
+   "layer": "kota",
+   "x": 0.12,
+   "y": 0.33,
+   "h": 0.42
+  },
+  {
+   "layer": "mina",
+   "x": 0.47,
+   "y": 0.1,
+   "h": 0.62
+  },
+  {
+   "shape": "ball",
+   "x": 0.5,
+   "y": 0.2,
+   "h": 0.06
+  }
+ ],
+ "review_notes": [
+  "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
  ]
 }

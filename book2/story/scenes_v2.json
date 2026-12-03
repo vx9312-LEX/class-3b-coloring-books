@@ -507,7 +507,7 @@
     "At practice, Kota grabs the ball and runs down the court alone.",
     "He doesn't pass. Not even once."
    ],
-   "route": "klein",
+   "route": "composite",
    "outfit": "jersey",
    "story_sentence": "At practice Kota dribbles fast down the empty court toward the basket all by himself and runs past his two open teammates, who raise their hands for the ball.",
    "named": [
@@ -520,25 +520,28 @@
      "emotion": "fierce, focused, eyes locked on the rim above",
      "props": [
       "basketball"
-     ]
+     ],
+     "layer": "kota"
     },
     {
      "id": "DAICHI",
-     "ref": false,
+     "ref": "DAICHI_J",
      "face_visible": false,
      "where": "left foreground, back view from the waist up, cut by the left and bottom edges",
      "action": "raises his left hand high and open at the left edge of the picture, calling for the ball; team T-shirt",
      "emotion": "eager (read from the raised hand and the body leaning toward Kota)",
-     "props": []
+     "props": [],
+     "layer": "daichi"
     },
     {
      "id": "AIKO",
-     "ref": false,
+     "ref": "AIKO_J",
      "face_visible": false,
      "where": "right foreground, back view from the waist up, cut by the right and bottom edges",
      "action": "raises her right hand high and open at the right edge of the picture, calling for the ball; team T-shirt",
      "emotion": "eager (read from the raised hand and the body leaning toward Kota)",
-     "props": []
+     "props": [],
+     "layer": "aiko"
     }
    ],
    "extras": {
@@ -569,7 +572,73 @@
    "review_notes": [
     "Draft never dressed the two back views: klein would have guessed their clothes (school uniform or a copy of Kota's). Both now wear the plain team T-shirt in the prompt.",
     "Draft had the right hand 'on the ball' in the action but the ball 'below the hand in mid-bounce' in reality; unified to the moment just after the push (hands lesson 9).",
-    "Raised hands assigned to the outer arms (Daichi left, Aiko right) so the 'gate' frames the edges and the gap stays open; Daichi's hair stated as a contrast (smooth, not spiky) so he does not borrow Kota's crest; 'down the court alone' made visible with a long empty court behind Kota; wall bars reduced to 'a few' to avoid a texture field."
+    "Raised hands assigned to the outer arms (Daichi left, Aiko right) so the 'gate' frames the edges and the gap stays open; Daichi's hair stated as a contrast (smooth, not spiky) so he does not borrow Kota's crest; 'down the court alone' made visible with a long empty court behind Kota; wall bars reduced to 'a few' to avoid a texture field.",
+    "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+   ],
+   "layers": [
+    {
+     "id": "bg",
+     "kind": "background",
+     "refs": [],
+     "people": 0,
+     "prompt": "An empty school gym seen from under one basket at a child's chest height: a long stretch of empty wooden floor with painted court lines running straight back into the distance, tall windows and a few wall bars on the far wall, the far basket small at the end of the court. At the very top edge hangs the bottom of a near hoop net drawn as outlines. The gym is empty, with no people and no balls."
+    },
+    {
+     "id": "kota",
+     "kind": "figure",
+     "refs": [
+      "KOTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, runs straight toward the viewer at full speed, body leaning forward, his left sneaker flat on the floor and his right foot lifted behind him, his right arm reaching down with the open hand palm-down at hip height beside his right knee, his left arm swinging back, chin up, eyes looking up above the viewer, fierce and focused. His hands are empty."
+    },
+    {
+     "id": "daichi",
+     "kind": "figure",
+     "refs": [
+      "DAICHI_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: he stands with feet apart, his left arm raised straight up high with the open hand and spread fingers, his right arm relaxed at his side. We see the back of his head with its messy short hair and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "aiko",
+     "kind": "figure",
+     "refs": [
+      "AIKO_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: she stands with her right arm raised straight up high with the open hand and spread fingers, her left arm at her side. We see the back of her head with the high ponytail and its big ribbon bow and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    }
+   ],
+   "compose": [
+    {
+     "layer": "bg"
+    },
+    {
+     "layer": "kota",
+     "x": 0.33,
+     "y": 0.28,
+     "h": 0.5
+    },
+    {
+     "layer": "daichi",
+     "x": -0.14,
+     "y": 0.42,
+     "h": 0.95
+    },
+    {
+     "layer": "aiko",
+     "x": 0.7,
+     "y": 0.5,
+     "h": 0.85
+    },
+    {
+     "shape": "ball",
+     "x": 0.39,
+     "y": 0.68,
+     "h": 0.065
+    }
    ]
   },
   {
@@ -578,7 +647,7 @@
     "Kenta is wide open. \"Kota, over here!\" he calls.",
     "But Kota shoots by himself, and the ball bounces off the rim."
    ],
-   "route": "klein",
+   "route": "composite",
    "outfit": "jersey",
    "story_sentence": "Kota's lone shot bounces off the rim and he looks up surprised, while Kenta stands wide open in the painted circle calling to him with his arms spread.",
    "named": [
@@ -589,7 +658,8 @@
      "where": "lower left, on the floor a few steps in front of the hoop",
      "action": "has just landed from his jump shot, both feet on the floor, his right shooting arm still raised high in the follow-through, left arm low at his side",
      "emotion": "surprised, wide eyes and open mouth, staring up at the ball",
-     "props": []
+     "props": [],
+     "layer": "kota"
     },
     {
      "id": "KENTA",
@@ -598,7 +668,8 @@
      "where": "lower right, alone in the middle of the painted free-throw circle, far from Kota",
      "action": "spreads both arms wide with open hands, turned toward Kota, calling for the ball",
      "emotion": "eager, mouth open, calling to Kota",
-     "props": []
+     "props": [],
+     "layer": "kenta"
     }
    ],
    "extras": {
@@ -629,7 +700,59 @@
    "review_notes": [
     "Draft idea said the ball 'sits on the edge of the rim' while the action and reality said it bounces up and away; unified to 'bounces up and away from the front of the rim, outside the net'.",
     "Kenta's gaze was unstated ('calling'); he now turns to Kota, which also keeps his face visible from above. Rim and net are 'drawn as outlines with white inside' (the earlier run of this staging produced a black bar).",
-    "Kenta's pencil behind the ear is left out of this prompt on purpose: running and jumping with a pencil is unsafe (H12) and small marks leak to the other spiky-haired boy (lesson 13). If the KENTA_J sheet still shows it, check that it does not move to Kota and erase it in code if it reads as dangerous."
+    "Kenta's pencil behind the ear is left out of this prompt on purpose: running and jumping with a pencil is unsafe (H12) and small marks leak to the other spiky-haired boy (lesson 13). If the KENTA_J sheet still shows it, check that it does not move to Kota and erase it in code if it reads as dangerous.",
+    "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+   ],
+   "layers": [
+    {
+     "id": "bg",
+     "kind": "background",
+     "refs": [],
+     "people": 0,
+     "prompt": "An empty school gym seen from the side at a slightly high three-quarter view: the backboard and the round hoop rim high at the upper left, the net drawn as outlines hanging straight down and empty, a long wooden floor with the painted key and a big painted free-throw circle on the floor at the right, a plain wall with windows behind. The gym is empty, with no people and no balls."
+    },
+    {
+     "id": "kota",
+     "kind": "figure",
+     "refs": [
+      "KOTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, has just landed after a jump shot: both sneakers flat on the floor, his right arm still raised high above his head with the wrist bent forward in the follow-through, his left arm low at his side, his head tilted back looking up to the upper left, surprised, wide eyes and a round open mouth. His hands are empty. Three-quarter view, body turned to the left."
+    },
+    {
+     "id": "kenta",
+     "kind": "figure",
+     "refs": [
+      "KENTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands with feet apart and spreads both arms wide to the sides, hands open, empty, fingers spread, calling out with his mouth wide open, eager. Three-quarter view, body and face turned to the left. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    }
+   ],
+   "compose": [
+    {
+     "layer": "bg"
+    },
+    {
+     "layer": "kota",
+     "x": 0.06,
+     "y": 0.45,
+     "h": 0.48
+    },
+    {
+     "layer": "kenta",
+     "x": 0.6,
+     "y": 0.5,
+     "h": 0.42
+    },
+    {
+     "shape": "ball",
+     "x": 0.33,
+     "y": 0.1,
+     "h": 0.06,
+     "motion": "up-right"
+    }
    ]
   },
   {
@@ -638,7 +761,7 @@
     "\"We're a team too!\" says Daichi. \"I can win by myself,\" Kota mutters.",
     "Practice ends early, and everyone walks away quietly."
    ],
-   "route": "klein",
+   "route": "composite",
    "outfit": "jersey",
    "story_sentence": "Tall Daichi gently tells Kota they are a team, but Kota turns away hugging the ball, and two friends quietly walk out of the gym.",
    "named": [
@@ -649,7 +772,8 @@
      "where": "left foreground, standing, a full head taller than Kota",
      "action": "rests his open right hand on his own chest and looks down at Kota; his left arm hangs relaxed at his side",
      "emotion": "gentle, worried frown with kind eyes (not angry)",
-     "props": []
+     "props": [],
+     "layer": "daichi"
     },
     {
      "id": "KOTA",
@@ -660,27 +784,30 @@
      "emotion": "pouting, eyes on the floor",
      "props": [
       "basketball"
-     ]
+     ],
+     "layer": "kota"
     },
     {
      "id": "AIKO",
-     "ref": false,
+     "ref": "AIKO_J",
      "face_visible": false,
      "where": "far background, in the open double door, framed in the gap between Daichi and Kota",
      "action": "walks out through the door, seen from behind, small and far away; high ponytail with a big bow, team T-shirt and shorts",
      "emotion": "quiet, head lowered",
-     "props": []
+     "props": [],
+     "layer": "aiko"
     },
     {
      "id": "SHO",
-     "ref": false,
+     "ref": "SHO_J",
      "face_visible": false,
      "where": "far background, walking beside Aiko in the open double door",
      "action": "walks out through the door, seen from behind, the smallest far figure, one floppy messy tuft and a small towel hanging around his neck, team T-shirt and shorts",
      "emotion": "quiet, head lowered",
      "props": [
       "towel"
-     ]
+     ],
+     "layer": "sho"
     }
    ],
    "extras": {
@@ -715,7 +842,84 @@
     "Daichi's crew cut stated as smooth and rounded (lesson 10) so it does not turn spiky; 'kind eyes' keeps the frown gentle.",
     "Kenta is not in the picture and is not mentioned; 'everyone walks away' is carried by the two back views plus the empty floor."
    ],
-   "prompt_scene": "Wide eye-level view of exactly four children in a quiet school gym after practice: a long empty wooden floor, an open double door in the far wall. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth, from image 1, a full head taller than the small boy, rests his open right hand on his chest and looks down at him with kind eyes and a gentle, worried frown. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 2, turns half away, hugs one basketball to his chest with both arms and pouts at the floor. Far away in the door, in the gap between them, a ponytailed girl with a big bow and a tiny boy with a floppy tuft and a towel round his neck, both in team T-shirts, walk out with lowered heads, seen from behind. Exactly four children are in the picture."
+   "prompt_scene": "Wide eye-level view of exactly four children in a quiet school gym after practice: a long empty wooden floor, an open double door in the far wall. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth, from image 1, a full head taller than the small boy, rests his open right hand on his chest and looks down at him with kind eyes and a gentle, worried frown. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 2, turns half away, hugs one basketball to his chest with both arms and pouts at the floor. Far away in the door, in the gap between them, a ponytailed girl with a big bow and a tiny boy with a floppy tuft and a towel round his neck, both in team T-shirts, walk out with lowered heads, seen from behind. Exactly four children are in the picture.",
+   "layers": [
+    {
+     "id": "bg",
+     "kind": "background",
+     "refs": [],
+     "people": 0,
+     "prompt": "An empty school gym after practice, eye-level view: a long stretch of empty wooden floor with painted lines, and in the middle of the far wall a double door with both door leaves swung wide open against the wall, showing an empty bright hallway beyond. A plain wall with a few windows high up. The gym is empty, with no people and no balls."
+    },
+    {
+     "id": "aiko",
+     "kind": "figure",
+     "refs": [
+      "AIKO_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: she walks away from the viewer with slow steps, head lowered, arms hanging at her sides. We see the back of her lowered head with the high ponytail and its big ribbon bow and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "sho",
+     "kind": "figure",
+     "refs": [
+      "SHO_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Sho from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: he walks away from the viewer with slow steps, head lowered, a small white towel hanging around the back of his neck over both shoulders, drawn as an outline. We see the back of his lowered head with the tall tuft of messy hair and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "daichi",
+     "kind": "figure",
+     "refs": [
+      "DAICHI_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands upright in a three-quarter view turned to the right, looking down to the right with a gentle, worried frown and kind eyes; his right hand rests open and flat on his own chest, fingers together, and his left arm hangs relaxed at his side. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "kota",
+     "kind": "figure",
+     "refs": [
+      "KOTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, stands in a side view facing right, turned away, hugging one basketball tight against his chest with both arms wrapped around it like a shield, his head lowered, eyes on the floor, pouting."
+    }
+   ],
+   "compose": [
+    {
+     "layer": "bg"
+    },
+    {
+     "layer": "aiko",
+     "x": 0.4,
+     "y": 0.4,
+     "h": 0.22
+    },
+    {
+     "layer": "sho",
+     "x": 0.5,
+     "y": 0.43,
+     "h": 0.19
+    },
+    {
+     "layer": "daichi",
+     "x": 0.0,
+     "y": 0.27,
+     "h": 0.7
+    },
+    {
+     "layer": "kota",
+     "x": 0.6,
+     "y": 0.42,
+     "h": 0.55
+    }
+   ],
+   "review_notes": [
+    "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+   ]
   },
   {
    "n": 8,
@@ -928,7 +1132,7 @@
     "Aiko's new rule: everyone must touch the ball before a shot!",
     "Kota frowns. Then he tries it... and passes for the first time."
    ],
-   "route": "klein",
+   "route": "composite",
    "outfit": "jersey",
    "story_sentence": "Aiko calls out her new rule with one finger raised, and Kota, still frowning with doubt, makes his very first pass: the ball flies away from the hoop toward a teammate beyond the right edge of the page.",
    "named": [
@@ -941,7 +1145,8 @@
      "emotion": "doubtful frown, eyebrows knitted, but trying",
      "props": [
       "basketball (just left his hands)"
-     ]
+     ],
+     "layer": "kota"
     },
     {
      "id": "AIKO",
@@ -952,7 +1157,8 @@
      "emotion": "proud, encouraging smile, eyes on Kota",
      "props": [
       "notebook"
-     ]
+     ],
+     "layer": "aiko"
     }
    ],
    "extras": {
@@ -989,6 +1195,60 @@
     "Cones and wall bars written as outlines / a short section: no stripes filled black and no texture field.",
     "The catcher is off-page on purpose (Sho is revealed on page 12, 'Sho catches the pass'); only two children are drawn so the two small spiky-haired boys never share a generation.",
     "Hands: Kota 2 open hands, Aiko 1 hand with a single raised index finger + 1 hand clamping the notebook."
+   ],
+   "layers": [
+    {
+     "id": "bg",
+     "kind": "background",
+     "refs": [],
+     "people": 0,
+     "prompt": "A school gym at practice seen from the side at eye level: wooden floor with two painted lines, a short section of wall bars on the back wall, three training cones standing in a row on the floor at the right, each cone drawn as an outline with two open stripes, and at the far left edge a basketball backboard with its hoop and net. The gym is empty, with no people and no balls."
+    },
+    {
+     "id": "aiko",
+     "kind": "figure",
+     "refs": [
+      "AIKO_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands facing the viewer with her head turned toward the left side of the picture: her right hand raised high with only the index finger pointing up, a closed notebook with a plain blank cover tucked under her left arm, mouth open calling out, a proud, encouraging smile. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "kota",
+     "kind": "figure",
+     "refs": [
+      "KOTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, in a side view facing right, has just made a two-handed chest pass: both arms stretched straight out in front of him at chest height, hands open and empty with the thumbs turned down and fingers spread, his front foot stepping forward, eyebrows knitted in a doubtful frown, but trying."
+    }
+   ],
+   "compose": [
+    {
+     "layer": "bg"
+    },
+    {
+     "layer": "aiko",
+     "x": 0.45,
+     "y": 0.24,
+     "h": 0.45
+    },
+    {
+     "layer": "kota",
+     "x": 0.04,
+     "y": 0.38,
+     "h": 0.58
+    },
+    {
+     "shape": "ball",
+     "x": 0.83,
+     "y": 0.56,
+     "h": 0.07,
+     "motion": "right"
+    }
+   ],
+   "review_notes": [
+    "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
    ]
   },
   {
@@ -1174,7 +1434,7 @@
     "Kota shares his secret lightning dribble with everyone.",
     "Soon even Daichi can bounce the ball between his legs!"
    ],
-   "route": "klein",
+   "route": "composite",
    "outfit": "jersey",
    "story_sentence": "Big Daichi bounces the ball between his legs with his tongue out while small Kota crouches beside him and coaches him proudly, and two friends far behind clap and laugh.",
    "named": [
@@ -1185,7 +1445,8 @@
      "where": "left, beside Daichi, crouching lower than him",
      "action": "crouches low in a dribbling stance beside Daichi, both fists pumped, cheering him through the move he taught him",
      "emotion": "proud grin",
-     "props": []
+     "props": [],
+     "layer": "kota"
     },
     {
      "id": "DAICHI",
@@ -1196,25 +1457,28 @@
      "emotion": "tongue out in concentration",
      "props": [
       "basketball"
-     ]
+     ],
+     "layer": "daichi"
     },
     {
      "id": "AIKO",
-     "ref": false,
+     "ref": "AIKO_J",
      "face_visible": false,
      "where": "far behind at the right, small, on the same floor",
      "action": "claps her hands, wearing the star team T-shirt and shorts",
      "emotion": "happy",
-     "props": []
+     "props": [],
+     "layer": "aiko"
     },
     {
      "id": "KENTA",
-     "ref": false,
+     "ref": "KENTA_J",
      "face_visible": false,
      "where": "far behind at the right, small, beside Aiko",
      "action": "laughs with one fist up, wearing the star team T-shirt and shorts",
      "emotion": "laughing",
-     "props": []
+     "props": [],
+     "layer": "kenta"
     }
    ],
    "extras": {
@@ -1242,7 +1506,90 @@
     "Kota, crouching, is clearly lower than Daichi's head; Aiko and Kenta are much smaller because they stand far back on the same court, and their feet touch the ground",
     "there is only one ball on the page; all four children wear the star team T-shirts, shorts and sneakers"
    ],
-   "prompt_scene": "Low view from knee height across an outdoor school basketball court on a sunny afternoon: painted ground lines, three cones with outlined stripes, the hoop on a tall pole far behind, a low fence. Four children in star team T-shirts and shorts. In the middle, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth and not spiky, from image 2, stands feet wide, knees bent, tongue out, bouncing one basketball between his legs with his right hand, his left hand open behind his knee to catch it; a thin dashed zig-zag outline shows the ball's path. At the left, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, crouches even lower, both fists pumped, grinning proudly. Far behind, small, Aiko, a girl with a high ponytail and big bow, claps, and Kenta, a boy with swept-back spiky hair and a bare forehead, laughs with one fist up. Exactly four children are in the picture."
+   "prompt_scene": "Low view from knee height across an outdoor school basketball court on a sunny afternoon: painted ground lines, three cones with outlined stripes, the hoop on a tall pole far behind, a low fence. Four children in star team T-shirts and shorts. In the middle, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth and not spiky, from image 2, stands feet wide, knees bent, tongue out, bouncing one basketball between his legs with his right hand, his left hand open behind his knee to catch it; a thin dashed zig-zag outline shows the ball's path. At the left, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, crouches even lower, both fists pumped, grinning proudly. Far behind, small, Aiko, a girl with a high ponytail and big bow, claps, and Kenta, a boy with swept-back spiky hair and a bare forehead, laughs with one fist up. Exactly four children are in the picture.",
+   "layers": [
+    {
+     "id": "bg",
+     "kind": "background",
+     "refs": [],
+     "people": 0,
+     "prompt": "An outdoor school basketball court on a sunny afternoon, seen from low near the ground: painted ground lines, three training cones drawn as outlines with stripes standing on the ground at the left, a basketball hoop on a tall pole standing on the ground far behind at the right, a low fence and the school building with big windows behind. The court is empty, with no people and no balls."
+    },
+    {
+     "id": "aiko",
+     "kind": "figure",
+     "refs": [
+      "AIKO_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands facing the viewer and claps her hands in front of her chest, laughing happily with her eyes on something low in front of her. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "kenta",
+     "kind": "figure",
+     "refs": [
+      "KENTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands facing the viewer, laughing with his eyes squeezed shut, his right fist raised high, his left hand on his belly. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "daichi",
+     "kind": "figure",
+     "refs": [
+      "DAICHI_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, front view: he bends forward with his feet wide apart and both knees bent, both sneakers flat on the ground; his right arm hangs down between his knees with the open hand palm-down at knee height, his left hand open low beside his left knee; he looks down at the ground between his feet with his tongue out in concentration. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "kota",
+     "kind": "figure",
+     "refs": [
+      "KOTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, crouches low with his knees deeply bent, three-quarter view facing right, both fists pumped up in front of his chest, cheering, looking up to the right with a proud grin."
+    }
+   ],
+   "compose": [
+    {
+     "layer": "bg"
+    },
+    {
+     "layer": "aiko",
+     "x": 0.62,
+     "y": 0.3,
+     "h": 0.24
+    },
+    {
+     "layer": "kenta",
+     "x": 0.79,
+     "y": 0.29,
+     "h": 0.25
+    },
+    {
+     "layer": "daichi",
+     "x": 0.3,
+     "y": 0.27,
+     "h": 0.63
+    },
+    {
+     "layer": "kota",
+     "x": 0.02,
+     "y": 0.56,
+     "h": 0.4
+    },
+    {
+     "shape": "ball",
+     "x": 0.52,
+     "y": 0.86,
+     "h": 0.065
+    }
+   ],
+   "review_notes": [
+    "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+   ]
   },
   {
    "n": 15,
@@ -1502,7 +1849,7 @@
     "Riverside is fast! Mina jumps high and blocks Kota's shot.",
     "Riverside is ahead, and Class 3-B looks worried."
    ],
-   "route": "klein",
+   "route": "composite",
    "outfit": "jersey",
    "story_sentence": "Tall Mina from Riverside leaps between Kota and the hoop and blocks his shot with her open hand, while far away on the bench Nana and Yumi look worried.",
    "named": [
@@ -1513,7 +1860,8 @@
      "where": "right of centre, between Kota and the hoop, at the top of her jump, turned toward Kota",
      "action": "stretches her long right arm straight up, open palm just above the ball, blocking the shot; left arm out to the side for balance; a small oval shadow outline on the floor under her feet",
      "emotion": "calm and focused",
-     "props": []
+     "props": [],
+     "layer": "mina"
     },
     {
      "id": "KOTA",
@@ -1524,11 +1872,12 @@
      "emotion": "eyes wide with surprise",
      "props": [
       "basketball"
-     ]
+     ],
+     "layer": "kota"
     },
     {
      "id": "NANA",
-     "ref": false,
+     "ref": "NANA",
      "face_visible": false,
      "where": "far away, small, on the team bench near the floor line at the lower left, under Kota's jump",
      "action": "lets her two pom-poms droop on her lap; school uniform, wavy shoulder-length hair and a wide hairband",
@@ -1536,18 +1885,20 @@
      "props": [
       "pom-pom",
       "pom-pom"
-     ]
+     ],
+     "layer": "nana"
     },
     {
      "id": "YUMI",
-     "ref": false,
+     "ref": "YUMI",
      "face_visible": false,
      "where": "far away, small, beside Nana on the team bench at the lower left",
      "action": "peeks over the top of her clipboard; school uniform, chin-length bob and round glasses",
      "emotion": "worried",
      "props": [
       "clipboard"
-     ]
+     ],
+     "layer": "yumi"
     }
    ],
    "extras": {
@@ -1584,6 +1935,89 @@
     "Ground cue added (oval shadow outlines) so the two jumps read as jumps, not floating (poses rule 10). Mina's second hand got a job (out to the side).",
     "Frame is the instant before contact (poses rule 9): her palm just above the ball. No filled action lines; no lettering.",
     "'Riverside is ahead' has no scoreboard (numbers are banned); it is told by the block and by the two worried helpers. Nana and Yumi are far and small with their own silhouettes (hairband + pom-poms, bob + glasses + clipboard), not mistakable for the hero, and keep their school uniforms (they never wear jerseys)."
+   ],
+   "layers": [
+    {
+     "id": "bg",
+     "kind": "background",
+     "refs": [],
+     "people": 0,
+     "prompt": "A school gym during a game, seen from low on the floor beside the key: the backboard, hoop rim and net high at the top right, a plain wall with tall windows, painted lines on the wooden floor. The gym is empty, with no people, no benches and no balls."
+    },
+    {
+     "id": "nana",
+     "kind": "figure",
+     "refs": [
+      "NANA"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Nana from image 1, in her school uniform, sits on a short plain wooden bench drawn as outlines, front view, shoulders low and head bowed, worried. In her two hands on her lap she holds two big round cheer pom-poms, each a fluffy ball made of many thin paper strips, hanging limp toward the floor."
+    },
+    {
+     "id": "yumi",
+     "kind": "figure",
+     "refs": [
+      "YUMI"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Yumi from image 1, in her school uniform, stands in a front view holding a flat clipboard up with both hands so that it covers her mouth, peeking over its top edge with worried eyes."
+    },
+    {
+     "id": "kota",
+     "kind": "figure",
+     "refs": [
+      "KOTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, jumps with both feet off the ground, side view facing right, both arms stretched up toward the upper right with open hands and spread fingers, as if a ball has just left his fingertips; his hands are empty; eyes wide with surprise."
+    },
+    {
+     "id": "mina",
+     "kind": "figure",
+     "refs": [
+      "MINA"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Mina from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines on the chest, shorts, socks and sneakers, is at the top of a high jump, both feet off the ground with knees bent, three-quarter view facing left: her long right arm stretched straight up with the open hand, palm facing left, fingers spread, her left arm out to the side for balance, her long loose hair flying, calm and focused. Her hands are empty. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    }
+   ],
+   "compose": [
+    {
+     "layer": "bg"
+    },
+    {
+     "layer": "nana",
+     "x": 0.03,
+     "y": 0.66,
+     "h": 0.22
+    },
+    {
+     "layer": "yumi",
+     "x": 0.2,
+     "y": 0.62,
+     "h": 0.25
+    },
+    {
+     "layer": "kota",
+     "x": 0.12,
+     "y": 0.33,
+     "h": 0.42
+    },
+    {
+     "layer": "mina",
+     "x": 0.47,
+     "y": 0.1,
+     "h": 0.62
+    },
+    {
+     "shape": "ball",
+     "x": 0.5,
+     "y": 0.2,
+     "h": 0.06
+    }
+   ],
+   "review_notes": [
+    "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
    ]
   },
   {
@@ -1592,7 +2026,7 @@
     "Kota grips the ball. Should he try to win all by himself again?",
     "Then he hears his friends: \"Kota! We're right here!\""
    ],
-   "route": "klein",
+   "route": "composite",
    "outfit": "jersey",
    "story_sentence": "Kota grips the ball tight and wonders whether to play alone, and his eyes turn toward Daichi and Aiko, who wave and call to him from behind.",
    "named": [
@@ -1605,25 +2039,28 @@
      "emotion": "tense and unsure: knitted eyebrows, a sweat drop on his cheek",
      "props": [
       "basketball"
-     ]
+     ],
+     "layer": "kota"
     },
     {
      "id": "DAICHI",
-     "ref": false,
+     "ref": "DAICHI_J",
      "face_visible": false,
      "where": "far behind, small, left side of the picture beside Kota's head",
      "action": "waves both arms high; the big broad boy with a short rounded crew cut, NOT spiky, in a star team T-shirt, visibly bigger than the girl",
      "emotion": "eager, calling",
-     "props": []
+     "props": [],
+     "layer": "daichi"
     },
     {
      "id": "AIKO",
-     "ref": false,
+     "ref": "AIKO_J",
      "face_visible": false,
      "where": "far behind, small, right side of the picture beside Kota's head",
      "action": "cups one hand at her mouth and waves the other; high ponytail with a big bow, star team T-shirt",
      "emotion": "eager, calling",
-     "props": []
+     "props": [],
+     "layer": "aiko"
     }
    ],
    "extras": {
@@ -1656,6 +2093,68 @@
     "Daichi and Aiko now wear their star team T-shirts in the words too (outfit timeline: game day = jerseys); Daichi's crew cut stated NOT spiky and visibly bigger than Aiko, so neither far figure reads as a second Kota.",
     "Only Daichi and Aiko (big boy, ponytail girl) are drawn of the four friends: Kenta and Sho have spiky hair and would read as Kota copies at far, small size. The plural 'friends' is satisfied.",
     "'Kota! We're right here!' is shown by Aiko's cupped hand and Daichi's waving arms; no speech bubble or lettering. Sweat drop is an outline."
+   ],
+   "layers": [
+    {
+     "id": "bg",
+     "kind": "background",
+     "refs": [],
+     "people": 0,
+     "prompt": "A plain gym wall during a game, kept very simple: one floor line low in the picture, a plain wall, and a string of small plain triangle pennants with nothing written on them hanging across the wall. Empty, with no people and no balls."
+    },
+    {
+     "id": "daichi",
+     "kind": "figure",
+     "refs": [
+      "DAICHI_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, faces the viewer and waves both arms high above his head with open hands, mouth open, calling eagerly. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "aiko",
+     "kind": "figure",
+     "refs": [
+      "AIKO_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, faces the viewer, one hand cupped beside her open mouth calling out, the other arm raised high and waving with the open hand, eager. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "kota",
+     "kind": "figure",
+     "refs": [
+      "KOTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, stands holding one basketball tight against his chest with both hands, fingers spread on the ball. His body faces the viewer, but his head turns to his right so his eyes slide sideways and look back over his shoulder; knitted eyebrows, tense and unsure, one sweat drop on his cheek drawn as an outline."
+    }
+   ],
+   "compose": [
+    {
+     "layer": "bg"
+    },
+    {
+     "layer": "daichi",
+     "x": 0.03,
+     "y": 0.17,
+     "h": 0.27
+    },
+    {
+     "layer": "aiko",
+     "x": 0.76,
+     "y": 0.2,
+     "h": 0.24
+    },
+    {
+     "layer": "kota",
+     "x": 0.12,
+     "y": 0.2,
+     "h": 1.25
+    }
+   ],
+   "review_notes": [
+    "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
    ]
   },
   {
@@ -1664,7 +2163,7 @@
     "Time-out! The team stacks their hands in the middle.",
     "\"One, two, three... ONE TEAM!\""
    ],
-   "route": "klein",
+   "route": "composite",
    "outfit": "jersey",
    "story_sentence": "During the time-out the five teammates stand in a tight ring and stack their hands in one pile in the middle, Kota's wristband hand on top, and shout together, Kota and big Daichi facing us with open-mouthed determined grins.",
    "named": [
@@ -1675,7 +2174,8 @@
      "where": "far side of the ring, centre-left, facing us",
      "action": "stretches his right arm into the middle; his hand with the wristband lies on top of the hand pile",
      "emotion": "determined grin, mouth open in a shout",
-     "props": []
+     "props": [],
+     "layer": "kota"
     },
     {
      "id": "DAICHI",
@@ -1684,34 +2184,38 @@
      "where": "far side of the ring, centre-right beside Kota, facing us, his head a full head higher than Kota's",
      "action": "stretches his big right hand into the middle of the pile",
      "emotion": "determined wide grin, mouth open in a shout",
-     "props": []
+     "props": [],
+     "layer": "daichi"
     },
     {
      "id": "AIKO",
-     "ref": false,
+     "ref": "AIKO_J",
      "face_visible": false,
      "where": "foreground left edge, back view, cut by the page edge at the shoulder",
      "action": "stretches one arm into the middle of the pile",
      "emotion": "eager (body leaning in)",
-     "props": []
+     "props": [],
+     "layer": "aiko"
     },
     {
      "id": "SHO",
-     "ref": false,
+     "ref": "SHO_J",
      "face_visible": false,
      "where": "bottom centre edge, back view, only his head with the tall tuft, shoulders and one arm visible, lower than the hand pile",
      "action": "reaches one arm up into the bottom of the pile",
      "emotion": "excited (arm stretched high, head tipped up)",
-     "props": []
+     "props": [],
+     "layer": "sho"
     },
     {
      "id": "KENTA",
-     "ref": false,
+     "ref": "KENTA_J",
      "face_visible": false,
      "where": "foreground right edge, back view, cut by the page edge at the shoulder",
      "action": "stretches one arm into the middle of the pile",
      "emotion": "eager (body leaning in)",
-     "props": []
+     "props": [],
+     "layer": "kenta"
     }
    ],
    "extras": {
@@ -1741,7 +2245,112 @@
     "exactly five arms meet in one pile at the children's chest height, one simple mitten-like hand from each child, and only Kota's top hand has a wristband",
     "a time-out at the bench: nobody holds a ball, all five wear the star team T-shirts, and the shout shows only as open mouths"
    ],
-   "prompt_scene": "Over-the-shoulder medium view at a school gym sideline: a long bench behind with two folded towels and two water bottles. Exactly five children stand in a tight ring, all in team T-shirts with one star drawn as an outline. Across the ring, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, shouts with a determined grin, his wristband hand on top of the pile. Beside him, Daichi, the tallest and broadest boy, with a short rounded crew cut, NOT spiky, from image 2, a head taller, shouts too. In front, seen from behind: Aiko, a girl with a high ponytail and big bow, at the left edge; Kenta, a boy with swept-back spiky hair, at the right edge; Sho, the smallest boy with one tall tuft, only his head and raised arm at the bottom centre. Five simple hands stack in the middle at chest height. Exactly five children are in the picture."
+   "prompt_scene": "Over-the-shoulder medium view at a school gym sideline: a long bench behind with two folded towels and two water bottles. Exactly five children stand in a tight ring, all in team T-shirts with one star drawn as an outline. Across the ring, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, shouts with a determined grin, his wristband hand on top of the pile. Beside him, Daichi, the tallest and broadest boy, with a short rounded crew cut, NOT spiky, from image 2, a head taller, shouts too. In front, seen from behind: Aiko, a girl with a high ponytail and big bow, at the left edge; Kenta, a boy with swept-back spiky hair, at the right edge; Sho, the smallest boy with one tall tuft, only his head and raised arm at the bottom centre. Five simple hands stack in the middle at chest height. Exactly five children are in the picture.",
+   "layers": [
+    {
+     "id": "bg",
+     "kind": "background",
+     "refs": [],
+     "people": 0,
+     "prompt": "The sideline of a school gym court: a long plain team bench along a plain wall, with two folded towels and two water bottles standing on the bench, all drawn as outlines; wooden floor in front. Empty, with no people and no balls."
+    },
+    {
+     "id": "kota",
+     "kind": "figure",
+     "refs": [
+      "KOTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, faces the viewer and leans forward, his right arm stretched forward and down toward the bottom centre of the picture with the open hand palm-down, his left arm bent at his side, a determined grin with his mouth wide open, shouting."
+    },
+    {
+     "id": "daichi",
+     "kind": "figure",
+     "refs": [
+      "DAICHI_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, faces the viewer and leans forward, his right arm stretched forward and down toward the bottom centre of the picture with the open hand palm-down, a determined wide grin with his mouth wide open, shouting. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "aiko",
+     "kind": "figure",
+     "refs": [
+      "AIKO_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: she leans forward and stretches her right arm forward and up to the upper right, the open hand palm-down. We see the back of her head with the high ponytail and its big ribbon bow and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "kenta",
+     "kind": "figure",
+     "refs": [
+      "KENTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: he leans forward and stretches his left arm forward and up to the upper left, the open hand palm-down. We see the back of his head with the swept-back spiky hair and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "sho",
+     "kind": "figure",
+     "refs": [
+      "SHO_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Sho from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: he stretches his right arm straight up, the open hand palm-down, his head tipped up. We see the back of his head with the tall tuft of messy hair and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "pile",
+     "kind": "object",
+     "refs": [],
+     "people": 0,
+     "prompt": "Five children's open hands stacked flat on top of each other in one pile, seen from the side: five hands palm-down, one on top of another, each with a short piece of forearm coming from a different direction; the top hand wears one wristband drawn as an outline, the other four wrists are bare. Only hands and forearms, no bodies and no faces."
+    }
+   ],
+   "compose": [
+    {
+     "layer": "bg"
+    },
+    {
+     "layer": "kota",
+     "x": 0.16,
+     "y": 0.12,
+     "h": 0.55
+    },
+    {
+     "layer": "daichi",
+     "x": 0.47,
+     "y": 0.06,
+     "h": 0.6
+    },
+    {
+     "layer": "aiko",
+     "x": -0.16,
+     "y": 0.45,
+     "h": 0.85
+    },
+    {
+     "layer": "kenta",
+     "x": 0.72,
+     "y": 0.45,
+     "h": 0.85
+    },
+    {
+     "layer": "sho",
+     "x": 0.33,
+     "y": 0.68,
+     "h": 0.6
+    },
+    {
+     "layer": "pile",
+     "x": 0.34,
+     "y": 0.44,
+     "h": 0.2
+    }
+   ],
+   "review_notes": [
+    "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+   ]
   },
   {
    "n": 20,
@@ -1898,7 +2507,7 @@
     "Little Pip from Riverside trips and falls on the court.",
     "Kota stops right away and helps him up. Everyone claps!"
    ],
-   "route": "klein",
+   "route": "composite",
    "outfit": "jersey",
    "story_sentence": "Little Pip from Riverside sits on the floor after falling and looks up gratefully, while Kota bends down and holds out his hand to help him up, the ball rolling away forgotten, and two girls far behind, one from each team, clap.",
    "named": [
@@ -1909,7 +2518,8 @@
      "where": "left half, standing and bending down over Pip",
      "action": "has stopped running and bends forward with his open right hand, wristband drawn as an outline, held out to Pip, the two hands a finger-width apart",
      "emotion": "kind, caring smile",
-     "props": []
+     "props": [],
+     "layer": "kota"
     },
     {
      "id": "PIP",
@@ -1918,25 +2528,28 @@
      "where": "right of centre, sitting on the floor in the foreground, in his Riverside jersey",
      "action": "sits where he fell with one knee up and his left hand, with the wrist sweatband, flat on the floor; his bare right hand reaches up toward Kota's",
      "emotion": "grateful little smile, looking up",
-     "props": []
+     "props": [],
+     "layer": "pip"
     },
     {
      "id": "MINA",
-     "ref": false,
+     "ref": "MINA",
      "face_visible": false,
      "where": "far behind at the left, small, in her Riverside jersey",
      "action": "claps her hands",
      "emotion": "happy",
-     "props": []
+     "props": [],
+     "layer": "mina"
     },
     {
      "id": "AIKO",
-     "ref": false,
+     "ref": "AIKO_J",
      "face_visible": false,
      "where": "far behind at the right, small, in her star T-shirt",
      "action": "claps her hands",
      "emotion": "happy",
-     "props": []
+     "props": [],
+     "layer": "aiko"
     }
    ],
    "extras": {
@@ -1963,7 +2576,91 @@
     "the one ball, about one child-head wide, lies on the floor near the right page edge, touched by nobody",
     "far behind, tall Mina is taller than Aiko; Kota and Aiko wear star T-shirts, Pip and Mina wear wave jerseys; the four are the only people, no adults and no referee"
    ],
-   "prompt_scene": "Low view from floor height on a gym court: floorboards and a painted free-throw line in front, a plain wall with a string of plain triangle pennants behind. Exactly four children. Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in a Riverside jersey with one simple curved wave line drawn as an outline, sits on the floor with one knee up, his left hand flat on the floor, reaching his bare right hand up, smiling gratefully. Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in a star T-shirt, bends over him smiling kindly, his open right hand a finger-width from Pip's. One basketball lies alone at the right edge. Far behind, Mina, a tall girl with long loose hair, and Aiko, a smaller ponytail girl with a bow, clap. Exactly four children are in the picture."
+   "prompt_scene": "Low view from floor height on a gym court: floorboards and a painted free-throw line in front, a plain wall with a string of plain triangle pennants behind. Exactly four children. Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in a Riverside jersey with one simple curved wave line drawn as an outline, sits on the floor with one knee up, his left hand flat on the floor, reaching his bare right hand up, smiling gratefully. Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in a star T-shirt, bends over him smiling kindly, his open right hand a finger-width from Pip's. One basketball lies alone at the right edge. Far behind, Mina, a tall girl with long loose hair, and Aiko, a smaller ponytail girl with a bow, clap. Exactly four children are in the picture.",
+   "layers": [
+    {
+     "id": "bg",
+     "kind": "background",
+     "refs": [],
+     "people": 0,
+     "prompt": "A school gym court seen from low near the floor: wide floorboards with a painted free-throw line across the foreground, a plain wall behind with a string of small plain triangle pennants with nothing written on them. Empty, with no people and no balls."
+    },
+    {
+     "id": "mina",
+     "kind": "figure",
+     "refs": [
+      "MINA"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Mina from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines on the chest, shorts, socks and sneakers, stands facing the viewer and claps her hands in front of her chest, smiling happily. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "aiko",
+     "kind": "figure",
+     "refs": [
+      "AIKO_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands facing the viewer and claps her hands in front of her chest, smiling happily. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "kota",
+     "kind": "figure",
+     "refs": [
+      "KOTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, stands and bends forward from the waist, side view facing right, holding his open right hand out down and forward to help someone up, palm up and empty, his left hand resting on his left knee, a kind, caring smile, looking down to the right."
+    },
+    {
+     "id": "pip",
+     "kind": "figure",
+     "refs": [
+      "PIP"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Pip from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines on the chest, shorts, socks and sneakers, with a plain cuff on his left wrist only and nothing on his forehead, sits on the floor where he fell, side view facing left, one knee up, his left hand flat on the floor behind him, his bare right hand reaching up toward the upper left, open, looking up to the upper left with a grateful little smile."
+    }
+   ],
+   "compose": [
+    {
+     "layer": "bg"
+    },
+    {
+     "layer": "mina",
+     "x": 0.05,
+     "y": 0.2,
+     "h": 0.26
+    },
+    {
+     "layer": "aiko",
+     "x": 0.78,
+     "y": 0.21,
+     "h": 0.22
+    },
+    {
+     "layer": "kota",
+     "x": 0.08,
+     "y": 0.22,
+     "h": 0.62
+    },
+    {
+     "layer": "pip",
+     "x": 0.5,
+     "y": 0.55,
+     "h": 0.38
+    },
+    {
+     "shape": "ball",
+     "x": 0.95,
+     "y": 0.9,
+     "h": 0.08,
+     "motion": "right"
+    }
+   ],
+   "review_notes": [
+    "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+   ]
   },
   {
    "n": 22,
@@ -1971,7 +2668,7 @@
     "The last seconds! Kota could take the big shot...",
     "...but Sho is open. Kota passes, and Sho jumps with all his might!"
    ],
-   "route": "klein",
+   "route": "composite",
    "outfit": "jersey",
    "story_sentence": "In the last seconds Kota could shoot, but he passes the ball forward to his open friend Sho, who jumps with all his might to catch it, while tall Mina's arms reach up over Kota a moment too late.",
    "named": [
@@ -1984,7 +2681,8 @@
      "emotion": "bright, generous smile, eyes on his friend Sho, not on the hoop",
      "props": [
       "basketball (in the air, just left his hands)"
-     ]
+     ],
+     "layer": "kota"
     },
     {
      "id": "MINA",
@@ -1993,16 +2691,18 @@
      "where": "left of centre, a step behind Kota on the hoop side; Kota's head top reaches about her shoulder",
      "action": "has jumped to block the shot that does not come: both long arms stretched straight up, hands high above and just behind Kota's head, touching nobody",
      "emotion": "surprised, eyebrows up, mouth a small round O, eyes turning after the ball",
-     "props": []
+     "props": [],
+     "layer": "mina"
     },
     {
      "id": "SHO",
-     "ref": false,
+     "ref": "SHO_J",
      "face_visible": false,
      "where": "right foreground, back view, the nearest and biggest figure on the page, his whole body visible from head to sneakers, no defender near him (he is open)",
      "action": "jumps off the floor toward the ball with both open hands raised in front of him; sneakers a hand-width above the floor over a small oval shadow outline",
      "emotion": "all-out effort, read from the stretched body, raised heels and spread fingers",
-     "props": []
+     "props": [],
+     "layer": "sho"
     }
    ],
    "extras": {
@@ -2030,7 +2730,83 @@
     "the one ball, about one child-head wide, flies in a flat line from Kota's hands toward Sho's hands, nearer to Sho; Sho jumps only a hand-width off the floor, as high as a real child can, with a shadow under his feet",
     "the hoop rim is high at the left, about twice a child's height, and nobody is near it; the clock shows no numbers, only one hand nearly at the top"
    ],
-   "prompt_scene": "Seen from just behind a jumping boy: a gym court with exactly three children, the hoop high at the left, a round wall clock at the top centre with a plain face, no numbers, its one hand almost straight up. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a star-outline T-shirt, faces us and passes the one basketball forward with both arms toward the right front, smiling at his friend. Behind him at the left, Mina, the tall girl with long straight loose hair from image 2, in a T-shirt with three curved wave lines, stretches both long arms high above his head, surprised. At the right front, nearest to us, seen from behind, Sho, the smallest boy with bare messy hair in one tall tuft, jumps with open hands up to catch the ball, an oval shadow outline under him. Exactly three children are in the picture."
+   "prompt_scene": "Seen from just behind a jumping boy: a gym court with exactly three children, the hoop high at the left, a round wall clock at the top centre with a plain face, no numbers, its one hand almost straight up. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a star-outline T-shirt, faces us and passes the one basketball forward with both arms toward the right front, smiling at his friend. Behind him at the left, Mina, the tall girl with long straight loose hair from image 2, in a T-shirt with three curved wave lines, stretches both long arms high above his head, surprised. At the right front, nearest to us, seen from behind, Sho, the smallest boy with bare messy hair in one tall tuft, jumps with open hands up to catch the ball, an oval shadow outline under him. Exactly three children are in the picture.",
+   "layers": [
+    {
+     "id": "bg",
+     "kind": "background",
+     "refs": [],
+     "people": 0,
+     "prompt": "A school gym court during a game: painted floor lines on the wooden floor, a basketball backboard with hoop and net high on the wall at the left, a plain wall, open empty floor. Empty, with no people, no balls and no clock."
+    },
+    {
+     "id": "mina",
+     "kind": "figure",
+     "refs": [
+      "MINA"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Mina from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines on the chest, shorts, socks and sneakers, jumps with both feet off the ground, facing the viewer, both long arms stretched straight up above her head with open empty hands, surprised: eyebrows up, her mouth a small round O, eyes turned to her left. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    },
+    {
+     "id": "kota",
+     "kind": "figure",
+     "refs": [
+      "KOTA_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, faces the viewer, standing on both feet, both arms stretched forward toward the viewer at chest height after a two-handed pass, hands open and empty, fingers spread, a bright, generous smile."
+    },
+    {
+     "id": "sho",
+     "kind": "figure",
+     "refs": [
+      "SHO_J"
+     ],
+     "people": 1,
+     "prompt": "Exactly one child on plain white paper. Sho from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: he leaps off the floor with all his might, both sneakers off the ground and heels up, both arms raised up in front of him with open hands and spread fingers, reaching for something high in front of him. We see the back of his head with the tall tuft of messy hair and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+    }
+   ],
+   "compose": [
+    {
+     "layer": "bg"
+    },
+    {
+     "layer": "mina",
+     "x": 0.2,
+     "y": 0.08,
+     "h": 0.45
+    },
+    {
+     "layer": "kota",
+     "x": 0.3,
+     "y": 0.26,
+     "h": 0.4
+    },
+    {
+     "layer": "sho",
+     "x": 0.45,
+     "y": 0.4,
+     "h": 0.62
+    },
+    {
+     "shape": "ball",
+     "x": 0.6,
+     "y": 0.34,
+     "h": 0.07,
+     "motion": "down-right"
+    },
+    {
+     "shape": "clock",
+     "x": 0.5,
+     "y": 0.07,
+     "h": 0.1,
+     "angle": -8
+    }
+   ],
+   "review_notes": [
+    "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+   ]
   },
   {
    "n": 23,

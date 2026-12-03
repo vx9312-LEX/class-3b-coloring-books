@@ -4,7 +4,7 @@
   "Kota grips the ball. Should he try to win all by himself again?",
   "Then he hears his friends: \"Kota! We're right here!\""
  ],
- "route": "klein",
+ "route": "composite",
  "outfit": "jersey",
  "story_sentence": "Kota grips the ball tight and wonders whether to play alone, and his eyes turn toward Daichi and Aiko, who wave and call to him from behind.",
  "named": [
@@ -17,25 +17,28 @@
    "emotion": "tense and unsure: knitted eyebrows, a sweat drop on his cheek",
    "props": [
     "basketball"
-   ]
+   ],
+   "layer": "kota"
   },
   {
    "id": "DAICHI",
-   "ref": false,
+   "ref": "DAICHI_J",
    "face_visible": false,
    "where": "far behind, small, left side of the picture beside Kota's head",
    "action": "waves both arms high; the big broad boy with a short rounded crew cut, NOT spiky, in a star team T-shirt, visibly bigger than the girl",
    "emotion": "eager, calling",
-   "props": []
+   "props": [],
+   "layer": "daichi"
   },
   {
    "id": "AIKO",
-   "ref": false,
+   "ref": "AIKO_J",
    "face_visible": false,
    "where": "far behind, small, right side of the picture beside Kota's head",
    "action": "cups one hand at her mouth and waves the other; high ponytail with a big bow, star team T-shirt",
    "emotion": "eager, calling",
-   "props": []
+   "props": [],
+   "layer": "aiko"
   }
  ],
  "extras": {
@@ -68,5 +71,67 @@
   "Daichi and Aiko now wear their star team T-shirts in the words too (outfit timeline: game day = jerseys); Daichi's crew cut stated NOT spiky and visibly bigger than Aiko, so neither far figure reads as a second Kota.",
   "Only Daichi and Aiko (big boy, ponytail girl) are drawn of the four friends: Kenta and Sho have spiky hair and would read as Kota copies at far, small size. The plural 'friends' is satisfied.",
   "'Kota! We're right here!' is shown by Aiko's cupped hand and Daichi's waving arms; no speech bubble or lettering. Sweat drop is an outline."
+ ],
+ "layers": [
+  {
+   "id": "bg",
+   "kind": "background",
+   "refs": [],
+   "people": 0,
+   "prompt": "A plain gym wall during a game, kept very simple: one floor line low in the picture, a plain wall, and a string of small plain triangle pennants with nothing written on them hanging across the wall. Empty, with no people and no balls."
+  },
+  {
+   "id": "daichi",
+   "kind": "figure",
+   "refs": [
+    "DAICHI_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, faces the viewer and waves both arms high above his head with open hands, mouth open, calling eagerly. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  },
+  {
+   "id": "aiko",
+   "kind": "figure",
+   "refs": [
+    "AIKO_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, faces the viewer, one hand cupped beside her open mouth calling out, the other arm raised high and waving with the open hand, eager. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+  },
+  {
+   "id": "kota",
+   "kind": "figure",
+   "refs": [
+    "KOTA_J"
+   ],
+   "people": 1,
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, stands holding one basketball tight against his chest with both hands, fingers spread on the ball. His body faces the viewer, but his head turns to his right so his eyes slide sideways and look back over his shoulder; knitted eyebrows, tense and unsure, one sweat drop on his cheek drawn as an outline."
+  }
+ ],
+ "compose": [
+  {
+   "layer": "bg"
+  },
+  {
+   "layer": "daichi",
+   "x": 0.03,
+   "y": 0.17,
+   "h": 0.27
+  },
+  {
+   "layer": "aiko",
+   "x": 0.76,
+   "y": 0.2,
+   "h": 0.24
+  },
+  {
+   "layer": "kota",
+   "x": 0.12,
+   "y": 0.2,
+   "h": 1.25
+  }
+ ],
+ "review_notes": [
+  "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
  ]
 }
