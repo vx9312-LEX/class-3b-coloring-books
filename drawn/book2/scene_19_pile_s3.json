@@ -1,0 +1,11 @@
+{
+ "target": "19/pile~3",
+ "seed": 7919,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 1338,
+ "mode": "v2-object",
+ "refs": [],
+ "prompt": "A close-up of five open hands stacked palm-down in one tower, each hand lying flat on the back of the hand below it, seen from the side. Five forearms point outward from the tower in five different directions like the spokes of a wheel, each forearm cut off at the elbow by a short plain sleeve edge. The top hand wears one wristband drawn as an outline; the other four wrists are bare. The picture shows only these hands and forearms in the middle; everything around them is blank white.\n\nThe object is drawn alone on a completely blank white background: no people, no scenery, nothing else.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}

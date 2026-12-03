@@ -1,0 +1,11 @@
+{
+ "target": "19/bg~2",
+ "seed": 5919,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 971,
+ "mode": "v2-background",
+ "refs": [],
+ "prompt": "An architectural line drawing of the side wall of an indoor sports hall: one long low wooden bench standing alone against a plain wall, its whole top bare except for two folded towels and two water bottles, all drawn as outlines. In front of it lies a wide stretch of clear wooden floorboards, bare from edge to edge. The only objects in the picture are the bench, the towels and the bottles.\n\nThe scene is empty: there are no people and no animals anywhere in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}

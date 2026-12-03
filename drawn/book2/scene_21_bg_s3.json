@@ -1,0 +1,11 @@
+{
+ "target": "21/bg~3",
+ "seed": 8121,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 1100,
+ "mode": "v2-background",
+ "refs": [],
+ "prompt": "An architectural line drawing of an indoor sports hall seen from a low point just above the floor: wide wooden floorboards run from the bottom edge back to a plain wall, a straight painted line crosses the floor near the front, and a string of small plain triangle pennants hangs across the upper wall. The floor is bare and clear from edge to edge; the only objects in the picture are the floorboards, the painted line, the wall and the pennants.\n\nThe scene is empty: there are no people and no animals anywhere in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}
