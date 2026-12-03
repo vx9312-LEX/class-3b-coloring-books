@@ -182,5 +182,37 @@
   "specks_removed": 5,
   "fills_opened": 0,
   "file": "scene_13.png"
+ },
+ "scene_14.png": {
+  "solid_black_in2": 0.05,
+  "largest_cores_px": [
+   407,
+   194,
+   157
+  ],
+  "raw_gray_frac": 0.0001,
+  "ink_coverage": 0.153,
+  "tiny_white_islands": 110,
+  "colorable_regions": 112,
+  "flags": [],
+  "specks_removed": 10,
+  "fills_opened": 0,
+  "file": "scene_14.png"
+ },
+ "scene_15.png": {
+  "solid_black_in2": 0.07,
+  "largest_cores_px": [
+   597,
+   386,
+   213
+  ],
+  "raw_gray_frac": 0.0,
+  "ink_coverage": 0.138,
+  "tiny_white_islands": 56,
+  "colorable_regions": 89,
+  "flags": [],
+  "specks_removed": 17,
+  "fills_opened": 0,
+  "file": "scene_15.png"
  }
 }

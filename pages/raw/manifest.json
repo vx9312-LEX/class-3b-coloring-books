@@ -106,5 +106,21 @@
     "node": "5:3"
    }
   ]
+ },
+ "scene_14": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/b5b00b29-8453-46ad-870d-21de9e14d7b8.png",
+    "node": "6:2"
+   }
+  ]
+ },
+ "scene_15": {
+  "attempts": [
+   {
+    "url": "https://www.figma.com/api/mcp/asset/d51b6742-2b14-4d01-b9c9-d2e0ebe306f5.png",
+    "node": "6:3"
+   }
+  ]
  }
 }
