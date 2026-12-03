@@ -116,7 +116,8 @@
    "layer": "kota",
    "x": 0.33,
    "y": 0.28,
-   "h": 0.5
+   "h": 0.5,
+   "file": "scene_05_kota_s2"
   },
   {
    "layer": "daichi",
@@ -128,7 +129,8 @@
    "layer": "aiko",
    "x": 0.7,
    "y": 0.5,
-   "h": 0.85
+   "h": 0.85,
+   "file": "scene_05_aiko_s2"
   },
   {
    "shape": "ball",

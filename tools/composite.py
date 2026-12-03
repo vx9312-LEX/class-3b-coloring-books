@@ -9,7 +9,8 @@ How it works: every figure layer is black line art on blank white. The outside w
 image border (after sealing small gaps in the outlines), so everything else is the figure's silhouette. The
 silhouette (with a thin white halo) is scaled, its lines are thickened to match the background's line weight,
 and it is pasted over the background, later layers covering earlier ones. Output is pure black and white.
-compose entries: {"layer": id, "x": left, "y": top, "h": height}  as fractions of the page; "flip": true mirrors.
+compose entries: {"layer": id, "x": left, "y": top, "h": height}  as fractions of the page; "flip": true mirrors;
+                 "file": stem picks a chosen candidate (e.g. scene_03_kota_s2), --pick overrides it.
                  {"shape": "ball"|"clock", "x", "y" (centre), "h" (diameter), "motion", "angle"} is drawn in code on top
                  (a ball in flight or under a palm, a clock with one hand and no numbers: things klein gets wrong).
 """
@@ -172,11 +173,11 @@ def main():
     spec = next(s for s in json.loads((ROOT / "story" / "scenes_v2.json").read_text(encoding="utf-8"))["scenes"] if s["n"] == n)
     picks = dict(p.split("=", 1) for p in a.pick)
     raw = ROOT / "pages" / "raw"
-    path = lambda lid: raw / (picks.get(lid, f"scene_{n:02d}_{lid}") + ".png")
+    path = lambda c: raw / (picks.get(c["layer"], c.get("file", f"scene_{n:02d}_{c['layer']}")) + ".png")
     comp = spec["compose"]
-    items = [(path(c["layer"]), c.get("x"), c.get("y"), c.get("h"), c.get("flip")) for c in comp[1:] if "layer" in c]
+    items = [(path(c), c.get("x"), c.get("y"), c.get("h"), c.get("flip")) for c in comp[1:] if "layer" in c]
     shapes = [c for c in comp if "shape" in c]
-    compose(path(comp[0]["layer"]), items, a.out or (raw / f"scene_{n:02d}.png"), shapes)
+    compose(path(comp[0]), items, a.out or (raw / f"scene_{n:02d}.png"), shapes)
 
 
 if __name__ == "__main__":

@@ -142,7 +142,8 @@
    "layer": "daichi",
    "x": 0.3,
    "y": 0.27,
-   "h": 0.63
+   "h": 0.63,
+   "file": "scene_14_daichi_s2"
   },
   {
    "layer": "kota",
@@ -152,9 +153,10 @@
   },
   {
    "shape": "ball",
-   "x": 0.52,
-   "y": 0.86,
-   "h": 0.065
+   "x": 0.48,
+   "y": 0.8,
+   "h": 0.065,
+   "motion": "down"
   }
  ],
  "review_notes": [

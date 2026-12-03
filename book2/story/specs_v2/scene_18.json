@@ -110,7 +110,8 @@
  ],
  "compose": [
   {
-   "layer": "bg"
+   "layer": "bg",
+   "file": "scene_18_bg_fix"
   },
   {
    "layer": "daichi",
