@@ -1,0 +1,162 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/DAICHI_J_S3.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "DAICHI": {
+    "signature": "boy, 8, chubby big-headed build about three heads tall exactly like his base sheet, tallest and broadest kid, gentle giant; messy crown of short spiky hair with a scalloped fringe; small friendly eyes; wide grin; a white bandage wrapped around ONE knee between the shorts hem and the sock (story.json text wins over the base picture)",
+    "action": "standing straight alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "approved base default: wide open-mouthed cheerful grin (section 10, no forced neutral face)",
+    "outfit": "plain short-sleeved team T-shirt with one big five-pointed star outline on the chest, plain sleeves with no patch, badge or mark, knee-length shorts with no marks, white crew socks, sneakers, a white bandage wrapped around one knee",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "One stocky, cheerful anime boy, about 8, standing front-on in black-and-white line art: spiky hair, wide open grin, bold eyebrows, blush marks; short-sleeved T-shirt with a big star outline, knee-length shorts, tall two-stripe socks, laced sneakers; fists clenched at his sides holding nothing; nothing on head or face; plain white background; no text. Reader oddities: a stray zig-zag flag-like mark in the upper stripe band of the viewer's-right sock only (possibly a torn patch or bandage edge); no clear thumb on either fist; no line separating sock tops from skin; shirt hem covers the shorts waistband.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "DAICHI": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [
+   "DAICHI's signature knee bandage is missing: no bandage is wrapped around either knee. Instead BOTH shins carry the same pair of horizontal bands (read by the blind reader as tall two-stripe socks), below the knee marks, and only the viewer's-right leg has a half-formed zig-zag flap inside the upper band. A symmetric stripe pair on both legs is not 'a white bandage on one knee'; the one-sided mark is a fragment, not a readable bandage."
+  ],
+  "roles": {
+   "DAICHI": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "SAME CHILD as refs_pending/DAICHI.png: same spiky crown with scalloped fringe, round full-cheeked face, thick angled brows, big highlighted eyes, hatch blush, small hook nose, same open grin; same chubby build (measured about 2.98 heads, base 2.98); the base's black temple tuft is gone (good). TOP HALF of the team outfit right: plain crew-neck short-sleeved tee, one hollow five-point star outline, plain banded sleeves, plain knee-length shorts. LOWER LEGS WRONG: text asks for white crew socks plus a white bandage wrapped around one knee; the sheet shows identical two-band stripes on both shins that read as tall striped socks, no sock top line, no knee bandage, and a stray zig-zag flap on the viewer's-right band only. ACTION ok: full body, front, symmetric, arms a little away from the body, empty fists. EMOTION ok: base default open grin. PROPS ok: none."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "Two mitten-simple closed fists hanging by the thighs, folded fingers shown by 3-4 short creases; not countable so not counted (count table rule); no extra or merged fingers. The thumb is not clearly drawn on either fist (section 10 prefers a visible thumb); minor, recorded, not a count error."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age AND the approved sheet (within about half a head)",
+   "result": "pass",
+   "note": "Measured on both 816x1024 images: base DAICHI.png ink top y22, soles y1001, chin about y350 -> 2.98 heads; DAICHI_J_S3 ink top y23, soles y1007, chin about y352 -> about 2.98 heads. Same chubby big-headed body (S2's 3.59 problem is fixed)."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match sheets and life",
+   "result": "na",
+   "note": "single figure"
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "arms hang straight, fists at upper thigh, knees straight, feet slightly out"
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "both feet on one implied ground line; nothing held"
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "symmetric stance, weight centred"
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "no objects"
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "static pose"
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "looks at the viewer, right for a sheet"
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face AND body",
+   "result": "pass",
+   "note": "cheerful grin, open confident stance"
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place",
+   "result": "pass",
+   "note": "team tee, shorts, socks, sneakers on a design sheet"
+  },
+  {
+   "id": "H11",
+   "item": "a group looks like a real group",
+   "result": "na",
+   "note": "single figure"
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "friendly, modest, nothing frightening"
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "reference sheet: no idea line"
+ },
+ "lineart": {
+  "solid_black_in2": 0.0,
+  "grey": 0.0,
+  "line_pt": 1.34,
+  "ink_coverage": 0.05,
+  "note": "lineart.py check: 0.00 sq in solid black, no grey; the hem lines of shirt and shorts are heavy strokes, not filled areas. Line 1.34 pt is over the 1 pt floor, under the 1.5 pt advice for ages 6-10."
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "Putting the base proportions into the body text fixed Daichi's build (2.98 heads, same as the base), but the free-floating words 'bandage on one knee' plus 'white crew socks' made the model draw matching stripe bands on BOTH shins that read as tall striped socks, with only a torn flap on one side; a one-sided mark below the waist still gets mirrored or turned into a garment pattern.",
+  "apply": "Next Daichi team sheet: describe the leg as bare skin from shorts hem to ankle on BOTH legs, 'short white ankle socks just above the sneakers', and the bandage as one object on one named knee, e.g. 'a single wide white bandage wrapped once around his RIGHT kneecap (viewer's LEFT), the other knee bare'; or composite the bandage onto an approved plain-leg sheet in code from the base sheet's knee.",
+  "detect": "On every sheet compare the two legs band by band: identical marks on both legs = a pattern, not a signature; a one-sided signature must sit on the kneecap of one leg only, and the sock top must be a visible line low near the ankle for crew socks.",
+  "when": "Every outfit-variant sheet for a character whose signature is a one-sided mark on a limb (Daichi's knee bandage, wristbands, a single sock or shoe detail), and whenever socks and a leg mark are described in the same sentence."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "signature feature on the wrong person: DAICHI's signature knee bandage is missing: no bandage is wrapped around either knee. Instead BOTH shins carry the same pair of horizontal bands (read by the blind reader as tall two-stripe socks), below the knee marks, and only the viewer's-right leg has a half-formed zig-zag flap inside the upper band. A symmetric stripe pair on both legs is not 'a white bandage on one knee'; the one-sided mark is a fragment, not a readable bandage.",
+   "DAICHI: wrong outfit (SAME CHILD as refs_pending/DAICHI.png: same spiky crown with scalloped fringe, round full-cheeked face, thick angled brows, big highlighted eyes, hatch blush, small hook nose, same open grin; same chubby build (measured about 2.98 heads, base 2.98); the base's black temple tuft is gone (good). TOP HALF of the team outfit right: plain crew-neck short-sleeved tee, one hollow five-point star outline, plain banded sleeves, plain knee-length shorts. LOWER LEGS WRONG: text asks for white crew socks plus a white bandage wrapped around one knee; the sheet shows identical two-band stripes on both shins that read as tall striped socks, no sock top line, no knee bandage, and a stray zig-zag flap on the viewer's-right band only. ACTION ok: full body, front, symmetric, arms a little away from the body, empty fists. EMOTION ok: base default open grin. PROPS ok: none.)"
+  ],
+  "fix": [],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

@@ -1,13 +1,8 @@
 {
  "style_ref": "pages/raw/scene_06.png",
  "KENTA": {
-  "file": "story/character_lineup_raw.png",
-  "box": [
-   28,
-   30,
-   264,
-   762
-  ]
+  "file": "story/refs/KENTA.png",
+  "note": "lineup crop with the bandage and cheek scratch erased (2026-12-03)"
  },
  "AIKO": {
   "file": "story/character_lineup_raw.png",

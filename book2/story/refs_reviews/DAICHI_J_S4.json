@@ -1,0 +1,160 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/DAICHI_J_S4.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "DAICHI": {
+    "signature": "boy, 8, chubby big-headed build about three heads tall like his base sheet, tallest and broadest kid, gentle giant; messy crown of short spiky hair with a scalloped fringe over the forehead; small friendly eyes; wide grin; a white bandage wrapped around one knee between the shorts hem and the sock (story.json text wins over the base picture)",
+    "action": "standing alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "the approved default expression of the base design: cheerful wide open grin with thick confident brows",
+    "outfit": "team outfit: plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, plain sleeves with no patch, badge or mark, knee-length shorts with no marks, white crew socks, sneakers, a white bandage wrapped around one knee",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "Independent reader who never saw the request: 1 person. One chubby, sturdy anime boy of about 8 to 11, standing front-on in full body against plain white (no ground line or scenery). Hair: short, spiky, messy, pointed spikes on top and to the sides, jagged bangs in several points over the forehead, solid black areas at both temples/sideburns. Head accessories: none, both ears empty. Expression: big happy open-mouth grin with upper teeth, large round eyes with highlights looking ahead, thick slightly lowered brows (confident, eager), blush hatch on both cheeks, small hooked nose, round chubby face. Clothing: loose short-sleeved crew-neck T-shirt with ribbed collar and an outlined five-point star on the chest (white inside, no letters), untucked over knee-length shorts with fly line, small tab and pocket lines and thick black bands at both hems; socks to mid-shin; low lace-up sneakers with bows; an elastic bandage/wrap wound several times around his right shin just below the knee (viewer's left), one leg only. Build: stocky, thick arms, solid legs, fairly large head. Pose: feet shoulder-width, arms hanging a little away from the body, both hands loose empty fists by the thighs. Hands: closed fists with thumb over the front and short crease lines; fingers not countable one by one; nothing extra or missing. Limbs ok. Solid black: temple hair, shorts hem bands, pupils. Text: only the outlined star. Oddities: fingers only suggested by crease lines; leg wrap on one shin only; heavy black hem bands. Readback: one chubby boy standing alone as a front-view reference sheet, cheerful and confident, nothing in his hands.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "DAICHI": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "DAICHI": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "IDENTITY: compared side by side with refs_pending/DAICHI.png - same spiky crown with the tall spikes and scalloped/jagged fringe, same round chubby face, same thick angled brows, same big highlighted eyes, hatch blush, small hook nose and the same open upper-teeth grin; clearly the same child, nothing from another character. The base has a black tuft at one temple; here both temples carry a small black area (lineart check: 0.02 sq in solid black in total, so not a fill problem). BANDAGE (signature, story.json text): present, ONE leg only (his right, viewer's left, same side as the base sheet), drawn as a white wrap of several overlapping turns between the shorts hem and the sock top (about x295-370, y800-865). It sits just under the knee crease marks at the top of the shin rather than squarely over the kneecap; it still reads as the knee bandage and fits 'between the shorts hem and the sock', so it is accepted, but noted. OUTFIT OK: crew-neck short-sleeved T-shirt with one big hollow five-point star, plain sleeves (no patch, badge or mark - checked), knee-length shorts with only a fly line and tab (no patch, label or print; the black hem bands are thick hem lines, not a mark), white socks with a top line, low laced sneakers; school collar, tie and pocket gone. EMOTION OK under gate section 10: the base's cheerful confident grin. ACTION OK: alone, strict front view, full body, clear gap between arms and torso, hands empty. PROPS OK: none."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "Both hands are simple closed fists by the upper thighs (about x190-260 and x555-625, y580-660). At 4x zoom each outer outline is a clean fist with a visible thumb and no extra digits; inside each there is a small branching scribble of crease strokes (about x222-240, y618-645 and x568-583, y618-645) where the curled fingers should be. Counted as mitten-simple hands (allowed by gate section 10) with the scribbles listed as code-fixable stray marks, the same treatment as KENTA_J_S2."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age AND the approved sheet (within about half a head)",
+   "result": "pass",
+   "note": "Measured on both 816x1024 images: S4 hair top y23, chin outline about y320 on the centre column, soles y994 -> head 297 px, about 3.3 heads. Base DAICHI.png hair top y22, chin about y337-350, soles y1001 -> about 3.0-3.1 heads. Gap about 0.2-0.3 head, inside the half-head limit; still a chubby big-headed stocky boy (head is a little narrower than on the base, about 229 vs 276 px across the cheeks with ears)."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "single figure"
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "elbows and knees natural; fists end at upper thigh; hands on the correct sides"
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "both soles on the same implied floor; nothing held"
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "symmetric shoulder-width stance, weight between both feet"
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "no objects; bandage believable in size"
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "static standing pose"
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "looks straight at the viewer, right for a sheet"
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "cheerful grin and relaxed square stance agree"
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "sports T-shirt, shorts, socks, sneakers; bandage plausible for an active boy"
+  },
+  {
+   "id": "H11",
+   "item": "a group looks like a real group",
+   "result": "na",
+   "note": "one person"
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "modest clothes, nothing frightening; the bandage is a small everyday wrap"
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "not applicable: a reference sheet has no idea line"
+ },
+ "lineart": {
+  "solid_black_sq_in": 0.02,
+  "grey": 0.0,
+  "line_width_pt": 1.92,
+  "note": "lineart.py check: ink 0.056, solid black 0.02 sq in, grey 0.0000, line 1.92 pt"
+ },
+ "code_fixable": [
+  "erase the small branching scribble inside each fist (about x222-240,y618-645 and x568-583,y618-645) or replace it with one clean finger-curl line"
+ ],
+ "lesson": {
+  "learned": "Describing the leg as one concrete object on one leg (a white bandage wrapped around one knee between the shorts hem and the sock) finally produced a single, one-sided wrap instead of a missing bandage or mirrored sock stripes, and the 'about three heads tall exactly like his base sheet' clause kept the build within a third of a head; the model still places the wrap on the upper shin just below the kneecap and still drops a scribble inside closed fists.",
+  "apply": "Keep the S4 DAICHI_J wording as the template for one-sided limb marks (one object, one leg, located between two named garment edges) and the proportion clause with the base sheet's head count; after generation, erase the fist scribbles in code (sheet_fix.py) before approval; if a later page needs the bandage squarely over the kneecap, say 'over the kneecap' explicitly.",
+  "detect": "Blind reader listed 'a bandage wound around one shin just below the knee, one leg only' and fingers 'only suggested by crease lines'; a 2x crop of the legs confirmed one wrap between hem and sock top, a 4x crop of the fists showed clean outlines with small inner scribbles, and centre-column chin measurement gave about 3.3 heads vs 3.0-3.1 on the base.",
+  "when": "Every outfit-variant sheet for a character with a one-sided signature on a limb (bandages, wristbands) or a build-defined identity, and every sheet that asks for simple closed or relaxed hands."
+ },
+ "gate": {
+  "verdict": "FIX",
+  "redo": [],
+  "fix": [
+   "fix in code: erase the small branching scribble inside each fist (about x222-240,y618-645 and x568-583,y618-645) or replace it with one clean finger-curl line"
+  ],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

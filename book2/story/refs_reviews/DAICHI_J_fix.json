@@ -1,0 +1,156 @@
+{
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "DAICHI": {
+    "signature": "boy, 8, chubby big-headed build about three heads tall like his base sheet, tallest and broadest kid, gentle giant; messy crown of short spiky hair with a scalloped fringe over the forehead; small friendly eyes; wide grin; a white bandage wrapped around one knee between the shorts hem and the sock (story.json text wins over the base picture)",
+    "action": "standing alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "the approved default expression of the base design: cheerful wide open grin with thick confident brows",
+    "outfit": "team outfit: plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, plain sleeves with no patch, badge or mark, knee-length shorts with no marks, white crew socks, sneakers, a white bandage wrapped around one knee",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age AND the approved sheet (within about half a head)",
+   "result": "pass",
+   "note": "Measured on both 816x1024 images: S4 hair top y23, chin outline about y320 on the centre column, soles y994 -> head 297 px, about 3.3 heads. Base DAICHI.png hair top y22, chin about y337-350, soles y1001 -> about 3.0-3.1 heads. Gap about 0.2-0.3 head, inside the half-head limit; still a chubby big-headed stocky boy (head is a little narrower than on the base, about 229 vs 276 px across the cheeks with ears)."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "single figure"
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "elbows and knees natural; fists end at upper thigh; hands on the correct sides"
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "both soles on the same implied floor; nothing held"
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "symmetric shoulder-width stance, weight between both feet"
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "no objects; bandage believable in size"
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "static standing pose"
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "looks straight at the viewer, right for a sheet"
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "cheerful grin and relaxed square stance agree"
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "sports T-shirt, shorts, socks, sneakers; bandage plausible for an active boy"
+  },
+  {
+   "id": "H11",
+   "item": "a group looks like a real group",
+   "result": "na",
+   "note": "one person"
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "modest clothes, nothing frightening; the bandage is a small everyday wrap"
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "not applicable: a reference sheet has no idea line"
+ },
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/DAICHI_J_fix.png",
+ "blind_readback": "Independent reader who never saw the request: 1 person. One stocky, slightly chubby boy of about 9-11 with a big round head stands front-on, full body, on plain white (no ground line). Hair: short spiky messy, pointed spikes on top and sides, fringe in rounded points, black patches on both sides above/behind the ears (left larger). Head accessories: none, both ears plain. Expression: happy and confident, thick brows angled down, big round eyes with two highlights, small hooked nose, wide open grin with upper teeth, hatch blush on both cheeks. Clothing: plain short-sleeved crew-neck T-shirt with ribbed neck band and an outlined five-point star on the chest, untucked to the upper hip; knee-length shorts with fly line, waistband and a thick black stripe at each leg hem; mid-calf socks; low lace-up sneakers. A bandage wrapped around the shin of his right leg (viewer's left) in several bands. Pose: feet shoulder-width, arms hanging slightly away from the body, hands loose empty fists by the shorts. Hands: relaxed closed fists, digits implied, none extra or missing; viewer's-left fist has a small notch in its line near the thumb. Solid black: hair sides, pupils, shorts hem stripes. Text: only the outlined star, no letters or numbers. Oddities: simple fists; uneven hair shading; bandage just above the sock line; stiff reference-pose arms. Limbs ok. Readback: one stocky boy about 10 stands facing the viewer in a plain reference pose, grinning, in a star T-shirt, shorts, socks and sneakers, a bandage on his right shin, empty relaxed fists, nothing on his head, no text.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "DAICHI": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "DAICHI": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "IDENTITY: compared side by side with refs_pending/DAICHI.png - same tall spiky crown and scalloped fringe, same round chubby face, thick angled brows, big highlighted eyes, hatch blush, small hook nose and open upper-teeth grin; clearly the same child. Pixel diff against DAICHI_J_S4.png: only 275 px differ, all inside the two fists (the S4 code fix), so everything else is the S4 drawing already checked. BANDAGE (story.json text wins over the base's stick-on patch): one white wrap of several turns on his right leg only (viewer's left, same side as the base), between the shorts hem and the sock top; it sits on the upper shin just under the knee crease rather than squarely on the kneecap - accepted as in S4, noted. OUTFIT OK: crew-neck short-sleeved T-shirt with one big hollow five-point star, plain sleeves with no patch/badge/mark, knee-length shorts with only fly line and waistband (the black hem bands are thick hem lines, 0.02 sq in solid black in total), white socks, low laced sneakers; school collar, tie and pocket gone. EMOTION OK (gate section 10): the base's cheerful confident grin. ACTION OK: alone, front view, full body, clear gap between arms and torso, hands empty. PROPS: none."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "At 4x zoom both fists are now clean: the S4 inner scribbles are gone; the viewer's-right fist has three short finger-curl lines and a thumb bump, the viewer's-left fist a thumb tip and two short knuckle lines. The small 'notch' the blind reader saw near the viewer's-left thumb is a tiny hook where the thumb stroke meets the outline; a connected-region test shows each fist interior is a closed region (about 9.5k px, separate from the background), so nothing leaks when colouring. Mitten-simple relaxed fists are allowed by gate section 10."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "lineart": {
+  "solid_black_sq_in": 0.02,
+  "grey": 0.0,
+  "line_width_pt": 1.92,
+  "note": "lineart.py check on DAICHI_J_fix.png: ink 0.056, solid black 0.02 sq in, grey 0.0000, line 1.92 pt"
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "Erasing the inner fist scribbles in code (sheet_fix.py) on the S4 sheet changed only 275 pixels and left clean, closed mitten fists, so a sheet that already passes identity, outfit, proportions and the one-sided bandage can be finished in code instead of redrawn; a small hook where the thumb stroke meets the fist outline looks like a 'gap' to a blind reader but is harmless when the region is closed.",
+  "apply": "For any sheet whose only FIX is stray marks inside hands, repair it with sheet_fix.py, then pixel-diff the fixed file against the reviewed original to prove nothing else moved, and run a connected-region check on each hand before calling any reported 'gap' a defect.",
+  "detect": "Pixel diff fix vs S4 (275 px, all inside x216-591 hand areas plus edges), 4x crops of both fists, and scipy label() showing each fist interior as its own closed region separate from the background.",
+  "when": "Every code-repaired reference sheet or page, and whenever a blind reader reports a 'gap', 'notch' or 'unfinished line' in an outline."
+ },
+ "gate": {
+  "verdict": "PASS",
+  "redo": [],
+  "fix": [],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}
