@@ -1,0 +1,233 @@
+{
+ "image": "book2/pages/raw/scene_05.png",
+ "scene": 5,
+ "model": "FLUX.2 klein 4B with approved team sheets",
+ "expected": {
+  "story_sentence": "At practice Kota dribbles fast down the empty court toward the basket all by himself and runs past his two open teammates, who raise their hands for the ball.",
+  "named": {
+   "KOTA": {
+    "signature": "tall upswept crest of three big sharp spikes, white sweatband on the forehead, a wristband on each wrist, star team T-shirt",
+    "action": "dribbles one basketball at full speed toward the basket and the viewer, leaning forward, ball in mid-bounce just below his right hand beside his front foot, left arm swinging back, one foot on the floor",
+    "emotion": "fierce, focused, eyes locked on the rim above",
+    "outfit": "team T-shirt (star), shorts, crew socks, sneakers",
+    "props": [
+     "basketball"
+    ]
+   },
+   "DAICHI": {
+    "signature": "tallest and broadest boy, short rounded crew cut (smooth, not spiky), back view",
+    "action": "left foreground back view from the waist up, raises his left hand high and open at the left edge calling for the ball",
+    "emotion": "eager (raised hand, body leaning toward Kota)",
+    "outfit": "team T-shirt",
+    "props": []
+   },
+   "AIKO": {
+    "signature": "high ponytail tied with a big bow, smaller than Daichi, back view",
+    "action": "right foreground back view from the waist up, raises her right hand high and open at the right edge calling for the ball",
+    "emotion": "eager (raised hand, body leaning toward Kota)",
+    "outfit": "team T-shirt",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 3,
+   "max": 3
+  },
+  "props": {
+   "basketball": 1,
+   "hoop net": 1
+  },
+  "setting": "school gym seen from under the basket at a child's chest height: long empty wooden floor with painted lines behind Kota, a few wall bars and tall windows on the far wall, bottom of the hoop net hanging into the top edge",
+  "idea": "the raised open hands of his own two teammates stand at the left and right edges like the two posts of an open gate, and Kota charges through the middle with his eyes on the net hanging at the top edge, past both of them"
+ },
+ "blind_readback": "3 children in an indoor gym under a basketball hoop: center spiky-haired boy with headband and star shirt, shouting, ball at his feet; left boy (back view, white dome head, right hand raised, 1 wristband) and right ponytail girl (back view, both hands raised, 2 wristbands) guarding him. 1 ball, 1 hoop. No text. Oddities: left boy's white dome head and hidden left arm, center boy's right hand hidden/merged behind left boy's hand, foot overlapping ball. Story: a fierce spiky-haired boy in a star T-shirt drives the basketball toward the hoop while two kids, a boy and a ponytailed girl seen from behind, raise their hands to guard him.",
+ "observed": {
+  "people_total": 3,
+  "named_counts": {
+   "KOTA": 1,
+   "DAICHI": 1,
+   "AIKO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [
+   "Kota's wristbands (a wristband on each wrist, his sheet signature) are missing from Kota and appear instead on the left boy (1) and the ponytail girl (2); spec says only Kota wears a sweatband"
+  ],
+  "roles": {
+   "KOTA": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": false,
+    "note": "Star team T-shirt and spiky crest + headband match KOTA_J (readers were wrong that this is not a jersey). But no hand touches the ball: his right shoe is drawn inside the ball outline, so he steps on / kicks the basketball; both feet are off the floor. Emotion fierce, but he glares at the viewer, not up at the rim."
+   },
+   "DAICHI": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Back view plain T-shirt (acceptable as team shirt back), but head is a big empty white dome with hair only at the lower back: reads bald or capped, not a crew cut; not visibly broader/taller than the girl. He raises his RIGHT (inner) hand toward Kota like a defender; his left arm is a handless stump behind his head instead of the high open left hand at the edge. Full body shown, not waist-up."
+   },
+   "AIKO": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Ponytail with a small bow/scrunchie reads as Aiko. Both hands raised toward Kota in a guarding stance, not one hand high at the right edge calling for the ball; full body, not waist-up."
+   }
+  },
+  "props": {
+   "basketball": 1,
+   "hoop net": 1
+  },
+  "hands": {
+   "visible": 3,
+   "wrong": 1,
+   "note": "Clear open hands: left boy's right hand (5 digits), girl's two hands (5 digits each; her left hand appears palm-back, uncertain). Kota's left hand is a fist. Kota's right arm leads straight into the left boy's open wristbanded hand, so one hand is shared/merged between two children (counted wrong). Left boy's left hand missing (stump behind head)."
+  },
+  "limb_errors": [
+   "Kota's right arm merges into the left boy's open hand: one hand, two arms, ownership unclear",
+   "Left boy's left arm raised behind his head ends with no hand (stump lump at the left edge)",
+   "Kota's right shoe drawn inside the basketball outline, seam lines through the sole (foot-ball merge)",
+   "Back-view kids' sneakers splayed about 90 degrees outward showing laces/toe boxes"
+  ],
+  "text_marks": [
+   "small stray sparkle/asterisk mark on the left boy's white dome head"
+  ],
+  "setting_ok": true,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and sheets",
+   "result": "fail",
+   "note": "Kota about 2.9 heads (below the 3.2-3.6 house band and squatter than KOTA_J); left boy about 3.7 with a huge bald-looking dome skull; Daichi is not visibly the broadest (spec reality)."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "pass",
+   "note": "No adult; foreground kids look bigger because they are close, as the spec allows."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend right, hands on correct sides",
+   "result": "fail",
+   "note": "Kota's right arm merges into the left boy's hand; left boy's left arm has no hand; girl's left hand possibly turned palm-back; back-view feet splayed outward."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "fail",
+   "note": "No hand on or above the ball; shoe drawn through the ball; Kota floats with both feet off the floor (spec reality: one foot on the floor)."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "fail",
+   "note": "Kota airborne with a foot on top of the ball - not a believable dribbling run."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Ball about 0.8-0.9 of Kota's head width; rim high above the children."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "fail",
+   "note": "Basketball is under the foot like a soccer ball, no bounce below a dribbling hand; net hangs correctly."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "Spec: eyes locked on the rim above. Kota glares straight at the viewer; nobody looks at the net."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "pass",
+   "note": "Fierce shouting face, fist, driving pose; teammates' raised hands read as eager/active."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "fail",
+   "note": "Basketball kicked/stepped on instead of dribbled by hand; teammates stand as defenders blocking him rather than open teammates. Clothing (team T-shirts, shoes) fits."
+  },
+  {
+   "id": "H11",
+   "item": "group looks real and varied",
+   "result": "pass",
+   "note": "Spiky headband boy, short-haired/bald-looking boy, ponytail girl: three different silhouettes."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Nothing unsafe or immodest."
+  }
+ ],
+ "variety": {
+  "camera": "eye-level, wide/full shot from behind two foreground back views (over-shoulder-ish); previous page 4 is a wide eye-level class-photo staging",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": false,
+  "note": "The two foreground back views do frame Kota, but as defenders reaching in toward him, not as two raised open hands at the left and right edges forming a gate; Kota does not look at the net and does not run past them - the 'charging through the open gate, eyes on the net' idea is lost."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.107,
+  "solid_black_in2": 0.0,
+  "grey": 0.0,
+  "regions": 89,
+  "tiny_regions": 144,
+  "line_px": 8.0,
+  "line_pt": 1.92
+ },
+ "code_fixable": [
+  "erase the small stray sparkle mark on the left boy's head"
+ ],
+ "lesson": {
+  "learned": "Klein turned 'dribbles one basketball, the ball bouncing below his right hand' into a boy stepping on a ball at his feet, and turned 'raises his open left hand' on two back-view kids into a two-handed defensive guard, because a ball low by the feet plus two facing kids with hands up is the model's stock 'defending a dribbler' picture; it also moved Kota's sheet wristbands onto the back-view kids and left the crew-cut head as an empty white dome.",
+  "apply": "Next attempt put the ball at hip height with the hand on top of it ('his right palm pressing down on the top of the basketball at hip height, the ball not touching his feet, one foot flat on the floor'), cut the two teammates to small waist-up silhouettes against the very edges with one arm each straight up ('one arm raised straight up above the head, the other arm down, no wristbands'), write 'short dark crew-cut hair covering the whole head', and give Kota 'a wristband on each wrist'; if it fails twice on hands/merges, switch to the composite route with Kota drawn alone from KOTA_J.",
+  "detect": "Look where the ball touches the body: a ball overlapping a shoe or with no palm above it means kicking, not dribbling; trace every arm from sleeve to hand to catch merged ownership; check whether the back-view kids face inward with both hands up (defenders) versus one hand straight up at the edge (calling); count wristbands per person against the sheets.",
+  "when": "Every basketball action page (dribbling, passing, shooting) and any page with back-view teammates near the hero, especially with the single-reference klein route where only the hero has a sheet and the others are text-only."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "signature feature on the wrong person: Kota's wristbands (a wristband on each wrist, his sheet signature) are missing from Kota and appear instead on the left boy (1) and the ponytail girl (2); spec says only Kota wears a sweatband",
+   "limb error: Kota's right arm merges into the left boy's open hand: one hand, two arms, ownership unclear",
+   "limb error: Left boy's left arm raised behind his head ends with no hand (stump lump at the left edge)",
+   "limb error: Kota's right shoe drawn inside the basketball outline, seam lines through the sole (foot-ball merge)",
+   "limb error: Back-view kids' sneakers splayed about 90 degrees outward showing laces/toe boxes",
+   "text or logo-like mark: small stray sparkle/asterisk mark on the left boy's white dome head",
+   "KOTA: wrong action (Star team T-shirt and spiky crest + headband match KOTA_J (readers were wrong that this is not a jersey). But no hand touches the ball: his right shoe is drawn inside the ball outline, so he steps on / kicks the basketball; both feet are off the floor. Emotion fierce, but he glares at the viewer, not up at the rim.)",
+   "KOTA: wrong prop (Star team T-shirt and spiky crest + headband match KOTA_J (readers were wrong that this is not a jersey). But no hand touches the ball: his right shoe is drawn inside the ball outline, so he steps on / kicks the basketball; both feet are off the floor. Emotion fierce, but he glares at the viewer, not up at the rim.)",
+   "DAICHI: wrong action (Back view plain T-shirt (acceptable as team shirt back), but head is a big empty white dome with hair only at the lower back: reads bald or capped, not a crew cut; not visibly broader/taller than the girl. He raises his RIGHT (inner) hand toward Kota like a defender; his left arm is a handless stump behind his head instead of the high open left hand at the edge. Full body shown, not waist-up.)",
+   "AIKO: wrong action (Ponytail with a small bow/scrunchie reads as Aiko. Both hands raised toward Kota in a guarding stance, not one hand high at the right edge calling for the ball; full body, not waist-up.)",
+   "1 hand(s) with a wrong finger count (Clear open hands: left boy's right hand (5 digits), girl's two hands (5 digits each; her left hand appears palm-back, uncertain). Kota's left hand is a fist. Kota's right arm leads straight into the left boy's open wristbanded hand, so one hand is shared/merged between two children (counted wrong). Left boy's left hand missing (stump behind head).)",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H1 failed: Kota about 2.9 heads (below the 3.2-3.6 house band and squatter than KOTA_J); left boy about 3.7 with a huge bald-looking dome skull; Daichi is not visibly the broadest (spec reality).",
+   "real-life check H3 failed: Kota's right arm merges into the left boy's hand; left boy's left arm has no hand; girl's left hand possibly turned palm-back; back-view feet splayed outward.",
+   "real-life check H4 failed: No hand on or above the ball; shoe drawn through the ball; Kota floats with both feet off the floor (spec reality: one foot on the floor).",
+   "real-life check H5 failed: Kota airborne with a foot on top of the ball - not a believable dribbling run.",
+   "real-life check H7 failed: Basketball is under the foot like a soccer ball, no bounce below a dribbling hand; net hangs correctly.",
+   "real-life check H8 failed: Spec: eyes locked on the rim above. Kota glares straight at the viewer; nobody looks at the net.",
+   "real-life check H10 failed: Basketball kicked/stepped on instead of dribbled by hand; teammates stand as defenders blocking him rather than open teammates. Clothing (team T-shirts, shoes) fits.",
+   "the page's idea line is not visible (law 7)"
+  ],
+  "fix": [
+   "fix in code: erase the small stray sparkle mark on the left boy's head"
+  ],
+  "incomplete": [],
+  "warnings": []
+ }
+}

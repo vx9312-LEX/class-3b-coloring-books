@@ -1,0 +1,241 @@
+{
+ "image": "book2/pages/raw/scene_21.png",
+ "scene": 21,
+ "model": "FLUX.2 klein 4B with approved team sheets",
+ "expected": {
+  "story_sentence": "Little Pip from Riverside sits on the floor after falling and looks up gratefully, while Kota bends down and holds out his hand to help him up, the ball rolling away forgotten, and two girls far behind, one from each team, clap.",
+  "named": {
+   "KOTA": {
+    "signature": "tall crest of spiky hair, white forehead sweatband (only Kota), star T-shirt, wristbands",
+    "action": "stands and bends forward over Pip, open right hand held out a finger-width from Pip's hand",
+    "emotion": "kind, caring smile",
+    "outfit": "star team T-shirt, shorts, sneakers",
+    "props": []
+   },
+   "PIP": {
+    "signature": "smallest boy, short messy hair, round cheeks, Riverside wave jersey, sweatband on left wrist only, no headband",
+    "action": "sits on the floor with one knee up, left hand flat on the floor, bare right hand reaching up toward Kota's",
+    "emotion": "grateful little smile, looking up",
+    "outfit": "Riverside jersey with one curved wave line",
+    "props": []
+   },
+   "MINA": {
+    "signature": "tall girl with long loose hair, Riverside wave jersey",
+    "action": "far behind at the left, small, claps",
+    "emotion": "happy",
+    "outfit": "Riverside wave jersey",
+    "props": []
+   },
+   "AIKO": {
+    "signature": "smaller girl, high ponytail with a bow, star T-shirt",
+    "action": "far behind at the right, small, claps",
+    "emotion": "happy",
+    "outfit": "star team T-shirt",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 4,
+   "max": 4
+  },
+  "props": {
+   "basketball": 1,
+   "pennant string": 1
+  },
+  "setting": "gym court during the game seen from floor height: floorboards with the free-throw line in the foreground, a plain wall with a pennant string behind",
+  "idea": "from floor height the smallest boy of his team looks big and kind as he bends down, and the ball he has let go rolls away alone at the page edge while a star-jersey hand and a wave-jersey hand are a finger-width apart"
+ },
+ "blind_readback": "4 people: back-left long-haired girl standing smiling with palms together; front-left boy with headband and swoosh jersey sitting, leaning on one hand, other hand raised; front-center spiky-haired boy with headband and star shirt sitting cross-legged, hand on the other boy's shoulder, laughing; back-right ponytail girl in polo standing with hands clasped, neutral face. One basketball at right, bunting flags overhead, wooden gym floor. No text. No clones. Story: two sweaty, happy boys sit together on the gym floor beside a basketball after a game while two girls stand behind them watching.",
+ "observed": {
+  "people_total": 4,
+  "named_counts": {
+   "KOTA": 1,
+   "PIP": 1,
+   "MINA": 1,
+   "AIKO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [
+   "PIP wears a forehead sweatband/headband - Kota's signature (spec: only Kota has the forehead sweatband)",
+   "PIP wears wristbands on BOTH wrists; spec gives him a sweatband on the left wrist only and a bare right hand"
+  ],
+  "roles": {
+   "KOTA": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Kota sits cross-legged on the floor next to Pip instead of standing and bending down; his right hand rests on Pip's knee, he does not offer a hand to help him up. Smile is happy/laughing rather than caring, acceptable. Star T-shirt correct."
+   },
+   "PIP": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "Seated with left hand flat on the floor (ok), but his raised hand is up like a high-five next to Kota's hair, not reaching to a hand; he looks across at Kota, not up. Jersey shows an S/swoosh mark, roughly a wave; he also wears Kota's forehead headband and two wristbands. He is not clearly the smallest child - same size as Kota."
+   },
+   "MINA": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "Long-haired tall girl present but standing directly behind Pip, close and large, not far behind; palms pressed together (not clearly clapping); plain T-shirt, not a Riverside wave jersey."
+   },
+   "AIKO": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "Ponytail girl present but close, not far behind; hands clasped, face neutral/worried rather than happy; wears a collared polo, not the star T-shirt; no bow visible."
+   }
+  },
+  "props": {
+   "basketball": 1,
+   "pennant string": 1
+  },
+  "hands": {
+   "visible": 7,
+   "wrong": 1,
+   "note": "Pip's raised hand: the two outer fingers fuse into Kota's hair spikes, digit count unreadable/merged (zoom confirmed). Kota's left hand near the ball merges into the shorts cuff (not clearly visible, not counted)."
+  },
+  "limb_errors": [
+   "Pip's raised hand fingers merge into Kota's hair spikes",
+   "Boys' legs tangle: Pip's second leg/foot disappears under Kota's front sneaker, unclear whose foot is whose",
+   "Kota's left hand near the ball is not drawn, merged into knee/shorts lines"
+  ],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and sheets",
+   "result": "pass",
+   "note": "Boys about 3.3-3.4 heads, ponytail girl about 3.5, tall girl about 4.3 - she is meant to be the tall one."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "fail",
+   "note": "Spec reality: Kota bending down is clearly higher than seated Pip and Pip's head is below Kota's chest; here both boys sit at the same height and Pip is not the smallest. Mina taller than Aiko holds."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend correctly",
+   "result": "pass",
+   "note": "No reversed elbows or knees."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "fail",
+   "note": "Pip's raised hand meets nothing and its fingers fuse into Kota's hair; the helping hands a finger-width apart are missing; Pip's second foot is lost under Kota's shoe."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Both boys sit grounded; girls stand on two feet."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "fail",
+   "note": "Ball about 170 px wide vs boy heads about 130-140 px: oversized. Spec also wants it alone at the right edge touched by nobody; here it sits against Kota's knee."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "Ball rests on the floor, bunting sags."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Boys look at each other, girls look at the boys."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "fail",
+   "note": "No fall-and-help emotion: both boys laugh as if celebrating; Aiko's face is neutral/worried while she should be happily clapping."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "fail",
+   "note": "Mina and Aiko wear plain tee and polo instead of the Riverside and star team shirts during the game; Pip wears Kota's headband."
+  },
+  {
+   "id": "H11",
+   "item": "real-looking group",
+   "result": "pass",
+   "note": "Four distinct hair shapes, heights and outfits; no clones."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Friendly, modest, nothing unsafe."
+  }
+ ],
+ "variety": {
+  "camera": "eye-level/slightly high medium-wide group shot (not the requested low floor-height view)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": false,
+  "note": "No low floor-height view, Kota does not bend down and look big, no two hands a finger-width apart, ball is not rolling away alone at the page edge. The page reads as a generic post-game sitting picture."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.113,
+  "solid_black_in2": 0.11,
+  "grey": 0.0,
+  "regions": 98,
+  "tiny_regions": 91,
+  "line_px": 11.2,
+  "line_pt": 2.69
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "With four children in one klein prompt the model dropped the hard verb pair (standing-bending helper + fallen child) and fell back to its default 'friends sitting together' pose, and it copied Kota's forehead sweatband onto Pip because both boys were described next to the words sweatband/wristband in the same sentence.",
+  "apply": "Draw this page as a composite: Kota standing-bending and Pip sitting as separate figure layers with the hands placed by the layout boxes, the two girls as small far-back layers, the ball in the background layer at the right edge; and write 'NO headband, short messy hair' into Pip's own layer prompt.",
+  "detect": "The blind reader's one-line story said 'two boys sit together after a game' with no fall or help, and both seated boys wore forehead bands; checking each named role's posture (standing vs sitting) and each signature item against the spec's 'only Kota has' line catches this in seconds.",
+  "when": "Any klein single-shot page with more than two face-visible children where the story depends on a height difference or a hand-to-hand gesture between two of them, and any page where two boys share an accessory word (sweatband, wristband) in the prompt."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "signature feature on the wrong person: PIP wears a forehead sweatband/headband - Kota's signature (spec: only Kota has the forehead sweatband)",
+   "signature feature on the wrong person: PIP wears wristbands on BOTH wrists; spec gives him a sweatband on the left wrist only and a bare right hand",
+   "limb error: Pip's raised hand fingers merge into Kota's hair spikes",
+   "limb error: Boys' legs tangle: Pip's second leg/foot disappears under Kota's front sneaker, unclear whose foot is whose",
+   "limb error: Kota's left hand near the ball is not drawn, merged into knee/shorts lines",
+   "KOTA: wrong action (Kota sits cross-legged on the floor next to Pip instead of standing and bending down; his right hand rests on Pip's knee, he does not offer a hand to help him up. Smile is happy/laughing rather than caring, acceptable. Star T-shirt correct.)",
+   "PIP: wrong action (Seated with left hand flat on the floor (ok), but his raised hand is up like a high-five next to Kota's hair, not reaching to a hand; he looks across at Kota, not up. Jersey shows an S/swoosh mark, roughly a wave; he also wears Kota's forehead headband and two wristbands. He is not clearly the smallest child - same size as Kota.)",
+   "PIP: wrong outfit (Seated with left hand flat on the floor (ok), but his raised hand is up like a high-five next to Kota's hair, not reaching to a hand; he looks across at Kota, not up. Jersey shows an S/swoosh mark, roughly a wave; he also wears Kota's forehead headband and two wristbands. He is not clearly the smallest child - same size as Kota.)",
+   "MINA: wrong action (Long-haired tall girl present but standing directly behind Pip, close and large, not far behind; palms pressed together (not clearly clapping); plain T-shirt, not a Riverside wave jersey.)",
+   "MINA: wrong outfit (Long-haired tall girl present but standing directly behind Pip, close and large, not far behind; palms pressed together (not clearly clapping); plain T-shirt, not a Riverside wave jersey.)",
+   "AIKO: wrong action (Ponytail girl present but close, not far behind; hands clasped, face neutral/worried rather than happy; wears a collared polo, not the star T-shirt; no bow visible.)",
+   "AIKO: wrong emotion (Ponytail girl present but close, not far behind; hands clasped, face neutral/worried rather than happy; wears a collared polo, not the star T-shirt; no bow visible.)",
+   "AIKO: wrong outfit (Ponytail girl present but close, not far behind; hands clasped, face neutral/worried rather than happy; wears a collared polo, not the star T-shirt; no bow visible.)",
+   "1 hand(s) with a wrong finger count (Pip's raised hand: the two outer fingers fuse into Kota's hair spikes, digit count unreadable/merged (zoom confirmed). Kota's left hand near the ball merges into the shorts cuff (not clearly visible, not counted).)",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H2 failed: Spec reality: Kota bending down is clearly higher than seated Pip and Pip's head is below Kota's chest; here both boys sit at the same height and Pip is not the smallest. Mina taller than Aiko holds.",
+   "real-life check H4 failed: Pip's raised hand meets nothing and its fingers fuse into Kota's hair; the helping hands a finger-width apart are missing; Pip's second foot is lost under Kota's shoe.",
+   "real-life check H6 failed: Ball about 170 px wide vs boy heads about 130-140 px: oversized. Spec also wants it alone at the right edge touched by nobody; here it sits against Kota's knee.",
+   "real-life check H9 failed: No fall-and-help emotion: both boys laugh as if celebrating; Aiko's face is neutral/worried while she should be happily clapping.",
+   "real-life check H10 failed: Mina and Aiko wear plain tee and polo instead of the Riverside and star team shirts during the game; Pip wears Kota's headband.",
+   "the page's idea line is not visible (law 7)"
+  ],
+  "fix": [],
+  "incomplete": [],
+  "warnings": []
+ }
+}

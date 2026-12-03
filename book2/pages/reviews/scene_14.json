@@ -1,0 +1,235 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/pages/raw/scene_14.png",
+ "scene": 14,
+ "model": "FLUX.2 klein 4B with approved team sheets",
+ "expected": {
+  "story_sentence": "Big Daichi bounces the ball between his legs with his tongue out while small Kota crouches beside him and coaches him proudly, and two friends far behind clap and laugh.",
+  "named": {
+   "KOTA": {
+    "signature": "tall upswept crest of big sharp spikes, white sweatband across the forehead, a wristband on each wrist; small boy",
+    "action": "crouches low in a dribbling stance beside Daichi, both fists pumped, cheering him through the move",
+    "emotion": "proud grin",
+    "outfit": "star team T-shirt, shorts, sneakers",
+    "props": []
+   },
+   "DAICHI": {
+    "signature": "tallest and broadest boy, short rounded crew cut (smooth, not spiky), gentle giant",
+    "action": "feet wide, knees bent, pushes the one basketball down with his right hand so it bounces on the floor between his feet, left hand open low behind his left knee",
+    "emotion": "tongue out in concentration",
+    "outfit": "star team T-shirt, shorts, sneakers",
+    "props": [
+     "basketball"
+    ]
+   },
+   "AIKO": {
+    "signature": "one high ponytail with a big ribbon bow, pointed bangs; seen far behind and small",
+    "action": "claps her hands, far behind at the right",
+    "emotion": "happy",
+    "outfit": "star team T-shirt and shorts",
+    "props": []
+   },
+   "KENTA": {
+    "signature": "swept-back spiky hair in five big points, bare forehead; seen far behind and small",
+    "action": "laughs with one fist up, far behind at the right beside Aiko",
+    "emotion": "laughing",
+    "outfit": "star team T-shirt and shorts",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 4,
+   "max": 4
+  },
+  "props": {
+   "basketball": 1,
+   "training cone": 3,
+   "hoop": 1
+  },
+  "setting": "the outdoor school basketball court of page 2 on a sunny afternoon, seen from knee height: painted ground lines, three training cones with outlined stripes, the hoop on its tall pole far behind at the right, a low fence and the school building with big windows behind",
+  "idea": "on the same recess court where Kota once zoomed past Daichi alone, big Daichi's wide legs now make a bridge for the ball, and the smallest player crouches even lower than him as the proud coach"
+ },
+ "blind_readback": "4 people: crouching spiky-hair boy with headband (front left, fists up), twin-tail girl with hands together (back left), big short-haired boy holding a round disc-like object (center), short-haired boy fist-pumping (right). Three boys in matching star T-shirts. Outdoor basketball court, 1 hoop, 3 cones, fence, pole. No text. Held object is ambiguous, not clearly a basketball.",
+ "observed": {
+  "people_total": 4,
+  "named_counts": {
+   "KOTA": 1,
+   "DAICHI": 1,
+   "AIKO": 0,
+   "KENTA": 0
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KOTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Spike crest, white headband and two wristbands present; deep squat at front left with both fists pumped and a big grin. Correct, though he cheers at the viewer, not at Daichi."
+   },
+   "DAICHI": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": false,
+    "note": "Crew-cut biggest boy in star shirt is right, but he stands upright holding a flat rimmed disc at belly height with both hands. No bounce between the legs, no knees bent, no hand behind the knee, no zig-zag path. Tongue shows in a talking smile at the viewer, not concentration on a ball."
+   },
+   "AIKO": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "Not present. The only girl has twin tails and no bow (Aiko has one ponytail with a big bow), wears a plain V-neck shirt without the team star, stands mid-ground at the LEFT (not far behind at the right) and presses her palms together with a worried mouth instead of clapping happily."
+   },
+   "KENTA": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Not present as himself. The right boy has short messy hair with a fringe over the forehead, not five swept-back points with a bare forehead; he stands mid-ground, not far back. He does laugh with one fist up in a star shirt, so the role is borrowed by an unidentified boy."
+   }
+  },
+  "props": {
+   "basketball": 0,
+   "training cone": 3,
+   "hoop": 1
+  },
+  "hands": {
+   "visible": 8,
+   "wrong": 0,
+   "note": "Kota two fists, girl two clasped palms, right boy two fists, Daichi two hands on the disc rim. Daichi's viewer-left hand is mitten-simple (thumb and a vague finger mass), so not counted as wrong; no clearly visible hand has wrong digits."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": false,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and sheets",
+   "result": "pass",
+   "note": "Kota and the girl about 3.2-3.3 heads; Daichi about 3.9 is the designed tallest-broadest boy and nearest the camera. Within the house style for the gentle giant."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "pass",
+   "note": "Daichi is in front and bigger by design; the right boy stands further back. Kota crouches clearly lower than Daichi's head, as the spec asks. The gap is large but readable as near/far plus the big kid."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend correctly",
+   "result": "pass",
+   "note": "Elbows and knees all fold naturally."
+  },
+  {
+   "id": "H4",
+   "item": "contact real",
+   "result": "fail",
+   "note": "Daichi's hands pinch the edges of a flat rimmed disc rather than holding a ball; spec reality wants the ball under his right hand low between bent knees."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Kota's deep squat with flat feet and upright torso is a real child's crouch (inspector's 'invisible chair' overruled after looking again); everyone else stands on both feet."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "fail",
+   "note": "The 'ball' is a seamless disc wider than Daichi's head; the backboard hangs with no post attached (a bracket ends in the air, the tall pole at left is separate), while the spec wants the hoop on its tall pole at the right."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "fail",
+   "note": "The dashed path curls from the hoop into empty air at the right, away from the object in Daichi's hands; there is no bounce between the legs as the spec reality demands."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "Daichi, Kota and the girl all look at the viewer; nobody watches the ball or Daichi's move. Only the right boy looks toward Daichi."
+  },
+  {
+   "id": "H9",
+   "item": "emotion face and body",
+   "result": "pass",
+   "note": "Cheering fists match open grins; the girl's clasped hands match her worried face (though not the wanted happy clap)."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit",
+   "result": "fail",
+   "note": "Spec reality: all four children wear the star team T-shirt; the girl wears a plain shirt without the star."
+  },
+  {
+   "id": "H11",
+   "item": "real group variety",
+   "result": "pass",
+   "note": "Four distinct silhouettes: spike crest + headband, twin tails, crew cut big boy, messy short hair. No clones."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Friendly and safe."
+  }
+ ],
+ "variety": {
+  "camera": "full shot, eye-level to slightly high (not the requested low knee-height view)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": false,
+  "note": "No ball bridge between Daichi's wide legs and no bounce; Daichi stands holding a plate-like disc, so the 'legs as a bridge, smallest player as coach' idea is gone. No school building behind and the camera is not low."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.102,
+  "solid_black_in2": 0.14,
+  "grey": 0.0,
+  "regions": 87,
+  "tiny_regions": 106,
+  "line_px": 8.0,
+  "line_pt": 1.92
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "FLUX.2 klein 4B turned the 'bounce the ball between his legs' action into a static two-hand hold at the belly, and with the ball drawn in front of the stomach it flattened into a seamless rimmed disc, because the model defaults to the familiar 'kid presenting an object' pose when an action needs the ball in mid-motion low under the body; meanwhile the two far-behind friends were drawn mid-ground with generic looks (twin tails, messy hair), losing Aiko's bow-ponytail and Kenta's swept-back spikes because small back figures without references get no identity.",
+  "apply": "For a dribble-between-legs page, describe the pose as a frozen photo with body positions instead of a verb: 'the basketball touches the floor exactly between his two sneakers, his right palm flat on top of it, his body bent forward over it, his left hand open beside his left knee', name the ball's lines ('a round basketball with curved seam lines'), and if two tries still fail, composite the ball and dashed path in code or change to a pose the model draws (ball held low between the knees); for far-behind friends either give them their team-sheet references or put them tiny at the back edge with one hard feature each (Aiko: one ponytail with a huge bow; Kenta: bare forehead and swept-back spikes) and the words 'star team T-shirt' for each.",
+  "detect": "Zoom on the held object and check for seam lines and a sphere shading edge, and check that the ball touches the floor between the feet; check each far figure's hair silhouette against the character list one by one (ponytail count, bow, forehead), and compare their foot line with the front figures' to see whether they are really far behind.",
+  "when": "Any page where a named action involves a ball in motion (dribbling, bouncing, passing, shooting) with the klein model, and any page with named characters described as small, far-behind or face-hidden without their own reference image."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "AIKO is missing",
+   "KENTA is missing",
+   "DAICHI: wrong action (Crew-cut biggest boy in star shirt is right, but he stands upright holding a flat rimmed disc at belly height with both hands. No bounce between the legs, no knees bent, no hand behind the knee, no zig-zag path. Tongue shows in a talking smile at the viewer, not concentration on a ball.)",
+   "DAICHI: wrong emotion (Crew-cut biggest boy in star shirt is right, but he stands upright holding a flat rimmed disc at belly height with both hands. No bounce between the legs, no knees bent, no hand behind the knee, no zig-zag path. Tongue shows in a talking smile at the viewer, not concentration on a ball.)",
+   "DAICHI: wrong prop (Crew-cut biggest boy in star shirt is right, but he stands upright holding a flat rimmed disc at belly height with both hands. No bounce between the legs, no knees bent, no hand behind the knee, no zig-zag path. Tongue shows in a talking smile at the viewer, not concentration on a ball.)",
+   "AIKO: wrong action (Not present. The only girl has twin tails and no bow (Aiko has one ponytail with a big bow), wears a plain V-neck shirt without the team star, stands mid-ground at the LEFT (not far behind at the right) and presses her palms together with a worried mouth instead of clapping happily.)",
+   "AIKO: wrong emotion (Not present. The only girl has twin tails and no bow (Aiko has one ponytail with a big bow), wears a plain V-neck shirt without the team star, stands mid-ground at the LEFT (not far behind at the right) and presses her palms together with a worried mouth instead of clapping happily.)",
+   "AIKO: wrong outfit (Not present. The only girl has twin tails and no bow (Aiko has one ponytail with a big bow), wears a plain V-neck shirt without the team star, stands mid-ground at the LEFT (not far behind at the right) and presses her palms together with a worried mouth instead of clapping happily.)",
+   "KENTA: wrong action (Not present as himself. The right boy has short messy hair with a fringe over the forehead, not five swept-back points with a bare forehead; he stands mid-ground, not far back. He does laugh with one fist up in a star shirt, so the role is borrowed by an unidentified boy.)",
+   "basketball: 0 drawn, spec says 1",
+   "wrong setting",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H4 failed: Daichi's hands pinch the edges of a flat rimmed disc rather than holding a ball; spec reality wants the ball under his right hand low between bent knees.",
+   "real-life check H6 failed: The 'ball' is a seamless disc wider than Daichi's head; the backboard hangs with no post attached (a bracket ends in the air, the tall pole at left is separate), while the spec wants the hoop on its tall pole at the right.",
+   "real-life check H7 failed: The dashed path curls from the hoop into empty air at the right, away from the object in Daichi's hands; there is no bounce between the legs as the spec reality demands.",
+   "real-life check H8 failed: Daichi, Kota and the girl all look at the viewer; nobody watches the ball or Daichi's move. Only the right boy looks toward Daichi.",
+   "real-life check H10 failed: Spec reality: all four children wear the star team T-shirt; the girl wears a plain shirt without the star.",
+   "the page's idea line is not visible (law 7)"
+  ],
+  "fix": [],
+  "incomplete": [],
+  "warnings": []
+ }
+}

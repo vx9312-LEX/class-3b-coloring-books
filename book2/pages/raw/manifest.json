@@ -136,6 +136,16 @@
     "refs": [
      "ref_1.png"
     ]
+   },
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47148651130",
+    "seed": 606,
+    "seconds": 3086,
+    "refs": [
+     "ref_1_kota_j.png",
+     "ref_2_kenta_j.png"
+    ]
    }
   ]
  },
@@ -186,6 +196,16 @@
     "refs": [
      "ref_1.png"
     ]
+   },
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47148651130",
+    "seed": 2121,
+    "seconds": 2537,
+    "refs": [
+     "ref_1_kota_j.png",
+     "ref_2_pip.png"
+    ]
    }
   ]
  },
@@ -198,6 +218,16 @@
     "seconds": 2833,
     "refs": [
      "ref_1.png"
+    ]
+   },
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47148651130",
+    "seed": 1414,
+    "seconds": 3219,
+    "refs": [
+     "ref_1_kota_j.png",
+     "ref_2_daichi_j.png"
     ]
    }
   ]
@@ -319,6 +349,102 @@
     "refs": [
      "ref_1_kota.png",
      "ref_2_ms_hoshi.png"
+    ]
+   }
+  ]
+ },
+ "scene_11": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47148651130",
+    "seed": 1111,
+    "seconds": 4354,
+    "refs": [
+     "ref_1_kota_j.png",
+     "ref_2_aiko_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_07": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47148651130",
+    "seed": 707,
+    "seconds": 4296,
+    "refs": [
+     "ref_1_daichi_j.png",
+     "ref_2_kota_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_17": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47148651130",
+    "seed": 1717,
+    "seconds": 4327,
+    "refs": [
+     "ref_1_mina.png",
+     "ref_2_kota_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_19": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47148651130",
+    "seed": 1919,
+    "seconds": 3444,
+    "refs": [
+     "ref_1_kota_j.png",
+     "ref_2_daichi_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_05": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47148651130",
+    "seed": 505,
+    "seconds": 2012,
+    "refs": [
+     "ref_1_kota_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_22": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47148651130",
+    "seed": 2222,
+    "seconds": 2125,
+    "refs": [
+     "ref_1_kota_j.png",
+     "ref_2_mina.png"
+    ]
+   }
+  ]
+ },
+ "scene_18": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47148651130",
+    "seed": 1818,
+    "seconds": 1398,
+    "refs": [
+     "ref_1_kota_j.png"
     ]
    }
   ]

@@ -117,20 +117,19 @@
   "file": "scene_10.png"
  },
  "scene_06.png": {
-  "solid_black_in2": 1.9,
+  "solid_black_in2": 0.03,
   "largest_cores_px": [
-   36050,
-   5967,
-   392
+   308,
+   285,
+   95
   ],
-  "raw_gray_frac": 0.0056,
-  "ink_coverage": 0.1,
-  "tiny_white_islands": 141,
-  "colorable_regions": 49,
-  "flags": [
-   "large solid black areas"
-  ],
-  "specks_removed": 29,
+  "raw_gray_frac": 0.0003,
+  "ink_coverage": 0.117,
+  "tiny_white_islands": 137,
+  "colorable_regions": 73,
+  "flags": [],
+  "specks_removed": 64,
+  "fills_opened": 0,
   "file": "scene_06.png"
  },
  "scene_12.png": {
@@ -163,37 +162,35 @@
   "file": "scene_01.png"
  },
  "scene_21.png": {
-  "solid_black_in2": 2.22,
+  "solid_black_in2": 0.11,
   "largest_cores_px": [
-   14274,
-   11870,
-   9533
+   983,
+   535,
+   246
   ],
-  "raw_gray_frac": 0.0079,
-  "ink_coverage": 0.141,
-  "tiny_white_islands": 226,
-  "colorable_regions": 106,
-  "flags": [
-   "large solid black areas"
-  ],
-  "specks_removed": 247,
+  "raw_gray_frac": 0.0012,
+  "ink_coverage": 0.113,
+  "tiny_white_islands": 91,
+  "colorable_regions": 98,
+  "flags": [],
+  "specks_removed": 94,
+  "fills_opened": 2,
   "file": "scene_21.png"
  },
  "scene_14.png": {
-  "solid_black_in2": 6.26,
+  "solid_black_in2": 0.14,
   "largest_cores_px": [
-   90910,
-   44056,
-   1965
+   579,
+   540,
+   387
   ],
-  "raw_gray_frac": 0.0006,
-  "ink_coverage": 0.135,
-  "tiny_white_islands": 96,
-  "colorable_regions": 88,
-  "flags": [
-   "large solid black areas"
-  ],
-  "specks_removed": 116,
+  "raw_gray_frac": 0.0071,
+  "ink_coverage": 0.102,
+  "tiny_white_islands": 106,
+  "colorable_regions": 87,
+  "flags": [],
+  "specks_removed": 220,
+  "fills_opened": 2,
   "file": "scene_14.png"
  },
  "scene_15.png": {
@@ -429,5 +426,118 @@
   "specks_removed": 68,
   "fills_opened": 1,
   "file": "scene_04.png"
+ },
+ "scene_11.png": {
+  "solid_black_in2": 0.2,
+  "largest_cores_px": [
+   1287,
+   845,
+   695
+  ],
+  "raw_gray_frac": 0.0016,
+  "ink_coverage": 0.095,
+  "tiny_white_islands": 89,
+  "colorable_regions": 68,
+  "flags": [],
+  "specks_removed": 48,
+  "fills_opened": 0,
+  "file": "scene_11.png"
+ },
+ "scene_07.png": {
+  "solid_black_in2": 0.14,
+  "largest_cores_px": [
+   1256,
+   491,
+   473
+  ],
+  "raw_gray_frac": 0.0015,
+  "ink_coverage": 0.096,
+  "tiny_white_islands": 70,
+  "colorable_regions": 75,
+  "flags": [],
+  "specks_removed": 85,
+  "fills_opened": 1,
+  "file": "scene_07.png"
+ },
+ "scene_17.png": {
+  "solid_black_in2": 0.39,
+  "largest_cores_px": [
+   2120,
+   1984,
+   785
+  ],
+  "raw_gray_frac": 0.0039,
+  "ink_coverage": 0.082,
+  "tiny_white_islands": 293,
+  "colorable_regions": 44,
+  "flags": [],
+  "specks_removed": 77,
+  "fills_opened": 3,
+  "file": "scene_17.png"
+ },
+ "scene_19.png": {
+  "solid_black_in2": 0.21,
+  "largest_cores_px": [
+   1863,
+   1700,
+   255
+  ],
+  "raw_gray_frac": 0.0013,
+  "ink_coverage": 0.107,
+  "tiny_white_islands": 71,
+  "colorable_regions": 85,
+  "flags": [],
+  "specks_removed": 120,
+  "fills_opened": 4,
+  "file": "scene_19.png"
+ },
+ "scene_05.png": {
+  "solid_black_in2": 0.0,
+  "largest_cores_px": [
+   1,
+   1
+  ],
+  "raw_gray_frac": 0.0014,
+  "ink_coverage": 0.107,
+  "tiny_white_islands": 144,
+  "colorable_regions": 89,
+  "flags": [],
+  "specks_removed": 74,
+  "fills_opened": 1,
+  "file": "scene_05.png"
+ },
+ "scene_22.png": {
+  "solid_black_in2": 0.14,
+  "largest_cores_px": [
+   2908,
+   139,
+   103
+  ],
+  "raw_gray_frac": 0.0013,
+  "ink_coverage": 0.091,
+  "tiny_white_islands": 150,
+  "colorable_regions": 61,
+  "flags": [],
+  "specks_removed": 43,
+  "fills_opened": 3,
+  "file": "scene_22.png"
+ },
+ "scene_18.png": {
+  "solid_black_in2": 0.63,
+  "largest_cores_px": [
+   4097,
+   2931,
+   1944
+  ],
+  "raw_gray_frac": 0.0008,
+  "ink_coverage": 0.101,
+  "tiny_white_islands": 61,
+  "colorable_regions": 70,
+  "flags": [
+   "large solid black areas"
+  ],
+  "specks_removed": 120,
+  "fills_opened": 2,
+  "file": "scene_18.png"
  }
 }

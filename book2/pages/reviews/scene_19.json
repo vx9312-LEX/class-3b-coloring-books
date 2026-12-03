@@ -1,0 +1,281 @@
+{
+ "image": "book2/pages/raw/scene_19.png",
+ "scene": 19,
+ "model": "FLUX.2 klein 4B with approved team sheets",
+ "expected": {
+  "story_sentence": "During the time-out the five teammates stand in a tight ring and stack their hands in one pile in the middle, Kota's wristband hand on top, and shout together, Kota and big Daichi facing us with open-mouthed determined grins.",
+  "named": {
+   "KOTA": {
+    "signature": "tall upswept crest of three big sharp spikes, white sweatband across forehead, wristband on each wrist",
+    "action": "far side centre-left facing us, right arm stretched into the middle, his wristband hand on top of the hand pile",
+    "emotion": "determined grin, mouth open in a shout",
+    "outfit": "star team T-shirt, shorts, crew socks, sneakers",
+    "props": []
+   },
+   "DAICHI": {
+    "signature": "tallest and broadest, messy crown of short spiky hair with scalloped fringe, bandage on one knee",
+    "action": "far side centre-right beside Kota, a full head higher, big right hand into the middle of the pile",
+    "emotion": "determined wide grin, mouth open in a shout",
+    "outfit": "star team T-shirt, shorts, crew socks, sneakers",
+    "props": []
+   },
+   "AIKO": {
+    "signature": "high ponytail with big ribbon bow, three-point bangs",
+    "action": "foreground left edge, back view, cut at shoulder, one arm stretched into the pile",
+    "emotion": "eager, leaning in",
+    "outfit": "star team T-shirt",
+    "props": []
+   },
+   "SHO": {
+    "signature": "messy hair with ONE tall spiky tuft, smallest",
+    "action": "bottom centre edge, back view, head and one raised arm reaching up into the bottom of the pile",
+    "emotion": "excited, arm stretched high, head tipped up",
+    "outfit": "star team T-shirt",
+    "props": []
+   },
+   "KENTA": {
+    "signature": "short spiky hair swept up and back in five large points",
+    "action": "foreground right edge, back view, cut at shoulder, one arm stretched into the pile",
+    "emotion": "eager, leaning in",
+    "outfit": "star team T-shirt",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 5,
+   "max": 5
+  },
+  "props": {
+   "hand pile": 1,
+   "team bench": 1,
+   "water bottle": 2,
+   "towel": 2,
+   "basketball": 0
+  },
+  "setting": "sideline of the gym court during the time-out: team bench with two folded towels and two water bottles behind the ring, plain wall above",
+  "idea": "five arms meet in the middle like the five points of the star on their jerseys, the hand with Kota's wristband lies on top of the pile, and we look in between three very different heads of hair: a ponytail with a bow, a tiny tuft and swept-back spikes"
+ },
+ "blind_readback": "6 children in a circle near a bench: cap boy (worried, sweat drop) back-left; spiky headband boy in star shirt shouting and reaching in; taller star-shirt boy with shin bandage touching hands with him; ponytail girl with bow seen from behind front-left; spiky-haired boy seen from behind at bottom centre (cut off); black-haired boy front-right looking surprised. Bench holds towels and a bottle, another bottle on floor. Messy joined hands, stray shoe and stray loop at right boy's shorts are the main oddities.",
+ "observed": {
+  "people_total": 6,
+  "named_counts": {
+   "KOTA": 1,
+   "DAICHI": 1,
+   "AIKO": 1,
+   "SHO": 1,
+   "KENTA": 0
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [
+   "Unplanned extra boy back-left in a sideways cap with a sweat drop (no roster id, not in spec)",
+   "Front-right boy faces the viewer with messy black-filled hair, not Kenta's swept-back five points and not a back view - reads as an unnamed extra, so Kenta is missing"
+  ],
+  "roles": {
+   "KOTA": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Headband + tall crest + star shirt + wristbands: clearly Kota, shouting fiercely (frown rather than grin but reads determined). But his left hand only touches Daichi's hand at waist height; there is no hand pile and his hand is not on top."
+   },
+   "DAICHI": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Tallest boy with leg bandage and star shirt, shouting; hand meets Kota's at waist height in a messy two-hand touch, not a pile. Head is higher but not a full head above Kota's (Kota's crest is as high)."
+   },
+   "AIKO": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "Ponytail and bow back view at left edge is right, but her arms hang down (not reaching into the pile) and her T-shirt is a plain ringer tee - star not visible (back view, acceptable) yet sleeve style differs from the star shirts."
+   },
+   "SHO": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Bottom-centre back-view head is present but has an all-round spiky crown rather than one tall tuft, and no raised arm reaching into the pile; head not tipped up."
+   },
+   "KENTA": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "Not present: the front-right child faces us with black hair and hanging arms; no swept-back-spikes back view at the right edge."
+   }
+  },
+  "props": {
+   "hand pile": 0,
+   "team bench": 1,
+   "water bottle": 2,
+   "towel": 1,
+   "basketball": 0
+  },
+  "hands": {
+   "visible": 3,
+   "wrong": 2,
+   "note": "Centre meeting: Kota's open splayed hand and Daichi's mitten hand overlap with a scribble of tiny marks between fingers; no grip, digit count unreadable. Front-right boy's hanging fist plausible. Hands at waist height, not chest."
+  },
+  "limb_errors": [
+   "Centre clasp fingers merge into a scribble (Kota/Daichi hands)",
+   "Kota's second sneaker floats far left behind the ponytail girl's head, disconnected stance",
+   "Stray curved loop at the front-right boy's shorts hem",
+   "Ponytail girl's left arm not visible",
+   "Cap boy has no lower body or hands visible"
+  ],
+  "text_marks": [
+   "small '2'-like squiggle between the joined hands"
+  ],
+  "setting_ok": true,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and sheets",
+   "result": "pass",
+   "note": "Full figures about 3.0-3.2 heads, close to house style."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "fail",
+   "note": "Spec reality: Daichi a full head higher than Kota. Kota's crest reaches as high as Daichi's head; Daichi's face is only slightly higher."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend correctly, hands on correct sides",
+   "result": "pass",
+   "note": "Elbows and knees natural."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "fail",
+   "note": "The central hands overlap without gripping; fingers scribble; no stacked pile. Spec reality of five arms meeting in one pile at chest height fails (only two arms, at waist height)."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Standing figures grounded; Kota's far shoe looks disconnected but stance plausible."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Bench, towels, bottles fit depth."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "Static, ponytail hangs."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "Kota glares at the viewer, Daichi shouts sideways, cap boy looks aside; the group does not focus on the pile or a shared shout."
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "Shouting determined faces; but the three front kids' hanging arms read passive."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "fail",
+   "note": "Spec: all five wear star team T-shirts. The cap boy and front-right boy wear plain ringer tees; the cap is not team kit; extra child at the time-out."
+  },
+  {
+   "id": "H11",
+   "item": "real group variety",
+   "result": "pass",
+   "note": "Distinct hair and headwear, different heights; no clones."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Nothing unsafe."
+  }
+ ],
+ "variety": {
+  "camera": "slightly high-angle medium group shot (scene 18 was an eye-level close-up)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": false,
+  "note": "No five-arm star-like hand pile, Kota's wristband hand is not on top, and the foreground does not show the three planned hair types (Kenta's swept-back spikes are missing; Sho's single tuft became a full spiky crown)."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.107,
+  "solid_black_in2": 0.21,
+  "grey": 0.0,
+  "regions": 85,
+  "tiny_regions": 71,
+  "line_px": 11.2,
+  "line_pt": 2.69
+ },
+ "code_fixable": [
+  "small '2'-like squiggle between the joined hands",
+  "stray loop at the front-right boy's shorts hem",
+  "stray diagonal line from the bench's right end"
+ ],
+ "lesson": {
+  "learned": "A five-child ring with three back-view foreground kids and a central hand pile was too much structure for FLUX.2 klein 4B: it added a sixth child (cap boy), turned one planned back view into a face-forward extra, and reduced the pile to a messy two-hand touch at waist height because the model has no reliable concept of stacked hands.",
+  "apply": "Redesign the page instead of re-rolling words: make the hand pile the subject seen from a low angle or top-down (five forearms with mitten hands converging, Kota's wristband hand on top, faces of Kota and Daichi above), or composite the pile in code; keep at most two face-visible children and describe each back-view child by one silhouette feature plus 'seen from behind'.",
+  "detect": "Count heads first (6 vs 5), then count arms that enter the centre (2 vs 5) and check whose hand is on top and at what height; a front-edge child with a visible face where the spec says back view means an identity was replaced.",
+  "when": "Any group-gesture page (huddles, hand stacks, high fives, group hugs) with four or more children, especially with the 4B klein route and several back-view named characters."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "KENTA is missing",
+   "6 people, spec allows at most 5",
+   "signature feature on the wrong person: Unplanned extra boy back-left in a sideways cap with a sweat drop (no roster id, not in spec)",
+   "signature feature on the wrong person: Front-right boy faces the viewer with messy black-filled hair, not Kenta's swept-back five points and not a back view - reads as an unnamed extra, so Kenta is missing",
+   "limb error: Centre clasp fingers merge into a scribble (Kota/Daichi hands)",
+   "limb error: Kota's second sneaker floats far left behind the ponytail girl's head, disconnected stance",
+   "limb error: Stray curved loop at the front-right boy's shorts hem",
+   "limb error: Ponytail girl's left arm not visible",
+   "limb error: Cap boy has no lower body or hands visible",
+   "text or logo-like mark: small '2'-like squiggle between the joined hands",
+   "KOTA: wrong action (Headband + tall crest + star shirt + wristbands: clearly Kota, shouting fiercely (frown rather than grin but reads determined). But his left hand only touches Daichi's hand at waist height; there is no hand pile and his hand is not on top.)",
+   "DAICHI: wrong action (Tallest boy with leg bandage and star shirt, shouting; hand meets Kota's at waist height in a messy two-hand touch, not a pile. Head is higher but not a full head above Kota's (Kota's crest is as high).)",
+   "AIKO: wrong action (Ponytail and bow back view at left edge is right, but her arms hang down (not reaching into the pile) and her T-shirt is a plain ringer tee - star not visible (back view, acceptable) yet sleeve style differs from the star shirts.)",
+   "AIKO: wrong outfit (Ponytail and bow back view at left edge is right, but her arms hang down (not reaching into the pile) and her T-shirt is a plain ringer tee - star not visible (back view, acceptable) yet sleeve style differs from the star shirts.)",
+   "SHO: wrong action (Bottom-centre back-view head is present but has an all-round spiky crown rather than one tall tuft, and no raised arm reaching into the pile; head not tipped up.)",
+   "SHO: wrong emotion (Bottom-centre back-view head is present but has an all-round spiky crown rather than one tall tuft, and no raised arm reaching into the pile; head not tipped up.)",
+   "KENTA: wrong action (Not present: the front-right child faces us with black hair and hanging arms; no swept-back-spikes back view at the right edge.)",
+   "KENTA: wrong emotion (Not present: the front-right child faces us with black hair and hanging arms; no swept-back-spikes back view at the right edge.)",
+   "KENTA: wrong outfit (Not present: the front-right child faces us with black hair and hanging arms; no swept-back-spikes back view at the right edge.)",
+   "hand pile: 0 drawn, spec says 1",
+   "towel: 1 drawn, spec says 2",
+   "2 hand(s) with a wrong finger count (Centre meeting: Kota's open splayed hand and Daichi's mitten hand overlap with a scribble of tiny marks between fingers; no grip, digit count unreadable. Front-right boy's hanging fist plausible. Hands at waist height, not chest.)",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H2 failed: Spec reality: Daichi a full head higher than Kota. Kota's crest reaches as high as Daichi's head; Daichi's face is only slightly higher.",
+   "real-life check H4 failed: The central hands overlap without gripping; fingers scribble; no stacked pile. Spec reality of five arms meeting in one pile at chest height fails (only two arms, at waist height).",
+   "real-life check H8 failed: Kota glares at the viewer, Daichi shouts sideways, cap boy looks aside; the group does not focus on the pile or a shared shout.",
+   "real-life check H10 failed: Spec: all five wear star team T-shirts. The cap boy and front-right boy wear plain ringer tees; the cap is not team kit; extra child at the time-out.",
+   "the page's idea line is not visible (law 7)"
+  ],
+  "fix": [
+   "fix in code: small '2'-like squiggle between the joined hands",
+   "fix in code: stray loop at the front-right boy's shorts hem",
+   "fix in code: stray diagonal line from the bench's right end"
+  ],
+  "incomplete": [],
+  "warnings": []
+ }
+}
