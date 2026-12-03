@@ -1,14 +1,14 @@
 {
- "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/AIKO_J_S2.png",
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/AIKO_J.png",
  "scene": 0,
  "expected": {
   "story_sentence": "one child standing alone as a design sheet",
   "named": {
    "AIKO": {
-    "signature": "long straight hair in one high ponytail tied with a big ribbon bow, ponytail ending in three sharp pointed tips, straight bangs cut in sharp points, big gentle eyes with long lashes, a small olive-leaf hair clip on her left side of the bangs (viewer's right, as in the base design)",
-    "action": "standing alone, full body, front view, arms away from the body, relaxed simple hands (fingers together with a visible thumb), nothing in the hands",
-    "emotion": "the base design's approved default expression: gentle, friendly closed smile",
-    "outfit": "team outfit: plain short-sleeved team T-shirt with one big five-pointed outline star on the chest and plain sleeves, knee-length plain shorts, white crew socks, sneakers",
+    "signature": "long straight hair in one high ponytail tied with a big ribbon bow, the ponytail ends in three sharp pointed tips, bangs cut in sharp points, big gentle eyes with long lashes, a small olive-leaf hair clip on her left side of the bangs (viewer's right, as in the base design); girl of 8, same height as Kenta; the same child as the second child from the left (the girl with the ponytail) in story/character_lineup_raw.png. The sailor collar, neckerchief, pleated skirt, knee socks and strap shoes belong to the school outfit and are not expected here.",
+    "action": "standing straight alone, full body, front view, arms away from the body, relaxed simple hands (fingers together with a visible thumb, or a clean mitten), nothing in the hands",
+    "emotion": "her approved default expression from the base design: gentle, friendly closed-mouth smile with big long-lashed eyes (gate section 10: no forced neutral face)",
+    "outfit": "team outfit: a plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest and plain sleeves with no patch, badge or mark; knee-length shorts with no marks; white crew socks; sneakers",
     "props": []
    }
   },
@@ -20,7 +20,7 @@
   "setting": "blank white background",
   "idea": ""
  },
- "blind_readback": "Independent reader who never saw the request: one young girl, about 8, in a front-facing arms-down reference pose on a white background. Long high ponytail with a big ribbon bow, falling past the waist on the viewer's right in long pointed locks; spiky pointed bangs; long side locks; a small leaf-sprig clip on the bangs above her left eye (viewer's right); both ears visible and empty. Calm gentle closed-mouth smile, big highlighted eyes with lashes. Crew-neck short-sleeved T-shirt with ribbed collar and one large outlined five-point star on the chest (only emblem), untucked; loose knee-length shorts with a side seam; short crew socks; laced low sneakers. Holding nothing. HANDS: both hands at thigh level have mitten-like palms whose finger ends are muddled, scribbly curls of 2-3 overlapping strokes, no countable digits, thumb not clearly separated - both hands poorly drawn and fail a digit count. No solid black fills, no letters, numbers or logos. Oddities: scribbly hands; ponytail locks run close to the arm but stay separate; stiff static pose; wide boxy shorts openings.",
+ "blind_readback": "Independent reader who never saw the request: one young girl, about 8-10, slim, about 1:5 head-to-body, black-and-white line art standing front-on on plain white with no ground line. Hair: long hair in one high ponytail hanging behind her right shoulder (viewer's right) to about waist level with pointed strand ends; spiky uneven anime bangs; long side locks to the jaw/neck; both ears show. Head accessories: a large two-loop bow at the base of the ponytail; a small leaf-sprig clip (stem with 3-4 small leaves) above the viewer's right temple; no headband, glasses or bandages; nothing behind the ears. Expression: large eyes with lashes and highlights, small nose line, gentle closed-mouth smile, slightly angled brows reading confident; calm and friendly. Clothing: loose short-sleeved crew-neck T-shirt with a plain outline five-point star on the chest; knee-length shorts with a small crease line; ankle/crew socks; low-top sneakers with laces tied in bows; no other emblems. Pose: front-facing, feet slightly apart, toes a little out, arms hanging at the sides slightly away from the body. Hands: both loose fists at hip level, about 4 curled fingers each, thumbs not clearly drawn (especially viewer's right); count could not be confirmed (no zoom). Holding nothing. limbs_ok true. Solid black: only the pupils/irises. Text/symbols: only the outline star, no letters or numbers. Oddities: sleeve outlines run into the upper arms a little on both sides (minor); fists a little small with unclear thumbs. Readback: one girl of about 8-10 with a long bowed ponytail and a leaf clip, gentle confident smile, star T-shirt, shorts, socks and laced sneakers, standing front-on with empty fists.",
  "observed": {
   "people_total": 1,
   "named_counts": {
@@ -34,18 +34,16 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "IDENTITY: clearly the same child as the base design (second from left in story/character_lineup_raw.png): same high ponytail with the big ribbon bow falling down the viewer's right in pointed tips, same pointed bangs and long side locks, same face and long-lashed gentle eyes, same olive-leaf clip on the viewer's right of the bangs; nothing borrowed from another character (no flower clip, headband, glasses, bandage, pencil, freckles). OUTFIT OK: plain short-sleeved crew-neck tee with one big outline star, plain sleeves, knee-length plain shorts, crew socks, sneakers; no sailor collar, neckerchief or skirt left over. EMOTION OK: gentle closed smile, matches the base design's default. ACTION: front view, full body, empty hands, standing alone - but the arms hang straight down with only a narrow gap from the torso rather than clearly away from the body (marginal), and the hands are NOT relaxed simple hands: both finger ends are scribbled clumps (see hands). PROPS OK: none."
+    "note": "IDENTITY: clearly the same child as the second child of story/character_lineup_raw.png - same high ponytail with the big two-loop ribbon bow, ponytail falling down the viewer's right in long pointed tips, same pointed bangs with the long central lock and long side locks, same face shape, same big long-lashed eyes, same small olive-leaf sprig clip on the viewer's right of the bangs (her left, as the text says); nothing borrowed from another character (no flower clip, headband, glasses, pencil, cheek or knee bandage, freckles). EMOTION OK: gentle closed-mouth smile with big eyes, her base default; the brows are a touch more angled than the base but still read friendly. OUTFIT OK: plain short-sleeved crew-neck tee with one big outlined five-point star, plain sleeves with no patch or mark; knee-length shorts with only a small crease line; white crew socks; laced sneakers; no sailor collar, neckerchief or skirt left over. ACTION OK: full body, front view, standing straight, arms hang with a clear gap from the torso, nothing held (the hand drawing itself is judged under hands). PROPS OK: none. Minor: the sleeve hems slightly overlap the upper-arm outlines. lineart.py check: solid black 0.00 sq in, grey 0.0000, ink 0.059, line 1.34 pt."
    }
   },
   "props": {},
   "hands": {
    "visible": 2,
    "wrong": 2,
-   "note": "Both hands fully visible beside the shorts. 4x nearest-neighbour zoom of each: a mitten palm whose fingertip end breaks into a jagged tangle of crossing hollow strokes, no separated thumb, no countable fingers. Section 10 of the gate allows mitten-simple hands but explicitly not scribbled or merged fingers; the blind reader independently called both hands scribbly and uncountable. A reference sheet with these hands would teach every later page the same broken hands."
+   "note": "Both hands clearly visible at hip level as closed fists. On 4x nearest-neighbour crops (viewer's left about x 210-300, viewer's right about x 510-600, y 590-690 of the 816 x 1024 sheet) neither fist has a drawn thumb or clean knuckle lines: the viewer's left fist has a small scribbled tuft of about 5 radiating hatch strokes at the finger end, and the viewer's right fist has a jagged zig-zag scratch mark plus fuzzy hatch strokes along its lower edge. Not a clean mitten and not thumb + 4 fingers; gate section 10 says scribbled or merged fingers are not acceptable on a sheet. The blind reader also could not find clear thumbs or confirm the digit count. Same defect as the KOTA_J, KENTA_J and SHO_J sheets."
   },
-  "limb_errors": [
-   "both hands malformed: scribbled, merged finger ends with no thumb and no countable digits"
-  ],
+  "limb_errors": [],
   "text_marks": [],
   "setting_ok": true,
   "story_match": true
@@ -53,75 +51,75 @@
  "human_reality": [
   {
    "id": "H1",
-   "item": "proportions fit the age and approved sheets",
+   "item": "proportions fit the age AND the approved sheets",
    "result": "pass",
-   "note": "about 1:5 heads, slightly taller-bodied than the base lineup figure but within about half a head of the approved sheet style for an 8-year-old"
+   "note": "Head (crown to chin, without the bow) about 260 px of about 890 px total, about 3.4 heads, inside the house range 3.2-3.6 and matching her base design; reads as a girl of about 8."
   },
   {
    "id": "H2",
-   "item": "relative heights",
+   "item": "relative heights match the character sheets and life",
    "result": "na",
-   "note": "single figure"
+   "note": "One figure alone; nobody to compare with."
   },
   {
    "id": "H3",
-   "item": "joints and hands correct",
-   "result": "fail",
-   "note": "arms and legs bend and hang correctly, arm length ends at upper thigh, but both hands are malformed scribbles with no thumb or countable fingers"
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "Elbows straight-to-slightly bent, knees straight; fists end at hip / upper thigh, not below mid-thigh. Hand drawing itself is judged under hands."
   },
   {
    "id": "H4",
    "item": "contact is real",
    "result": "pass",
-   "note": "both feet planted on an implied ground; nothing held"
+   "note": "Both soles level on the same implied floor; nothing held."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "weight even on both feet, stable stance"
+   "note": "Symmetric stance, weight between both feet."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "na",
-   "note": "no objects"
+   "note": "No objects."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "pass",
-   "note": "ponytail and side locks hang down under gravity"
+   "note": "Ponytail and clothes hang down naturally for a still pose."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
    "result": "pass",
-   "note": "looks straight at the viewer, right for a design sheet"
+   "note": "Looks straight at the viewer, right for a sheet."
   },
   {
    "id": "H9",
    "item": "emotion reads in face and body",
    "result": "pass",
-   "note": "gentle smile and relaxed upright body agree"
+   "note": "Gentle smile and calm upright stance agree; her approved default."
   },
   {
    "id": "H10",
-   "item": "clothing fits the place",
+   "item": "behaviour and clothing fit the place and time",
    "result": "pass",
-   "note": "team tee, shorts, socks and sneakers; shoes on feet"
+   "note": "Team T-shirt, shorts, crew socks and laced sneakers fit a team outfit."
   },
   {
    "id": "H11",
-   "item": "group looks real",
+   "item": "a group of people looks like a real group",
    "result": "na",
-   "note": "single figure"
+   "note": "One person only."
   },
   {
    "id": "H12",
-   "item": "safe and gentle",
+   "item": "safe and gentle for children",
    "result": "pass",
-   "note": "modest clothing, calm pose"
+   "note": "Modest sports clothes, nothing unsafe or frightening."
   }
  ],
  "variety": {
@@ -131,22 +129,25 @@
  },
  "creativity": {
   "survived": null,
-  "note": "reference sheet: no idea line"
+  "note": "Not judged: a reference sheet has no idea line."
  },
- "lineart": {},
+ "lineart": {
+  "solid_black_sq_in": 0.0,
+  "grey": 0.0,
+  "line_width_pt": 1.34,
+  "note": "lineart.py check: solid black 0.00 sq in, grey 0.0000, ink 0.059, line 1.34 pt (a little under the 1.5 pt guide, same as the other team sheets)."
+ },
  "code_fixable": [],
  "lesson": {
-  "learned": "The Aiko team sheet got identity, outfit and expression right because the head came from the approved base design, but the hands hanging at the sides again came out as scribbled fingertip tangles; the model degrades small hands that hang close to the body beside clothing edges, so a correct head and outfit do not make a usable sheet.",
-  "apply": "For the next AIKO_J seed, describe the hands as concrete body facts: 'arms held a little away from the body, hands open and relaxed, palms facing the thighs, four fingers together in one smooth shape with the thumb clearly separate', and keep the hands clear of the shorts edge and ponytail; if two more seeds fail on hands, change method (head-seeded sheet with simple closed fists, or draw the hands in code / redraw hands only) instead of adding adjectives.",
-  "detect": "Crop each hand and zoom 4x nearest-neighbour; a pass shows one smooth finger mass plus a separate thumb, a fail shows crossing jagged strokes or no thumb. Cross-check with the blind reader's hands field: 'scribbly', 'tangled' or 'cannot count' means fail.",
-  "when": "Every character reference sheet and every page where hands hang at the sides or are small, especially team-outfit sheets made by reference-edit from a seed head; hands on a sheet propagate into all 30 pages."
+  "learned": "AIKO_J is right everywhere except the hands: identity, bow, leaf clip side, default smile, team outfit and clean blacks all hold, but both fists again end in a scribbled hatch tuft with no thumb - now the fifth team sheet (KOTA, KENTA, SHO, AIKO_S2, AIKO) with the same defect, so it is a habit of this model at sheet hand size, not a wording problem for one character.",
+  "apply": "Do not reword the hands again for AIKO_J (law 11): keep this seed and repair both hands in code - erase the hatch tufts (about x 210-300 and x 510-600, y 590-690) and draw each as a clean mitten/fist outline with one thumb line, or paste a clean approved hand - then run lineart.py check and the gate again on the repaired file; apply the same hand-repair step to all *_J sheets as a standard post-process.",
+  "detect": "Crop each hand at 4x: a good sheet hand is one smooth mitten or fist outline with a thumb line, or thumb + 4 fingers; a cluster of short radiating strokes or a zig-zag scratch at the finger end means wrong. A blind reader saying 'thumb not clearly drawn' or 'count cannot be confirmed' is the same signal.",
+  "when": "Every reference sheet and every page with hands hanging at the sides on this model, most of all sheets that seed later pages, because scribbled hands get copied into every scene."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "limb error: both hands malformed: scribbled, merged finger ends with no thumb and no countable digits",
-   "2 hand(s) with a wrong finger count (Both hands fully visible beside the shorts. 4x nearest-neighbour zoom of each: a mitten palm whose fingertip end breaks into a jagged tangle of crossing hollow strokes, no separated thumb, no countable fingers. Section 10 of the gate allows mitten-simple hands but explicitly not scribbled or merged fingers; the blind reader independently called both hands scribbly and uncountable. A reference sheet with these hands would teach every later page the same broken hands.)",
-   "real-life check H3 failed: arms and legs bend and hang correctly, arm length ends at upper thigh, but both hands are malformed scribbles with no thumb or countable fingers"
+   "2 hand(s) with a wrong finger count (Both hands clearly visible at hip level as closed fists. On 4x nearest-neighbour crops (viewer's left about x 210-300, viewer's right about x 510-600, y 590-690 of the 816 x 1024 sheet) neither fist has a drawn thumb or clean knuckle lines: the viewer's left fist has a small scribbled tuft of about 5 radiating hatch strokes at the finger end, and the viewer's right fist has a jagged zig-zag scratch mark plus fuzzy hatch strokes along its lower edge. Not a clean mitten and not thumb + 4 fingers; gate section 10 says scribbled or merged fingers are not acceptable on a sheet. The blind reader also could not find clear thumbs or confirm the digit count. Same defect as the KOTA_J, KENTA_J and SHO_J sheets.)"
   ],
   "fix": [],
   "incomplete": [],

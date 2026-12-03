@@ -1,0 +1,166 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/SHO_J_S2.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "SHO": {
+    "signature": "messy hair with one tall spiky tuft on top and short spikes at the sides (small spiky tufts under both ears), huge excited eyes, gap-tooth grin; small 7-year-old boy, one of the two smallest kids; the same child as the fifth child from the left in story/character_lineup_raw.png. The cardigan at the waist, necktie and untied shoelace belong to the school outfit and are not expected here.",
+    "action": "standing straight alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "his approved default expression from the base design: cheerful open gap-tooth grin with big excited eyes (gate section 10: no forced neutral face)",
+    "outfit": "team outfit: a plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest and plain sleeves with no patch, badge or mark; knee-length shorts with no marks; white crew socks; sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "Independent reader who never saw the request: One cheerful anime boy of about 8 to 10 (chibi-leaning, about 4 to 4.5 heads) stands facing front on plain white. Spiky messy hair, outline only, one very tall flame spike on the crown, jagged side spikes, pointed bangs with one long lock between the eyes, small pointed tufts at the nape below each ear. No head accessories; both ears plain. Very happy open-mouth grin showing a row of upper teeth and the tongue, big round eyes with highlights, raised brows, two blush hatch lines per cheek. Short-sleeved crew-neck T-shirt with ribbed collar, hanging loose, one large five-pointed star outline on the chest as the only emblem; knee-length shorts with fly/button detail; crew socks to mid-shin; low-top laced sneakers. Feet shoulder width, toes slightly out; arms hang a little away from the body, both hands closed fists at hip level, holding nothing. Hands: fists with no separate fingers or clear thumb, each with a small black scribbly arrow/glyph-like mark on the knuckles; the left-image hand has an extra curved stroke; digits cannot be counted; underdrawn. Solid black: mouth interior, irises, knuckle scribbles. Symbols: star outline; glyph-like scribbles on both fists that could read as letters or arrows. Oddities: knuckle glyph marks, uncountable fingers, long straight crossing lines forming an X over the crotch of the shorts reading as stray strokes, very tall top spike. Readback: one cheerful boy in a star T-shirt, shorts, socks and sneakers standing front-on with empty fists; fists have odd black scribbles and no countable fingers; stray X-shaped lines on the shorts.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "SHO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [
+   "SHO: gap-tooth grin missing - at 4x the upper teeth are one continuous white band with two small corner points; there is no gap, whereas the base lineup (fifth child) clearly shows the gap tooth with the small fang"
+  ],
+  "roles": {
+   "SHO": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "IDENTITY: clearly the same child as the fifth child of the base lineup - same tall flame-shaped tuft, jagged side spikes, pointed fringe with a long central lock, small triangular tufts under both ears, same big round shiny eyes, round face, blush hatches and small build; nothing borrowed from another character (no headband, cheek plaster, pencil, glasses, hair clip, knee bandage). Only the gap tooth is lost (see signature_misuse). EMOTION OK: his approved cheerful open grin (section 10). OUTFIT OK: plain short-sleeved crew-neck T-shirt with one big outlined five-point star on the chest, plain sleeves; knee-length shorts with no marks or emblems; crew socks; laced sneakers with laces tied; cardigan, necktie and untied shoelace gone. The shorts carry two long straight crossing stray lines forming an X over the crotch (about x 360-480, y 700-735 of the 816 x 1024 sheet), an artefact, not a mark or emblem. ACTION OK: full body, front view, standing straight, arms hang with a small gap from the torso, hands empty. PROPS OK: none. SOLID BLACK: mouth interior and irises match the base design; the knuckle scribbles are small black artefacts. The failures are the hands, the knuckle glyphs and the missing gap tooth."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 2,
+   "note": "Checked on 4x crops (viewer's left fist about x 225-285, y 655-720; viewer's right fist about x 535-595, y 655-720 of the 816 x 1024 sheet). Both are closed fists with no finger lines and no clear thumb; in place of finger creases each has a small black scribbled arrow/glyph shape, and the viewer's left fist has an extra small curved stroke at its lower edge. Section 10 asks for relaxed hands with fingers together and a visible thumb (mitten-simple is fine); these are neither - scribbled, uncountable, matching the blind reader's report."
+  },
+  "limb_errors": [],
+  "text_marks": [
+   "small black glyph-like scribbles on the knuckles of both fists that can read as letters or arrows (artefacts)"
+  ],
+  "setting_ok": true,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age AND the approved sheets",
+   "result": "pass",
+   "note": "About 3.5-3.8 heads measured without the tall tuft, close to his base design (within half a head); the reader's 7-10 read fits age 7."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "One figure alone on a blank sheet."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "Arms hang straight, elbows implied, fists at upper thigh/hip level, knees straight; the hand drawing is counted under hands."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "Both soles level on an implied floor; nothing held."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Symmetric stance, weight between the feet."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "No objects."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "Static pose; clothes hang normally."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Looks at the viewer, right for a sheet."
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "Excited grin with open stance; his approved default."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "Team T-shirt, shorts, socks, sneakers; laces tied."
+  },
+  {
+   "id": "H11",
+   "item": "a group of people looks like a real group",
+   "result": "na",
+   "note": "One person only."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "Nothing unsafe; modest sports clothes."
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "Not judged: a reference sheet has no idea line."
+ },
+ "lineart": {},
+ "code_fixable": [
+  "erase the two stray crossing lines on the front of the shorts (X over the crotch, about x 360-480, y 700-735)",
+  "erase the black glyph scribbles on both fists"
+ ],
+ "lesson": {
+  "learned": "Moving from 'relaxed curled fingers' to fists did not fix the hands: the model drew closed fists and filled the knuckle area with small black glyph-like scribbles, and the gap tooth that the previous SHO_J attempt had was lost again, so a reroll swaps one defect for another rather than converging.",
+  "apply": "Stop rewording for SHO_J hands: take the best sheet so far (identity, grin, gap tooth, outfit right) and repair the hands in code by pasting clean approved mitten hands (one smooth shape plus a thumb line), and erase stray lines and knuckle marks in code (law 11); keep 'gap-tooth grin with one missing upper front tooth' bound in the face clause on any further draw.",
+  "detect": "Crop each hand and the mouth at 4x: a fist with any small solid-black shape on the knuckles, or no thumb, is wrong; a continuous upper-tooth band with no gap means the gap tooth is lost; long straight lines crossing at the crotch of shorts are stray strokes. The blind reader's words 'glyph', 'scribble', 'cannot be counted' are the same signal.",
+  "when": "Every team sheet with hands hanging at the sides (SHO_J, KOTA_J, KENTA_J, DAICHI_J, AIKO_J) and every SHO image, since the gap tooth is his smallest signature and drops first."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "signature feature on the wrong person: SHO: gap-tooth grin missing - at 4x the upper teeth are one continuous white band with two small corner points; there is no gap, whereas the base lineup (fifth child) clearly shows the gap tooth with the small fang",
+   "text or logo-like mark: small black glyph-like scribbles on the knuckles of both fists that can read as letters or arrows (artefacts)",
+   "2 hand(s) with a wrong finger count (Checked on 4x crops (viewer's left fist about x 225-285, y 655-720; viewer's right fist about x 535-595, y 655-720 of the 816 x 1024 sheet). Both are closed fists with no finger lines and no clear thumb; in place of finger creases each has a small black scribbled arrow/glyph shape, and the viewer's left fist has an extra small curved stroke at its lower edge. Section 10 asks for relaxed hands with fingers together and a visible thumb (mitten-simple is fine); these are neither - scribbled, uncountable, matching the blind reader's report.)",
+   "the picture does not tell the scene's story (law 6)"
+  ],
+  "fix": [
+   "fix in code: erase the two stray crossing lines on the front of the shorts (X over the crotch, about x 360-480, y 700-735)",
+   "fix in code: erase the black glyph scribbles on both fists"
+  ],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

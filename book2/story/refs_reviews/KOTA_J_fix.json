@@ -1,0 +1,156 @@
+{
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "KOTA": {
+    "signature": "a tall upswept crest of big sharp spikes on top of his head with the sides cut short, a white sweatband across his forehead under the spikes, big determined eyes with a sparkle, a wide confident grin, a wristband on each wrist; small 8-year-old boy (same height as Sho); the same child as book2/story/refs/KOTA.png",
+    "action": "standing straight, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "the base design's approved default expression: big determined eyes, wide confident grin (gate section 10: no forced neutral face)",
+    "outfit": "team outfit: a plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest and plain sleeves with no patch, badge or mark, knee-length shorts with no marks, white crew socks, sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age",
+   "result": "pass",
+   "note": "Head, torso and leg lengths match the approved base sheet refs/KOTA.png within half a head; house style for an 8-year-old."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "One figure alone; height beside Sho is checked in scenes."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "Natural straight elbows and knees; fists end at hip/upper-thigh level, not below mid-thigh; symmetric arms."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "Both soles on the same implied floor; nothing held."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Symmetric stance, feet apart, weight between both feet."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "No objects."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "Static pose; clothes hang naturally."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Looks straight at the viewer, right for a sheet."
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "Confident grin with upright open stance and fists: face and body agree."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "Team T-shirt, shorts, socks, sneakers, sweatband and wristbands fit a basketball team outfit."
+  },
+  {
+   "id": "H11",
+   "item": "a group of people looks like a real group",
+   "result": "na",
+   "note": "One person only."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "Modest sports clothes, nothing unsafe or frightening."
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "Not judged: a reference sheet has no idea line."
+ },
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/KOTA_J_fix.png",
+ "blind_readback": "Independent reader who never saw the request: One boy of about 9 stands facing front on a plain white background with no ground line. Spiky hair: one very tall pointed spike straight up from the crown with smaller spikes fanning to both sides above and behind a plain wide headband (no mark); jagged bangs below; both ears visible and plain, nothing behind them. Determined cheerful grin: thick brows slanting to the middle, big highlighted eyes, wide open smile with top teeth and tongue, blush hatch on both cheeks. Short-sleeved crew-neck T-shirt with ribbed collar and one large outlined five-point star on the chest (only emblem); loose knee-length shorts with waistband; a wide band on each wrist; crew socks to mid-shin; low laced sneakers. Arms hang a little away from the body, empty closed fists at hip/thigh level, no separated fingers but plausible. Limbs normal. No solid black fills. No letters, numbers or logos; only the star outline. Oddities: very tall central spike; fists slightly large and blocky. (Reader could not zoom; judge zoomed the hands at 4x.)",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "KOTA": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KOTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "IDENTITY (side by side with refs/KOTA.png): clearly the same child - the same tall central flame spike with the same fanned side spikes, the same wide plain sweatband over the same pointed bangs, same fierce slanted brows, big sparkling eyes, open toothy grin, cheek blush, same ears and build, wristband on each wrist. Nothing from another character (no pencil, no bandage, no glasses). OUTFIT: the team outfit as written - plain short-sleeved crew-neck T-shirt with one big outlined five-point star, plain sleeves with no patch or badge, knee-length shorts with no marks, white crew socks, low laced sneakers; the school collar, necktie, pocket and belt are gone. POSE: full body, front view, arms a little away from the body, nothing held, no ball. EMOTION: the base design's approved default (determined brows + wide confident grin), per gate section 10. This is the KOTA_J_S2 seed with the fist glyphs erased in code."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "Checked on 4x crops: both hands are clean closed mitten-simple fists with a thumb notch and one or two faint short fold strokes at the lower edge; the letter-like glyphs flagged on KOTA_J_S2 are gone and no scribble, glyph or hatch clump remains. Gate section 10: mitten-simple hands are fine."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "lineart": {
+  "solid_black_sq_in": 0.0,
+  "grey": 0.0,
+  "line_width_pt": 1.34,
+  "note": "lineart.py check: solid black 0.00 sq in, grey 0.0000, ink 0.047; line 1.34 pt, a little under the 1.5 pt guide, scales with print size."
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "When a seed is right on identity, outfit, pose and expression and its only fault is small ink marks inside the hands, erasing those marks in code gives a sheet that passes; the model's mitten fists are acceptable once nothing letter-like sits where the fingers should be.",
+  "apply": "For a sheet whose only REDO reasons are stray glyphs or squiggles on hands, erase them in code (sheet_fix.py) and re-gate the repaired file as '<name>_fix' instead of drawing new seeds; keep naming one concrete hand shape in future sheet prompts so the fix is rarely needed.",
+  "detect": "Crop both hands at 4x after the repair and confirm only the outline, thumb notch and fold strokes remain; compare against the pre-fix review's code_fixable coordinates to be sure both glyph areas were cleaned, and confirm the blind reader's text_or_symbols list no longer mentions the hands.",
+  "when": "All *_J team sheets and any reference sheet with fists hanging at the sides; especially when a seed is otherwise the best candidate and redrawing risks losing identity."
+ },
+ "gate": {
+  "verdict": "PASS",
+  "redo": [],
+  "fix": [],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/AIKO_J_S2.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "AIKO": {
+    "signature": "long straight hair in one high ponytail tied with a big ribbon bow, ponytail ending in sharp pointed tips, straight bangs cut in sharp points, big gentle eyes with long lashes, a small olive-leaf hair clip on the left side of her bangs (her left = viewer's right); girl of 8, same height as Kenta; the same child as the second child from the left (the girl with the ponytail) in story/character_lineup_raw.png. The sailor collar, scarf and pleated skirt belong to the school outfit and are not expected here.",
+    "action": "standing straight alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "her approved default expression from the base design: calm gentle closed-mouth smile with big gentle eyes (gate section 10: no forced neutral face)",
+    "outfit": "team outfit: a plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest and plain sleeves with no patch, badge or mark; knee-length shorts with no marks; white crew socks; sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "Independent reader who never saw the request: One young girl, about 8, standing front-facing on a plain white background. Long high ponytail with a big bow on top (two loops, knot, short tails), falling behind her right shoulder (viewer's right) to about hip level with pointed spiky ends; spiky jagged bangs with a long strand down each side of the face; both ears visible. A small leaf-sprig clip (three to four pointed leaves on one stem) on the viewer's-right side of the bangs near the temple. No headband, glasses, bandage or anything behind an ear. Calm gentle closed-mouth smile, large anime eyes with highlights and outward-flicking lashes, slightly lowered confident brows, tick-mark nose, round child face. Slim, about 7-9, head about a quarter to a fifth of her height. Loose short-sleeved crew-neck T-shirt with ribbed collar and an outlined five-point star on the chest; loose knee-length shorts with a crease line on each leg; ankle-high socks; low laced sneakers. Standing straight, feet slightly apart, toes a little out; both arms hang straight at her sides with loosely closed fists, holding nothing. Hands: both closed fists seen from the side with no separate fingers or clear thumb; each has a small spiky scribble of lines at the fingertip/thumb area that looks like a messy artifact; digits cannot be counted. Solid black: none beyond pupils, lashes and outlines. Symbols: outlined star on the tee; no letters, numbers or logos. Oddities: spiky scribbles instead of fingers on both fists; ponytail on one side only spreading wide beside the arm; clip on one side only. Readback: one young girl in a star tee, shorts, socks and sneakers standing front-on with empty fists, each fist with a messy scribble where the fingers should be.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "AIKO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "AIKO": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "IDENTITY: clearly the same child as the second child of the base lineup - same big two-loop bow at the crown, high ponytail swinging out on the viewer's right ending in pointed tips, pointed bangs with a long strand at each side of the face, olive-leaf clip on the viewer's-right side of the bangs (her left, as the text says), same large lashed eyes and gentle closed smile, slim build. Nothing borrowed from another character (no pencil, cheek plaster, glasses, headband, flower clip, freckles, knee bandage). EMOTION OK: her approved calm gentle smile; brows read a touch more confident than the base but within her design. OUTFIT OK: plain short-sleeved crew-neck T-shirt with one big outlined five-point star on the chest, plain sleeves; knee-length shorts with no marks (only fold creases); short white crew socks; laced sneakers. Sailor collar, scarf and pleated skirt gone. ACTION OK: full body, front view, standing straight, arms hang with a small gap from the torso, nothing held. PROPS OK: none. SOLID BLACK: none. The failure is the hands."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 2,
+   "note": "Checked on 4x crops (viewer's left fist about x 215-305, y 590-690; viewer's right fist about x 515-605, y 590-690 of the 816 x 1024 sheet). Both are smooth closed fists with no finger lines and no drawn thumb; where the fingers/thumb should meet, each has a small black spiky starburst scribble (viewer's left one larger, with a small extra curl at the lower edge). Section 10 asks for relaxed hands with fingers together and a visible thumb (mitten-simple is fine); these are scribbled and uncountable, matching the blind reader's report."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age AND the approved sheets",
+   "result": "pass",
+   "note": "About 4 heads without the bow, a little taller-looking than her base lineup figure but within about half a head; reads as a slim 8-year-old girl, not chibi."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "One figure alone on a blank sheet."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "Arms hang straight, fists at upper-thigh level beside the shorts, knees straight; hand drawing counted under hands."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "Both soles level on an implied floor; nothing held."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Symmetric stance, weight between the feet."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "No objects."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "Ponytail hangs down behind the shoulder; clothes hang normally."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Looks at the viewer, right for a sheet."
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "Calm gentle smile with a relaxed upright stance; her approved default."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "Team T-shirt, shorts, socks and sneakers."
+  },
+  {
+   "id": "H11",
+   "item": "a group of people looks like a real group",
+   "result": "na",
+   "note": "One person only."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "Nothing unsafe; modest sports clothes."
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "Not judged: a reference sheet has no idea line."
+ },
+ "lineart": {},
+ "code_fixable": [
+  "erase the black spiky starburst scribbles on both fists (about x 255-285, y 630-670 and x 545-570, y 635-665)"
+ ],
+ "lesson": {
+  "learned": "AIKO_J_S2 got everything right except the hands: identity (bow, one-sided ponytail, leaf clip on the correct side), smile and team outfit all transferred from the base, but the fists again came out with small black starburst scribbles and no thumb - the same hand defect as SHO_J_S2, so it is a property of this model/prompt for hanging-arm sheets, not of one character.",
+  "apply": "Do not reroll AIKO_J for hands; keep this sheet as the best candidate and repair the hands in code (erase the scribbles and paste a clean approved mitten hand with one thumb line, law 11), then re-run the blind read and the gate. For future team sheets, change the method for hands (code-pasted mitten hands) instead of more wording.",
+  "detect": "Crop each hand at 4x: a smooth fist with a small spiky black mark where fingers meet and no thumb line is wrong; the blind reader's words 'scribble', 'artifact', 'cannot be counted' are the same signal.",
+  "when": "Every team reference sheet with arms hanging at the sides (KOTA_J, KENTA_J, DAICHI_J, SHO_J, AIKO_J, and any later _J sheets), and any page that will copy hands from these sheets."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "2 hand(s) with a wrong finger count (Checked on 4x crops (viewer's left fist about x 215-305, y 590-690; viewer's right fist about x 515-605, y 590-690 of the 816 x 1024 sheet). Both are smooth closed fists with no finger lines and no drawn thumb; where the fingers/thumb should meet, each has a small black spiky starburst scribble (viewer's left one larger, with a small extra curl at the lower edge). Section 10 asks for relaxed hands with fingers together and a visible thumb (mitten-simple is fine); these are scribbled and uncountable, matching the blind reader's report.)",
+   "the picture does not tell the scene's story (law 6)"
+  ],
+  "fix": [
+   "fix in code: erase the black spiky starburst scribbles on both fists (about x 255-285, y 630-670 and x 545-570, y 635-665)"
+  ],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

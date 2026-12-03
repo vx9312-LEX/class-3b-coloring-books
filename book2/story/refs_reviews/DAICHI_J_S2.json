@@ -1,0 +1,160 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/DAICHI_J_S2.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "DAICHI": {
+    "signature": "boy, 8, the tallest and broadest kid in class, a gentle giant (base sheet: stocky, about 3.0 heads tall with hair); messy crown of short spiky hair with a scalloped fringe over the forehead; small friendly eyes; wide grin; a white bandage across his LEFT knee between the shorts hem and the sock (story.json text, which wins over the base picture)",
+    "action": "standing straight alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "approved base default: wide open-mouthed cheerful grin (section 10, no forced neutral face)",
+    "outfit": "plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, plain sleeves with no patch, badge or mark, knee-length shorts with no marks, white crew socks, sneakers, white bandage across his left knee",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "One smiling boy, about 8 to 10, with short spiky hair and no head accessories, stands facing front on a white background. He wears a short-sleeved T-shirt with a star on the chest, knee-length shorts, socks and laced sneakers. His arms hang down with relaxed empty fists. A bandage is wrapped around his right knee (the viewer's left), on one leg only. There is no text and no black fill except the pupils and eyebrows. Reader oddities: bandage on the boy's RIGHT leg (viewer's LEFT) only; arms slightly thick and a little stiff but within normal range; fist finger detail sketchy so digits cannot be counted. Reader build note: sturdy, slightly stocky, large anime head.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "DAICHI": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "DAICHI": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "SAME CHILD as refs_pending/DAICHI.png (the base; story/refs/DAICHI.png does not exist on disk): same spiky crown with scalloped fringe, round face, thick angled brows, big highlighted eyes, hatch blush, small hook nose, same open grin with upper teeth and tongue; the base's solid black temple tuft is gone (good). OUTFIT mostly right: plain crew-neck short-sleeved tee with one hollow outlined five-point star, plain sleeves, plain knee-length shorts (only crease lines), white crew socks, lace-up sneakers. BANDAGE ON THE WRONG SIDE BY THE TEXT: the wrapped bandage is on his RIGHT knee (viewer's left), as on the base sheet, but story.json DAICHI_J says 'a white bandage across his left knee'; the task rule is that the text wins, so this is recorded as an outfit/signature mismatch. If 'left' was meant as viewer's left, the owner should fix the text to 'his right knee (viewer's left)' and this item would pass. ACTION ok: full body, front, symmetric, arms a little away from the body, empty relaxed fists. EMOTION ok: base default open grin. PROPS ok: none."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "Both hands are mitten-simple loose fists hanging by the thighs, thumb on the body side, folded fingers suggested by 2-3 short interior strokes; not countable, so not counted (count table rule); not merged with the body. The interior strokes are slightly scratchy but read as a fist, not as scribble."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age AND the approved sheet (within about half a head)",
+   "result": "fail",
+   "note": "Measured by me on both 816x1024 images (ink bounding box and face-outline narrowing): base DAICHI.png hair top y22, chin about y350, soles y1001 -> head 328 px, 2.98 heads. DAICHI_J_S2 hair top y28, chin about y298, soles y997 -> head 270 px, 3.59 heads. Gap about 0.6 head, over 'about half a head'; the head is about 18% smaller relative to the body, so the chubby big-headed gentle giant of the base reads older and leggier in the team outfit. Side by side the two sheets would not look like the same body."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match sheets and life",
+   "result": "na",
+   "note": "single figure"
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "arms hang straight, fists at upper thigh (not below mid-thigh), thumbs toward the body, knees straight, feet forward and slightly out"
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "both feet on one implied ground line; nothing held"
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "symmetric stance, weight centred"
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "no objects"
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "static pose"
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "looks at the viewer, right for a sheet"
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face AND body",
+   "result": "pass",
+   "note": "cheerful grin with an open relaxed stance"
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place",
+   "result": "pass",
+   "note": "team tee, shorts, socks, sneakers on a design sheet"
+  },
+  {
+   "id": "H11",
+   "item": "a group looks like a real group",
+   "result": "na",
+   "note": "single figure"
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "friendly, modest, nothing frightening"
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "reference sheet: no idea line"
+ },
+ "lineart": {
+  "solid_black_sq_in": 0.0,
+  "grey": 0.0,
+  "line_pt": 1.34,
+  "ink_coverage": 0.051,
+  "note": "lineart.py check: 0.00 sq in solid black, no grey. The shorts hems (thicker on the viewer's-right leg) are heavy strokes, not a closed filled area, so not listed as a fix. Line 1.34 pt is over the 1 pt floor, under the 1.5 pt advice for ages 6-10."
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "A head-only seed keeps the face, grin and hair of the base, but the model draws the body at its own default length (about 3.6 heads) instead of Daichi's chubby 3.0, and it copies the bandage side from the base picture rather than the side written in the text; the text and the base sheet disagree on the knee (text 'left', base his right), so any sheet fails one of them.",
+  "apply": "Before the next Daichi team sheet: (1) settle the bandage side once in story.json in unambiguous words, e.g. 'on his RIGHT knee (viewer's LEFT), as on the base sheet', or drop the one-sided mark as was done for Kenta; (2) put the base proportions as numbers into the body clause ('about 3 heads tall, big head, short thick legs, same body as image 1') or seed the whole silhouette from the base sheet.",
+  "detect": "Measure both sheets on the same canvas: hair top, chin and sole y-values; heads = height / head (here 2.98 vs 3.59, gap over half a head -> H1 fail). For one-sided marks, read the side in character terms (his right = viewer's left) and compare with the exact words in story.json, not with the base picture.",
+  "when": "Every outfit-variant sheet made from a head-only seed, especially characters whose identity rests on build (Daichi big, Kota small), and every character with a one-sided signature mark (bandages, wristbands, pencil behind an ear)."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "DAICHI: wrong outfit (SAME CHILD as refs_pending/DAICHI.png (the base; story/refs/DAICHI.png does not exist on disk): same spiky crown with scalloped fringe, round face, thick angled brows, big highlighted eyes, hatch blush, small hook nose, same open grin with upper teeth and tongue; the base's solid black temple tuft is gone (good). OUTFIT mostly right: plain crew-neck short-sleeved tee with one hollow outlined five-point star, plain sleeves, plain knee-length shorts (only crease lines), white crew socks, lace-up sneakers. BANDAGE ON THE WRONG SIDE BY THE TEXT: the wrapped bandage is on his RIGHT knee (viewer's left), as on the base sheet, but story.json DAICHI_J says 'a white bandage across his left knee'; the task rule is that the text wins, so this is recorded as an outfit/signature mismatch. If 'left' was meant as viewer's left, the owner should fix the text to 'his right knee (viewer's left)' and this item would pass. ACTION ok: full body, front, symmetric, arms a little away from the body, empty relaxed fists. EMOTION ok: base default open grin. PROPS ok: none.)",
+   "real-life check H1 failed: Measured by me on both 816x1024 images (ink bounding box and face-outline narrowing): base DAICHI.png hair top y22, chin about y350, soles y1001 -> head 328 px, 2.98 heads. DAICHI_J_S2 hair top y28, chin about y298, soles y997 -> head 270 px, 3.59 heads. Gap about 0.6 head, over 'about half a head'; the head is about 18% smaller relative to the body, so the chubby big-headed gentle giant of the base reads older and leggier in the team outfit. Side by side the two sheets would not look like the same body."
+  ],
+  "fix": [],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

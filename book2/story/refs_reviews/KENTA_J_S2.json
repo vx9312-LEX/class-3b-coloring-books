@@ -1,0 +1,168 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/KENTA_J_S2.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "KENTA": {
+    "signature": "short spiky hair swept up and back in five large sharp points, two short pointed bangs on the forehead, thick determined eyebrows, big bright eyes, clean cheeks with no bandage or mark (bandage removed from the design 2026-12-03), a pencil tucked behind his visible ear; same child as the leftmost child of story/character_lineup_raw.png",
+    "action": "standing alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "the approved default expression of the base design: determined (thick angled brows, firm closed mouth)",
+    "outfit": "team outfit: plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest, plain sleeves with no patch, badge or mark, knee-length shorts with no marks, white crew socks, sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "Independent reader who never saw the request: 1 person. One young boy of about 8 standing straight in a symmetric front-view reference pose on plain white. Hair: huge mass of tall pointed spikes sweeping up and to the viewer's right, short jagged fringe with one larger curved lock down the middle of the forehead, short side spikes above both ears, line only. Head accessories: a sharpened wooden pencil on the viewer's-right side of the head, slanting from the hairline at the temple down to just above the top of the ear; its upper half lies over the side hair and temple outline, so it reads as resting against the head above the ear rather than tucked behind it. A rectangular adhesive bandage at an angle on the viewer's-left cheek; short hatch/scratch lines on the viewer's-right cheek. Expression: determined, a little stern - thick angled black brows pulled to the centre with a crease, big round eyes with highlights looking at the viewer, flat firm mouth. Clothing: loose short-sleeved crew-neck T-shirt with banded sleeve hems and one large outlined five-point star on the chest, knee-length shorts with waistband and fly line, mid-calf socks, low laced sneakers; no jacket, no other emblem. Build: slim, about 7-10 years, about 5 heads with the oversized hair. Hands: both simple closed fists near the thighs, empty, no separate fingers or thumb, small scribble crease marks inside; no extra digits; limbs ok. Solid black: eyebrows, pupils and lash lines only. Text/symbols: the outlined star only; no letters, numbers or logos. Oddities: pencil over the temple not clearly behind the ear; bandage on one cheek and scratch lines on the other; scribble creases in the fists; very large hair. Story: one boy standing alone like a character design sheet.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "KENTA": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [
+   "KENTA: a rectangular bandage is drawn on the viewer's-left cheek (about x330-365, y320-365), but the bandage was removed from the design on 2026-12-03 and the description says 'clean cheeks with no bandage or mark'",
+   "KENTA: short scratch/hatch lines on the viewer's-right cheek (about x455-480, y345-355), against 'clean cheeks with no bandage or mark'",
+   "KENTA: the pencil lies over the temple and side-hair outline above the ear (about x485-560, y240-335) instead of reading as tucked behind the visible ear as the description now requires"
+  ],
+  "roles": {
+   "KENTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "IDENTITY: compared side by side with the leftmost boy of story/character_lineup_raw.png - same tall flame-spike hair with the big spike to the viewer's right, same jagged fringe and curved centre forelock, same face shape, same V brows; clearly the same child, nothing borrowed from another character. But this sheet copies the base picture's old marks, which the text (which wins) has removed: the cheek bandage, the scratch lines on the other cheek, and the pencil pasted over the temple rather than behind the ear - all recorded under signature_misuse. EMOTION OK under gate section 10: determined default face (V brows, crease, firm closed mouth). OUTFIT OK: crew-neck short-sleeved T-shirt with one big outlined five-pointed star, plain banded sleeves with no patch or badge (checked), knee-length plain shorts, white crew socks, low laced sneakers; school collar, tie and belt gone. ACTION OK: alone, strict front view, full body, arms with a clear gap from the torso, hands empty. PROPS OK: none (pencil is a signature item, not a prop)."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "Both hands are simple closed fists at upper thigh (about x230-290 and x530-590, y645-715). At 4x zoom the outer outline of each fist is a clean mitten-like shape with no extra digits; inside each there is a small hooked scribble (about x255-275, y685-705 and x545-565, y685-705) where the curled fingers/thumb should be, reading as stray marks rather than drawn fingers. Counted as mitten-simple hands (allowed by gate section 10) with the scribbles listed as code-fixable stray marks."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age AND the approved sheets",
+   "result": "pass",
+   "note": "about 3.9 heads skull-top (about y200, without spikes) to chin (about y405) to soles (about y990); base lineup Kenta measures about 3.9 the same way"
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "single figure"
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "elbows and knees natural; fists end at upper thigh, not below mid-thigh; hands on the correct sides"
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "both soles on the same implied floor; nothing held"
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "symmetric stance, weight between both feet"
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "no counted objects; the pencil is believable in size"
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "static standing pose"
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "looks straight at the viewer, right for a sheet"
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "determined face and upright square stance with fists agree"
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "sports T-shirt, shorts, crew socks and sneakers"
+  },
+  {
+   "id": "H11",
+   "item": "a group looks like a real group",
+   "result": "na",
+   "note": "one person"
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "modest clothes, nothing frightening"
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "not applicable: a reference sheet has no idea line"
+ },
+ "lineart": {
+  "solid_black_sq_in": 0.0,
+  "grey": 0.0,
+  "line_width_pt": 1.34,
+  "note": "lineart.py check: ink 0.048, solid black 0.00 sq in, grey 0.0000, line 1.34 pt"
+ },
+ "code_fixable": [
+  "erase the small hooked scribble inside each fist (about x255-275,y685-705 and x545-565,y685-705) or replace it with one clean finger-curl line"
+ ],
+ "lesson": {
+  "learned": "When the base picture is passed as the identity reference, the model copies its small face marks (cheek bandage, scratch lines, pencil pasted on the temple) even after the text says 'clean cheeks with no bandage or mark'; the reference image beats the words for tiny head details, so removing a mark from the description alone does not remove it from the drawing.",
+  "apply": "For the redo, either first make a cleaned identity reference (erase the bandage and cheek scratch from the lineup crop in code and redraw the pencil end behind the ear) and use that as the reference, or erase the bandage and scratch from this sheet in code and redraw the pencil; keep positive wording 'smooth clean cheeks' and 'pencil tucked behind the ear, its middle hidden by the ear'. Keep the 'simple closed fists' wording - it cured the merged-finger hands of KENTA_J.",
+  "detect": "Independent reader named a bandage on one cheek and scratch lines on the other, and said the pencil reads as resting against the head; comparing with the story.json text (not the base picture) showed all three contradict the current design; a 3x crop of the face confirmed them, and a 4x crop of the fists showed clean outlines with small inner scribbles.",
+  "when": "Every sheet or page generated from a reference image after a design change (removed accessory, moved signature item), and any character whose base design carries small face marks."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "signature feature on the wrong person: KENTA: a rectangular bandage is drawn on the viewer's-left cheek (about x330-365, y320-365), but the bandage was removed from the design on 2026-12-03 and the description says 'clean cheeks with no bandage or mark'",
+   "signature feature on the wrong person: KENTA: short scratch/hatch lines on the viewer's-right cheek (about x455-480, y345-355), against 'clean cheeks with no bandage or mark'",
+   "signature feature on the wrong person: KENTA: the pencil lies over the temple and side-hair outline above the ear (about x485-560, y240-335) instead of reading as tucked behind the visible ear as the description now requires"
+  ],
+  "fix": [
+   "fix in code: erase the small hooked scribble inside each fist (about x255-275,y685-705 and x545-565,y685-705) or replace it with one clean finger-curl line"
+  ],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

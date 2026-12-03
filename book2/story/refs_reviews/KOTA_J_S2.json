@@ -1,0 +1,167 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/KOTA_J_S2.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "KOTA": {
+    "signature": "a tall upswept crest of big sharp spikes on top of his head with the sides cut short, a white sweatband across his forehead under the spikes, big determined eyes with a sparkle, a wide confident grin, a wristband on each wrist; small 8-year-old boy (same height as Sho); the same child as book2/story/refs/KOTA.png",
+    "action": "standing straight, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "the base design's approved default expression: big determined eyes, wide confident grin (gate section 10: no forced neutral face)",
+    "outfit": "team outfit: a plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest and plain sleeves with no patch, badge or mark, knee-length shorts with no marks, white crew socks, sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "Independent reader who never saw the request: One boy about 8-10 years old, standing front-on and grinning, on a plain white background with no ground line. Spiky hair with one very tall central spike above a plain wide headband (no mark), smaller spikes fanning to both sides, pointed bangs, short side tufts; both ears visible and empty. Determined cheeky grin: thick brows slanted to the middle, big round eyes with highlights, wide open smile with upper teeth, blush hatch on both cheeks. Crew-neck short-sleeved untucked T-shirt with a large outlined five-point star on the chest, knee-length shorts with fly line and waistband, a plain wristband on each wrist, calf-high ribbed socks, low laced sneakers. Arms hang a little away from the body, fists at hip level, holding nothing. Both hands are rounded mitten-blob fists with no drawn fingers or knuckles; on each fist a stray scribbled, glyph-like ink mark sits where the fingers should be (one resembles 'R' or 'AE'). Limbs fine, no solid black. Only symbol: the star outline; plus the letter-like scribbles on the fists. Story: one boy standing alone, front-on, as a design sheet.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "KOTA": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KOTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "IDENTITY (checked side by side with refs/KOTA.png): clearly the same child - same tall central flame spike with fanned side spikes, same wide plain headband over the same pointed bangs, same fierce slanted brows, big eyes, open toothy grin and cheek blush, same ears and build, wristband on each wrist. Nothing from another character. OUTFIT: the team outfit as written - plain short-sleeved crew-neck T-shirt with one big outlined five-point star, plain sleeves, knee-length unmarked shorts (only fly line and waistband), calf/crew socks, laced sneakers; school collar, necktie, pocket and belt are gone. POSE: full body, front view, arms a little away from the body, nothing held, no props. EMOTION: the base design's approved default (determined brows + wide confident grin), as section 10 asks. Faults are counted under hands and text_marks."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 2,
+   "note": "Checked on a 4x crop: both hands are closed rounded fists with no fingers or knuckles drawn; in place of the fingers each has a scribbled, letter-like ink glyph (left-of-image like a tangled 'R'/'A', right-of-image like 'R'). Gate section 10: mitten-simple hands are fine, scribbled fingers are not, so both count as wrong as drawn. Erasing the glyphs would leave clean mitten fists (see code_fixable), but the hands as observed are scribbled."
+  },
+  "limb_errors": [],
+  "text_marks": [
+   "letter-like scribbled glyph on the left-of-image fist (where the fingers should be)",
+   "letter-like scribbled glyph on the right-of-image fist, resembles 'R'"
+  ],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age",
+   "result": "pass",
+   "note": "Head, torso and leg lengths match the approved base sheet refs/KOTA.png within half a head; house style for an 8-year-old."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "One figure alone; height beside Sho is checked in scenes."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "Natural straight elbows and knees; fists end at hip/upper-thigh level, not below mid-thigh; symmetric arms."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "Both soles on the same implied floor; nothing held."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Symmetric stance, feet apart, weight between both feet."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "No objects."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "Static pose; clothes hang naturally."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Looks straight at the viewer, right for a sheet."
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "Confident grin with upright open stance and fists: face and body agree."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "Team T-shirt, shorts, socks, sneakers, sweatband and wristbands fit a basketball team outfit."
+  },
+  {
+   "id": "H11",
+   "item": "a group of people looks like a real group",
+   "result": "na",
+   "note": "One person only."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "Modest sports clothes, nothing unsafe or frightening."
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "Not judged: a reference sheet has no idea line."
+ },
+ "lineart": {
+  "solid_black_sq_in": 0.0,
+  "grey": 0.0,
+  "line_width_pt": 1.34,
+  "note": "lineart.py check: solid black 0.00 sq in, grey 0.0000, ink 0.046; line 1.34 pt, a little under the 1.5 pt guide, scales with print size."
+ },
+ "code_fixable": [
+  "erase the scribbled letter-like glyph inside each fist (left fist about x255-285 y680-720, right fist about x535-565 y680-720 on the 816x1024 image), leaving clean mitten-simple fists; then re-gate as a repaired candidate"
+ ],
+ "lesson": {
+  "learned": "This seed fixes the earlier crotch crease lines and keeps Kota's identity, team outfit and default grin, but asking for 'relaxed simple hands' still made the model close the hands into fists, and with no fingers drawn it filled the finger area with letter-like scribbles - so the hand problem moved from hatch strokes to glyphs instead of going away.",
+  "apply": "Name one concrete hand shape in the prompt ('both hands open and flat against the outer thighs, fingers together, a clear thumb', or 'plain rounded fists with clean finger lines'), add 'no marks or squiggles on the hands'; when a seed is otherwise perfect, erase the glyphs in code (or paste a known-good hand) and re-gate the repaired file instead of redrawing.",
+  "detect": "Crop both hands at 3-4x before judging: any ink inside a fist that is not a finger fold or thumb (glyph, 'R'-like squiggle, hatch clump) is a scribbled hand and a text-like mark; the blind reader's 'text_or_symbols' list catching marks on hands is the signal.",
+  "when": "Every full-body reference sheet with hands hanging at the sides (all *_J team sheets) and any page where a child stands with fists or relaxed hands; most important on sheets because their hands get copied into every later page."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "text or logo-like mark: letter-like scribbled glyph on the left-of-image fist (where the fingers should be)",
+   "text or logo-like mark: letter-like scribbled glyph on the right-of-image fist, resembles 'R'",
+   "2 hand(s) with a wrong finger count (Checked on a 4x crop: both hands are closed rounded fists with no fingers or knuckles drawn; in place of the fingers each has a scribbled, letter-like ink glyph (left-of-image like a tangled 'R'/'A', right-of-image like 'R'). Gate section 10: mitten-simple hands are fine, scribbled fingers are not, so both count as wrong as drawn. Erasing the glyphs would leave clean mitten fists (see code_fixable), but the hands as observed are scribbled.)"
+  ],
+  "fix": [
+   "fix in code: erase the scribbled letter-like glyph inside each fist (left fist about x255-285 y680-720, right fist about x535-565 y680-720 on the 816x1024 image), leaving clean mitten-simple fists; then re-gate as a repaired candidate"
+  ],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

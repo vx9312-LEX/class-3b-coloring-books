@@ -1,12 +1,12 @@
 {
- "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/KOTA_J_S2.png",
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/KOTA_J.png",
  "scene": 0,
  "expected": {
   "story_sentence": "one child standing alone as a design sheet",
   "named": {
    "KOTA": {
-    "signature": "a tall upswept crest of big sharp spikes on top of his head with the sides cut short, a white sweatband across his forehead under the spikes, big determined eyes with a sparkle, a wide confident grin, a wristband on each wrist; small 8-year-old boy (same height as Sho); the same child as book2/story/refs/KOTA.png",
-    "action": "standing straight, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "signature": "a tall upswept crest of three big sharp spikes on top of his head with the sides cut short, a white sweatband across his forehead under the spikes, big determined eyes with a sparkle, a wide confident grin, a wristband on each wrist; small 8-year-old boy (same height as Sho); the same child as book2/story/refs/KOTA.png",
+    "action": "standing alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
     "emotion": "the base design's approved default expression: big determined eyes, wide confident grin (gate section 10: no forced neutral face)",
     "outfit": "team outfit: a plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest and plain sleeves with no patch, badge or mark, knee-length shorts with no marks, white crew socks, sneakers",
     "props": []
@@ -20,7 +20,7 @@
   "setting": "blank white background",
   "idea": ""
  },
- "blind_readback": "Independent reader who never saw the request: One young boy (about 8 to 10, slim, chibi-leaning, about 4.5 heads with the spike) stands facing front on a blank white background, arms hanging straight down a little away from the body. Hair: short spiky hair with one very tall single centre spike like a flame or crown, smaller spikes left and right above the headband, jagged bangs with a centre parting. Head: a plain cloth headband with no marks; ears visible and empty; no clips, glasses or bandages. Expression: cocky, eager grin - thick brows slanting down hard to the middle, big eyes with highlights, wide open toothy smile with tongue, blush hatch marks on both cheeks. Clothing: loose short-sleeved crew-neck T-shirt with a large outlined five-point star on the chest (only emblem), plain wristbands on both wrists, knee-length shorts with a fly line and a small tab at the waist, calf-high socks with cuff lines, low laced sneakers. Holding nothing. Hands: both loose fists with a visible thumb, but the curled fingers are a muddle of 2-4 short scratchy hatch strokes, uncountable; the right hand also has stray scratch lines on its back. Limbs, knees and feet correct. No solid black fills; no letters, numbers or logos; only the outlined star. Oddities: scribbled uncountable fingers on both hands; several thin lines radiating like an X or star from the shorts' crotch point (over-heavy crease lines that read as a mistake on a colouring page); very tall centre spike; thin, longish arms; stiff symmetrical sheet stance. Story: one boy standing alone as a front-view design sheet.",
+ "blind_readback": "Independent reader who never saw the request: 1 person. One boy, about 8-10, standing front-on in full body on a plain white background, no ground line. Hair: very spiky, one extremely tall pointed central spike with several smaller spikes fanning left and right above and beside a plain cloth headband; short spiky bangs below the band. Head: headband only; no glasses, clips or bandage; both ears visible and empty. Expression: big open-mouth grin with top teeth and tongue, strongly slanted furrowed brows (fierce, determined excitement), large eyes with highlights, hatched blush on both cheeks. Clothing: short-sleeved crew-neck T-shirt with one large outlined five-point star on the chest; knee-length loose shorts; a wristband on each wrist; calf socks; lace-up sneakers. Build: slim child, anime proportions. Pose: upright, facing viewer, feet apart, arms hanging slightly away from the body. Hands: both closed empty fists at hip level with knuckle bumps and thumb, small scribble/asterisk crease marks on the backs; digits implied, not individually countable; no extra or missing fingers. Limbs ok. Solid black: both wristbands have solid black vertical blocks; pupils and mouth interior dark. Text/symbols: outlined star only, no letters, numbers or logos. Oddities: very tall central spike; black-filled wristbands unlike the rest of the line art; scribble marks on both fists. Story: one boy standing alone like a character design sheet.",
  "observed": {
   "people_total": 1,
   "named_counts": {
@@ -34,14 +34,14 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "IDENTITY: clearly the same child as refs/KOTA.png - same tall central flame crest with fanned side spikes, same wide plain headband over the same jagged parted bangs, same fierce-brow eyes, open grin, cheek blush, ears and build, wristband on each wrist; nothing borrowed from another character. OUTFIT: team outfit as described - plain short-sleeved crew-neck T-shirt with one big outlined five-point star, plain sleeves, knee-length unmarked shorts, white crew socks, laced sneakers; the school collar, necktie, pocket and belt are gone. POSE: full body, front view, arms away from the body, empty hands, no props (action_ok, prop_ok). EMOTION: the base design's approved default (determined brows + wide confident open grin), which is what section 10 asks for. Wristbands are outline-only white this time. FAULTS (counted elsewhere): both hands have scribbled, uncountable fingers; X-shaped stray crease lines at the shorts' crotch."
+    "note": "IDENTITY: compared side by side with book2/story/refs/KOTA.png - same three-tier tall centre spike crest with smaller side spikes, same plain sweatband with the same jagged bangs under it, same V brows, same eyes, same wide open grin with blush hatches, same ear shape; the face is practically a copy of the base. Clearly the same child; nothing borrowed from another character. Wristband on each wrist present (the base had one visible). EMOTION OK under gate section 10: the base default - determined brows with a wide confident grin. OUTFIT OK: crew-neck short-sleeved T-shirt with one big outlined five-pointed star, plain banded sleeves with no patch or badge (checked), knee-length plain shorts (only seam/fly lines), white crew socks, low laced sneakers; school collar, tie, pocket and belt gone. ACTION OK: alone, strict front view, full body, arms with a clear gap from the torso, hands empty. PROPS OK: none (the base basketball is gone). Only defects are small code-fixable marks: solid black blocks in both wristbands (about x237-292 and x532-588, y605-645; ~43-45% dark pixels there) against 'no solid black fills' / outline-only accents, the scribble inside each fist, and a few long radiating crease lines from the shorts' crotch."
    }
   },
   "props": {},
   "hands": {
    "visible": 2,
-   "wrong": 2,
-   "note": "Both hands clearly visible at the sides, each a loose fist with a clear thumb, but the curled fingers are drawn as a bundle of 3-4 short hatch/scratch strokes (seen on a 3x crop), and the right hand has extra scratch lines on its back. Not mitten-simple and not countable as 5 digits; gate section 10 says scribbled or merged fingers are not acceptable on a sheet. The sheet will be copied into every team page, so this flaw would propagate."
+   "wrong": 0,
+   "note": "Both hands are simple closed fists at hip level (about x232-290 and x532-590, y645-712). At 3x zoom each fist has a clean outer outline with knuckle bumps and a wrapped thumb shape, no extra digits; inside each there is a small asterisk-like scribble (about x258-278 and x548-568, y672-700) reading as a stray crease mark rather than drawn fingers. Counted as mitten-simple fists (allowed by gate section 10) with the scribbles listed as code-fixable stray marks - same treatment as KENTA_J_S2."
   },
   "limb_errors": [],
   "text_marks": [],
@@ -51,75 +51,75 @@
  "human_reality": [
   {
    "id": "H1",
-   "item": "proportions fit the age",
+   "item": "proportions fit the age AND the approved sheets",
    "result": "pass",
-   "note": "Same head size, torso and leg length as the approved base sheet refs/KOTA.png (well within half a head); house style for an 8-year-old."
+   "note": "about 3.8 heads skull-top at the band (about y195, spikes excluded) to chin (about y405) to soles (about y995); base KOTA.png measures about 3.5 the same way - within half a head"
   },
   {
    "id": "H2",
    "item": "relative heights match the character sheets and life",
    "result": "na",
-   "note": "One figure alone; height next to Sho is checked in scenes."
+   "note": "single figure"
   },
   {
    "id": "H3",
    "item": "joints bend the right way",
    "result": "pass",
-   "note": "Straight natural elbows and knees; hands end at upper thigh, not below mid-thigh; thumbs face forward/inward correctly for hanging hands. Arms are thin and a bit long but within the base sheet's style."
+   "note": "elbows and knees natural; fists end at hip / upper thigh, not below mid-thigh; hands on the correct sides"
   },
   {
    "id": "H4",
    "item": "contact is real",
    "result": "pass",
-   "note": "Both soles on the same implied floor; nothing held."
+   "note": "both soles on the same implied floor; nothing held"
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "Symmetric stance, weight between both feet."
+   "note": "symmetric stance, weight between both feet"
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "na",
-   "note": "No objects."
+   "note": "no objects"
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "na",
-   "note": "Static pose; clothes hang down naturally."
+   "note": "static standing pose"
   },
   {
    "id": "H8",
    "item": "gaze and attention",
    "result": "pass",
-   "note": "Looks straight at the viewer, right for a sheet."
+   "note": "looks straight at the viewer, right for a sheet"
   },
   {
    "id": "H9",
    "item": "emotion reads in face and body",
    "result": "pass",
-   "note": "Confident grin with upright open stance; face and body agree."
+   "note": "eager determined grin and square upright stance with fists agree"
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit the place and time",
    "result": "pass",
-   "note": "Team T-shirt, shorts, crew socks, laced sneakers, sweatband and wristbands fit a basketball team outfit."
+   "note": "sports T-shirt, shorts, wristbands, crew socks and sneakers"
   },
   {
    "id": "H11",
-   "item": "a group of people looks like a real group",
+   "item": "a group looks like a real group",
    "result": "na",
-   "note": "One person only."
+   "note": "one person"
   },
   {
    "id": "H12",
    "item": "safe and gentle for children",
    "result": "pass",
-   "note": "Modest sports clothes, nothing unsafe. The radiating crotch lines are a drawing error (listed as code-fixable), not unsafe content, but must be removed before use."
+   "note": "modest clothes, friendly face, nothing frightening"
   }
  ],
  "variety": {
@@ -129,30 +129,32 @@
  },
  "creativity": {
   "survived": null,
-  "note": "Not judged: a reference sheet has no idea line."
+  "note": "not applicable: a reference sheet has no idea line"
  },
  "lineart": {
   "solid_black_sq_in": 0.0,
   "grey": 0.0,
   "line_width_pt": 1.34,
-  "note": "lineart.py check: solid black 0.00 sq in, grey 0.0000, ink 0.046; line width 1.34 pt, a little under the 1.5 pt guide, scales with final print size."
+  "note": "lineart.py check: ink 0.049, solid black 0.00 sq in (the wristband blocks are under the tool's blob threshold but plainly visible), grey 0.0000, line 1.34 pt"
  },
  "code_fixable": [
-  "stray X/star-shaped crease lines radiating from the shorts' crotch point (about x380-470 y700-740 on the 816x1024 image): erase the four thin diagonal strokes, keep the fly line and the inseam"
+  "hollow the solid black blocks in both wristbands (about x237-292 and x532-588, y605-645) so each band is outline only, white inside (lineart.py hollow or a targeted white fill keeping the outline)",
+  "erase the small asterisk-like scribble inside each fist (about x258-278 and x548-568, y672-700) or replace it with one clean finger-curl line",
+  "thin or erase the long radiating crease lines from the shorts' crotch point (about x330-470, y700-790) so they do not read as a mistake on a colouring page"
  ],
  "lesson": {
-  "learned": "With the expression law fixed (section 10) the second seed keeps Kota's identity, outfit, outline-only wristbands and default grin, so mood is no longer the blocker; the remaining failure is the hands: 'relaxed hands' hanging at the sides come out as half-closed fists whose fingers are drawn as hatch scratches, in both seeds, plus the model adds decorative crease lines (crotch star) that read as mistakes.",
-  "apply": "For the redo ask for one concrete hand shape: 'both hands open and flat against the outer thighs, fingers together, a clear thumb' (mitten-simple), or 'plain rounded loose fists with no finger lines'; add 'no crease lines on the shorts'. If a seed is otherwise perfect, repair the hands from a known-good sheet (e.g. the base KOTA hand on the right) in code and re-gate, rather than redrawing the whole sheet.",
-  "detect": "Crop the hands at 3x before judging: a thumb plus a clump of short parallel hatch strokes (instead of 4 rounded finger knuckles or a clean mitten) is a wrong hand; scan the crotch, knees and elbows for thin lines that radiate from one point - they are model crease habits, invisible to lineart.py check.",
-  "when": "Every full-body reference sheet with arms hanging relaxed (all *_J team sheets so far) and any page where a child stands with hands at the sides; matters most for sheets because their hands are copied into every later page."
+  "learned": "Using the approved base sheet as the identity reference and changing only the clothes kept Kota's face, crest, sweatband and grin practically identical, so identity is solved; but the model again filled the small wristbands with solid black blocks, because 'wristband' with no fill wording is drawn as a dark band, and the fists picked up the same scribble creases seen on KENTA_J_S2.",
+  "apply": "Keep the base-sheet-as-reference method for team sheets. In the prompt write 'a plain wristband on each wrist, drawn as outline only, white inside' and keep 'simple closed fists with smooth backs, no lines inside'. After generation run a targeted hollow of small black blocks and erase fist scribbles in code before the final gate.",
+  "detect": "The independent reader listed the black-filled wristbands and fist scribbles as oddities; lineart.py reported 0.00 sq in solid black (blocks are below its blob size) so the tool alone misses them, while a dark-pixel fraction of ~0.43 in a 3x crop of the wrists and a visual side-by-side with refs/KOTA.png confirmed both and confirmed the same face.",
+  "when": "Every reference sheet or page with small accessories (wristbands, headbands, emblems, soles) and every front-view sheet with closed fists; especially outfit-change sheets made from an approved base design."
  },
  "gate": {
-  "verdict": "REDO",
-  "redo": [
-   "2 hand(s) with a wrong finger count (Both hands clearly visible at the sides, each a loose fist with a clear thumb, but the curled fingers are drawn as a bundle of 3-4 short hatch/scratch strokes (seen on a 3x crop), and the right hand has extra scratch lines on its back. Not mitten-simple and not countable as 5 digits; gate section 10 says scribbled or merged fingers are not acceptable on a sheet. The sheet will be copied into every team page, so this flaw would propagate.)"
-  ],
+  "verdict": "FIX",
+  "redo": [],
   "fix": [
-   "fix in code: stray X/star-shaped crease lines radiating from the shorts' crotch point (about x380-470 y700-740 on the 816x1024 image): erase the four thin diagonal strokes, keep the fly line and the inseam"
+   "fix in code: hollow the solid black blocks in both wristbands (about x237-292 and x532-588, y605-645) so each band is outline only, white inside (lineart.py hollow or a targeted white fill keeping the outline)",
+   "fix in code: erase the small asterisk-like scribble inside each fist (about x258-278 and x548-568, y672-700) or replace it with one clean finger-curl line",
+   "fix in code: thin or erase the long radiating crease lines from the shorts' crotch point (about x330-470, y700-790) so they do not read as a mistake on a colouring page"
   ],
   "incomplete": [],
   "warnings": [
