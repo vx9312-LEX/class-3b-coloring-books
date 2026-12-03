@@ -1,6 +1,7 @@
 """Build one PDF with everything learned and every piece of code in the project.
 
-  python tools/build_knowledge_pdf.py   -> knowledge/1-Lessons-Learned.pdf, 2-All-Code.pdf, 3-Stories.pdf
+  python tools/build_knowledge_pdf.py   -> knowledge/1-Lessons-Learned.pdf, 2-All-Code.pdf, 3-Stories.pdf, 4-Stories-Only.pdf
+  python tools/build_knowledge_pdf.py Stories-Only   -> only the PDFs whose name contains the word
 
 Parts: Arabic summary + laws, the anime-art-studio skill (guide, curriculum, gate, lessons, all references),
 the learning journal, all code (tools, skill scripts, workflows, GitHub Actions) and the data of both books.
@@ -54,6 +55,10 @@ def books():
                                                      "book2/story/story.json", "book2/story/refs.json",
                                                      "book2/story/scenes_v2.json", "book2/listing/listing.md",
                                                      "book2/pages/approved.json")),
+        ]),
+        "4-Stories-Only.pdf": ("القصص فقط", "The two stories to read: scene text, picture notes and the characters", [
+            ("Book 1: The Peace Dove of Class 3-B", p("story/story.md", "story/characters.md")),
+            ("Book 2: Kota, the Super Little Hoop Star", p("book2/story/story.md", "book2/story/characters.md")),
         ]),
     }
 
@@ -129,7 +134,10 @@ a {{ color: #124; text-decoration: none; }}
 def main():
     OUTDIR.mkdir(exist_ok=True)
     edge = next((e for e in EDGE if pathlib.Path(e).exists()), None)
+    only = sys.argv[1:]
     for name, (cover_ar, cover_en, parts) in books().items():
+        if only and not any(o in name for o in only):
+            continue
         out = OUTDIR / name
         tmp = out.with_suffix(".html")
         tmp.write_text(build_html(cover_ar, cover_en, parts), encoding="utf-8")
