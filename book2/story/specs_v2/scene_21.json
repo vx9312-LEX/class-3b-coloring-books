@@ -80,7 +80,7 @@
    "kind": "background",
    "refs": [],
    "people": 0,
-   "prompt": "A school gym court seen from low near the floor: wide floorboards with a painted free-throw line across the foreground, a plain wall behind with a string of small plain triangle pennants with nothing written on them. Empty, with no people and no balls."
+   "prompt": "An architectural line drawing of an indoor sports hall seen from a low point just above the floor: wide wooden floorboards run from the bottom edge back to a plain wall, a straight painted line crosses the floor near the front, and a string of small plain triangle pennants hangs across the upper wall. The floor is bare and clear from edge to edge; the only objects in the picture are the floorboards, the painted line, the wall and the pennants."
   },
   {
    "id": "mina",
@@ -157,5 +157,8 @@
  ],
  "review_notes": [
   "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+ ],
+ "review": [
+  "2026-12-04: bg redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands"
  ]
 }

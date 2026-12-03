@@ -93,7 +93,7 @@
    "kind": "background",
    "refs": [],
    "people": 0,
-   "prompt": "The sideline of a school gym court: a long plain team bench along a plain wall, with two folded towels and two water bottles standing on the bench, all drawn as outlines; wooden floor in front. Empty, with no people and no balls."
+   "prompt": "An architectural line drawing of the side wall of an indoor sports hall: one long low wooden bench standing alone against a plain wall, its whole top bare except for two folded towels and two water bottles, all drawn as outlines. In front of it lies a wide stretch of clear wooden floorboards, bare from edge to edge. The only objects in the picture are the bench, the towels and the bottles."
   },
   {
    "id": "kota",
@@ -145,7 +145,7 @@
    "kind": "object",
    "refs": [],
    "people": 0,
-   "prompt": "Five children's open hands stacked flat on top of each other in one pile, seen from the side: five hands palm-down, one on top of another, each with a short piece of forearm coming from a different direction; the top hand wears one wristband drawn as an outline, the other four wrists are bare. Only hands and forearms, no bodies and no faces."
+   "prompt": "A close-up of five open hands stacked palm-down in one tower, each hand lying flat on the back of the hand below it, seen from the side. Five forearms point outward from the tower in five different directions like the spokes of a wheel, each forearm cut off at the elbow by a short plain sleeve edge. The top hand wears one wristband drawn as an outline; the other four wrists are bare. The picture shows only these hands and forearms in the middle; everything around them is blank white."
   }
  ],
  "compose": [
@@ -191,5 +191,9 @@
  ],
  "review_notes": [
   "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+ ],
+ "review": [
+  "2026-12-04: bg redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
+  "2026-12-04: pile redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands"
  ]
 }
