@@ -69,6 +69,17 @@ def clear_inside(gray, hand, b, keep=4):
     return int(hit.sum())
 
 
+def erase_thin(gray, b):
+    """Whiten thin hatch/crease strokes (about 2 px or less) inside the box; thick outlines survive an opening and stay."""
+    x0, y0, x1, y1 = b
+    sub = gray[y0:y1, x0:x1]
+    black = (sub < 160).astype(np.uint8)
+    thick = cv2.dilate(cv2.morphologyEx(black, cv2.MORPH_OPEN, np.ones((4, 4), np.uint8)), np.ones((3, 3), np.uint8))
+    thin = (sub < 250) & (thick == 0)
+    sub[thin] = 255
+    return int(thin.sum())
+
+
 def hollow(gray, b, dpi=96):
     x0, y0, x1, y1 = b
     sub = gray[y0:y1, x0:x1]
@@ -88,6 +99,7 @@ if __name__ == "__main__":
     ap.add_argument("dst")
     ap.add_argument("--erase", nargs="*", default=[], type=box)
     ap.add_argument("--clear", nargs="*", default=[], help="HANDBOX/INNERBOX pairs: x0,y0,x1,y1/x0,y0,x1,y1")
+    ap.add_argument("--thin", nargs="*", default=[], type=box, help="erase thin strokes only (thick outlines stay)")
     ap.add_argument("--keep", type=int, default=4)
     ap.add_argument("--hollow", nargs="*", default=[], type=box)
     a = ap.parse_args()
@@ -97,6 +109,8 @@ if __name__ == "__main__":
     for c in a.clear:
         hb, ib = (box(s) for s in c.split("/"))
         print("clear", hb, ib, "pixels removed:", clear_inside(img, hb, ib, a.keep))
+    for b in a.thin:
+        print("thin", b, "pixels removed:", erase_thin(img, b))
     for b in a.hollow:
         print("hollow", b, "pixels opened:", hollow(img, b))
     cv2.imwrite(a.dst, img)

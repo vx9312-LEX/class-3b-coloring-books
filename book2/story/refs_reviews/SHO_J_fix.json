@@ -1,0 +1,155 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/story/refs_pending/SHO_J_fix.png",
+ "scene": 0,
+ "expected": {
+  "story_sentence": "one child standing alone as a design sheet",
+  "named": {
+   "SHO": {
+    "signature": "messy hair with one tall spiky tuft on top and short spikes at the sides (small spiky tufts under both ears), huge excited eyes, gap-tooth grin; small 7-year-old boy, one of the two smallest kids; the same child as the fifth child from the left in story/character_lineup_raw.png. The cardigan at the waist, necktie and untied shoelace belong to the school outfit and are not expected here.",
+    "action": "standing straight alone, full body, front view, arms away from the body, relaxed simple hands, nothing in the hands",
+    "emotion": "his approved default expression from the base design: cheerful open gap-tooth grin with big excited eyes (gate section 10: no forced neutral face)",
+    "outfit": "team outfit: a plain short-sleeved team T-shirt with one big five-pointed star drawn as an outline on the chest and plain sleeves with no patch, badge or mark; knee-length shorts with no marks; white crew socks; sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 1,
+   "max": 1
+  },
+  "props": {},
+  "setting": "blank white background",
+  "idea": ""
+ },
+ "blind_readback": "Independent reader who never saw the request: one slim boy of about 6 to 8 (about 4.5 heads, chibi-leaning) stands front-on on plain white. Spiky messy outline hair with a tall flame-shaped tuft on top, spiky bangs with one long central lock, small spikes at the sides and pointed tufts below each ear; nothing on the head or ears. Big open happy grin with one upper tooth missing (gap-tooth), a small fang on the viewer's right and a tongue; large round eyes with highlights; blush hatches. Crew-neck short-sleeved tee with ribbed collar, sleeve hems and hem band, one large outline five-pointed star on the chest as the only emblem; knee-length shorts with waistband, fly line and slanted pocket lines; crew socks to mid-calf; low laced sneakers. Arms hang slightly away from the body ending in empty closed fists drawn as simple mitten-like blobs with only a small thumb-side bump and no finger lines (digits uncountable). Solid black only inside the mouth and the pupils, plus a heavy hem/waistband line. No text. Oddities: mitten fists, long thin stiff arms, a stray curved line on the front of the shorts below the fly, pointed tufts at the jaw, very tall top spike.",
+ "observed": {
+  "people_total": 1,
+  "named_counts": {
+   "SHO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "SHO": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "IDENTITY: clearly the same child as the fifth child of the base lineup - same tall flame-shaped tuft, jagged side spikes, pointed fringe with a long central lock, pointed tufts under both ears, big round shiny eyes, round face, blush hatches, small slim build. GAP TOOTH RESTORED: at 4x the upper teeth show a clear gap left of centre and a small fang on the viewer's right, matching the base lineup. Nothing borrowed from another character (no headband, cheek plaster, pencil, glasses, hair clip, knee bandage). EMOTION OK: his approved cheerful open grin (section 10). OUTFIT OK: plain short-sleeved crew-neck T-shirt with one big outlined five-point star, plain sleeves; knee-length shorts with no marks or emblems; crew socks; laced sneakers with laces tied; cardigan, necktie and untied shoelace gone. The X stray lines of SHO_J_S2 are mostly gone; two short thin fold-like strokes remain where the legs of the shorts meet below the fly (about x 365-435, y 690-725), reading as crotch folds, minor. The heavy hem/waistband line is a thick outline, not a filled area. ACTION OK: full body, front view, standing straight, arms hang with a small gap from the torso, hands empty. PROPS OK: none. SOLID BLACK: mouth interior and pupils only, as in the base design."
+   }
+  },
+  "props": {},
+  "hands": {
+   "visible": 2,
+   "wrong": 0,
+   "note": "Checked on 4x crops (viewer's left fist about x 205-300, y 630-715; viewer's right fist about x 525-610, y 630-715). Both are clean hollow mitten-simple closed fists: one smooth outline with a small thumb-side notch/bump at the top and no interior marks; the black knuckle glyphs of SHO_J_S2 are gone and no scribble, glyph or merged-finger strokes remain. The thumb is only implied by the notch, not drawn as a separate digit. Gate section 10 and the count table: mitten-simple hands are fine and are not counted - same standard as the passed KOTA_J_fix."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age AND the approved sheets",
+   "result": "pass",
+   "note": "About 3.3-3.6 heads measured without the tall tuft, close to his base design; reader's 6-8 read fits age 7 and one of the smallest kids."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights match the character sheets and life",
+   "result": "na",
+   "note": "One figure alone on a blank sheet."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "Arms hang straight, slightly stiff but plausible; fists at hip/upper-thigh level; knees straight."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "Both soles level on an implied floor; nothing held."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Symmetric stance, weight between the feet."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "na",
+   "note": "No objects."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "na",
+   "note": "Static pose; clothes hang normally."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Looks toward the viewer, slightly up; fine for a sheet."
+  },
+  {
+   "id": "H9",
+   "item": "emotion reads in face and body",
+   "result": "pass",
+   "note": "Excited gap-tooth grin, his approved default."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit the place and time",
+   "result": "pass",
+   "note": "Team T-shirt, shorts, socks, sneakers; laces tied."
+  },
+  {
+   "id": "H11",
+   "item": "a group of people looks like a real group",
+   "result": "na",
+   "note": "One person only."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "Nothing unsafe; modest sports clothes."
+  }
+ ],
+ "variety": {
+  "camera": "full, eye-level",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": null,
+  "note": "Not judged: a reference sheet has no idea line."
+ },
+ "lineart": {},
+ "code_fixable": [
+  "optional: erase the two short thin fold-like strokes where the shorts legs meet below the fly (about x 365-435, y 690-725)"
+ ],
+ "lesson": {
+  "learned": "Repairing the SHO_J seed in code (erasing the knuckle glyphs and the X lines) kept the restored gap tooth, identity and outfit, and left clean hollow mitten fists that meet section 10; the code fix converged where rerolls kept swapping one defect for another.",
+  "apply": "For any sheet whose identity, signature and outfit are right, fix small ink faults (hand glyphs, stray lines) in code with sheet_fix.py and re-gate as '<name>_fix' rather than drawing new seeds; when erasing crossing stray lines, also erase the short leftover stubs.",
+  "detect": "After a code fix, crop both hands, the mouth and the repaired areas at 4x: hands must be one clean outline with a thumb notch and no interior black marks; SHO's upper teeth must show the gap and the fang; leftover stubs of erased lines show as short thin strokes near the old coordinates.",
+  "when": "All *_J team sheets after a code repair, and every SHO image (the gap tooth is his smallest signature and drops first)."
+ },
+ "gate": {
+  "verdict": "FIX",
+  "redo": [],
+  "fix": [
+   "fix in code: optional: erase the two short thin fold-like strokes where the shorts legs meet below the fly (about x 365-435, y 690-725)"
+  ],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}
