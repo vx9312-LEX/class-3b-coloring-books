@@ -1,24 +1,24 @@
 {
  "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/pages/raw/scene_08.png",
  "scene": 8,
- "model": "Gemini 3.1 Flash Image (Figma), text only, attempt 3 (Kenta pencil now 'behind his visible ear', no jacket; Daichi shirt untucked no belt)",
+ "model": "Gemini 3.1 Flash Image (Figma), text only, attempt 4 (Daichi hem described positively, all around)",
  "expected": {
-  "story_sentence": "After school Kenta and Daichi have finished the Sun Team banner with a big bright sun and leave it by the open window to dry next to the paper flowers, standing proudly behind the desk.",
+  "story_sentence": "After school, Kenta and Daichi (the Sun Team) have finished their banner with a big bright sun and leave it by the open window to dry next to the paper flowers. They stand side by side behind a wide desk: Kenta with hands on hips, Daichi giving a thumbs-up, while the real setting sun shows in the window above the painted sun.",
   "named": {
    "KENTA": {
-    "signature": "short spiky hair swept up and back in five large sharp points, two short pointed bangs, thick determined eyebrows, clean cheeks with no bandage or mark, a pencil tucked behind his visible ear; no jacket",
-    "action": "stands behind the wide desk with his hands on his hips",
+    "signature": "short spiky hair swept up and back in five large sharp points, two short pointed bangs, thick determined eyebrows, big bright eyes, clean cheeks (no bandage), pencil tucked behind his visible ear",
+    "action": "stands behind the desk with his hands on his hips",
     "emotion": "proud, determined",
-    "outfit": "white short-sleeved collared shirt with bare forearms and no jacket or blazer, loose diagonal-striped necktie (shorts, knee socks, sneakers hidden by the desk)",
+    "outfit": "white short-sleeved collared shirt with bare forearms, no jacket, loose diagonal-striped necktie (shorts, socks, sneakers hidden behind the desk)",
     "props": [
-     "pencil behind his visible ear"
+     "pencil behind ear"
     ]
    },
    "DAICHI": {
-    "signature": "tallest and broadest kid, messy crown of short spiky hair with a scalloped fringe, small friendly eyes, wide grin, bandage on one knee (hidden by desk)",
-    "action": "gives a thumbs-up with one hand while his other arm hangs out of sight behind the desk; clearly taller and broader than Kenta",
+    "signature": "tallest and broadest kid, messy crown of short spiky hair with a scalloped fringe, small friendly eyes, wide grin; shirt hem hangs straight down covering the whole waist",
+    "action": "gives a thumbs-up with one hand, the other arm hangs down out of sight behind the desk",
     "emotion": "happy, proud",
-    "outfit": "untucked white short-sleeved shirt hanging loose over the waistband with NO belt visible, striped necktie (shorts, sneakers hidden by the desk)",
+    "outfit": "white short-sleeved shirt with hem hanging straight down all around, striped necktie",
     "props": []
    }
   },
@@ -27,18 +27,17 @@
    "max": 2
   },
   "props": {
-   "wide desk": 1,
-   "flat paper banner with smiling sun": 1,
-   "paint pots": 2,
-   "paintbrush": 1,
+   "painted sun banner": 1,
+   "paint pot": 2,
+   "brush": 1,
    "box of paper flowers": 1,
-   "open window": 1,
-   "real setting sun outside": 1
+   "desk": 1,
+   "open window": 1
   },
-  "setting": "classroom after school; wide desk as long as both boys with its front edge at their waist, only upper bodies above it; open window behind showing rooftops, trees and the real setting sun lined up above the painted sun on the banner; eye-level shot",
+  "setting": "classroom after school, wide desk at the boys' waist, open window behind with rooftops, trees and the real setting sun lined up above the painted sun on the banner; eye-level shot",
   "idea": ""
  },
- "blind_readback": "2 boys in school uniform with striped ties stand behind a desk in front of an open window with a sunny town view. Left: smaller spiky-haired boy, pencil behind his ear, fists on hips, confident smirk. Right: bigger boy with shaggy hair, smiling, left-hand thumbs-up, right hand hidden. On the desk: a curled paper with a smiling sun, 2 paint jars, 1 brush, and a box of about 7 daisies. No text.",
+ "blind_readback": "2 boys in school uniform (collared short-sleeve shirts, striped ties) behind a table. Left: spiky flame hair, pencil behind ear, hands on hips, determined smirk. Right: bigger, fluffy spiky hair, smiling, thumbs-up. Table: rolled paper with a smiling sun drawing, 2 paint jars, 1 brush; box of flowers at right. Open window behind with sun, houses, trees. No text. No clones; main oddity is the strong size difference between the boys.",
  "observed": {
   "people_total": 2,
   "named_counts": {
@@ -53,29 +52,28 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Five big swept spikes, two pointed bangs, heavy brows, clean cheeks (only blush strokes), confident smirk, both fists on hips. Pencil is clearly drawn behind the one ear that is visible (picture-left; zoom s08v3_head) - matches the new 'behind his visible ear' wording. White short-sleeved shirt, bare forearms, no jacket, striped tie. His shirt is tucked into a belt, which his design does not forbid."
+    "note": "Left boy: five large spiky points swept up and back, thick determined brows, clean cheeks, pencil tucked behind his visible (viewer-left) ear (zoom: pencil lies along the side of the head above the ear, tip near the temple; plausible). Hands on hips: his left hand (image right) clearly grips the hip with 4 stacked fingers; his right fist (image left) sits low at the shirt hem just above the desk edge, still reads as hand-on-hip. Short-sleeved shirt, bare forearms, no jacket, striped tie. Proud smirk."
    },
    "DAICHI": {
     "action_ok": true,
     "emotion_ok": true,
-    "outfit_ok": false,
+    "outfit_ok": true,
     "prop_ok": true,
-    "note": "Scalloped messy spiky crown, small dot eyes, blush smile (closed-mouth rather than a wide grin, but reads happy), thumbs-up with his left hand, right arm hangs down to the desk edge; clearly taller (head top ~75 px higher) and broader than Kenta as asked. Outfit still breaks the spec: zoom s08v3_belt shows a belt with belt loops across his right side and the shirt tucked into it there; only his left side has an untucked flap with a button. The spec says the shirt hangs loose over the waistband with NO belt visible. Third attempt in a row with a drawn belt on Daichi."
+    "note": "Right boy: clearly taller and broader, messy spiky crown with scalloped fringe and small friendly eyes, matching the DAICHI sheet. Thumbs-up with his left hand at chest height; his right arm hangs at his side and only a partial hand shows at the desk edge (spec said out of sight; a partial hand is harmless). Shirt hem not visible above the desk: the shirt runs straight down to the desk edge, covering his waist (attempt-4 fix worked). Closed-mouth smile instead of a wide grin, still happy and proud. Knee bandage hidden by the desk, as expected."
    }
   },
   "props": {
-   "wide desk": 1,
-   "flat paper banner with smiling sun": 1,
-   "paint pots": 2,
-   "paintbrush": 1,
+   "painted sun banner": 1,
+   "paint pot": 2,
+   "brush": 1,
    "box of paper flowers": 1,
-   "open window": 1,
-   "real setting sun outside": 1
+   "desk": 1,
+   "open window": 1
   },
   "hands": {
    "visible": 4,
    "wrong": 0,
-   "note": "Kenta right fist on hip clear; Kenta left hand at hip partly drawn (a few finger strokes, plausible, digits not countable). Daichi thumbs-up clean (thumb + 4 curled fingers). Daichi's hanging right hand meets the desk edge with only knuckle strokes showing - occluded, not malformed."
+   "note": "Kenta: two fists on hips (fingers stacked, correct). Daichi: thumbs-up hand correct (thumb + curled fingers); hanging hand only partly drawn at the desk edge, not countable but not malformed."
   },
   "limb_errors": [],
   "text_marks": [],
@@ -87,108 +85,106 @@
    "id": "H1",
    "item": "proportions fit the age and the approved sheets",
    "result": "pass",
-   "note": "Waist-up; about 3.5-4 heads estimated from head to belt, within half a head of the house style. Daichi reads as the big kid of the class (gentle giant per his sheet), still a child face."
+   "note": "Both about 3.3-3.6 heads (legs hidden), in house style; Kenta matches lineup sheet, Daichi matches DAICHI ref (big head, broad build)."
   },
   {
    "id": "H2",
-   "item": "relative heights match sheets and life",
+   "item": "relative heights",
    "result": "pass",
-   "note": "Daichi visibly taller (about a third of a head) and broader, as his sheet and the spec ask; no adults."
+   "note": "Daichi is visibly taller and broader, as his sheet says (tallest, gentle giant). No adults."
   },
   {
    "id": "H3",
-   "item": "joints bend correctly, hands on correct sides",
+   "item": "joints bend the right way, hands on correct sides",
    "result": "pass",
-   "note": "Hands-on-hips elbows flare outward correctly; thumbs-up on Daichi's left arm bends naturally; hanging arm ends near hip/desk level."
+   "note": "Hands-on-hips elbows point outward naturally; thumbs-up elbow bends correctly; forearm chunky but fits his build."
   },
   {
    "id": "H4",
    "item": "contact is real",
    "result": "pass",
-   "note": "Kenta's fists rest on his belt/hips; nobody intersects the desk; Daichi's hanging hand is occluded by the desk edge, spatially correct."
+   "note": "Kenta's image-right hand grips the hip; image-left fist rests low at the hip/hem line just above the desk (minor). Objects rest on the desk."
   },
   {
    "id": "H5",
    "item": "balance",
-   "result": "pass",
-   "note": "Both stand upright; feet hidden by the desk as the spec intends (vertical strokes under the desk read as desk legs and legs, ambiguous but not wrong)."
+   "result": "na",
+   "note": "Feet hidden behind the desk; upright standing poses."
   },
   {
    "id": "H6",
-   "item": "object scale and space",
+   "item": "object scale",
    "result": "pass",
-   "note": "Desk spans both boys with top at hip/waist height; pots, brush, banner and flower box are child-sized craft items."
+   "note": "Desk top at waist height, as requested; paint pots, brush and banner are child-sized and believable; desk is about as long as both boys together."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "pass",
-   "note": "Ties hang straight, both banner ends curl as asked, paint drips run down pot outsides."
+   "note": "Ties hang down, banner ends curl, nothing moving."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
    "result": "pass",
-   "note": "Both look at the reader, presenting the finished banner - a 'look what we made' moment; the spec gives no gaze target. The inspector's fail is noted as a weaker shared-attention read, not a real-life error (same call as the earlier review of this page)."
+   "note": "Both look out at the reader. The inspector flagged this, but the moment is a proud 'look what we made' presentation of the finished banner, and presenting to the viewer is natural real-life behaviour for children showing their work; nobody is supposed to be listening to or acting on someone else. Accepted as a posed presentation shot."
   },
   {
    "id": "H9",
-   "item": "emotion reads in face and body",
+   "item": "emotion in face and body",
    "result": "pass",
-   "note": "Kenta: fists on hips + smirk = proud/determined. Daichi: thumbs-up + blush smile = happy/proud."
+   "note": "Kenta: hands on hips + smirk = pride; Daichi: thumbs-up + warm smile = happy pride."
   },
   {
    "id": "H10",
-   "item": "behaviour and clothing fit place and time",
+   "item": "behaviour and clothing fit the place",
    "result": "pass",
-   "note": "School uniforms in a classroom after a craft project."
+   "note": "School uniforms in a classroom with art supplies; leaving a painted banner by the window to dry is realistic."
   },
   {
    "id": "H11",
-   "item": "group looks like a real group, no clones",
+   "item": "group looks real, no clones",
    "result": "pass",
-   "note": "Different hair silhouettes, heights, builds, faces and poses."
+   "note": "Different hair silhouettes (sharp flame spikes vs messy scalloped crown), builds, faces and poses."
   },
   {
    "id": "H12",
-   "item": "safe and gentle for children",
+   "item": "safe and gentle",
    "result": "pass",
-   "note": "Nothing unsafe."
+   "note": "Nothing unsafe; a pencil behind the ear and open paint pots are normal."
   }
  ],
  "variety": {
-  "camera": "eye-level, medium shot (waist-up behind a desk); scene 7 is a slightly high angle over a five-child lunch table",
+  "camera": "eye-level, medium shot (waist up behind desk)",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
   "survived": true,
-  "note": "No v2 idea line; the description's visual rhyme is present: the real setting sun in the window (x~470) sits directly above the painted smiling sun on the banner (x~460)."
+  "note": "No v2 idea line exists (old spec). The description's special touch is there: the real sun in the window sits between the two heads, roughly above the painted sun on the banner, echoing it."
  },
  "lineart": {
   "width_px": 2100,
   "height_px": 2625,
   "dpi": 300,
-  "ink_coverage": 0.136,
-  "solid_black_in2": 0.01,
+  "ink_coverage": 0.137,
+  "solid_black_in2": 0.1,
   "grey": 0.0,
-  "regions": 66,
-  "tiny_regions": 59,
-  "line_px": 11.2,
-  "line_pt": 2.69
+  "regions": 89,
+  "tiny_regions": 35,
+  "line_px": 12.0,
+  "line_pt": 2.88
  },
  "code_fixable": [],
  "lesson": {
-  "learned": "Rewording the pencil as 'behind his visible ear' fixed Kenta on the first try because it no longer asks the model for a picture side it tends to mirror, and adding 'no jacket' kept bare forearms; but 'shirt hangs loose over the waistband with no belt' only half worked - Gemini drew one untucked flap and kept its default belt with loops on the other side, because a waist-up desk framing puts the waistline right above the desk edge where the model's school-uniform prior draws a belt.",
-  "apply": "For Daichi in waist-up framings, describe the hem positively and fully ('his shirt hem hangs straight down over his trousers all the way around, covering his whole waist') rather than negating a belt, or lower the desk edge so it hides the waist, or edit from the approved Daichi sheet so the untucked hem is copied from pixels; keep using relative wording ('visible ear') for one-sided signatures.",
-  "detect": "Zoom across the whole waistline of every character whose sheet says untucked, both sides of the tie: any horizontal belt band or belt loops, even on one side only, fails the outfit; check one-sided signatures against the visible-side wording, not a fixed picture side.",
-  "when": "Every Book 1 page showing Daichi from the waist up or full body, especially text-only Gemini attempts and desk/table framings where the waist sits just above a horizontal edge."
+  "learned": "Describing Daichi's shirt hem positively and all around ('hangs straight down over his shorts all the way around, covering his whole waist down to the desk edge') finally stopped the model from drawing a split or lifted hem, because the model follows a concrete visible shape better than a negation.",
+  "apply": "For any clothing detail that keeps going wrong, write the wanted shape as a positive, visible fact tied to a landmark in the scene (the desk edge, the knee) instead of saying what must not appear, and keep tying small props to a visible body part (pencil behind the visible ear).",
+  "detect": "Zoom on the waist line and the hands at the desk edge: the hem should run unbroken to the desk with no gap, and each hand should be either clearly gripping (fingers stacked) or clearly hidden; a partial hand at a desk edge is the spot to check next time.",
+  "when": "Whenever a half-body shot hides the legs behind furniture (desks, tables, counters), and for any character whose signature includes a clothing shape, with Gemini 3.1 Flash Image text-only prompts in Book 1."
  },
  "gate": {
-  "verdict": "REDO",
-  "redo": [
-   "DAICHI: wrong outfit (Scalloped messy spiky crown, small dot eyes, blush smile (closed-mouth rather than a wide grin, but reads happy), thumbs-up with his left hand, right arm hangs down to the desk edge; clearly taller (head top ~75 px higher) and broader than Kenta as asked. Outfit still breaks the spec: zoom s08v3_belt shows a belt with belt loops across his right side and the shirt tucked into it there; only his left side has an untucked flap with a button. The spec says the shirt hangs loose over the waistband with NO belt visible. Third attempt in a row with a drawn belt on Daichi.)"
-  ],
+  "verdict": "PASS",
+  "redo": [],
   "fix": [],
   "incomplete": [],
   "warnings": [
