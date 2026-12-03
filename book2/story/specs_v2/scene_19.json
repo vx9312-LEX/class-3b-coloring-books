@@ -150,7 +150,8 @@
  ],
  "compose": [
   {
-   "layer": "bg"
+   "layer": "bg",
+   "file": "scene_19_bg_s3"
   },
   {
    "layer": "kota",
@@ -186,7 +187,8 @@
    "layer": "pile",
    "x": 0.34,
    "y": 0.44,
-   "h": 0.2
+   "h": 0.2,
+   "file": "scene_19_pile_s2_fix"
   }
  ],
  "review_notes": [

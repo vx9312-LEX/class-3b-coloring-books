@@ -31,7 +31,7 @@ Level: 5
 25. A code ball is placed from the measured hand of its owner, by verb: dribble = one ball width under an open palm-down hand; pass = on the line between the two pairs of hands, motion strokes trailing to the passer; block = just past the shooter's fingertips with the blocker's palm above it. Size about one face wide. A ball on the wrong hand swaps the roles. [tested] b2 scene_05, 11, 14, 17, 22
 26. In a one-child layer there is nobody to look at: write gaze as a direction in the layer's frame ('head and eyes turned to page left'), mood as face and body parts ('eyebrows raised, smiling open mouth'); the sheet's default face (Kenta's scowl) wins over weak mood words. Two-handed actions need a three-quarter front view, never a side view. [tested] b2 scene_06, 07, 11, 17, 22
 27. Signature items fall off inside a layer: write each as a concrete shape ('long high ponytail hanging down her back from the bow, hair covering the whole back of the head', 'big round glasses', 'plain wristband with no face and no marks') and tick them per layer; blind readers never report a missing signature. [tested] b2 scene_05, 07, 11, 17
-28. Background prompts that name furniture for people or a child's eye height (team bench, sideline, 'seen from low near the floor') bring people in even with 'no people'; write the empty room as bare architecture and list the only objects. [testing] b2 bg 18, 19, 21
+28. Background prompts that name furniture for people or a child's eye height (team bench, sideline, 'seen from low near the floor') bring people in even with 'no people'; write the empty room as bare architecture and list the only objects. [tested] b2 bg 19 (s3 clean), 21 (s1 clean) after the rewrite; bg 18, 19, 21 failed before it
 
 ## Details
 

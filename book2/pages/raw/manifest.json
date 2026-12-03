@@ -741,6 +741,13 @@
     "seed": 5919,
     "seconds": 1333,
     "refs": []
+   },
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47208813004",
+    "seed": 5919,
+    "seconds": 1094,
+    "refs": []
    }
   ]
  },
@@ -751,6 +758,13 @@
     "run": "47175683673",
     "seed": 1919,
     "seconds": 1127,
+    "refs": []
+   },
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47208813004",
+    "seed": 1919,
+    "seconds": 692,
     "refs": []
    }
   ]
@@ -788,6 +802,13 @@
     "run": "47175683673",
     "seed": 2121,
     "seconds": 998,
+    "refs": []
+   },
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47208813004",
+    "seed": 2121,
+    "seconds": 648,
     "refs": []
    }
   ]
@@ -875,6 +896,13 @@
    {
     "source": "github-actions sd.cpp flux2-klein-4b",
     "run": "47175683673",
+    "seed": 1919,
+    "seconds": 1337,
+    "refs": []
+   },
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47208813004",
     "seed": 1919,
     "seconds": 1337,
     "refs": []
@@ -1461,6 +1489,61 @@
     "run": "47175683673",
     "seed": 707,
     "seconds": 1202,
+    "refs": []
+   }
+  ]
+ },
+ "scene_21_bg_s2": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47208813004",
+    "seed": 6121,
+    "seconds": 1407,
+    "refs": []
+   }
+  ]
+ },
+ "scene_19_bg_s3": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47208813004",
+    "seed": 7919,
+    "seconds": 992,
+    "refs": []
+   }
+  ]
+ },
+ "scene_21_bg_s3": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47208813004",
+    "seed": 8121,
+    "seconds": 1100,
+    "refs": []
+   }
+  ]
+ },
+ "scene_19_pile_s3": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47208813004",
+    "seed": 7919,
+    "seconds": 1338,
+    "refs": []
+   }
+  ]
+ },
+ "scene_19_bg_s2": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47208813004",
+    "seed": 5919,
+    "seconds": 971,
     "refs": []
    }
   ]
