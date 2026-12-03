@@ -1,24 +1,24 @@
 {
  "image": "book2/pages/raw/scene_11.png",
  "scene": 11,
- "model": "FLUX.2 klein 4B with approved team sheets",
+ "model": "composite: FLUX.2 klein 4B layers (one child per layer, own sheet) + code-drawn ball/clock, assembled by tools/composite.py",
  "expected": {
   "story_sentence": "Aiko calls out her new rule with one finger raised, and Kota, still frowning with doubt, makes his very first pass: the ball flies away from the hoop toward a teammate beyond the right edge of the page.",
   "named": {
    "KOTA": {
-    "signature": "tall upswept crest of three big sharp spikes, white sweatband across the forehead, a wristband on each wrist; star-outline team T-shirt, knee-length shorts, white crew socks, sneakers",
-    "action": "has just pushed a two-handed chest pass toward the right: both arms straight out at chest height, hands open thumbs down, front foot stepping forward; left third, three-quarter view facing right, far hoop behind him at the left edge",
+    "signature": "small boy, tall crest of spiky hair, white sweatband on his forehead, a plain wristband on each wrist (only he has these)",
+    "action": "has just pushed a two-handed chest pass toward the right: both arms straight out at chest height, hands open with thumbs down, front foot stepping forward",
     "emotion": "doubtful frown, eyebrows knitted, but trying",
-    "outfit": "team jersey (star-outline T-shirt, shorts, crew socks, sneakers)",
+    "outfit": "team jersey: star-outline T-shirt, shorts, socks, sneakers",
     "props": [
      "basketball (just left his hands)"
     ]
    },
    "AIKO": {
-    "signature": "high ponytail tied with a big ribbon bow, bangs in three sharp points, olive-leaf hair clip on the left of her bangs; star-outline team T-shirt, shorts, crew socks, sneakers",
-    "action": "centre, a few steps farther back, calls out her rule with open mouth, right hand raised high with index finger up, closed plain notebook tucked under her left arm",
+    "signature": "high ponytail tied with a big bow, leaf hair clip; bare forehead and bare wrists",
+    "action": "calls out her rule, mouth open, right hand raised high with the index finger up, closed plain notebook tucked under her left arm",
     "emotion": "proud, encouraging smile, eyes on Kota",
-    "outfit": "team jersey (star-outline T-shirt, shorts, crew socks, sneakers)",
+    "outfit": "team jersey: star-outline T-shirt, shorts, socks, sneakers",
     "props": [
      "notebook"
     ]
@@ -34,10 +34,10 @@
    "training cone": 3,
    "hoop": 1
   },
-  "setting": "school gym at practice, side view across the court: wooden floor with two painted lines, a short section of wall bars on the back wall, three outline training cones in a row, the hoop with its backboard far away at the left edge behind Kota",
+  "setting": "school gym at practice, side view: wooden floor with painted lines, short section of wall bars, three outline training cones in a row, hoop with backboard far away at the left edge behind Kota",
   "idea": "Kota's very first pass flies away from the hoop behind him and out toward the right edge of the page, so the reader has to turn the page to see who catches it, while Aiko's single raised finger says 'one new rule'"
  },
- "blind_readback": "Two children in a school gym. Left: boy with tall spiky hair, headband, wristwatch/wristband, T-shirt, shorts, sneakers, frowning and stepping right with his right arm stretched out, hand open. Center-right: smiling girl with high ponytail, big bow, leaf hair clip, star T-shirt, shorts, sneakers, raising one index finger and holding a notebook under her other arm. A ball with motion lines flies near the wall bars at upper right. Three cones (1 left, 2 right). No text. Oddities: floating ball not clearly connected to either child, grey shoe shadows, odd hookless hoop frame upper left, boy's back arm mostly hidden. Story told: a serious spiky-haired boy with a headband steps forward reaching out his hand while a cheerful ponytailed girl holding a notebook raises one finger, as a ball flies through the air behind her.",
+ "blind_readback": "Two children in a school gym: spiky-haired boy with headband and watch striding right with an empty outstretched hand and a frowning face (left foreground); long-ponytail girl with bow and leaf clip, holding a notebook, pointing one finger up and smiling (right middle). One hoop upper left, one basketball floating at right with motion lines not connected to anyone, two striped cones bottom right. Main oddities: ball not connected to any action, boy's rear foot looks backward.",
  "observed": {
   "people_total": 2,
   "named_counts": {
@@ -52,29 +52,36 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": false,
-    "note": "Recognisable as Kota (spiky crest, white sweatband, wristband). But he reaches ONE right arm out toward Aiko like a 'stop/give me' gesture while his left arm hangs hidden behind his back: no two-handed chest pass, no thumbs-down follow-through. The ball is far from his hands, high above head height near the back wall, so it does not read as just leaving his hands. Seen 3/4 from behind with head in profile; frown readable. Team tee, shorts, crew socks, sneakers fit (star on chest hidden by the back view)."
+    "note": "No two-handed chest pass: only ONE arm is drawn, stretched forward with a flat open palm (thumb up, not turned down) like a handshake offer or a 'give it to me' reach; the second arm is missing (only a sleeve stub under the arm). The ball is far away at the right edge with no visible path from his hands, so the pass does not read. Frown is right. Sweatband right; the wristband is drawn as a wristwatch with a digit-like '6/B' mark on its face, and only one wrist is visible."
    },
    "AIKO": {
     "action_ok": true,
     "emotion_ok": false,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Raised index finger with open-mouth smile and closed notebook under her left arm: correct. Big bow, ponytail, leaf clip, star tee, shorts, sneakers all right. But she looks at the reader, not at Kota (spec: eyes on Kota), so the 'encouraging Kota' part of the emotion is not shown."
+    "note": "Raised index finger, open mouth calling out, closed plain notebook held under/against her left arm: right. Smile is happy and proud, but her eyes look straight at the reader, not at Kota as the spec asks; she stands in the right half rather than centre."
    }
   },
   "props": {
    "basketball": 1,
    "notebook": 1,
-   "training cone": 3,
-   "hoop": 0
+   "training cone": 2,
+   "hoop": 1
   },
   "hands": {
-   "visible": 2,
+   "visible": 3,
    "wrong": 0,
-   "note": "Kota's open right hand checked at 8x zoom: thumb up plus four fingers = 5 digits (the reality inspector's 4-digit count was wrong; a small knuckle bump sits behind the thumb). Aiko's raised hand: index up, thumb visible, others curled: fine. Aiko's book hand is a mitten-simple clamp under the notebook, not counted. Kota's left hand is hidden behind his back."
+   "note": "Kota: 1 hand visible, 5 digits but long, stiff, splayed paddle fingers; his second hand is missing (counted as limb error, not as a wrong hand). Aiko: pointing hand (index up, others curled) and book hand with fingers under the book: acceptable."
   },
-  "limb_errors": [],
-  "text_marks": [],
+  "limb_errors": [
+   "Kota: only one arm; a loose second sleeve stub under the outstretched arm near the star has no arm or hand coming out of it (missing arm).",
+   "Kota: back (left) foot is reversed: the shoe's toe points down-left/backward while he steps to the right, with a round knob on the ankle.",
+   "Kota: back edge of the shirt/torso is a hard straight vertical cut line, like a layer edge."
+  ],
+  "text_marks": [
+   "digit-like '6/B' mark on the face of Kota's wristwatch/wristband",
+   "lace squiggles on Kota's front sneaker look slightly letter-like (minor)"
+  ],
   "setting_ok": true,
   "story_match": false
  },
@@ -83,83 +90,83 @@
    "id": "H1",
    "item": "proportions fit the age and sheets",
    "result": "pass",
-   "note": "Kota about 3.4 heads; Aiko about 2.9-3.0 heads standing deeper in the room, within half a head of the 3.2-3.6 house band. Kota's crest is very tall but matches his sheet."
+   "note": "Kota about 3.3 heads, Aiko about 3.4 heads, both match their jersey sheets; Kota's outstretched hand slightly big."
   },
   {
    "id": "H2",
    "item": "relative heights",
    "result": "pass",
-   "note": "No adult. Aiko stands farther back (feet higher on the page) and is drawn a little smaller, as the spec's reality fact asks."
+   "note": "No adult. Kota is nearer and drawn larger; Aiko farther back, feet higher on the page, as the spec's reality line asks."
   },
   {
    "id": "H3",
-   "item": "joints bend correctly",
-   "result": "pass",
-   "note": "Elbows and knees fold naturally; Kota's stride knees correct."
+   "item": "joints bend correctly / hands on correct side",
+   "result": "fail",
+   "note": "Kota's second arm is missing (sleeve stub only) and his back foot is turned backward; a chest pass needs both arms forward with thumbs down, here one arm with thumb up."
   },
   {
    "id": "H4",
    "item": "contact is real",
-   "result": "pass",
-   "note": "Feet on the floor (grey shoe shadows under Kota). Aiko's notebook is clamped under her arm with a mitten-simple hand at its bottom corner: simple but readable as held."
+   "result": "fail",
+   "note": "Feet meet the floor and Aiko holds her book, but Kota's open hand reaches into empty air; nothing connects him to the ball, which sits far away at the right edge."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "Kota clearly mid-stride; Aiko stands evenly."
+   "note": "Kota in a clear walking stride; Aiko stands on both feet."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "fail",
-   "note": "Ball about 155 px wide, as wide as Aiko's head, yet it overlaps the back-wall bars, so it reads oversized for its depth. The hoop is missing entirely: the upper-left object is a pipe rail with two curved hooks, no backboard or ring."
+   "note": "Hoop rim hangs only about one child height above the back floor line (rim y~430, Aiko's head y~590 at a farther depth); a real rim is about twice a child's height up. Ball about 0.6 of a head wide (slightly small, acceptable). Cones fine."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "fail",
-   "note": "Spec reality: a pass travels flat at chest height. Here the ball hangs high above both heads near the back wall, with no arc or source from Kota's hands; his arm pose is a one-hand reach, not a chest pass with arms straight and thumbs down."
+   "note": "Spec reality: the ball travels flat at chest height away from the hoop. The ball is drawn at Aiko's shoulder height on the back wall, behind her depth, far above and beyond Kota's hand, with speed lines but no path from him, so it reads as floating, not passed."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
    "result": "fail",
-   "note": "Aiko looks at the reader, not at Kota; Kota glares at Aiko's hand, not along the path of his pass. Nobody looks at the ball."
+   "note": "Aiko looks at the reader, not at Kota; she points up at nothing. Kota looks right toward Aiko/cones; nobody watches the ball."
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
    "result": "pass",
-   "note": "Kota frowns with knitted brows (doubt reads); Aiko's open smile and raised finger read proud and cheerful."
+   "note": "Kota: frown plus forward stride = doubtful but trying. Aiko: open-mouth smile and raised arm = cheerful announcement."
   },
   {
    "id": "H10",
-   "item": "behaviour and clothing fit place",
+   "item": "behaviour and clothing fit the place",
    "result": "pass",
-   "note": "Both in team T-shirts, shorts, socks and sneakers in a gym with cones and wall bars."
+   "note": "Matching star practice T-shirts, shorts, sneakers in a gym; fits. Kota's action is unclear but not out of place."
   },
   {
    "id": "H11",
-   "item": "group looks real/varied",
+   "item": "group looks real",
    "result": "pass",
-   "note": "Boy with spiky crest and sweatband vs girl with ponytail, bow and star tee: clearly different."
+   "note": "Two clearly different children (spiky crest + sweatband vs long ponytail + bow + leaf clip); the same star shirt is the team outfit."
   },
   {
    "id": "H12",
    "item": "safe and gentle",
    "result": "pass",
-   "note": "Nothing unsafe; Kota's frown is mild."
+   "note": "Nothing unsafe; modest clothing."
   }
  ],
  "variety": {
-  "camera": "eye-level, medium-wide side view (page 10 was a full over-shoulder sunset shot outdoors with Kota seated)",
+  "camera": "wide eye-level side view in a gym (page 10 was full shot, over-shoulder, outdoors at sunset)",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
   "survived": false,
-  "note": "Aiko's single raised finger survived, but the core idea did not: the ball is not shown flying from Kota's pass away from the hoop toward the right edge; it floats high by the back wall with no visible source, and there is no hoop behind Kota to fly away from."
+  "note": "Aiko's single raised finger survived, but Kota's first pass does not: one empty reaching hand and a ball floating far off at the wall make the 'pass flying off the page' idea unreadable; a child would not see that he passed."
  },
  "lineart": {
   "width_px": 2100,
@@ -174,29 +181,36 @@
   "line_pt": 2.11
  },
  "code_fixable": [
-  "grey filled shoe shadows under Kota's sneakers (erase or outline in code)"
+  "erase the digit-like mark on Kota's wristband face (but the page still needs a redraw of the Kota layer)"
  ],
  "lesson": {
-  "learned": "Klein turned 'has just pushed a two-handed chest pass' into a one-arm reach because the model draws a held pose better than a just-finished motion, and with the ball far from his hands the pass reads as a floating ball, so the story of 'his first pass' is lost; the distant hoop also vanished into a hook rail because 'far away at the left edge' gave it too little room and Kota's spikes covered it.",
-  "apply": "Next try draw the pass mid-action instead of after: 'both hands still on the sides of the ball at chest height, pushing it forward, elbows bending out', or keep the release but place the ball within one arm-length in front of both palms with three flat motion lines; give the hoop its own clear space (backboard and ring fully visible above the left edge, not behind the hair) or drop the hoop from the counted props if the hair must fill that corner; add 'Aiko looks at Kota' as a separate sentence.",
-  "detect": "In the blind read-back, check whether the reader names the action as 'passing' without being told, whether both of Kota's hands are visible and open toward the ball, whether the ball sits at chest height near his hands, and whether a ring and backboard are counted; a reader saying 'reaching out' or 'floating ball' means the pass failed.",
-  "when": "Any page whose story depends on a throw, pass or shot (ball leaving hands), and any page where a small background object (hoop, sun) sits behind a tall-haired character in a corner, especially on klein with two face-visible characters."
+  "learned": "The Kota layer came back as a one-arm reaching walk with a watch because the klein model on a side-view figure turns 'both arms stretched straight out' into a single near arm (the far arm hides behind the body) and turns a 'wristband drawn as an outline' into a wristwatch with a digit face, so a two-handed chest pass cannot be read from a side view.",
+  "apply": "Draw the passer in a three-quarter FRONT view (toward the reader, angled right) so both arms are visible, write 'both hands, two arms, the ball just leaving both palms' and 'plain wristband with no face, no buttons, no marks', and place the code-drawn ball touching the line just past his fingertips at hand height (compose y equal to the hand's y, x a short gap from the fingers) with speed lines pointing back to his hands; also lift the hoop in the bg prompt to 'high above, near the top edge' and ask for three cones.",
+  "detect": "Count arms per figure on the layer image before compositing (two sleeves must each have an arm and a hand), zoom the wrists for any digit or button marks, and check in the composite that a straight line from the passer's hands reaches the ball at the same height; the reality inspector also measures rim height against child height (rim must be about two child heights above the floor).",
+  "when": "Every action page where a figure throws, passes or catches with two hands, every page drawn by klein in a side view, every page with Kota's wristbands, and every composite where a code-drawn moving ball must read as coming from a specific child."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "KOTA: wrong action (Recognisable as Kota (spiky crest, white sweatband, wristband). But he reaches ONE right arm out toward Aiko like a 'stop/give me' gesture while his left arm hangs hidden behind his back: no two-handed chest pass, no thumbs-down follow-through. The ball is far from his hands, high above head height near the back wall, so it does not read as just leaving his hands. Seen 3/4 from behind with head in profile; frown readable. Team tee, shorts, crew socks, sneakers fit (star on chest hidden by the back view).)",
-   "KOTA: wrong prop (Recognisable as Kota (spiky crest, white sweatband, wristband). But he reaches ONE right arm out toward Aiko like a 'stop/give me' gesture while his left arm hangs hidden behind his back: no two-handed chest pass, no thumbs-down follow-through. The ball is far from his hands, high above head height near the back wall, so it does not read as just leaving his hands. Seen 3/4 from behind with head in profile; frown readable. Team tee, shorts, crew socks, sneakers fit (star on chest hidden by the back view).)",
-   "AIKO: wrong emotion (Raised index finger with open-mouth smile and closed notebook under her left arm: correct. Big bow, ponytail, leaf clip, star tee, shorts, sneakers all right. But she looks at the reader, not at Kota (spec: eyes on Kota), so the 'encouraging Kota' part of the emotion is not shown.)",
-   "hoop: 0 drawn, spec says 1",
+   "limb error: Kota: only one arm; a loose second sleeve stub under the outstretched arm near the star has no arm or hand coming out of it (missing arm).",
+   "limb error: Kota: back (left) foot is reversed: the shoe's toe points down-left/backward while he steps to the right, with a round knob on the ankle.",
+   "limb error: Kota: back edge of the shirt/torso is a hard straight vertical cut line, like a layer edge.",
+   "text or logo-like mark: digit-like '6/B' mark on the face of Kota's wristwatch/wristband",
+   "text or logo-like mark: lace squiggles on Kota's front sneaker look slightly letter-like (minor)",
+   "KOTA: wrong action (No two-handed chest pass: only ONE arm is drawn, stretched forward with a flat open palm (thumb up, not turned down) like a handshake offer or a 'give it to me' reach; the second arm is missing (only a sleeve stub under the arm). The ball is far away at the right edge with no visible path from his hands, so the pass does not read. Frown is right. Sweatband right; the wristband is drawn as a wristwatch with a digit-like '6/B' mark on its face, and only one wrist is visible.)",
+   "KOTA: wrong prop (No two-handed chest pass: only ONE arm is drawn, stretched forward with a flat open palm (thumb up, not turned down) like a handshake offer or a 'give it to me' reach; the second arm is missing (only a sleeve stub under the arm). The ball is far away at the right edge with no visible path from his hands, so the pass does not read. Frown is right. Sweatband right; the wristband is drawn as a wristwatch with a digit-like '6/B' mark on its face, and only one wrist is visible.)",
+   "AIKO: wrong emotion (Raised index finger, open mouth calling out, closed plain notebook held under/against her left arm: right. Smile is happy and proud, but her eyes look straight at the reader, not at Kota as the spec asks; she stands in the right half rather than centre.)",
+   "training cone: 2 drawn, spec says 3",
    "the picture does not tell the scene's story (law 6)",
-   "real-life check H6 failed: Ball about 155 px wide, as wide as Aiko's head, yet it overlaps the back-wall bars, so it reads oversized for its depth. The hoop is missing entirely: the upper-left object is a pipe rail with two curved hooks, no backboard or ring.",
-   "real-life check H7 failed: Spec reality: a pass travels flat at chest height. Here the ball hangs high above both heads near the back wall, with no arc or source from Kota's hands; his arm pose is a one-hand reach, not a chest pass with arms straight and thumbs down.",
-   "real-life check H8 failed: Aiko looks at the reader, not at Kota; Kota glares at Aiko's hand, not along the path of his pass. Nobody looks at the ball.",
+   "real-life check H3 failed: Kota's second arm is missing (sleeve stub only) and his back foot is turned backward; a chest pass needs both arms forward with thumbs down, here one arm with thumb up.",
+   "real-life check H4 failed: Feet meet the floor and Aiko holds her book, but Kota's open hand reaches into empty air; nothing connects him to the ball, which sits far away at the right edge.",
+   "real-life check H6 failed: Hoop rim hangs only about one child height above the back floor line (rim y~430, Aiko's head y~590 at a farther depth); a real rim is about twice a child's height up. Ball about 0.6 of a head wide (slightly small, acceptable). Cones fine.",
+   "real-life check H7 failed: Spec reality: the ball travels flat at chest height away from the hoop. The ball is drawn at Aiko's shoulder height on the back wall, behind her depth, far above and beyond Kota's hand, with speed lines but no path from him, so it reads as floating, not passed.",
+   "real-life check H8 failed: Aiko looks at the reader, not at Kota; she points up at nothing. Kota looks right toward Aiko/cones; nobody watches the ball.",
    "the page's idea line is not visible (law 7)"
   ],
   "fix": [
-   "fix in code: grey filled shoe shadows under Kota's sneakers (erase or outline in code)"
+   "fix in code: erase the digit-like mark on Kota's wristband face (but the page still needs a redraw of the Kota layer)"
   ],
   "incomplete": [],
   "warnings": []

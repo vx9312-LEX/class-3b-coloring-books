@@ -74,7 +74,7 @@
    "kind": "background",
    "refs": [],
    "people": 0,
-   "prompt": "A school gym at practice seen from the side at eye level: wooden floor with two painted lines, a short section of wall bars on the back wall, three training cones standing in a row on the floor at the right, each cone drawn as an outline with two open stripes, and at the far left edge a basketball backboard with its hoop and net. The gym is empty, with no people and no balls."
+   "prompt": "An architectural line drawing of the side of an indoor sports hall at eye level: a wooden floor with two painted lines; on the back wall a short section of wall bars; on the floor at the right exactly three training cones in a row, each an outline cone with two open stripes; at the far left a basketball backboard mounted high on the wall, its hoop and net near the top edge of the picture, far above the floor. The floor is bare; the only objects are the wall bars, the three cones and the hoop."
   },
   {
    "id": "aiko",
@@ -83,7 +83,7 @@
     "AIKO_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands facing the viewer with her head turned toward the left side of the picture: her right hand raised high with only the index finger pointing up, a closed notebook with a plain blank cover tucked under her left arm, mouth open calling out, a proud, encouraging smile. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands facing the viewer with her head and eyes turned to the left side of the picture: her right hand raised high with only the index finger pointing up, a closed notebook with a plain blank cover tucked under her left arm, mouth open calling out, a proud, encouraging smile. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "kota",
@@ -92,7 +92,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, in a side view facing right, has just made a two-handed chest pass: both arms stretched straight out in front of him at chest height, hands open and empty with the thumbs turned down and fingers spread, his front foot stepping forward, eyebrows knitted in a doubtful frown, but trying."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view, body facing the viewer and turned a little to the right: he has just made a two-handed chest pass to the right: both arms stretched straight out in front of his chest toward the right side of the picture, both hands open with five spread fingers and the thumbs pointing down; two arms and two hands clearly visible; right foot stepping forward; eyebrows knitted in a doubtful frown, but trying. His hands are empty."
   }
  ],
  "compose": [
@@ -121,5 +121,8 @@
  ],
  "review_notes": [
   "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
+ ],
+ "review": [
+  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)"
  ]
 }

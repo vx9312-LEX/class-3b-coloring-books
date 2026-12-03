@@ -24,6 +24,8 @@ STYLE = ("Black ink outline drawing on pure white paper, a page of a children's 
 FIGURE = ("The figures stand on a completely blank white background: full bodies visible from the top of the hair to "
           "the shoes, no ground line, no shadow, no scenery, nothing else in the picture.")
 EMPTY = "The scene is empty: there are no people and no animals anywhere in the picture."
+CLOSE = ("The child is drawn from the waist up on a completely blank white background: the top of the hair and both forearms "
+         "and hands inside the picture, no scenery, nothing else in the picture.")
 OBJECT = "The object is drawn alone on a completely blank white background: no people, no scenery, nothing else."
 
 
@@ -66,7 +68,7 @@ def build(target):
     if layer:
         lay = next(l for l in spec["layers"] if l["id"] == layer)
         ref_ids = lay.get("refs", [])
-        tail = {"background": EMPTY, "object": OBJECT}.get(lay.get("kind"), FIGURE)
+        tail = {"background": EMPTY, "object": OBJECT, "closeup": CLOSE}.get(lay.get("kind"), FIGURE)
         text = ref_note(ref_ids, tags) + lay["prompt"].strip() + "\n\n" + tail + "\n\n" + style
         return {"name": name, "text": text, "ref_ids": ref_ids, "seed": seed, "kind": lay.get("kind", "figure"), "n": n}
     ref_ids = [c.get("ref", c["id"]) for c in spec.get("named", []) if c.get("ref") is not False][:4]

@@ -1,31 +1,31 @@
 {
- "image": "book2/pages/raw/scene_22.png",
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/pages/raw/scene_22.png",
  "scene": 22,
- "model": "FLUX.2 klein 4B with approved team sheets",
+ "model": "composite: FLUX.2 klein 4B layers (one child per layer, own sheet) + code-drawn ball/clock, assembled by tools/composite.py",
  "expected": {
   "story_sentence": "In the last seconds Kota could shoot, but he passes the ball forward to his open friend Sho, who jumps with all his might to catch it, while tall Mina's arms reach up over Kota a moment too late.",
   "named": {
    "KOTA": {
-    "signature": "small boy, tall upswept crest of three big sharp spikes, white sweatband across the forehead, a wristband on each wrist, star-outline team T-shirt",
-    "action": "has just pushed a two-handed pass forward: both arms stretched toward Sho, hands open, the ball already in the air between them",
+    "signature": "tall upswept crest of three big sharp spikes, white sweatband on forehead, wristband on each wrist, star-outline team T-shirt",
+    "action": "has just pushed a two-handed pass forward: both arms stretched toward Sho, hands open, the ball in the air between them",
     "emotion": "bright, generous smile, eyes on Sho, not on the hoop",
-    "outfit": "star-outline team T-shirt, shorts, white crew socks, sneakers",
+    "outfit": "team T-shirt with one big star outline, knee-length shorts, white socks, sneakers",
     "props": [
      "basketball (in the air, just left his hands)"
     ]
    },
    "MINA": {
-    "signature": "tallest child, 9, long straight loose hair down her back with straight bangs, tall and lean with long arms, Riverside wave-line T-shirt",
+    "signature": "tallest child, long straight loose hair with bangs and one small upward strand, wave-line Riverside shirt, bare forehead and wrists",
     "action": "has jumped to block: both long arms straight up, hands high above and just behind Kota's head, touching nobody",
     "emotion": "surprised, eyebrows up, mouth a small round O, eyes turning after the ball",
-    "outfit": "T-shirt with three curved wave lines (outline), shorts, sneakers",
+    "outfit": "Riverside T-shirt with wavy lines, shorts, socks, sneakers",
     "props": []
    },
    "SHO": {
-    "signature": "smallest boy, messy hair with one tall spiky tuft on top and short spikes at the sides; back view here",
-    "action": "right foreground, nearest and biggest figure, back view, jumps a hand-width off the floor with both open hands raised toward the ball, small oval shadow outline under his feet, open (no defender near)",
-    "emotion": "all-out effort read from the stretched body, raised heels, spread fingers",
-    "outfit": "star-outline team T-shirt, shorts, crew socks, sneakers",
+    "signature": "smallest boy, messy hair with one tall spiky tuft, star team T-shirt, bare forehead and wrists",
+    "action": "back view in right foreground, jumps off the floor toward the ball with both open hands raised; sneakers a hand-width above the floor over an oval shadow outline",
+    "emotion": "all-out effort in the stretched body, raised heels, spread fingers",
+    "outfit": "team T-shirt with star outline, knee-length shorts, white socks, sneakers",
     "props": []
    }
   },
@@ -38,10 +38,10 @@
    "hoop": 1,
    "wall clock": 1
   },
-  "setting": "gym court in the last seconds: painted floor lines, the hoop high on the wall at the left, a big round wall clock high at the top centre with a plain face without numbers and one single hand pointing almost straight up, open floor around Sho",
+  "setting": "gym court in the last seconds: painted floor lines, the hoop high on the wall at the left, a big round wall clock at the top centre with no numbers and one hand almost straight up, open floor around Sho",
   "idea": "we stand right behind Sho as he jumps: the ball comes flying toward his open hands and toward the reader, while Mina's long arms close over nothing above Kota, and the wall clock's single hand is one tick from the top"
  },
- "blind_readback": "3 children (girl, center boy with ball, back-view boy) on an indoor basketball court with 1 hoop, 1 ball, 1 clock at about 4:00 with garbled numerals; no copies; main issues: garbled clock numbers, center boy's fist pushing into girl's hip, floating/misplaced shadows. Story told: Three kids play basketball in a gym: the spiky-haired boy in the headband leaps with the ball while the long-haired girl raises her arms to block and another boy jumps from behind to reach for it.",
+ "blind_readback": "3 children in a gym: back girl with long hair and wave-logo shirt, arms up, surprised; middle spiky boy with headband, star shirt, grinning, one arm out; front spiky boy seen from behind, star on back, arms up running toward a mid-air basketball. Backboard top left, one-hand clock top center. Issues: girl's feet float above floor, middle boy's other arm hidden, two boys near-clones, stray floor squiggles and crease X marks.",
  "observed": {
   "people_total": 3,
   "named_counts": {
@@ -54,24 +54,24 @@
   "roles": {
    "KOTA": {
     "action_ok": false,
-    "emotion_ok": false,
+    "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": false,
-    "note": "Recognisable Kota (spiky crest, forehead sweatband, two wristbands, star-outline T-shirt). But he does not pass: he is jumping with the ball still held up in one raised hand like a shot or a hold-away, and his other hand is a fist pressed into Mina's hip. The ball is not in the air and there is no two-handed push toward Sho. He grins with a determined frown looking forward, not a generous smile at Sho. The crest reads as one big spike plus side spikes, not three, which is acceptable for identity."
+    "note": "No two-handed forward pass: his left arm is stretched sideways to the viewer's left (toward Mina's legs, away from Sho) and his right forearm/hand is hidden behind the ball, which sits against his right shoulder. Nobody can read that he just passed. Grin, crest, sweatband and wristband are right; he looks out toward the viewer/Sho, which is acceptable."
    },
    "MINA": {
     "action_ok": false,
     "emotion_ok": true,
-    "outfit_ok": false,
+    "outfit_ok": true,
     "prop_ok": true,
-    "note": "Tallest, long straight loose hair, both arms straight up, surprised round-O mouth: matches. But she is touched (Kota's fist on her hip), so 'touching nobody' fails. Her shirt is sleeveless with one solid-black swoosh logo instead of a T-shirt with three curved wave-line outlines; a brand-like mark."
+    "note": "Both arms straight up with open hands and an O mouth (surprised reads). But she hangs about 250 px above the floor line with straight legs and no jump cue or shadow, so she floats; her hands are far up by the backboard and clock, not just above/behind Kota's head; her eyes stare out of the page instead of turning after the ball. Her right hand tangents the code-drawn clock."
    },
    "SHO": {
     "action_ok": false,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Back view, right side, jumping with both open hands raised, messy hair: identity plausible. But he is not the nearest and biggest figure (about Kota's size, mid-ground), it is not an over-shoulder view, and he jumps far higher than a hand-width (his shadow is well below and offset). Read by a stranger he looks like a defender reaching at Kota, not an open teammate receiving a pass."
+    "note": "Back view, nearest and biggest, tall messy tuft, star on the back, both open hands raised: right. But he reads as running (one sole lifted, the other foot cut off by the frame), not jumping a hand-width off the floor; there is no oval shadow, and his feet are not fully inside the page. His left hand overlaps Kota's chest in 2D, so it seems to touch Kota."
    }
   },
   "props": {
@@ -80,104 +80,103 @@
    "wall clock": 1
   },
   "hands": {
-   "visible": 6,
-   "wrong": 1,
-   "note": "Mina 2 open hands with 5 digits, Sho 2 open hands with 5 digits. Kota's ball hand is a mitten-like lump under the ball with no fingers spreading on it (no grip); his other hand is a plausible fist but placed on Mina's hip. Counted 1 wrong (ball hand/contact)."
+   "visible": 5,
+   "wrong": 0,
+   "note": "Mina 2 (right hand's last finger merges with the clock outline, but thumb + 4 read), Kota 1 (left, 5 digits, wristband), Sho 2 (5 digits each). Kota's right hand is not drawn (behind the ball)."
   },
   "limb_errors": [
-   "Kota's ball hand is a fingerless lump balancing the ball instead of gripping or pushing it",
-   "Kota's free fist is pressed into Mina's hip/shorts for no reason, reading as a shove (foul)"
+   "Kota: right arm ends at the sleeve behind the ball; no forearm or hand reads, so he looks one-armed",
+   "Mina: both feet float well above the floor/wall line, touching nothing, with no jump cue"
   ],
   "text_marks": [
-   "Wall clock has numerals (12, 1, 3, 6, 7, 8, 9 plus garbled '44', '40', '71', malformed 5) where the spec asks for a plain face without numbers",
-   "Clock has two hands showing about 4:00 instead of one single hand nearly straight up",
-   "Brand-like solid black swoosh logo on Mina's shirt"
+   "small squiggle decal on the floor left of Kota's left shoe (about x=560, y=1355)",
+   "small squiggle decal on the floor right of Sho (about x=1270, y=1590)"
   ],
-  "setting_ok": false,
+  "setting_ok": true,
   "story_match": false
  },
  "human_reality": [
   {
    "id": "H1",
-   "item": "proportions fit the age and sheets",
+   "item": "proportions fit the age and the sheets",
    "result": "pass",
-   "note": "Mina about 4.7 heads, Kota about 3.8, Sho about 3; within a plausible kids-anime range; Mina as the older tall girl reads as taller-proportioned, acceptable."
+   "note": "Kota and Sho about 3.3 heads, Mina about 4 heads, close to their approved sheets (KOTA_J, SHO_J, MINA)."
   },
   {
    "id": "H2",
    "item": "relative heights",
-   "result": "pass",
-   "note": "Mina is clearly tallest; Kota's head top (excluding spike) is near her shoulder; Sho smallest. Matches the spec reality line."
+   "result": "fail",
+   "note": "Mina stands farther back (feet higher on the page) than Kota yet is drawn about 25% bigger, so she reads as a giant or floating; spec wants Kota's head top at her shoulder at the same depth."
   },
   {
    "id": "H3",
-   "item": "joints bend correctly, hands on correct sides",
+   "item": "joints bend right, hands on correct sides",
    "result": "pass",
-   "note": "Elbows and knees fold naturally; the palm-crease doubt on Mina's raised hand is minor."
+   "note": "Visible elbows and knees bend naturally, Sho's thumbs face his midline. Kota's right forearm is hidden (logged as a limb error)."
   },
   {
    "id": "H4",
    "item": "contact is real",
    "result": "fail",
-   "note": "Ball sits on a fingerless lump with no grip; Kota's fist is jammed against Mina's hip with no purpose."
+   "note": "Mina's feet touch no floor; her right hand runs into the clock; Sho's left hand overlaps Kota's chest so it looks like a touch; nothing holds or launches the ball."
   },
   {
    "id": "H5",
    "item": "balance",
-   "result": "pass",
-   "note": "All three are clearly jumping with shadows below; motion reads."
+   "result": "fail",
+   "note": "Mina floats with straight legs and flat shoes, no jump shape or shadow. Sho has no shadow either, so the 'jump with all his might' never reads; he reads as running."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "fail",
-   "note": "Hoop on a low pole: rim only about 1.25x a child's height and Mina's hands reach the net; spec wants the rim high, about twice a child's height, nobody near it. Ball size (about one head) is correct."
+   "note": "Ball is about 0.75 of a head wide (fine), but the rim/backboard sits at Mina's head height instead of about twice a child's height, and Mina stands right at it; spec says nobody near the hoop."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "fail",
-   "note": "Spec reality: ball flies in a flat line from Kota's hands toward Sho and Sho jumps only a hand-width off the floor; here the ball is held, not flying, and the floor shadows (solid black, one orphan in the middle) are offset far below the jumpers."
+   "note": "The ball hangs against Kota's right shoulder; no flight line from his hands toward Sho, and it is nearer Kota, not nearer Sho as the spec's reality line requires."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
    "result": "fail",
-   "note": "The moment is about Kota looking at and passing to Sho; Kota looks forward/off past the viewer, not at Sho."
+   "note": "Mina stares straight out of the page instead of turning after the ball; Kota looks out toward the viewer/Sho (acceptable), but the passing moment is not carried by any gaze to the ball."
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
    "result": "pass",
-   "note": "Effort and excitement read in raised arms and open mouths; Mina's surprise reads clearly."
+   "note": "Kota generous grin, Mina surprised O mouth with arms up, Sho reaching with both arms."
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit place",
-   "result": "fail",
-   "note": "Kota's fist on Mina's hip reads as illegal pushing; spec demands a fair, safe defence with nobody touching. Mina's sleeveless swoosh top is not the wave-line T-shirt."
+   "result": "pass",
+   "note": "Game jerseys, shorts and sneakers in a gym."
   },
   {
    "id": "H11",
    "item": "group variety",
    "result": "pass",
-   "note": "Long-haired tall girl, spiky boy with headband, small messy-haired back-view boy: distinct silhouettes."
+   "note": "Both readers called the boys near-clones, but they wear the same team shirt by design; hair silhouettes differ (Kota's three sharp crest spikes with sweatband vs Sho's rounded messy mop with one tuft) and only Kota has sweatband and wristband. Borderline from behind; giving Sho his tied cardigan or a different shirt detail would make it safe."
   },
   {
    "id": "H12",
    "item": "safe and gentle",
    "result": "pass",
-   "note": "Nothing frightening; the shove is counted under H4/H10."
+   "note": "Fair game, Mina touches nobody, modest clothes."
   }
  ],
  "variety": {
-  "camera": "eye-level full shot, side-on to the play (spec asked full shot over Sho's shoulder); previous page 21 was a low-angle medium shot",
+  "camera": "over-shoulder (from behind Sho), full shot; previous page 21 was low-angle medium",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
   "survived": false,
-  "note": "The idea is lost: we are not behind Sho, the ball is not flying toward his hands and the reader, Mina's arms are not closing over nothing (Kota still holds the ball high, so she looks like she is blocking a real shot), and the clock is a numbered 4:00 face instead of one hand a tick from the top."
+  "note": "The over-shoulder view behind Sho and the one-hand clock at the top survived, and Mina's arms are up. The heart of the idea is lost: the ball does not fly toward Sho's hands and the reader (it sits at Kota's shoulder), Sho does not jump, and Mina's arms do not close over Kota but reach to the backboard."
  },
  "lineart": {
   "width_px": 2100,
@@ -192,44 +191,40 @@
   "line_pt": 2.11
  },
  "code_fixable": [
-  "Hollow the solid-black floor shadows into oval outlines and remove the orphan middle shadow",
-  "Hollow the solid-black swoosh on Mina's shirt",
-  "Erase the clock numerals and the hour hand (would leave one hand pointing at 12)"
+  "erase the two squiggle decals on the floor",
+  "erase the crossed crease/sparkle marks on Mina's and Kota's shorts",
+  "erase the stray diagonal lines crossing beside Kota's head near the ball"
  ],
  "lesson": {
-  "learned": "When the prompt asks for a pass with the ball 'in the air between them', the klein model instead keeps the ball glued to the passer's raised hand, because a hand-held ball is the far more common basketball pose; as a result the story flips from 'Kota gives the ball away' to 'Kota shoots while being blocked', and the receiver in back view looks like a defender.",
-  "apply": "For pass pages, describe the ball by position relative to the receiver first ('the ball floats in empty air just in front of Sho's open hands, nobody touches it'), put Kota's hands empty and open at chest height after the push, place Sho clearly closest to the camera, and if it fails again compose the ball as a separate drawn element or use a two-panel layout; also write the clock as 'a plain round circle with one line from the centre to the top, no numbers' or drop the clock entirely.",
-  "detect": "The blind reader's one-sentence story said 'leaps with the ball ... another boy jumps to reach for it' (no pass), the ball touched a hand in the image, and the clock showed numerals and two hands; checking 'is the ball touching any hand?' and 'does the receiver look like a teammate or a defender?' finds this at a glance.",
-  "when": "Any page whose story beat is a ball in flight (pass, throw, shot) or a 'moment too late' block, any page with a clock or other face/dial the model fills with numbers, and any back-view receiver who must read as a teammate rather than an opponent."
+  "learned": "Compositing separate layers placed by fixed x/y/h numbers broke depth and story: Mina's feet were placed above the background's floor line and at a larger size than nearer Kota, so she floats and becomes a giant, and the Kota layer came out with one arm sideways instead of a forward two-handed pass, so the code ball dropped on his shoulder reads as resting, not passed.",
+  "apply": "Before composing, blind-read each figure layer alone and reject a layer whose pose does not match the action (for a pass toward the reader ask for a three-quarter view with both arms extended toward the right front, not 'toward the viewer'); in compose anchor every figure's feet to the background floor line and set its height from that depth (farther back = higher feet = smaller), draw an oval shadow in code under any jumping child, place the ball on the straight line between the passer's hands and the catcher's hands nearer the catcher, and keep the rim in the background at about twice a child's height above every head.",
+  "detect": "Measure foot y against the floor/wall line at the same x and compare figure height to foot y (higher feet must mean smaller figure); check that the ball's centre lies between the two named hands and touches neither shoulder nor head; check the rim top is above every child's raised hands; a blind reader saying 'nobody is clearly throwing it' or 'she floats' means the action is lost.",
+  "when": "Every composite page with figures at different depths, every page whose story verb is a throw, pass, catch or jump (Book 2 game pages 17-24), and every scene where a code-drawn ball, clock or shadow must connect to a generated body."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "limb error: Kota's ball hand is a fingerless lump balancing the ball instead of gripping or pushing it",
-   "limb error: Kota's free fist is pressed into Mina's hip/shorts for no reason, reading as a shove (foul)",
-   "text or logo-like mark: Wall clock has numerals (12, 1, 3, 6, 7, 8, 9 plus garbled '44', '40', '71', malformed 5) where the spec asks for a plain face without numbers",
-   "text or logo-like mark: Clock has two hands showing about 4:00 instead of one single hand nearly straight up",
-   "text or logo-like mark: Brand-like solid black swoosh logo on Mina's shirt",
-   "KOTA: wrong action (Recognisable Kota (spiky crest, forehead sweatband, two wristbands, star-outline T-shirt). But he does not pass: he is jumping with the ball still held up in one raised hand like a shot or a hold-away, and his other hand is a fist pressed into Mina's hip. The ball is not in the air and there is no two-handed push toward Sho. He grins with a determined frown looking forward, not a generous smile at Sho. The crest reads as one big spike plus side spikes, not three, which is acceptable for identity.)",
-   "KOTA: wrong emotion (Recognisable Kota (spiky crest, forehead sweatband, two wristbands, star-outline T-shirt). But he does not pass: he is jumping with the ball still held up in one raised hand like a shot or a hold-away, and his other hand is a fist pressed into Mina's hip. The ball is not in the air and there is no two-handed push toward Sho. He grins with a determined frown looking forward, not a generous smile at Sho. The crest reads as one big spike plus side spikes, not three, which is acceptable for identity.)",
-   "KOTA: wrong prop (Recognisable Kota (spiky crest, forehead sweatband, two wristbands, star-outline T-shirt). But he does not pass: he is jumping with the ball still held up in one raised hand like a shot or a hold-away, and his other hand is a fist pressed into Mina's hip. The ball is not in the air and there is no two-handed push toward Sho. He grins with a determined frown looking forward, not a generous smile at Sho. The crest reads as one big spike plus side spikes, not three, which is acceptable for identity.)",
-   "MINA: wrong action (Tallest, long straight loose hair, both arms straight up, surprised round-O mouth: matches. But she is touched (Kota's fist on her hip), so 'touching nobody' fails. Her shirt is sleeveless with one solid-black swoosh logo instead of a T-shirt with three curved wave-line outlines; a brand-like mark.)",
-   "MINA: wrong outfit (Tallest, long straight loose hair, both arms straight up, surprised round-O mouth: matches. But she is touched (Kota's fist on her hip), so 'touching nobody' fails. Her shirt is sleeveless with one solid-black swoosh logo instead of a T-shirt with three curved wave-line outlines; a brand-like mark.)",
-   "SHO: wrong action (Back view, right side, jumping with both open hands raised, messy hair: identity plausible. But he is not the nearest and biggest figure (about Kota's size, mid-ground), it is not an over-shoulder view, and he jumps far higher than a hand-width (his shadow is well below and offset). Read by a stranger he looks like a defender reaching at Kota, not an open teammate receiving a pass.)",
-   "1 hand(s) with a wrong finger count (Mina 2 open hands with 5 digits, Sho 2 open hands with 5 digits. Kota's ball hand is a mitten-like lump under the ball with no fingers spreading on it (no grip); his other hand is a plausible fist but placed on Mina's hip. Counted 1 wrong (ball hand/contact).)",
-   "wrong setting",
+   "limb error: Kota: right arm ends at the sleeve behind the ball; no forearm or hand reads, so he looks one-armed",
+   "limb error: Mina: both feet float well above the floor/wall line, touching nothing, with no jump cue",
+   "text or logo-like mark: small squiggle decal on the floor left of Kota's left shoe (about x=560, y=1355)",
+   "text or logo-like mark: small squiggle decal on the floor right of Sho (about x=1270, y=1590)",
+   "KOTA: wrong action (No two-handed forward pass: his left arm is stretched sideways to the viewer's left (toward Mina's legs, away from Sho) and his right forearm/hand is hidden behind the ball, which sits against his right shoulder. Nobody can read that he just passed. Grin, crest, sweatband and wristband are right; he looks out toward the viewer/Sho, which is acceptable.)",
+   "KOTA: wrong prop (No two-handed forward pass: his left arm is stretched sideways to the viewer's left (toward Mina's legs, away from Sho) and his right forearm/hand is hidden behind the ball, which sits against his right shoulder. Nobody can read that he just passed. Grin, crest, sweatband and wristband are right; he looks out toward the viewer/Sho, which is acceptable.)",
+   "MINA: wrong action (Both arms straight up with open hands and an O mouth (surprised reads). But she hangs about 250 px above the floor line with straight legs and no jump cue or shadow, so she floats; her hands are far up by the backboard and clock, not just above/behind Kota's head; her eyes stare out of the page instead of turning after the ball. Her right hand tangents the code-drawn clock.)",
+   "SHO: wrong action (Back view, nearest and biggest, tall messy tuft, star on the back, both open hands raised: right. But he reads as running (one sole lifted, the other foot cut off by the frame), not jumping a hand-width off the floor; there is no oval shadow, and his feet are not fully inside the page. His left hand overlaps Kota's chest in 2D, so it seems to touch Kota.)",
    "the picture does not tell the scene's story (law 6)",
-   "real-life check H4 failed: Ball sits on a fingerless lump with no grip; Kota's fist is jammed against Mina's hip with no purpose.",
-   "real-life check H6 failed: Hoop on a low pole: rim only about 1.25x a child's height and Mina's hands reach the net; spec wants the rim high, about twice a child's height, nobody near it. Ball size (about one head) is correct.",
-   "real-life check H7 failed: Spec reality: ball flies in a flat line from Kota's hands toward Sho and Sho jumps only a hand-width off the floor; here the ball is held, not flying, and the floor shadows (solid black, one orphan in the middle) are offset far below the jumpers.",
-   "real-life check H8 failed: The moment is about Kota looking at and passing to Sho; Kota looks forward/off past the viewer, not at Sho.",
-   "real-life check H10 failed: Kota's fist on Mina's hip reads as illegal pushing; spec demands a fair, safe defence with nobody touching. Mina's sleeveless swoosh top is not the wave-line T-shirt.",
+   "real-life check H2 failed: Mina stands farther back (feet higher on the page) than Kota yet is drawn about 25% bigger, so she reads as a giant or floating; spec wants Kota's head top at her shoulder at the same depth.",
+   "real-life check H4 failed: Mina's feet touch no floor; her right hand runs into the clock; Sho's left hand overlaps Kota's chest so it looks like a touch; nothing holds or launches the ball.",
+   "real-life check H5 failed: Mina floats with straight legs and flat shoes, no jump shape or shadow. Sho has no shadow either, so the 'jump with all his might' never reads; he reads as running.",
+   "real-life check H6 failed: Ball is about 0.75 of a head wide (fine), but the rim/backboard sits at Mina's head height instead of about twice a child's height, and Mina stands right at it; spec says nobody near the hoop.",
+   "real-life check H7 failed: The ball hangs against Kota's right shoulder; no flight line from his hands toward Sho, and it is nearer Kota, not nearer Sho as the spec's reality line requires.",
+   "real-life check H8 failed: Mina stares straight out of the page instead of turning after the ball; Kota looks out toward the viewer/Sho (acceptable), but the passing moment is not carried by any gaze to the ball.",
    "the page's idea line is not visible (law 7)"
   ],
   "fix": [
-   "fix in code: Hollow the solid-black floor shadows into oval outlines and remove the orphan middle shadow",
-   "fix in code: Hollow the solid-black swoosh on Mina's shirt",
-   "fix in code: Erase the clock numerals and the hour hand (would leave one hand pointing at 12)"
+   "fix in code: erase the two squiggle decals on the floor",
+   "fix in code: erase the crossed crease/sparkle marks on Mina's and Kota's shorts",
+   "fix in code: erase the stray diagonal lines crossing beside Kota's head near the ball"
   ],
   "incomplete": [],
   "warnings": []

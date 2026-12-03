@@ -1,31 +1,31 @@
 {
- "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/pages/raw/scene_18.png",
+ "image": "book2/pages/raw/scene_18.png",
  "scene": 18,
- "model": "FLUX.2 klein 4B with approved team sheets",
+ "model": "composite: FLUX.2 klein 4B layers (one child per layer, own sheet) + code-drawn ball/clock, assembled by tools/composite.py",
  "expected": {
   "story_sentence": "Kota grips the ball tight and wonders whether to play alone, and his eyes turn toward Daichi and Aiko, who wave and call to him from behind.",
   "named": {
    "KOTA": {
-    "signature": "tall upswept crest of three big sharp spikes, white sweatband across forehead, a wristband on each wrist, star outline team T-shirt",
-    "action": "grips one basketball tight against his chest with both hands; head turned a little, eyes slide sideways back over his shoulder toward the voices behind him",
+    "signature": "tall upswept crest of three big spikes, white sweatband on forehead, a wristband on each wrist, star team T-shirt",
+    "action": "grips one basketball tight against his chest with both hands, fingers wrapped; eyes slide sideways back over his shoulder toward the voices",
     "emotion": "tense and unsure: knitted eyebrows, a sweat drop on his cheek",
-    "outfit": "star team T-shirt (jersey)",
+    "outfit": "star team T-shirt (jersey), sweatband, wristband on each wrist",
     "props": [
      "basketball"
     ]
    },
    "DAICHI": {
-    "signature": "the big broad boy, short rounded crew cut (NOT spiky), visibly bigger than the girl",
-    "action": "far behind, small, left of Kota's head, waves both arms high",
+    "signature": "tallest and broadest kid, messy short spiky crown with scalloped fringe (sheet), bandage on one knee; spec words ask for a rounded crew cut, not spiky",
+    "action": "far behind at the left, waves both arms high, feet on the floor",
     "emotion": "eager, calling",
-    "outfit": "star team T-shirt",
+    "outfit": "star team T-shirt, shorts, socks, sneakers",
     "props": []
    },
    "AIKO": {
-    "signature": "ONE high ponytail with a big bow, straight pointed bangs",
-    "action": "far behind, small, right of Kota's head, cups one hand at her mouth and waves the other",
+    "signature": "high ponytail tied with a big ribbon bow, pointed bangs",
+    "action": "far behind at the right, cups one hand at her mouth and waves the other, feet on the floor",
     "emotion": "eager, calling",
-    "outfit": "star team T-shirt",
+    "outfit": "star team T-shirt, shorts, socks, sneakers",
     "props": []
    }
   },
@@ -36,10 +36,10 @@
   "props": {
    "basketball": 1
   },
-  "setting": "gym court during the game, very simple: one floor line and a plain wall with a pennant string far behind",
-  "idea": "the ball fills the bottom of the page and Kota's eyes are caught at the very moment they slide sideways back over his shoulder; above each of his shoulders a small waving friend appears, like two good thoughts"
+  "setting": "gym court during the game, kept very simple: one floor line and a plain wall with a pennant string far behind",
+  "idea": "the ball fills the bottom of the page and Kota's eyes are caught at the very moment they slide sideways back over his shoulder; above each of his shoulders a small waving friend appears, like two good thoughts - the same two friends he ran past on page 5"
  },
- "blind_readback": "3 children in a gym: back-left boy (short dark hair, black-star shirt) cheering with both arms up; front-center boy (headband, giant tall spiky hair, sweat drops, determined frown) holding one ball with both hands; back-right girl (twin ponytails, bow, outline-star shirt) with hands over mouth, worried. Pennant bunting overhead (~8 flags). No text. Main oddity: front boy's hair spike is oversized and towers above his head.",
+ "blind_readback": "Three children. Front: big spiky-haired boy with headband and watch, sweating and frowning, hugging one large ball, eyes to the side. Back left: short-haired boy in star shirt cheering with both arms up, smiling. Back right: ponytail girl in matching star shirt, one fist up, hand at mouth, face hard to read. Bunting overhead, plain hall. Issues: floating left hand on ball, oversized hair outline cutting into the left child, stray small shapes near the watch, muddy face on the right girl.",
  "observed": {
   "people_total": 3,
   "named_counts": {
@@ -48,30 +48,28 @@
    "AIKO": 1
   },
   "lookalike_pairs": [],
-  "signature_misuse": [
-   "Aiko wears a headband across her forehead plus a wristband on each wrist - Kota's sweatband + wristbands signature set (Daichi also wears Kota's wristbands)"
-  ],
+  "signature_misuse": [],
   "roles": {
    "KOTA": {
     "action_ok": false,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Grips one ball with both hands, sweat drops and frown read tense. But he stares straight at the viewer: his head does not turn and his eyes do not slide back over his shoulder toward the friends, so the turn-to-friends beat is lost. His three-spike crest became one giant flame-shaped spike about 1.3-1.5 heads tall that covers Daichi's shoulder (signature distorted, unreal). Ball is held at belly height rather than tight against the chest. Star shirt only shows as a tip behind the ball."
+    "note": "Grip is broken: the hand at viewer's left has no wrist or arm joining it to his body (it floats outside the torso outline on the ball's edge); the other hand lies flat on the ball with spread fingers and only 4 digits (thumb + 3) instead of wrapping it. Only one wristband is visible (the floating hand has no wrist), so 'a wristband on each wrist' is not shown. Sweatband, crest, sweat drops, knitted brows and sideways glance are right; star on shirt hidden behind the ball, plausible."
    },
    "DAICHI": {
     "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Big broad boy with a short rounded crew cut, both arms high, open mouth calling - matches. Not far and small: he is mid-ground and large, standing near Kota rather than 'above his shoulder'. Shirt star is filled solid black (code-fixable). Both raised hands are mirrored (thumbs toward his head with palms forward)."
+    "note": "Waves both arms high, open grin, star T-shirt, knee bandage (his sheet). Hair is messy-spiky as on his sheet, not the crew cut the spec words asked; he is bigger than Aiko (about 540 vs 475 px) but not the chubby broad build of DAICHI_J. His feet stand in mid-air (see H4/H5). Hands are mitten blobs."
    },
    "AIKO": {
-    "action_ok": false,
-    "emotion_ok": false,
+    "action_ok": true,
+    "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Star team T-shirt and bow are right, but she has TWIN ponytails instead of one high ponytail, wears a headband and wristbands, and presses BOTH hands over her mouth looking worried/anxious - not cupping one hand to call and waving the other. A stranger reads her as scared, not as a friend calling 'We're right here!'."
+    "note": "High ponytail with a big bow (the bow loops read like cat ears at this size), star T-shirt, one fist raised and one hand at her mouth = calling. Face is muddy (eyes drawn as heavy black blobs), so the emotion reads only from the gesture. Dotted marks on both knees could read as bandages. Feet in mid-air."
    }
   },
   "props": {
@@ -80,98 +78,99 @@
   "hands": {
    "visible": 6,
    "wrong": 2,
-   "note": "Daichi's two raised open hands show palms with the thumbs pointing inward toward his head - mirrored left/right hands. Kota's hands grip the ball with 4 fingers showing (thumbs hidden, plausible); a long stroke runs out of his viewer-left top finger over the ball. Aiko's overlapping fingers at her mouth are not clearly countable but no definite error."
+   "note": "Kota's two hands are clearly drawn and both wrong: one open hand with 4 digits lying flat without gripping, one hand with no arm (floating). The four background hands are mitten-simple blobs at far size and not counted as finger errors."
   },
   "limb_errors": [
-   "Daichi: both raised hands mirrored (palm forward, thumb toward the head)",
-   "Kota viewer-left hand: top finger runs into a long curved stroke over the top of the ball"
+   "Kota: hand at viewer's left on the ball has no wrist or arm connecting it to the body (orphan hand)",
+   "Kota: open hand on the ball has 4 digits (thumb + 3 fingers)",
+   "Kota: stray triangular spike above the wristband and a small tick below it"
   ],
   "text_marks": [],
   "setting_ok": true,
-  "story_match": false
+  "story_match": true
  },
  "human_reality": [
   {
    "id": "H1",
    "item": "proportions fit the age and sheets",
    "result": "pass",
-   "note": "Daichi about 3.6 heads, Aiko about 3.5; Kota cut at thigh by the frame."
+   "note": "Background children about 3.3-3.4 heads, inside the house band; Kota is a chest-up close-up. His hair crest is very tall but matches his sheet's crest."
   },
   {
    "id": "H2",
    "item": "relative heights",
    "result": "pass",
-   "note": "Daichi visibly bigger and broader than Aiko at the same depth (spec reality fact met); Kota larger by nearness."
+   "note": "Daichi (far left) is a little taller and broader than Aiko (far right), as the spec's reality line asks, though the gap is small."
   },
   {
    "id": "H3",
-   "item": "joints bend right; hands on correct sides",
+   "item": "joints bend correctly, hands on correct sides",
    "result": "fail",
-   "note": "Daichi's two raised palms-forward hands have thumbs pointing toward his head: mirrored hands."
+   "note": "Kota's hand at viewer's left has no arm or wrist; it sits outside the torso on the ball edge (orphan hand). Stray spike at the other wrist."
   },
   {
    "id": "H4",
-   "item": "contact real",
-   "result": "pass",
-   "note": "Kota's fingers hook over the ball; standing kids' feet on the floor. Spec reality: ball about as wide as Kota's head - met. Stray stroke out of one finger noted."
+   "item": "contact is real",
+   "result": "fail",
+   "note": "Spec reality: 'his fingers wrap around it' - the open hand lies flat with spread fingers and the other hand is not attached. Spec reality: friends 'feet on the ground' - their feet end around y=890 in empty wall space, while the only floor line runs around y=1590-1660, so they stand on nothing."
   },
   {
    "id": "H5",
    "item": "balance",
-   "result": "pass",
-   "note": "Both standing children stable."
+   "result": "fail",
+   "note": "Both background friends float in the air among the pennants; they are not jumping."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "pass",
-   "note": "Ball about one head wide."
+   "note": "Ball about 550 px wide against a head about 560 px wide: one head wide, as the spec's reality line asks. The ball shows only one seam curve, so it reads as a generic ball more than a basketball."
   },
   {
    "id": "H7",
    "item": "physics",
-   "result": "fail",
-   "note": "Kota's hair is one giant flame spike rising 1.3-1.5 head heights above his headband - not possible hair, and it overlaps the boy behind."
+   "result": "pass",
+   "note": "Pennant string sags naturally; nothing in motion."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
-   "result": "fail",
-   "note": "The moment is Kota hearing his friends; he looks straight ahead at the viewer, not toward them. Aiko looks at the viewer too, not at Kota."
+   "result": "pass",
+   "note": "Kota's pupils sit in the upper corners of his eyes, sliding sideways/back, toward the voices; the friends face him and the viewer."
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
    "result": "pass",
-   "note": "Each body reads its own emotion clearly (tense / cheering / worried), even though Aiko's emotion is the wrong one for the story."
+   "note": "Kota: knitted brows, frown, two sweat drops, ball clutched to chest = tense. Daichi: both arms up and open grin = eager. Aiko: raised fist and hand at mouth = calling, though her face is muddy."
   },
   {
    "id": "H10",
-   "item": "behaviour and clothing fit place",
+   "item": "behaviour and clothing fit the place",
    "result": "pass",
-   "note": "All in star team T-shirts and sneakers in a gym on game day."
+   "note": "Team T-shirts, shorts, socks and sneakers during the game; shoes on feet."
   },
   {
    "id": "H11",
-   "item": "real group variety",
+   "item": "group looks real, no copies",
    "result": "pass",
-   "note": "Three distinct silhouettes; no clones."
+   "note": "Matching star T-shirts are the spec'd team outfit; the two friends differ in hair (messy short vs high ponytail with bow), size and pose. Neither copies Kota's crest or sweatband."
   },
   {
    "id": "H12",
    "item": "safe and gentle",
    "result": "pass",
-   "note": "Nothing unsafe."
+   "note": "Nothing unsafe; Aiko's black eye blobs look slightly eerie but not frightening."
   }
  ],
  "variety": {
-  "camera": "eye-level medium shot (Kota from mid-thigh up, friends mid-ground)",
+  "camera": "eye-level close-up (chest up); previous page 17 is a low-angle full shot of a jump-block, so camera and main pose differ",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
-  "survived": false,
-  "note": "The idea needs Kota's eyes sliding back over his shoulder and two SMALL far friends above his shoulders like good thoughts. His eyes face front, and the friends are large mid-ground figures standing beside him; the glance-back moment is gone."
+  "survived": true,
+  "note": "The ball fills the bottom, Kota's eyes are caught sliding sideways, and a small waving friend appears above each side of his head under the pennants. Weakened by the floating friends (they read as thoughts pinned to the wall rather than friends standing far away on the floor), but the idea is visibly there."
  },
  "lineart": {
   "width_px": 2100,
@@ -186,35 +185,31 @@
   "line_pt": 2.69
  },
  "code_fixable": [
-  "Daichi's solid black star on the shirt -> lineart.py hollow",
-  "stray stroke out of Kota's viewer-left finger over the ball -> erase in code"
+  "small stray triangular spike above Kota's wristband and the tick below it (erase in code)",
+  "Aiko's black eye blobs (hollow in code)"
  ],
  "lesson": {
-  "learned": "Klein drew Kota facing the camera dead-on and turned the far friends into large mid-ground figures because a front-facing close-up hero is its default and the words 'eyes slide sideways back over his shoulder' and 'far behind, small' were too weak against that default; it also rebuilt Kota's three-spike crest as one giant flame spike and gave Aiko twin ponytails plus Kota's headband and wristbands because the far-figure lines had no reference image.",
-  "apply": "Next time draw the glance as a body fact the model can see (Kota shown from a three-quarter back view over his own shoulder, or his whole head turned in profile toward one friend), give Aiko her AIKO_J reference or write 'one single high ponytail, no headband, no wristbands', write 'Kota's crest no taller than half his head', and say the far friends' height in page terms ('each no taller than Kota's head').",
-  "detect": "Check the hero's pupils and nose direction against the spec's gaze (here pupils are centred and face frontal), compare far-figure size with the hero's head, count ponytails and look for headbands/wristbands on non-hero children, and measure the hair crest height in head units.",
-  "when": "Any close-up 'hero hears friends behind him' or over-the-shoulder page with klein, and any page where named friends are drawn without reference images at small size."
+  "learned": "In a composite close-up the figure layer was scaled to h=1.25 and cropped, so klein's 'both hands hold the ball' pose lost the arm of one hand and left an orphan hand on the ball edge, and the far friends were placed by y alone with no floor under them, so they float on the wall above the only floor line.",
+  "apply": "For a chest-up hero in a composite, generate the hero layer as a waist-up pose with both forearms inside the frame ('both forearms crossing in front of his chest, each hand wrapped around the ball'), check the layer alone for two attached arms before composing, and set far-figure foot y on a floor line drawn in the background or in code (move the floor line up to the friends' feet, or move the friends down to it).",
+  "detect": "Zoom on every hand in the composite and trace each one back to a sleeve; compare the lowest foot pixel of each far figure with the y of the floor line in the background layer - any gap larger than a few pixels means floating.",
+  "when": "Every composite page with a big foreground figure and small far figures (book 2 pages 5, 11, 18, 22 and similar), and any page whose spec has a 'fingers wrap around' or 'feet on the ground' reality line."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "signature feature on the wrong person: Aiko wears a headband across her forehead plus a wristband on each wrist - Kota's sweatband + wristbands signature set (Daichi also wears Kota's wristbands)",
-   "limb error: Daichi: both raised hands mirrored (palm forward, thumb toward the head)",
-   "limb error: Kota viewer-left hand: top finger runs into a long curved stroke over the top of the ball",
-   "KOTA: wrong action (Grips one ball with both hands, sweat drops and frown read tense. But he stares straight at the viewer: his head does not turn and his eyes do not slide back over his shoulder toward the friends, so the turn-to-friends beat is lost. His three-spike crest became one giant flame-shaped spike about 1.3-1.5 heads tall that covers Daichi's shoulder (signature distorted, unreal). Ball is held at belly height rather than tight against the chest. Star shirt only shows as a tip behind the ball.)",
-   "AIKO: wrong action (Star team T-shirt and bow are right, but she has TWIN ponytails instead of one high ponytail, wears a headband and wristbands, and presses BOTH hands over her mouth looking worried/anxious - not cupping one hand to call and waving the other. A stranger reads her as scared, not as a friend calling 'We're right here!'.)",
-   "AIKO: wrong emotion (Star team T-shirt and bow are right, but she has TWIN ponytails instead of one high ponytail, wears a headband and wristbands, and presses BOTH hands over her mouth looking worried/anxious - not cupping one hand to call and waving the other. A stranger reads her as scared, not as a friend calling 'We're right here!'.)",
-   "2 hand(s) with a wrong finger count (Daichi's two raised open hands show palms with the thumbs pointing inward toward his head - mirrored left/right hands. Kota's hands grip the ball with 4 fingers showing (thumbs hidden, plausible); a long stroke runs out of his viewer-left top finger over the ball. Aiko's overlapping fingers at her mouth are not clearly countable but no definite error.)",
-   "the picture does not tell the scene's story (law 6)",
-   "real-life check H3 failed: Daichi's two raised palms-forward hands have thumbs pointing toward his head: mirrored hands.",
-   "real-life check H7 failed: Kota's hair is one giant flame spike rising 1.3-1.5 head heights above his headband - not possible hair, and it overlaps the boy behind.",
-   "real-life check H8 failed: The moment is Kota hearing his friends; he looks straight ahead at the viewer, not toward them. Aiko looks at the viewer too, not at Kota.",
-   "the page's idea line is not visible (law 7)"
+   "limb error: Kota: hand at viewer's left on the ball has no wrist or arm connecting it to the body (orphan hand)",
+   "limb error: Kota: open hand on the ball has 4 digits (thumb + 3 fingers)",
+   "limb error: Kota: stray triangular spike above the wristband and a small tick below it",
+   "KOTA: wrong action (Grip is broken: the hand at viewer's left has no wrist or arm joining it to his body (it floats outside the torso outline on the ball's edge); the other hand lies flat on the ball with spread fingers and only 4 digits (thumb + 3) instead of wrapping it. Only one wristband is visible (the floating hand has no wrist), so 'a wristband on each wrist' is not shown. Sweatband, crest, sweat drops, knitted brows and sideways glance are right; star on shirt hidden behind the ball, plausible.)",
+   "2 hand(s) with a wrong finger count (Kota's two hands are clearly drawn and both wrong: one open hand with 4 digits lying flat without gripping, one hand with no arm (floating). The four background hands are mitten-simple blobs at far size and not counted as finger errors.)",
+   "real-life check H3 failed: Kota's hand at viewer's left has no arm or wrist; it sits outside the torso on the ball edge (orphan hand). Stray spike at the other wrist.",
+   "real-life check H4 failed: Spec reality: 'his fingers wrap around it' - the open hand lies flat with spread fingers and the other hand is not attached. Spec reality: friends 'feet on the ground' - their feet end around y=890 in empty wall space, while the only floor line runs around y=1590-1660, so they stand on nothing.",
+   "real-life check H5 failed: Both background friends float in the air among the pennants; they are not jumping."
   ],
   "fix": [
    "solid black 0.63 sq in -> lineart.py hollow",
-   "fix in code: Daichi's solid black star on the shirt -> lineart.py hollow",
-   "fix in code: stray stroke out of Kota's viewer-left finger over the ball -> erase in code"
+   "fix in code: small stray triangular spike above Kota's wristband and the tick below it (erase in code)",
+   "fix in code: Aiko's black eye blobs (hollow in code)"
   ],
   "incomplete": [],
   "warnings": []

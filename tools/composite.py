@@ -13,6 +13,8 @@ compose entries: {"layer": id, "x": left, "y": top, "h": height}  as fractions o
                  "file": stem picks a chosen candidate (e.g. scene_03_kota_s2), --pick overrides it.
                  {"shape": "ball"|"clock", "x", "y" (centre), "h" (diameter), "motion", "angle"} is drawn in code on top
                  (a ball in flight or under a palm, a clock with one hand and no numbers: things klein gets wrong).
+                 {"shape": "shadow", "x", "y", "w", "h"} oval under a jumper; {"shape": "line"|"path", "pts": [[x, y], ...]}
+                 floor line (under the figures) or dashed ball path (on top); {"erase": [x0, y0, x1, y1]} wipes background marks.
 """
 import argparse
 import json
@@ -132,12 +134,48 @@ def draw_shape(canvas, c, target):
             cv2.line(canvas, pt(sx, sy), pt(sx + ux * L, sy + uy * L), 1, max(2, t * 2 // 3), cv2.LINE_8)
 
 
-def compose(bg_path, items, out_path, shapes=()):
+UNDER = ("shadow", "line")      # code shapes drawn on the background, before the figures
+
+
+def draw_under(canvas, c, target):
+    """{"shape": "shadow", "x", "y" = centre, "w", "h" = oval size (page fractions)}: outline oval under a jumper.
+    {"shape": "line", "pts": [[x, y], [x, y], ...]}: a floor line or edge (page fractions)."""
+    H, W = canvas.shape
+    t = max(2, int(round(target * 2 / 3)))
+    if c["shape"] == "shadow":
+        cv2.ellipse(canvas, (int(c["x"] * W), int(c["y"] * H)), (int(c["w"] * W / 2), int(c["h"] * H / 2)),
+                    0, 0, 360, 1, t, cv2.LINE_8)
+    else:
+        pts = np.array([[p[0] * W, p[1] * H] for p in c["pts"]], np.int32)
+        cv2.polylines(canvas, [pts], False, 1, max(2, int(round(target))), cv2.LINE_8)
+
+
+def draw_path(canvas, c, target):
+    """{"shape": "path", "pts": [[x, y], ...]}: a dashed line (the way a ball travels), drawn on top."""
+    H, W = canvas.shape
+    t = max(2, int(round(target * 2 / 3)))
+    pts = [np.array([p[0] * W, p[1] * H]) for p in c["pts"]]
+    dash = 0.012 * H
+    for a, b in zip(pts, pts[1:]):
+        L = np.linalg.norm(b - a)
+        k = 0.0
+        while k < L:
+            p, q = a + (b - a) * k / L, a + (b - a) * min(k + dash, L) / L
+            cv2.line(canvas, (int(p[0]), int(p[1])), (int(q[0]), int(q[1])), 1, t, cv2.LINE_8)
+            k += 2 * dash
+
+
+def compose(bg_path, items, out_path, shapes=(), erase=()):
     """items: list of (path, x, y, h, flip) with x, y, h as page fractions; x/y None = auto row along the bottom.
     shapes: code-drawn objects (see draw_shape), drawn after the figures."""
     canvas = to_bw(bg_path)
     H, W = canvas.shape
     target = stroke_px(canvas)
+    for e in erase:                                       # [x0, y0, x1, y1] page fractions: wipe marks on the background
+        canvas[int(e[1] * H):int(e[3] * H), int(e[0] * W):int(e[2] * W)] = 0
+    for c in shapes:
+        if c["shape"] in UNDER:
+            draw_under(canvas, c, target)
     report = []
     for i, (path, x, y, h, flip) in enumerate(items):
         ink, mask = cutout(to_bw(path))
@@ -150,7 +188,12 @@ def compose(bg_path, items, out_path, shapes=()):
         report.append({"layer": pathlib.Path(path).stem, "box_frac": [round(box[0] / W, 3), round(box[1] / H, 3), round(box[2] / W, 3), round(box[3] / H, 3)],
                        "aspect_w_over_h": round(ink.shape[1] / ink.shape[0], 3)})
     for c in shapes:
-        draw_shape(canvas, c, target)
+        if c["shape"] in UNDER:
+            continue
+        if c["shape"] == "path":
+            draw_path(canvas, c, target)
+        else:
+            draw_shape(canvas, c, target)
         report.append({"shape": c["shape"], "at": [c["x"], c["y"]], "h": c["h"]})
     out = np.where(canvas > 0, 0, 255).astype(np.uint8)
     pathlib.Path(out_path).parent.mkdir(parents=True, exist_ok=True)
@@ -177,7 +220,8 @@ def main():
     comp = spec["compose"]
     items = [(path(c), c.get("x"), c.get("y"), c.get("h"), c.get("flip")) for c in comp[1:] if "layer" in c]
     shapes = [c for c in comp if "shape" in c]
-    compose(path(comp[0]), items, a.out or (raw / f"scene_{n:02d}.png"), shapes)
+    erase = [c["erase"] for c in comp if "erase" in c]
+    compose(path(comp[0]), items, a.out or (raw / f"scene_{n:02d}.png"), shapes, erase)
 
 
 if __name__ == "__main__":

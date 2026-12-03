@@ -155,9 +155,18 @@ def check(spec, story, v2, E, W):
         if not comp or layers.get(comp[0].get("layer"), {}).get("kind") != "background":
             E.append(f"{L}: compose must start with the background layer")
         for cpos in comp:
-            if "shape" in cpos:                     # code-drawn object (tools/composite.py draw_shape)
-                if cpos["shape"] not in ("ball", "clock") or not 0.02 <= cpos.get("h", 0) <= 0.2:
+            if "erase" in cpos:
+                if len(cpos["erase"]) != 4:
+                    E.append(f"{L}: erase needs [x0, y0, x1, y1]")
+                continue
+            if "shape" in cpos:                     # code-drawn object (tools/composite.py)
+                sh = cpos["shape"]
+                if sh in ("ball", "clock") and not 0.02 <= cpos.get("h", 0) <= 0.2:
                     E.append(f"{L}: bad code shape {cpos}")
+                elif sh in ("line", "path") and len(cpos.get("pts", [])) < 2:
+                    E.append(f"{L}: {sh} needs at least two points")
+                elif sh not in ("ball", "clock", "shadow", "line", "path"):
+                    E.append(f"{L}: unknown code shape {sh}")
                 continue
             if cpos.get("layer") not in layers:
                 E.append(f"{L}: compose uses unknown layer {cpos.get('layer')}")

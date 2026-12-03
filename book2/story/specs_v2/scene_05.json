@@ -87,7 +87,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, runs straight toward the viewer at full speed, body leaning forward, his left sneaker flat on the floor and his right foot lifted behind him, his right arm reaching down with the open hand palm-down at hip height beside his right knee, his left arm swinging back, chin up, eyes looking up above the viewer, fierce and focused. His hands are empty."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, runs straight toward the viewer while dribbling: body leaning forward, left sneaker flat on the floor, right foot lifted behind him; his right arm hangs down at his side with the open hand flat, palm facing the floor, five fingers spread, at the height of his right knee, as if pushing a ball down; his left fist pumps at his chest; eyes look straight ahead past the viewer, fierce and focused. His hands are empty."
   },
   {
    "id": "daichi",
@@ -105,7 +105,7 @@
     "AIKO_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: she stands with her right arm raised straight up high with the open hand and spread fingers, her left arm at her side. We see the back of her head with the high ponytail and its big ribbon bow and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: her long high ponytail, tied with a big ribbon bow on top of her head, hangs down her back to her shoulder blades, and her hair covers the whole back of her head. Her right arm is raised straight up high with the short sleeve edge showing and the open hand with five spread fingers; her left arm hangs at her side. The face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   }
  ],
  "compose": [
@@ -138,5 +138,8 @@
    "y": 0.68,
    "h": 0.065
   }
+ ],
+ "review": [
+  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)"
  ]
 }

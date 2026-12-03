@@ -1,31 +1,31 @@
 {
  "image": "book2/pages/raw/scene_17.png",
  "scene": 17,
- "model": "FLUX.2 klein 4B with approved team sheets",
+ "model": "composite: FLUX.2 klein 4B layers (one child per layer, own sheet) + code-drawn ball/clock, assembled by tools/composite.py",
  "expected": {
   "story_sentence": "Tall Mina from Riverside leaps between Kota and the hoop and blocks his shot with her open hand, while far away on the bench Nana and Yumi look worried.",
   "named": {
    "MINA": {
-    "signature": "long straight loose hair with straight bangs and one small upward strand on top, tallest player, wave-emblem team T-shirt",
-    "action": "at the top of her jump between Kota and the hoop, long right arm straight up, open palm just above the ball, blocking; left arm out for balance; oval shadow under her feet",
+    "signature": "long straight loose hair with straight bangs and one small upward strand on top, tallest player, long arms, wave-emblem Riverside T-shirt, bare forehead and bare wrists",
+    "action": "right of centre between Kota and the hoop at the top of her jump, turned toward Kota; long right arm straight up, open palm just above the ball (not touching); left arm out for balance; oval shadow under her feet",
     "emotion": "calm and focused",
-    "outfit": "Riverside team T-shirt with wave emblem, shorts",
+    "outfit": "Riverside jersey (wave emblem, outline only), shorts, socks, sneakers",
     "props": []
    },
    "KOTA": {
-    "signature": "tall crest of three big spikes, white sweatband, wristband on each wrist, star team T-shirt",
-    "action": "jumps with both arms up shooting, ball just leaving his fingertips; lower than Mina; oval shadow under his feet",
+    "signature": "tall upswept crest of three big spikes, white sweatband on the forehead, a wristband on each wrist, star team T-shirt",
+    "action": "left of centre, facing right toward Mina and the hoop, mid-jump lower than Mina, both arms up with the ball just leaving his fingertips; oval shadow under his feet",
     "emotion": "eyes wide with surprise",
-    "outfit": "star team T-shirt, shorts, sneakers",
+    "outfit": "star team T-shirt, knee-length shorts, white socks, sneakers",
     "props": [
      "basketball"
     ]
    },
    "NANA": {
-    "signature": "wavy shoulder-length hair, wide hairband, flower hairpin, freckles",
-    "action": "sits far away on the team bench, two pom-poms drooping on her lap",
+    "signature": "wavy shoulder-length hair, wide headband, small flower hairpin, freckles",
+    "action": "far away and small on the team bench at the lower left, two pom-poms drooping on her lap",
     "emotion": "worried, shoulders low",
-    "outfit": "school uniform (sailor-collar blouse, pleated skirt)",
+    "outfit": "school uniform (sailor blouse, pleated skirt)",
     "props": [
      "pom-pom",
      "pom-pom"
@@ -33,9 +33,9 @@
    },
    "YUMI": {
     "signature": "chin-length straight bob with blunt bangs, big round glasses",
-    "action": "sits beside Nana, peeks over the top of her clipboard",
+    "action": "far away and small beside Nana on the bench at the lower left, peeking over the top of her clipboard",
     "emotion": "worried",
-    "outfit": "school uniform (sailor-collar blouse, pleated skirt)",
+    "outfit": "school uniform (sailor blouse with neckerchief, pleated skirt)",
     "props": [
      "clipboard"
     ]
@@ -55,7 +55,7 @@
   "setting": "school gym during the game, seen from low on the floor at the side of the key: backboard, rim and net high at the top right, a plain wall with windows, the team bench far away at the lower left",
   "idea": "Mina's long arm and the ball form one tall line through the middle of the page, far above Kota's highest reach and with the rim still higher than her hand, while far below Nana's two pom-poms droop like wilted flowers"
  },
- "blind_readback": "4 people: pom-pom-haired girl on bench (worried, hands on knees); bob-haired girl with glasses on bench holding a clipboard (frowning); spiky-haired boy with headband, star T-shirt, arms up, shouting; long-haired older girl in wave-logo jersey leaping to lay up a basketball at a hoop top right. No text. Oddities: fingerless blob hand on ball, shadow under airborne foot, unsupported backboard. Story told: a long-haired girl leaps for a layup at the hoop while a spiky-haired boy jumps up too late to block her, and two girls on the bench watch worriedly, one with a clipboard.",
+ "blind_readback": "Four children in a gym: (1) a spiky-haired boy in a headband, wristbands and a star T-shirt jumping with both arms up, surprised; (2) a taller long-haired girl in a swoosh-logo T-shirt and striped shorts jumping and pushing a basketball up with one hand, calm, but facing away from the hoop; (3) a wavy-haired girl with a flower hairband in a sailor uniform, sitting on a bench with two pom-poms, looking worried; (4) a bob-haired girl in a pleated skirt standing and hiding her lower face behind a clipboard. One ball, one hoop with net and backboard, one bench, two pom-poms, one clipboard. No text. Main oddity: the shot goes away from the hoop and the ball looks slightly detached from her palm. Story told: a long-haired girl jumps to shoot the basketball while a spiky-haired boy leaps with his arms up to block her, and two girls at the side watch nervously.",
  "observed": {
   "people_total": 4,
   "named_counts": {
@@ -72,49 +72,51 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": false,
-    "note": "ROLE SWAP: Mina holds the ball in her raised right hand and goes for a layup/dunk at the rim (ball and hand at rim height); she is not blocking anyone and is not between Kota and the hoop as a defender. Face calm/focused is right; wave jersey right. She holds the ball, which the spec forbids (ball must be untouched between Kota's fingertips and her palm)."
+    "note": "She is between Kota and the hoop and turned toward Kota (correct defender position), but the code-drawn ball overlaps her raised palm at the wrist, so she reads as holding/pushing the ball up (the blind reader saw her as the SHOOTER). Spec wanted the palm just above the ball, not yet touched. No floor shadow under her. Lower (left) hand is a malformed knot. Wave emblem jersey, striped shorts, bare forehead and wrists: ok."
    },
    "KOTA": {
     "action_ok": false,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": false,
-    "note": "ROLE SWAP: Kota has no ball; he jumps with both open hands up as the defender trying to block her. Signature (spikes, sweatband, two wristbands, star shirt) correct. Open-mouthed surprise is acceptable."
+    "note": "Signature crest, sweatband, two wristbands and star T-shirt all present; mid-jump with both arms up and eyes wide. But the ball is far from his hands (about 250 px up-right of his right hand, at Mina's palm), so nothing shows a shot leaving his fingertips; with arms spread wide he reads as the DEFENDER blocking her. No floor shadow under him. His right hand (viewer left) is a malformed clump."
    },
    "NANA": {
     "action_ok": false,
     "emotion_ok": true,
     "outfit_ok": true,
-    "prop_ok": false,
-    "note": "The 'pom-poms' became two fluffy hair bobbles at the sides of her head; her hands rest empty in her lap, so the drooping pom-poms on her lap are missing. Hairband and wavy hair present; flower hairpin and freckles not visible. Worried face fine; school uniform fine."
+    "prop_ok": true,
+    "note": "Wavy hair, wide headband, flower hairpin, freckles, sailor uniform, two pom-poms on her lap on a bench: identity clear. But she sits at the lower RIGHT in the nearest foreground plane, not far away at the lower left; the pom-poms are solid black puffs held up on her lap, not drooping; worried face but upright body, head not bowed, looking at the viewer, not the game."
    },
    "YUMI": {
-    "action_ok": true,
+    "action_ok": false,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Bob, round glasses, clipboard held up, worried mouth; she looks down at the clipboard rather than peeking over it, close enough. School uniform."
+    "note": "Blunt bob with bangs, sailor-style blouse with neckerchief, pleated skirt, clipboard: reads as Yumi. Her signature round GLASSES are missing. She stands beside the bench (not seated), at the lower right in the foreground, holding the clipboard over her mouth with a small dark clip blob at the mouth; looks at the viewer, not the game."
    }
   },
   "props": {
    "basketball": 1,
    "hoop": 1,
    "bench": 1,
-   "pom-pom": 0,
+   "pom-pom": 2,
    "clipboard": 1
   },
   "hands": {
    "visible": 6,
    "wrong": 2,
-   "note": "Mina's outstretched left hand is mushy (long top digit, thin stroke fingers, separate hanging thumb blob; count unclear). Kota's raised hands: one appears mirrored with the thumb on the inner side for a palm-out hand (inspector, plausible on zoom). Mina's ball hand shows only palm/thumb edge, fingers not wrapping (weak contact). Nana's folded hands and Yumi's clipboard hands are partly hidden, not counted as wrong."
+   "note": "Kota viewer-left hand: thumb + one finger + blob, malformed. Mina lower (viewer-right) hand: tangled curled knot, uncountable. Kota viewer-right hand ok (5). Mina raised hand ok (thumb + 4). Yumi's two small fists on the clipboard ok. Nana's hands hidden under the pom-poms (not counted)."
   },
   "limb_errors": [
-   "Mina's outstretched left hand malformed, uncountable digits",
-   "Kota's raised hand on the viewer's right looks mirrored (thumb on the inner side, palm toward viewer)",
-   "Mina's ball hand has no readable fingers, ball rests on a blob palm"
+   "Mina's lower reaching hand (about x1170-1250, y980-1050): tangled knot, fingers uncountable",
+   "Kota's right hand (viewer left, about x200-290, y965-1060): finger-gun clump, not five readable digits",
+   "Ball overlaps Mina's palm/wrist instead of sitting just above the open palm; ball is nowhere near Kota's fingertips"
   ],
-  "text_marks": [],
-  "setting_ok": false,
+  "text_marks": [
+   "small rectangular plate with two square marks on the lower edge of the backboard frame (about x1010-1045, y430-445), label-like"
+  ],
+  "setting_ok": true,
   "story_match": false
  },
  "human_reality": [
@@ -122,83 +124,83 @@
    "id": "H1",
    "item": "proportions fit the age and sheets",
    "result": "fail",
-   "note": "Mina is drawn about 6.5 heads tall with long adult legs, a teen/adult body next to 3.2-3.5-head children; she is a 9-year-old in the story and must stay in the house child style (tallest child, not a teenager)."
+   "note": "Three body systems on one page: Mina about 5.3 heads, Kota about 4.5, Nana and Yumi about 3.4-3.5 chibi. The players are far off the house style of about 3.2-3.6 heads and do not match each other."
   },
   {
    "id": "H2",
-   "item": "relative heights match",
+   "item": "relative heights match life",
    "result": "fail",
-   "note": "Mina reads about twice Kota's size; spec wants Kota's head at her shoulder, not a child next to a near-adult."
+   "note": "Nana and Yumi sit/stand in the nearest plane (feet at the page bottom, y about 2040) yet are drawn about half the players' height; spec put them FAR away (small would then be right). Mina is correctly the tallest player."
   },
   {
    "id": "H3",
-   "item": "joints bend right, hands on correct sides",
-   "result": "fail",
-   "note": "Elbows and knees fine; Kota's one raised hand appears mirrored (thumb inward with palm out)."
+   "item": "joints bend the right way",
+   "result": "pass",
+   "note": "Elbows and knees fold naturally on all visible limbs."
   },
   {
    "id": "H4",
    "item": "contact is real",
    "result": "fail",
-   "note": "Ball balanced on a fingerless palm; Mina's solid black shadow is attached to her airborne rear foot instead of lying on the floor under her. Bench girls sit correctly."
+   "note": "Ball overlaps Mina's wrist rather than sitting in front of the open palm; not held by fingers and not clearly free either. Spec reality 'ball between Kota's fingertips and Mina's palm, not yet touched' is not met: the ball is far from Kota and touches Mina."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "Both players clearly mid-jump; bench girls seated."
+   "note": "Both players clearly airborne in jump poses; bench girls grounded. Spec's floor shadows are missing, but the jumps still read as jumps."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "fail",
-   "note": "Ball and rim sizes acceptable, but spec reality says nobody reaches the rim; Mina's hand and ball are at/above rim height, a dunk-level leap impossible for a 9-year-old."
+   "note": "Ball about one head wide (ok). Rim lower edge at about y370 while Mina's fingertips are at about y420: the rim is barely above her hand, and roughly 1.2x her height above the floor, too low for a real rim; spec reality 'rim well above Mina's palm' is not met."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "fail",
-   "note": "Hair trails correctly and net hangs; but Mina's shadow floats beside her foot in mid-air, and Kota's shadow is offset; a defender cannot block from behind/below the shooter as drawn (the blocker is the lower, smaller child)."
+   "note": "Hair trails correctly and the net hangs. But the shot geometry is wrong: the ball is nowhere on a line from Kota's hands, so no shot is in the air; it reads as Mina pushing the ball away from the hoop."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
-   "result": "pass",
-   "note": "Mina looks at the ball/hoop, Kota looks up at the play, Nana looks toward the play, Yumi at her clipboard."
+   "result": "fail",
+   "note": "Players look at the ball; Nana and Yumi look straight at the viewer instead of at the game."
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
-   "result": "pass",
-   "note": "Focused jumper, surprised shouting boy, worried bench girls with low posture."
+   "result": "fail",
+   "note": "Nana's worried face is not in her body (upright, shoulders not low, head not bowed); pom-poms do not droop."
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit place",
    "result": "pass",
-   "note": "Players in sports kit and sneakers, helpers in school uniform on the bench."
+   "note": "Players in team T-shirts, shorts and sneakers; helpers in school uniforms as the spec says; shoes on all feet."
   },
   {
    "id": "H11",
-   "item": "group looks real and varied",
+   "item": "group looks real",
    "result": "pass",
-   "note": "Four distinct hair silhouettes, one with glasses; no clones."
+   "note": "Four clearly different silhouettes: spiky crest, long loose hair, wavy hair with headband, blunt bob."
   },
   {
    "id": "H12",
    "item": "safe and gentle",
    "result": "pass",
-   "note": "Ordinary game moment, modest clothes."
+   "note": "Nothing dangerous or immodest."
   }
  ],
  "variety": {
-  "camera": "eye-level full shot (spec asked low angle); scene 16 was a wide back-row balcony view",
+  "camera": "full shot, near eye-level / slightly low (scene 16 was a wide shot from the back-row balcony)",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
   "survived": false,
-  "note": "The idea needs Mina's arm and an untouched ball as one tall line with the rim still higher than her hand, and Nana's pom-poms drooping like wilted flowers. Instead Mina carries the ball up to the rim (rim not higher than her hand) and the pom-poms turned into hair bobbles, so neither half of the idea is visible. No low camera angle and no gym wall/windows either."
+  "note": "Mina's arm and the ball do sit high in the middle above Kota's reach, but the rim is NOT clearly higher than her hand (barely above), and Nana's pom-poms are solid black puffs held up on her lap in the near foreground, not drooping 'like wilted flowers far below'."
  },
  "lineart": {
   "width_px": 2100,
@@ -213,40 +215,44 @@
   "line_pt": 2.11
  },
  "code_fixable": [
-  "two solid black floor shadows (under Kota, and the blob behind Mina's rear foot) -> lineart.py hollow"
+  "hollow the solid black pom-pom fills (lineart.py hollow)",
+  "erase the small label-like plate with two square marks on the backboard frame",
+  "erase the small dark clip blob over Yumi's mouth"
  ],
  "lesson": {
-  "learned": "Klein drew the familiar layup-versus-block picture with roles swapped because the prompt let 'one basketball' sit near Mina's raised open palm and gave Kota 'both arms up', which is exactly the blocker's pose, so the model gave the ball to the bigger, higher figure; and the word 'pom-poms' next to 'wavy hair and a hairband' was read as hair bobbles, while 'tall girl' plus a long-legged leap pushed Mina into teenage proportions.",
-  "apply": "For a block scene put the ball in the shooter's hands in the prompt words (\"Kota pushes the ball up from both hands\") and give Mina an empty open hand ('her hand is empty, flat palm facing the ball'), describe Kota's arms as a shooting motion not 'both arms up', write 'cheerleader pom-poms held in her hands in her lap' instead of bare 'pom-poms', and pin Mina to the sheet with 'a 9-year-old child, only a head taller than him, same chibi proportions', with the rim stated as 'far above both hands'; if the swap happens twice, switch to the composite route with separate figure layers.",
-  "detect": "The blind reader's story sentence said 'girl leaps for a layup... boy jumps too late to block', the opposite of the spec; check who physically holds the ball, whose palm is empty, where pom-poms are (hands vs head), and measure heads-tall of each child against the 3.2-3.6 house band.",
-  "when": "Any sports page with an attacker and a defender (block, steal, catch, pass), any prop word that is also a hair accessory (pom-pom, bow, band, ribbon), and any page where a 'tall' child stands next to small chibi children in a single-pass klein generation."
+  "learned": "In a composite, the code-drawn ball decides who reads as shooter and who as blocker: placing the ball overlapping Mina's palm and far from Kota's hands turned 'Mina blocks Kota's shot' into 'the girl shoots and the boy blocks', because a viewer assigns the ball to whichever hand touches it; and placing the two 'far away' helpers at the page bottom made their small chibi size read as a scale error instead of distance.",
+  "apply": "For a block page, compose the ball ON the line from the shooter's fingertips toward the rim with a visible gap (about half a ball) below the blocker's palm, let the shooter's hands still point at the ball, keep the rim's lower edge at least one head above the blocker's fingertips, and put far-away figures higher on the page (near the floor horizon, behind the players' feet) rather than at the page bottom; also hollow pom-poms in the layer prompt ('outline strands, white inside').",
+  "detect": "A blind reader who calls the defender the shooter (role swap), a measurement of the ball centre against both players' hand positions (distance to shooter's fingertips must be smaller than to a gap above the blocker's palm), and a foot-line check: figures whose feet sit lower on the page than the players' feet must not be drawn smaller than them.",
+  "when": "Every action page where an object passes between two characters (shot, block, pass, catch, handover) in the composite route, and every composite page with figures meant to be distant, since compose x/y/h alone set both depth cues and story roles."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "limb error: Mina's outstretched left hand malformed, uncountable digits",
-   "limb error: Kota's raised hand on the viewer's right looks mirrored (thumb on the inner side, palm toward viewer)",
-   "limb error: Mina's ball hand has no readable fingers, ball rests on a blob palm",
-   "MINA: wrong action (ROLE SWAP: Mina holds the ball in her raised right hand and goes for a layup/dunk at the rim (ball and hand at rim height); she is not blocking anyone and is not between Kota and the hoop as a defender. Face calm/focused is right; wave jersey right. She holds the ball, which the spec forbids (ball must be untouched between Kota's fingertips and her palm).)",
-   "MINA: wrong prop (ROLE SWAP: Mina holds the ball in her raised right hand and goes for a layup/dunk at the rim (ball and hand at rim height); she is not blocking anyone and is not between Kota and the hoop as a defender. Face calm/focused is right; wave jersey right. She holds the ball, which the spec forbids (ball must be untouched between Kota's fingertips and her palm).)",
-   "KOTA: wrong action (ROLE SWAP: Kota has no ball; he jumps with both open hands up as the defender trying to block her. Signature (spikes, sweatband, two wristbands, star shirt) correct. Open-mouthed surprise is acceptable.)",
-   "KOTA: wrong prop (ROLE SWAP: Kota has no ball; he jumps with both open hands up as the defender trying to block her. Signature (spikes, sweatband, two wristbands, star shirt) correct. Open-mouthed surprise is acceptable.)",
-   "NANA: wrong action (The 'pom-poms' became two fluffy hair bobbles at the sides of her head; her hands rest empty in her lap, so the drooping pom-poms on her lap are missing. Hairband and wavy hair present; flower hairpin and freckles not visible. Worried face fine; school uniform fine.)",
-   "NANA: wrong prop (The 'pom-poms' became two fluffy hair bobbles at the sides of her head; her hands rest empty in her lap, so the drooping pom-poms on her lap are missing. Hairband and wavy hair present; flower hairpin and freckles not visible. Worried face fine; school uniform fine.)",
-   "pom-pom: 0 drawn, spec says 2",
-   "2 hand(s) with a wrong finger count (Mina's outstretched left hand is mushy (long top digit, thin stroke fingers, separate hanging thumb blob; count unclear). Kota's raised hands: one appears mirrored with the thumb on the inner side for a palm-out hand (inspector, plausible on zoom). Mina's ball hand shows only palm/thumb edge, fingers not wrapping (weak contact). Nana's folded hands and Yumi's clipboard hands are partly hidden, not counted as wrong.)",
-   "wrong setting",
+   "limb error: Mina's lower reaching hand (about x1170-1250, y980-1050): tangled knot, fingers uncountable",
+   "limb error: Kota's right hand (viewer left, about x200-290, y965-1060): finger-gun clump, not five readable digits",
+   "limb error: Ball overlaps Mina's palm/wrist instead of sitting just above the open palm; ball is nowhere near Kota's fingertips",
+   "text or logo-like mark: small rectangular plate with two square marks on the lower edge of the backboard frame (about x1010-1045, y430-445), label-like",
+   "MINA: wrong action (She is between Kota and the hoop and turned toward Kota (correct defender position), but the code-drawn ball overlaps her raised palm at the wrist, so she reads as holding/pushing the ball up (the blind reader saw her as the SHOOTER). Spec wanted the palm just above the ball, not yet touched. No floor shadow under her. Lower (left) hand is a malformed knot. Wave emblem jersey, striped shorts, bare forehead and wrists: ok.)",
+   "MINA: wrong prop (She is between Kota and the hoop and turned toward Kota (correct defender position), but the code-drawn ball overlaps her raised palm at the wrist, so she reads as holding/pushing the ball up (the blind reader saw her as the SHOOTER). Spec wanted the palm just above the ball, not yet touched. No floor shadow under her. Lower (left) hand is a malformed knot. Wave emblem jersey, striped shorts, bare forehead and wrists: ok.)",
+   "KOTA: wrong action (Signature crest, sweatband, two wristbands and star T-shirt all present; mid-jump with both arms up and eyes wide. But the ball is far from his hands (about 250 px up-right of his right hand, at Mina's palm), so nothing shows a shot leaving his fingertips; with arms spread wide he reads as the DEFENDER blocking her. No floor shadow under him. His right hand (viewer left) is a malformed clump.)",
+   "KOTA: wrong prop (Signature crest, sweatband, two wristbands and star T-shirt all present; mid-jump with both arms up and eyes wide. But the ball is far from his hands (about 250 px up-right of his right hand, at Mina's palm), so nothing shows a shot leaving his fingertips; with arms spread wide he reads as the DEFENDER blocking her. No floor shadow under him. His right hand (viewer left) is a malformed clump.)",
+   "NANA: wrong action (Wavy hair, wide headband, flower hairpin, freckles, sailor uniform, two pom-poms on her lap on a bench: identity clear. But she sits at the lower RIGHT in the nearest foreground plane, not far away at the lower left; the pom-poms are solid black puffs held up on her lap, not drooping; worried face but upright body, head not bowed, looking at the viewer, not the game.)",
+   "YUMI: wrong action (Blunt bob with bangs, sailor-style blouse with neckerchief, pleated skirt, clipboard: reads as Yumi. Her signature round GLASSES are missing. She stands beside the bench (not seated), at the lower right in the foreground, holding the clipboard over her mouth with a small dark clip blob at the mouth; looks at the viewer, not the game.)",
+   "2 hand(s) with a wrong finger count (Kota viewer-left hand: thumb + one finger + blob, malformed. Mina lower (viewer-right) hand: tangled curled knot, uncountable. Kota viewer-right hand ok (5). Mina raised hand ok (thumb + 4). Yumi's two small fists on the clipboard ok. Nana's hands hidden under the pom-poms (not counted).)",
    "the picture does not tell the scene's story (law 6)",
-   "real-life check H1 failed: Mina is drawn about 6.5 heads tall with long adult legs, a teen/adult body next to 3.2-3.5-head children; she is a 9-year-old in the story and must stay in the house child style (tallest child, not a teenager).",
-   "real-life check H2 failed: Mina reads about twice Kota's size; spec wants Kota's head at her shoulder, not a child next to a near-adult.",
-   "real-life check H3 failed: Elbows and knees fine; Kota's one raised hand appears mirrored (thumb inward with palm out).",
-   "real-life check H4 failed: Ball balanced on a fingerless palm; Mina's solid black shadow is attached to her airborne rear foot instead of lying on the floor under her. Bench girls sit correctly.",
-   "real-life check H6 failed: Ball and rim sizes acceptable, but spec reality says nobody reaches the rim; Mina's hand and ball are at/above rim height, a dunk-level leap impossible for a 9-year-old.",
-   "real-life check H7 failed: Hair trails correctly and net hangs; but Mina's shadow floats beside her foot in mid-air, and Kota's shadow is offset; a defender cannot block from behind/below the shooter as drawn (the blocker is the lower, smaller child).",
+   "real-life check H1 failed: Three body systems on one page: Mina about 5.3 heads, Kota about 4.5, Nana and Yumi about 3.4-3.5 chibi. The players are far off the house style of about 3.2-3.6 heads and do not match each other.",
+   "real-life check H2 failed: Nana and Yumi sit/stand in the nearest plane (feet at the page bottom, y about 2040) yet are drawn about half the players' height; spec put them FAR away (small would then be right). Mina is correctly the tallest player.",
+   "real-life check H4 failed: Ball overlaps Mina's wrist rather than sitting in front of the open palm; not held by fingers and not clearly free either. Spec reality 'ball between Kota's fingertips and Mina's palm, not yet touched' is not met: the ball is far from Kota and touches Mina.",
+   "real-life check H6 failed: Ball about one head wide (ok). Rim lower edge at about y370 while Mina's fingertips are at about y420: the rim is barely above her hand, and roughly 1.2x her height above the floor, too low for a real rim; spec reality 'rim well above Mina's palm' is not met.",
+   "real-life check H7 failed: Hair trails correctly and the net hangs. But the shot geometry is wrong: the ball is nowhere on a line from Kota's hands, so no shot is in the air; it reads as Mina pushing the ball away from the hoop.",
+   "real-life check H8 failed: Players look at the ball; Nana and Yumi look straight at the viewer instead of at the game.",
+   "real-life check H9 failed: Nana's worried face is not in her body (upright, shoulders not low, head not bowed); pom-poms do not droop.",
    "the page's idea line is not visible (law 7)"
   ],
   "fix": [
-   "fix in code: two solid black floor shadows (under Kota, and the blob behind Mina's rear foot) -> lineart.py hollow"
+   "fix in code: hollow the solid black pom-pom fills (lineart.py hollow)",
+   "fix in code: erase the small label-like plate with two square marks on the backboard frame",
+   "fix in code: erase the small dark clip blob over Yumi's mouth"
   ],
   "incomplete": [],
   "warnings": []
