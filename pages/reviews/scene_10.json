@@ -1,0 +1,188 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/pages/raw/scene_10.png",
+ "scene": 10,
+ "model": "Gemini 3.1 Flash Image (Figma), text only",
+ "expected": {
+  "story_sentence": "\"Sho, you were the last one here! Did you do this?\" Daichi says. \"It wasn't me!\" Sho cries. Tall upset Daichi points at the messy banner while small Sho clenches his fists with teary eyes and an upset frown (a face-off, not violent).",
+  "named": {
+   "DAICHI": {
+    "signature": "tallest and broadest kid, short thick crew-cut with three chunky rounded tufts over the forehead (story.json; the newer refs/DAICHI.png sheet has spiky hair), bandage on one knee, untucked white short-sleeved shirt, striped necktie, shorts, sneakers",
+    "action": "stands on the left and points at the messy banner",
+    "emotion": "upset, accusing",
+    "outfit": "school uniform: untucked short-sleeved shirt, striped tie, shorts, sneakers",
+    "props": []
+   },
+   "SHO": {
+    "signature": "smallest kid, messy hair with one tall spiky tuft, gap-tooth, cardigan tied around waist, one untied shoelace",
+    "action": "stands on the right and clenches his fists",
+    "emotion": "teary eyes, upset frown, denying",
+    "outfit": "white shirt, striped tie, shorts, cardigan tied around waist, one untied shoelace",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 2,
+   "max": 2
+  },
+  "props": {
+   "banner": 1
+  },
+  "setting": "classroom, simplified, with radiating manga lines; dramatic diagonal camera angle",
+  "idea": ""
+ },
+ "blind_readback": "Two boys only, in a classroom. Left: big stocky boy with puffy short hair, school shirt and striped tie, rolled sleeve, shorts, plaster on shin; angrily shouting and pointing up-right with his right hand, other hand a fist. Right: smaller spiky-haired boy (tall hair spike), same uniform style, sweater tied around waist, both shoelaces untied; fists up, crying-angry face with a missing front tooth. Background: chair, desks, window, ceiling light, torn hanging cloth, strong speed lines and black wedge shout marks. No text. Not copies of each other. Story: in a classroom, a big angry schoolboy points and shouts at a smaller boy, who shouts back with tears in his eyes and his fists raised.",
+ "observed": {
+  "people_total": 2,
+  "named_counts": {
+   "DAICHI": 1,
+   "SHO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "DAICHI": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Big boy on the left, knee plaster, V-cut untucked shirt hem matching the sheet, striped tie, shorts. He points up-right toward the hanging cloth, which is the only banner-like object, so the point roughly hits the banner (the readers took it as pointing over Sho's head because they did not know a banner was asked for). Hair is the OLD rounded-tuft design from story.json, not the spiky hair on the newer refs/DAICHI.png sheet: identity drift against the current sheet. Sleeves do not match (left a rolled long cuff at the elbow, right a short sleeve). Emotion reads angry more than upset, but accusing is clear."
+   },
+   "SHO": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Tall spiky tuft, gap tooth, tears, upset frown, both fists clenched at chest height, sweater tied around waist. BOTH shoelaces are untied (sheet says one). His eyes look out at the viewer rather than at Daichi."
+   }
+  },
+  "props": {
+   "banner": 1
+  },
+  "hands": {
+   "visible": 4,
+   "wrong": 0,
+   "note": "Daichi's hanging fist and pointing hand (index out, curled fingers, small thumb shape at the base at zoom); Sho's two fists read cleanly. No extra or missing digits seen."
+  },
+  "limb_errors": [
+   "Daichi: the right (pointing) arm is far too short, roughly 150-170 px from shoulder to fingertip against about 350-450 px for the hanging left arm, and the shoulder joins high near chin level; the arm reaches sideways so foreshortening does not explain it (confirmed at zoom)."
+  ],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and approved sheets",
+   "result": "pass",
+   "note": "Daichi about 3.5 heads, Sho about 3.1-3.2 heads, inside or at the house range."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "pass",
+   "note": "Daichi clearly taller and broader than Sho, as the sheets say (tallest vs smallest kid)."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend correctly, arm lengths",
+   "result": "fail",
+   "note": "Daichi's pointing arm is about 40% of the length of his hanging arm with a high shoulder joint; a stubby arm a child will notice."
+  },
+  {
+   "id": "H4",
+   "item": "contact real",
+   "result": "pass",
+   "note": "All four feet on the floor, fists closed, nothing held."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Both stand with weight between their feet."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Desk and chair behind are child-sized for their distance."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "Hanging cloth, tied sweater, loose laces and ties all hang down."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "Sho, the one being accused, looks out at the viewer instead of at Daichi; the confrontation is not between their eyes. Daichi looks toward Sho while pointing at the banner, which is fine."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "pass",
+   "note": "Daichi angry face and pointing arm; Sho tears, gritted teeth, raised fists."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "pass",
+   "note": "School uniforms in a classroom, shoes on."
+  },
+  {
+   "id": "H11",
+   "item": "group looks real",
+   "result": "pass",
+   "note": "Two clearly different boys in build, hair and face."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle for children",
+   "result": "pass",
+   "note": "An argument with clenched fists as the story asks; no hitting. Borderline but resolved by the story."
+  }
+ ],
+ "variety": {
+  "camera": "eye-level, medium-full two-shot, slight diagonal (scene 9 was a group of six in a doorway seen from inside the room)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": true,
+  "note": "No v2 spec, so no idea line (old page). Manga speed lines and shout wedges give the face-off drama the description asked for."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.152,
+  "solid_black_in2": 0.05,
+  "grey": 0.0,
+  "regions": 107,
+  "tiny_regions": 63,
+  "line_px": 11.2,
+  "line_pt": 2.69
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "Gemini drew Daichi's pointing arm stubby with a high shoulder because the arm was drawn across and behind his own head toward a target placed high in the background, and it left Sho staring at the reader because nothing in the prompt told the accused child where to look.",
+  "apply": "In face-off pages put the pointed-at object at the same height as the pointer's shoulder and between the two children, write 'his pointing arm is fully extended and as long as his other arm, shoulder at normal height', and give every face-visible child an explicit gaze target ('Sho looks up at Daichi's face').",
+  "detect": "Measure shoulder-to-fingertip of a reaching arm against the hanging arm in a zoom crop (a ratio below about 0.7 without clear foreshortening is a fail), and check each child's pupils point at the person or thing the moment is about, not straight at the viewer.",
+  "when": "Any accusation, pointing, reaching or confrontation page with two named children, and any page where an arm crosses the body or head toward a background target; also re-check identity against the newest character sheet (Daichi's hair changed) before generating Book 1 pages."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "limb error: Daichi: the right (pointing) arm is far too short, roughly 150-170 px from shoulder to fingertip against about 350-450 px for the hanging left arm, and the shoulder joins high near chin level; the arm reaches sideways so foreshortening does not explain it (confirmed at zoom).",
+   "real-life check H3 failed: Daichi's pointing arm is about 40% of the length of his hanging arm with a high shoulder joint; a stubby arm a child will notice.",
+   "real-life check H8 failed: Sho, the one being accused, looks out at the viewer instead of at Daichi; the confrontation is not between their eyes. Daichi looks toward Sho while pointing at the banner, which is fine."
+  ],
+  "fix": [],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

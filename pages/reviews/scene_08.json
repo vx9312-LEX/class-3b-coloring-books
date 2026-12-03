@@ -1,0 +1,192 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/pages/raw/scene_08.png",
+ "scene": 8,
+ "model": "Gemini 3.1 Flash Image (Figma), text only",
+ "expected": {
+  "story_sentence": "After school Kenta and Daichi stand proudly by a finished paper sun banner lying on a table by the open window, next to a box of paper flowers; Daichi gives a thumbs-up and Kenta has his hands on his hips.",
+  "named": {
+   "KENTA": {
+    "signature": "spiky hair swept up in five big points, two pointed bangs, thick determined eyebrows, ONE small square bandage on one cheek, pencil tucked behind his right ear",
+    "action": "stands proudly with his hands on his hips",
+    "emotion": "proud, determined",
+    "outfit": "white short-sleeved collared shirt, loose striped necktie, shorts, knee socks, sneakers",
+    "props": [
+     "pencil behind ear"
+    ]
+   },
+   "DAICHI": {
+    "signature": "tallest and broadest kid, short thick hair with chunky tufts over the forehead, small friendly eyes, wide grin, bandage on one knee",
+    "action": "gives a thumbs-up",
+    "emotion": "proud, happy",
+    "outfit": "untucked white short-sleeved shirt, striped necktie, shorts, sneakers",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 2,
+   "max": 2
+  },
+  "props": {
+   "paper_banner_with_sun": 1,
+   "box_of_paper_flowers": 1,
+   "table": 1,
+   "open_window": 1
+  },
+  "setting": "classroom after school by an open window; outside rooftops, trees and a setting sun with simple rays; eye-level shot",
+  "idea": ""
+ },
+ "blind_readback": "Two boys in matching school uniforms with striped ties stand in a classroom in front of a wide open window showing a sunny town. The spiky-haired boy on the left has a pencil behind his ear, cheek bandages and fists on his hips with a confident smirk. The stocky, short-haired boy on the right stands behind a wooden table, grinning and giving a thumbs-up, with a bandage on his knee. On the table lies a banner with a smiling sun drawing and an open cardboard box full of flowers.",
+ "observed": {
+  "people_total": 2,
+  "named_counts": {
+   "KENTA": 1,
+   "DAICHI": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KENTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "Hands on hips, confident smirk, pencil behind his right ear, uniform correct. But his signature look drifted: he has a bandage on BOTH cheeks (verified in a zoom crop), while the approved design has exactly one cheek bandage. A child colouring the book page by page would see a different Kenta."
+   },
+   "DAICHI": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Clear thumbs-up, big grin, knee bandage, broad build, visibly taller than Kenta (head top well above Kenta's skull line; only Kenta's spikes reach the same height). Hair is a rounded, soft-locked cap rather than the sheet's short messy spiky crop; still recognisable by build, knee bandage and grin, so counted as Daichi. Shirt is tucked with a belt rather than untucked (minor)."
+   }
+  },
+  "props": {
+   "paper_banner_with_sun": 1,
+   "box_of_paper_flowers": 1,
+   "table": 1,
+   "open_window": 1
+  },
+  "hands": {
+   "visible": 4,
+   "wrong": 0,
+   "note": "Kenta: two simple fists on the hips (mitten-simple, readable). Daichi: thumbs-up hand correct (thumb + 4 curled fingers); the other hand is a small fist on his hip, mostly hidden. No wrong digit counts on clearly drawn hands."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and sheets",
+   "result": "pass",
+   "note": "Both about 3.3-3.6 heads, matching the house style band and the approved sheets."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "pass",
+   "note": "Daichi is the taller and much broader boy, as the sheets say; Kenta's hair spikes only bring his outline up to Daichi's head height."
+  },
+  {
+   "id": "H3",
+   "item": "joints and hand sides",
+   "result": "pass",
+   "note": "Hands-on-hips elbows point outward naturally; thumbs-up arm bends correctly."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "pass",
+   "note": "Settled the reader disagreement by zooming: the table is a narrow work table standing in front of Daichi; his shoes sit higher on the page than the bottom of the near table leg, so he is behind the front edge and his shins show through the open space under the top. No back legs are drawn, a simplification, but nothing passes through his body. All four feet meet the floor; fists rest on hips."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Both stand square with weight between the feet."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Table at hip height, flower box about one head wide, banner sized for a class project."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "Ties hang down; the paper banner droops over the table edge."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Both look out at the reader in a posed 'we did it' moment, which fits the proud finished-work beat."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "pass",
+   "note": "Kenta: smirk + hands on hips; Daichi: wide grin + thumbs-up, open chest."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "pass",
+   "note": "School uniforms in a classroom, shoes on."
+  },
+  {
+   "id": "H11",
+   "item": "group looks real and varied",
+   "result": "pass",
+   "note": "Slim spiky-haired boy vs broad round-haired boy; clearly different silhouettes."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Nothing unsafe; bandages are ordinary kid details."
+  }
+ ],
+ "variety": {
+  "camera": "eye-level, medium-full shot of two standing boys (previous page 7: high angle looking down on five kids around lunch desks)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": true,
+  "note": "No idea line existed for this old story.json page. The page does have a nice echo: the smiling sun on the banner mirrors the real sun in the window, and the flower box gives a fun area to colour."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.137,
+  "solid_black_in2": 0.18,
+  "grey": 0.0,
+  "regions": 99,
+  "tiny_regions": 57,
+  "line_px": 8.8,
+  "line_pt": 2.11
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "Gemini draws a reliable two-character proud pose with clear props when the prompt names one action per child (thumbs-up, hands on hips), but it duplicates a single-side facial signature: 'a small square bandage on his left cheek' came out as a bandage on both cheeks because the model mirrors symmetric face details on a front-facing head.",
+  "apply": "For Kenta write the bandage as an exclusive count ('exactly ONE bandage, only on the cheek on the picture's left side; the other cheek is bare') and give Daichi's hair from the current sheet in shape words ('short messy spiky crop'), not 'tufts', so both signatures come out right on the first try.",
+  "detect": "Zoom on every hero face at about 3x and count each signature mark (bandages, clips, pencils) per side against the sheet; the blind reader's phrase 'bandages on his cheeks (one on each cheek)' was the signal here.",
+  "when": "Every page where Kenta's face is front-facing or three-quarter, and any character whose signature is a one-sided mark (cheek bandage, hair clip, knee bandage), especially with Gemini text-only generation without a reference image."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "KENTA: wrong outfit (Hands on hips, confident smirk, pencil behind his right ear, uniform correct. But his signature look drifted: he has a bandage on BOTH cheeks (verified in a zoom crop), while the approved design has exactly one cheek bandage. A child colouring the book page by page would see a different Kenta.)"
+  ],
+  "fix": [],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

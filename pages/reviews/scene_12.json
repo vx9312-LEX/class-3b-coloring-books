@@ -1,0 +1,207 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/pages/raw/scene_12.png",
+ "scene": 12,
+ "model": "Gemini 3.1 Flash Image (Figma), text only",
+ "expected": {
+  "story_sentence": "At recess the two teams play far apart; when the ball rolls into the middle nobody goes to get it, and Kenta and Aiko watch sadly from the front corner behind the lone ball.",
+  "named": {
+   "KENTA": {
+    "signature": "short spiky hair swept up and back in five large sharp points, two pointed bangs, small square bandage on his left cheek, pencil behind his right ear",
+    "action": "watches from the front corner, behind the lone ball",
+    "emotion": "sad",
+    "outfit": "white short-sleeved collared shirt, diagonal-striped necktie, shorts, knee socks, sneakers",
+    "props": []
+   },
+   "AIKO": {
+    "signature": "long straight hair in one high ponytail with a big ribbon bow, three-point bangs, olive-leaf hair clip on the left side",
+    "action": "watches from the front corner beside Kenta, behind the lone ball",
+    "emotion": "sad",
+    "outfit": "sailor-collar blouse with neckerchief bow, pleated skirt, knee socks, strap shoes",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 2,
+   "max": null
+  },
+  "props": {
+   "soccer ball": 1
+  },
+  "setting": "wide high-angle schoolyard, one group of kids far left, one far right, lots of empty space between, simple trees and fence",
+  "idea": ""
+ },
+ "blind_readback": "12 real people (people_total field mistakenly 13; last people entry is a placeholder). Foreground: angry boy (spiky hair, pencil behind ear, 2 plasters, shirt+tie+shorts, fists) and sad girl (long ponytail with bow, leaf clip, sailor uniform, open hands) with a soccer ball floating between them. Background: 5 boys playing/cheering on the left (one with back turned), 4 sailor-uniform girls and 1 back-turned boy in trousers on the right, a second small ball in mid-air. School yard with fence and trees. No text.",
+ "observed": {
+  "people_total": 12,
+  "named_counts": {
+   "KENTA": 1,
+   "AIKO": 1
+  },
+  "lookalike_pairs": [
+   "Left background boys: four face-visible boys share the same build, short spiky hair, shirt+shorts and near-identical grinning faces (copies)",
+   "Left background back-view boy has spiky hair, white shirt and shorts like Kenta (reads as a small second Kenta from behind)"
+  ],
+  "signature_misuse": [],
+  "roles": {
+   "KENTA": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Stands large in the foreground next to the ball but stares at the viewer, not watching the teams or the ball. Face is an angry scowl with fists, not sad. Off-model: hair is one huge flame spike instead of five swept points, and he has TWO plasters (lower cheek and temple) instead of one small square bandage. Pencil behind right ear correct."
+   },
+   "AIKO": {
+    "action_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Sad worried face reads; on-model (high ponytail with bow, leaf clip on her left, sailor uniform). Looks at the viewer, not at the ball or the teams, so watching is not shown."
+   }
+  },
+  "props": {
+   "soccer ball": 2
+  },
+  "hands": {
+   "visible": 4,
+   "wrong": 1,
+   "note": "Front pair only (background hands are tiny blobs, not counted). Kenta's two fists read as fists; his left fist at the hip is small but readable at zoom (inspector's 'claw' not confirmed). Aiko's right hand is a mitten at the hip (acceptable); her left hand hangs at skirt-hem level, oversized with splayed loose fingers - counted as wrong."
+  },
+  "limb_errors": [
+   "Kenta: left hand ends at the hip line while right hand reaches mid-thigh with no bend to explain it (unequal arm lengths)",
+   "Aiko: left arm hangs to the skirt hem while right arm ends at the hip (unequal arm lengths, left too long)",
+   "Aiko: left hand oversized and limp with splayed fingers"
+  ],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and approved sheets",
+   "result": "pass",
+   "note": "Front pair about 3.4 heads, background kids about 3.5-4; within house style."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "pass",
+   "note": "Kenta and Aiko the same height as the sheets say; background kids scaled for distance."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend correctly, arm lengths, hand sides",
+   "result": "fail",
+   "note": "Both main children have clearly unequal arm lengths (Kenta left short, Aiko left reaching the hem)."
+  },
+  {
+   "id": "H4",
+   "item": "contact real",
+   "result": "pass",
+   "note": "All feet on the ground; nothing held."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Front pair stand square; background kids clearly running/jumping."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Front ball slightly under a head wide; acceptable for the style."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "fail",
+   "note": "The front ball hangs in the air at thigh height with no shadow or bounce cue while nobody moves; a second ball hovers high in the empty middle. The story wants one ball sitting still on the ground."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "Kenta and Aiko both look at the viewer, not at the lone ball or the split teams, so the watching moment is lost."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "fail",
+   "note": "Kenta reads angry (scowl, fists), not sad; Aiko's face is sad but her body is neutral."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "pass",
+   "note": "Uniforms at recess in a fenced schoolyard, shoes on. One back-view boy in long trousers is a minor oddity."
+  },
+  {
+   "id": "H11",
+   "item": "group looks like a real group",
+   "result": "fail",
+   "note": "Left group of boys are near-copies (same build, hair, faces); no glasses or build differences anywhere."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Nothing unsafe."
+  }
+ ],
+ "variety": {
+  "camera": "high angle, wide shot with large foreground pair (scene 11: front eye-level wide classroom)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": false
+ },
+ "creativity": {
+  "survived": true,
+  "note": "Old page without an idea line; the two-groups-far-apart layout with radiating lines is a good page design, but the empty middle gap is shrunk by the oversized foreground pair."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.122,
+  "solid_black_in2": 0.05,
+  "grey": 0.0,
+  "regions": 66,
+  "tiny_regions": 621,
+  "line_px": 8.0,
+  "line_pt": 1.92
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "Putting Kenta and Aiko 'in the front corner' let the model blow them up into a large centred foreground pair with a second ball between them, so the lone ball in the empty middle - the whole point of the page - was split into two balls and the pair stared at the viewer instead of watching.",
+  "apply": "For 'lonely object in the middle' pages, write the pair as small back-view or three-quarter-back figures in one lower corner, looking toward a single ball that rests on the ground with a drawn shadow in the exact centre, and state 'exactly one ball in the whole picture'; give the emotion as body facts (heads lowered, shoulders dropped) rather than the word 'sad', which drifted to angry for Kenta.",
+  "detect": "Count balls in the blind read-back and check where the main pair's eyes point: a ball count above one, a floating ball without shadow, or both faces looking straight out of the page means the watching story failed; compare hanging hand heights left vs right to catch unequal arms.",
+  "when": "Any wide establishing shot where the story is carried by an empty space or a single object and the named heroes are observers, especially with Gemini text-only, which tends to centre and enlarge named characters and duplicate the key prop."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "look-alike people: Left background boys: four face-visible boys share the same build, short spiky hair, shirt+shorts and near-identical grinning faces (copies)",
+   "look-alike people: Left background back-view boy has spiky hair, white shirt and shorts like Kenta (reads as a small second Kenta from behind)",
+   "limb error: Kenta: left hand ends at the hip line while right hand reaches mid-thigh with no bend to explain it (unequal arm lengths)",
+   "limb error: Aiko: left arm hangs to the skirt hem while right arm ends at the hip (unequal arm lengths, left too long)",
+   "limb error: Aiko: left hand oversized and limp with splayed fingers",
+   "KENTA: wrong action (Stands large in the foreground next to the ball but stares at the viewer, not watching the teams or the ball. Face is an angry scowl with fists, not sad. Off-model: hair is one huge flame spike instead of five swept points, and he has TWO plasters (lower cheek and temple) instead of one small square bandage. Pencil behind right ear correct.)",
+   "KENTA: wrong emotion (Stands large in the foreground next to the ball but stares at the viewer, not watching the teams or the ball. Face is an angry scowl with fists, not sad. Off-model: hair is one huge flame spike instead of five swept points, and he has TWO plasters (lower cheek and temple) instead of one small square bandage. Pencil behind right ear correct.)",
+   "AIKO: wrong action (Sad worried face reads; on-model (high ponytail with bow, leaf clip on her left, sailor uniform). Looks at the viewer, not at the ball or the teams, so watching is not shown.)",
+   "soccer ball: 2 drawn, spec says 1",
+   "1 hand(s) with a wrong finger count (Front pair only (background hands are tiny blobs, not counted). Kenta's two fists read as fists; his left fist at the hip is small but readable at zoom (inspector's 'claw' not confirmed). Aiko's right hand is a mitten at the hip (acceptable); her left hand hangs at skirt-hem level, oversized with splayed loose fingers - counted as wrong.)",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H3 failed: Both main children have clearly unequal arm lengths (Kenta left short, Aiko left reaching the hem).",
+   "real-life check H7 failed: The front ball hangs in the air at thigh height with no shadow or bounce cue while nobody moves; a second ball hovers high in the empty middle. The story wants one ball sitting still on the ground.",
+   "real-life check H8 failed: Kenta and Aiko both look at the viewer, not at the lone ball or the split teams, so the watching moment is lost.",
+   "real-life check H9 failed: Kenta reads angry (scowl, fists), not sad; Aiko's face is sad but her body is neutral.",
+   "real-life check H11 failed: Left group of boys are near-copies (same build, hair, faces); no glasses or build differences anywhere.",
+   "two people share a silhouette (law 4)"
+  ],
+  "fix": [],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

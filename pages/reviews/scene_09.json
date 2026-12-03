@@ -1,0 +1,275 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/pages/raw/scene_09.png",
+ "scene": 9,
+ "model": "Gemini 3.1 Flash Image (Figma), text only",
+ "expected": {
+  "story_sentence": "The next morning the six friends stand in the classroom doorway frozen in shock (wide eyes, open mouths) because their sun banner is splashed with paint and the paper flowers are scattered everywhere.",
+  "named": {
+   "KENTA": {
+    "signature": "five big sharp spikes, square bandage on left cheek, pencil behind right ear",
+    "action": "stands frozen in the doorway",
+    "emotion": "shocked: wide eyes, open mouth",
+    "outfit": "white short-sleeved shirt, loose striped tie, shorts, knee socks, sneakers",
+    "props": []
+   },
+   "AIKO": {
+    "signature": "high ponytail with big ribbon bow, three-point bangs, olive-leaf clip",
+    "action": "stands frozen in the doorway",
+    "emotion": "shocked: wide eyes, open mouth",
+    "outfit": "sailor blouse with neckerchief, pleated skirt, knee socks, strap shoes",
+    "props": []
+   },
+   "DAICHI": {
+    "signature": "tallest and broadest, crew cut with three chunky forward tufts, bandage on one knee",
+    "action": "stands frozen in the doorway",
+    "emotion": "shocked: wide eyes, open mouth",
+    "outfit": "untucked white short-sleeved shirt, striped tie, shorts, sneakers",
+    "props": []
+   },
+   "YUMI": {
+    "signature": "chin-length blunt bob, big round glasses",
+    "action": "stands frozen in the doorway",
+    "emotion": "shocked: wide eyes, open mouth",
+    "outfit": "sailor blouse with neckerchief, pleated skirt, knee socks",
+    "props": []
+   },
+   "SHO": {
+    "signature": "smallest, one tall spiky tuft, gap-tooth grin, cardigan tied at waist, one untied shoelace",
+    "action": "stands frozen in the doorway",
+    "emotion": "shocked: wide eyes, open mouth",
+    "outfit": "white shirt, striped tie, shorts, cardigan at waist",
+    "props": []
+   },
+   "NANA": {
+    "signature": "wavy shoulder-length hair, wide headband, flower hairpin, freckles",
+    "action": "stands frozen in the doorway",
+    "emotion": "shocked: wide eyes, open mouth",
+    "outfit": "sailor blouse with neckerchief, pleated skirt",
+    "props": []
+   }
+  },
+  "people_total": {
+   "min": 6,
+   "max": 6
+  },
+  "props": {
+   "banner": 1,
+   "paint splash": 1,
+   "table": 1
+  },
+  "setting": "classroom seen from inside, kids in the doorway, manga shock lines behind them; banner on the table in the foreground with a blob paint splash, paper flowers scattered on floor and table",
+  "idea": ""
+ },
+ "blind_readback": "6 people: spiky grinning boy (left), tall smiling older boy behind, glasses bob girl, angry spiky boy with pencil clip and cheek plasters (center), ponytail girl with bow, wavy-hair girl with headband and freckles. School uniforms, indoor room with windows and door, burst background, taped paper with splash outline on floor, 7 scattered flowers. No text. Unclear leg ownership on the left, hidden arms on the tall boy, hands merged in the middle.",
+ "observed": {
+  "people_total": 6,
+  "named_counts": {
+   "KENTA": 1,
+   "AIKO": 1,
+   "DAICHI": 1,
+   "YUMI": 1,
+   "SHO": 1,
+   "NANA": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [
+   "Daichi's knee bandage is copied onto Sho: Sho has a plaster on his shin (about x=200,y=880) while Daichi also has one on his knee (about x=225,y=810)"
+  ],
+  "roles": {
+   "KENTA": {
+    "action_ok": true,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Identity right (spikes, cheek bandage, pencil now clipped in hair instead of behind the ear). Face is an angry frown with clenched fists, not frozen shock."
+   },
+   "AIKO": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Bow, ponytail, leaf clip all right; small surprised 'o' mouth reads as shock, a bit mild."
+   },
+   "DAICHI": {
+    "action_ok": false,
+    "emotion_ok": false,
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "Has the new chunky-tuft hair and is tallest, but has NO ARMS at all; wears a vest-like sleeveless torso; big happy grin instead of shock; looks like an adult."
+   },
+   "YUMI": {
+    "action_ok": true,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Glasses and bob right; small blushing smile, hands clasped: shy/happy, not shocked."
+   },
+   "SHO": {
+    "action_ok": true,
+    "emotion_ok": false,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Tuft, fang grin, tied cardigan, untied lace all right; but he grins excitedly instead of gasping in shock; carries Daichi's bandage on his shin."
+   },
+   "NANA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Headband, flower pin, freckles right; round shocked mouth and splayed hands read as shock."
+   }
+  },
+  "props": {
+   "banner": 1,
+   "paint splash": 1,
+   "table": 0
+  },
+  "hands": {
+   "visible": 9,
+   "wrong": 1,
+   "note": "Sho's left hand lies flat on Daichi's thigh with droopy merged fingers (wrong). Nana's splayed hands are mitten-simple fans, not counted. Daichi shows 0 hands (no arms). Aiko's right hand is hidden/ambiguous behind Kenta's fist."
+  },
+  "limb_errors": [
+   "Daichi: both arms missing (no sleeves, arms or hands)",
+   "Sho: left hand rests on Daichi's thigh with merged fingers",
+   "Aiko: right arm hidden/merged behind Kenta's left arm, fist ownership unclear",
+   "Kenta's right fist touches Yumi's clasped hands ambiguously"
+  ],
+  "text_marks": [],
+  "setting_ok": false,
+  "story_match": false
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and sheets",
+   "result": "fail",
+   "note": "Most kids 3.1-3.5 heads, matching sheets; Daichi about 4.2 heads with an adult-like bulky body, reads as a grown-up in shorts."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "fail",
+   "note": "Daichi should be the tallest kid but here he towers a full head or more over everyone like an adult; Sho (smallest by spec) is about the same height as Yumi and Kenta."
+  },
+  {
+   "id": "H3",
+   "item": "joints and limbs correct",
+   "result": "fail",
+   "note": "Daichi has no arms; Aiko's right arm is unclear."
+  },
+  {
+   "id": "H4",
+   "item": "contact is real",
+   "result": "fail",
+   "note": "Sho's hand rests on Daichi's thigh; Kenta's fist merges with Yumi's clasped hands. Feet meet the floor."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "All stand planted."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Banner paper, flowers and door plausible."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "Still scene; splash flat on paper, lace on floor."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "fail",
+   "note": "The ruined banner is on the floor in front of them, but almost everyone looks straight at the viewer, not down at it."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "fail",
+   "note": "The moment is a group gasp of shock; Sho grins, Daichi grins, Yumi smiles shyly, Kenta is angry. Only Aiko and Nana read as shocked."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "pass",
+   "note": "School uniforms, shoes on, classroom."
+  },
+  {
+   "id": "H11",
+   "item": "group looks real and varied",
+   "result": "pass",
+   "note": "Six clearly different silhouettes; no copies."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Nothing frightening or immodest."
+  }
+ ],
+ "variety": {
+  "camera": "eye-level to slightly high, full-body group shot facing the kids from inside the room",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": true,
+  "note": "Old spec without an idea line; the manga burst and speed lines behind the group give the page drama, which is the intended visual hook."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.16,
+  "solid_black_in2": 0.02,
+  "grey": 0.0,
+  "regions": 133,
+  "tiny_regions": 195,
+  "line_px": 8.8,
+  "line_pt": 2.11
+ },
+ "code_fixable": [],
+ "lesson": {
+  "learned": "When the prompt asks six named characters to share one emotion, the model keeps each character's sheet default face (Sho's fang grin, Daichi's grin, Kenta's determined frown, Yumi's shy smile), so the group shock is lost on four of six faces, and the 'tallest kid' instruction combined with a crowded back row produced an adult-sized Daichi with no arms.",
+  "apply": "For group-reaction pages, write the emotion as body facts per child (hands to cheeks, mouth an open O, eyebrows raised, leaning back) in each character's line, explicitly say 'no smiling', put Daichi in the front row or at the edge with both arms visible doing an action, and give his height as 'half a head taller than Kenta, still a child' instead of 'tallest'.",
+  "detect": "Check every face one by one against the scene emotion (count smiles on a shock page), count arms per person especially for anyone partly behind others, and compare each kid's head-unit height with the lineup sheet (Daichi above 3.8 heads or a full head over the others = fail).",
+  "when": "Any page with 4+ named children sharing one reaction, any page where Daichi stands in a back row or behind someone, and any Gemini text-only page where characters' sheet expressions differ from the scene mood."
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "signature feature on the wrong person: Daichi's knee bandage is copied onto Sho: Sho has a plaster on his shin (about x=200,y=880) while Daichi also has one on his knee (about x=225,y=810)",
+   "limb error: Daichi: both arms missing (no sleeves, arms or hands)",
+   "limb error: Sho: left hand rests on Daichi's thigh with merged fingers",
+   "limb error: Aiko: right arm hidden/merged behind Kenta's left arm, fist ownership unclear",
+   "limb error: Kenta's right fist touches Yumi's clasped hands ambiguously",
+   "KENTA: wrong emotion (Identity right (spikes, cheek bandage, pencil now clipped in hair instead of behind the ear). Face is an angry frown with clenched fists, not frozen shock.)",
+   "DAICHI: wrong action (Has the new chunky-tuft hair and is tallest, but has NO ARMS at all; wears a vest-like sleeveless torso; big happy grin instead of shock; looks like an adult.)",
+   "DAICHI: wrong emotion (Has the new chunky-tuft hair and is tallest, but has NO ARMS at all; wears a vest-like sleeveless torso; big happy grin instead of shock; looks like an adult.)",
+   "DAICHI: wrong outfit (Has the new chunky-tuft hair and is tallest, but has NO ARMS at all; wears a vest-like sleeveless torso; big happy grin instead of shock; looks like an adult.)",
+   "YUMI: wrong emotion (Glasses and bob right; small blushing smile, hands clasped: shy/happy, not shocked.)",
+   "SHO: wrong emotion (Tuft, fang grin, tied cardigan, untied lace all right; but he grins excitedly instead of gasping in shock; carries Daichi's bandage on his shin.)",
+   "table: 0 drawn, spec says 1",
+   "1 hand(s) with a wrong finger count (Sho's left hand lies flat on Daichi's thigh with droopy merged fingers (wrong). Nana's splayed hands are mitten-simple fans, not counted. Daichi shows 0 hands (no arms). Aiko's right hand is hidden/ambiguous behind Kenta's fist.)",
+   "wrong setting",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H1 failed: Most kids 3.1-3.5 heads, matching sheets; Daichi about 4.2 heads with an adult-like bulky body, reads as a grown-up in shorts.",
+   "real-life check H2 failed: Daichi should be the tallest kid but here he towers a full head or more over everyone like an adult; Sho (smallest by spec) is about the same height as Yumi and Kenta.",
+   "real-life check H3 failed: Daichi has no arms; Aiko's right arm is unclear.",
+   "real-life check H4 failed: Sho's hand rests on Daichi's thigh; Kenta's fist merges with Yumi's clasped hands. Feet meet the floor.",
+   "real-life check H8 failed: The ruined banner is on the floor in front of them, but almost everyone looks straight at the viewer, not down at it.",
+   "real-life check H9 failed: The moment is a group gasp of shock; Sho grins, Daichi grins, Yumi smiles shyly, Kenta is angry. Only Aiko and Nana read as shocked."
+  ],
+  "fix": [],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}

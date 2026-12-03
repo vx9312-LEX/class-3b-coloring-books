@@ -64,6 +64,10 @@
    {
     "url": "https://www.figma.com/api/mcp/asset/77403fa9-cdeb-4e75-a579-dc20911aebc0.png",
     "node": "4:3"
+   },
+   {
+    "url": "https://www.figma.com/api/mcp/asset/a1331c8b-0611-4c9e-a14a-d4f2235cb284.png",
+    "node": "5:2"
    }
   ]
  },
@@ -96,6 +100,10 @@
    {
     "url": "https://www.figma.com/api/mcp/asset/46ad0355-48d5-4ccb-a191-3d29428d8072.png",
     "node": "4:7"
+   },
+   {
+    "url": "https://www.figma.com/api/mcp/asset/b97525b4-53d1-4561-a833-4128c7ec35ea.png",
+    "node": "5:3"
    }
   ]
  }

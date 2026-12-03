@@ -1,0 +1,195 @@
+{
+ "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/pages/raw/scene_13.png",
+ "scene": 13,
+ "model": "Gemini 3.1 Flash Image (Figma), text only",
+ "expected": {
+  "story_sentence": "Under the big tree, Kenta and Aiko sit and think. \"We are one class,\" says Aiko. \"Let's listen to everyone!\" Aiko, on a wooden bench under a large leafy tree, holds her small notebook and pencil and speaks kindly while Kenta raises a determined fist with sparkles around it; leaves fall around them.",
+  "named": {
+   "KENTA": {
+    "signature": "spiky hair swept up in five big sharp points, two pointed bangs, thick determined eyebrows, small square bandage on his left cheek, pencil tucked behind his right ear",
+    "action": "sits on the bench and raises a determined fist with sparkles around it",
+    "emotion": "determined, thinking then resolved",
+    "outfit": "white short-sleeved collared shirt, loose diagonal-striped necktie, shorts, knee socks, sneakers",
+    "props": []
+   },
+   "AIKO": {
+    "signature": "long high ponytail with a big ribbon bow ending in three sharp tips, three-point bangs, olive-leaf hair clip on the left of her bangs, long lashes",
+    "action": "sits on the bench holding her small notebook and pencil, speaking",
+    "emotion": "kind, encouraging",
+    "outfit": "short-sleeved sailor-collar blouse with neckerchief bow, pleated skirt, knee socks, strap shoes",
+    "props": [
+     "notebook",
+     "pencil"
+    ]
+   }
+  },
+  "people_total": {
+   "min": 2,
+   "max": 2
+  },
+  "props": {
+   "bench": 1,
+   "tree": 1,
+   "notebook": 1
+  },
+  "setting": "wooden bench under a large leafy tree, falling leaves, branches framing the pair; medium shot, slight low angle",
+  "idea": ""
+ },
+ "blind_readback": "2 people: left a spiky-haired school boy (pencil behind ear, cheek bandage, shirt+striped tie, shorts) raising a fist with a confident smirk; right a girl with long ponytail, bow and leaf clip in a sailor uniform, smiling and writing in a spiral notepad, turned toward him. On one wooden bench under a tree, falling leaves (~10), sparkles (3), star/heart speech bubble, speed lines. No text. No copies of each other.",
+ "observed": {
+  "people_total": 2,
+  "named_counts": {
+   "KENTA": 1,
+   "AIKO": 1
+  },
+  "lookalike_pairs": [],
+  "signature_misuse": [],
+  "roles": {
+   "KENTA": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Seated left, right fist raised by his head with three sparkles and radiating manga lines, left fist on his lap; determined brows and smirk. Pencil behind his right ear (image-left) and bandage on the image-left cheek, both as on the lineup sheet. Shirt, striped tie, belt, cuffed shorts, knee socks, sneakers. Signature hair matches the sheet."
+   },
+   "AIKO": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": true,
+    "prop_ok": true,
+    "note": "Seated right, turned to Kenta, open-mouth smile, writing in a small spiral notepad with a pencil; star-and-heart speech bubble shows she is speaking kindly. Bow, leaf clip on her left, sailor blouse, pleated skirt, knee socks, strap shoes. Ponytail ends in one point with a tiny circle instead of three sharp tips (small drift). A thin stick-like line runs down the right edge of the notepad under her left hand; it reads as the pad's edge or a second pencil (ambiguous, minor)."
+   }
+  },
+  "props": {
+   "bench": 1,
+   "tree": 1,
+   "notebook": 1
+  },
+  "hands": {
+   "visible": 4,
+   "wrong": 0,
+   "note": "Checked at zoom: Kenta's raised fist (four curled fingers + thumb) and lap fist (knuckles, thumb hidden) read fine; Aiko's pencil grip and notepad-supporting hand (four fingers under the pad, thumb behind) read fine. No extra or missing digits."
+  },
+  "limb_errors": [],
+  "text_marks": [],
+  "setting_ok": true,
+  "story_match": true
+ },
+ "human_reality": [
+  {
+   "id": "H1",
+   "item": "proportions fit the age and approved sheets",
+   "result": "fail",
+   "note": "Measured on the 928x1152 raw: Kenta's skull (no spikes) about 180 px but his shin knee-to-sole about 250 px and shoes about 140 px long (shin/head about 1.4 vs about 0.93 on the lineup sheet); standing he would be about 5-5.5 heads against about 4 on his sheet, more than half a head off. Aiko's head is about 210 px, bigger than Kenta's at the same depth, with shin/head about 1.2: the two children are not on one scale and both are leggier than the approved sheets."
+  },
+  {
+   "id": "H2",
+   "item": "relative heights",
+   "result": "pass",
+   "note": "Sheet says same height; seated, their eye lines are level (about y 435-440) and shins about equal. The mismatch is head size versus body, counted under H1."
+  },
+  {
+   "id": "H3",
+   "item": "joints bend correctly",
+   "result": "pass",
+   "note": "Raised arm bends naturally at the elbow; knees fold over the seat edge. Kenta's thighs are fully foreshortened, a little stumpy but correct."
+  },
+  {
+   "id": "H4",
+   "item": "contact real",
+   "result": "pass",
+   "note": "Both sit on the seat, pencil gripped, pad supported, fist resting on lap, all four feet on the ground."
+  },
+  {
+   "id": "H5",
+   "item": "balance",
+   "result": "pass",
+   "note": "Both seated stably."
+  },
+  {
+   "id": "H6",
+   "item": "object scale",
+   "result": "pass",
+   "note": "Seat height about one shin length; notepad and pencil child-hand sized; bench fits two children. Kenta's shoes are oversized (part of the H1 problem)."
+  },
+  {
+   "id": "H7",
+   "item": "physics",
+   "result": "pass",
+   "note": "Tie, ponytail and bow hang down; leaves drift; speed lines are a manga effect."
+  },
+  {
+   "id": "H8",
+   "item": "gaze and attention",
+   "result": "pass",
+   "note": "Aiko looks at Kenta while speaking; Kenta's pupils turn toward her."
+  },
+  {
+   "id": "H9",
+   "item": "emotion in face and body",
+   "result": "pass",
+   "note": "Kenta: raised fist, furrowed brows, smirk = determined. Aiko: open smile, blush, leaning toward him = kind and encouraging."
+  },
+  {
+   "id": "H10",
+   "item": "behaviour and clothing fit place",
+   "result": "pass",
+   "note": "School uniforms on a schoolyard bench at recess, shoes on, taking notes."
+  },
+  {
+   "id": "H11",
+   "item": "group looks real",
+   "result": "pass",
+   "note": "Two clearly different children in hair, clothes and accessories."
+  },
+  {
+   "id": "H12",
+   "item": "safe and gentle",
+   "result": "pass",
+   "note": "Nothing frightening; modest clothing; the fist is a cheer, not a threat."
+  }
+ ],
+ "variety": {
+  "camera": "eye-level to slight low angle, medium-full two-shot on a bench (scene 12 was a wide high-angle schoolyard view with the pair small in the corner)",
+  "same_as_previous_page": false,
+  "distinct_silhouettes": true
+ },
+ "creativity": {
+  "survived": true,
+  "note": "No v2 spec, so no idea line (old page). The tree branches frame the pair as asked, and the star-and-heart speech bubble plus the sparkle burst on Kenta's side give a nice two-mood contrast."
+ },
+ "code_fixable": [
+  "tiny stray circle at the tip of Aiko's ponytail (about x 900, y 660 on the raw) can be erased"
+ ],
+ "lesson": {
+  "learned": "Gemini kept both identities, the props and the story beats right in a two-child bench scene because every signature item was written into the text, but without a body-size rule it drew Kenta with a small head and very long shins and big shoes, so the two children lost the shared 4-head scale of the approved sheets.",
+  "apply": "For seated two-shots add a scale sentence such as 'both children are 8 and exactly the same size as on the character sheet: heads the same size, about 4 heads tall, short legs, feet just reaching the ground, small child shoes', and name the shin as no longer than one head.",
+  "detect": "On a grid overlay measure skull height (without spiky hair) and knee-to-sole shin length for each child; shin/head above about 1.1 or a head-size difference over about 10% between same-height children at the same depth means H1 fails.",
+  "when": "Every seated or close medium shot of the Book 1 kids made with Gemini text-only, where large legs and shoes sit right in the foreground and the model drifts to older, leggier bodies."
+ },
+ "lineart": {
+  "width_px": 2100,
+  "height_px": 2625,
+  "dpi": 300,
+  "ink_coverage": 0.166,
+  "solid_black_in2": 0.32,
+  "grey": 0.0,
+  "regions": 89,
+  "tiny_regions": 88,
+  "line_px": 11.2,
+  "line_pt": 2.69
+ },
+ "gate": {
+  "verdict": "REDO",
+  "redo": [
+   "real-life check H1 failed: Measured on the 928x1152 raw: Kenta's skull (no spikes) about 180 px but his shin knee-to-sole about 250 px and shoes about 140 px long (shin/head about 1.4 vs about 0.93 on the lineup sheet); standing he would be about 5-5.5 heads against about 4 on his sheet, more than half a head off. Aiko's head is about 210 px, bigger than Kenta's at the same depth, with shin/head about 1.2: the two children are not on one scale and both are leggier than the approved sheets."
+  ],
+  "fix": [
+   "fix in code: tiny stray circle at the tip of Aiko's ponytail (about x 900, y 660 on the raw) can be erased"
+  ],
+  "incomplete": [],
+  "warnings": [
+   "no idea line in the spec (old page): add one before redrawing"
+  ]
+ }
+}
