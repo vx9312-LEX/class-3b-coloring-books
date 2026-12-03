@@ -4,7 +4,7 @@ Read this when: before writing any scene or reference-sheet prompt, and when a g
 Level: 5
 
 ## Rules (the short version)
-1. Never generate a scene before every named character in it has an approved reference sheet; a missing ref makes the model clone an existing face. [tested] book2 scene_02
+1. Never generate a scene before every named character in it has an approved reference sheet ATTACHED as an image; a named child given only in text loses identity on klein (7 of 10 pages), a missing ref makes the model clone an existing face. [tested] book2 scene_02; b2 batch 1 (05-22)
 2. With FLUX.2 klein 4B keep 3 or fewer named, face-visible characters per page; with Gemini about 3-5. Hide extra faces (back view, silhouette) or split the moment over two pages. [tested] b2 scene_01 pass vs scene_03/10/12 fail; b1 scene_01/06/07 pass vs scene_04 fail
 3. Place characters in separate, readable slots (row, left/centre/right, ring around one centre); never several groups doing parallel activities. [tested] b1 scene_06, scene_07, lineup pass; scene_04 x2 fail
 4. Fix duplicates by changing the composition, not by adding "each character appears only once". [tested] b1 scene_04 v1
@@ -18,10 +18,14 @@ Level: 5
 12. Write small accents as "outline only, white inside" (emblems, wristbands, soles, nori, backboard edges); "no solid black" alone does not stop small black fills. [tested] MINA, PIP, KOTA, lineup.png, b1 scene_07, b2 scene_06
 13. Avoid tiny signature marks (cheek bandage, pencil behind ear, tied cardigan) on characters who share a silhouette; they are what leaks first. [tested] Kenta's bandage in b2 scene_02/06/10/12, b1 scene_02
 14. Put the concrete setting first (ground, furniture, horizon) and keep scene text long relative to the cast list, or the ref layout (row on white) is copied. [tested] b2 scene_01/09 pass vs scene_03/10
-15. Say "no words/titles/numbers" on every text-bearing prop (books, clocks, boards); Gemini obeys. [tested] b1 scene_01, scene_06
+15. Say "no words/titles/numbers" on every text-bearing prop (books, clocks, boards); Gemini obeys, klein does NOT (clock numerals in b2 scene_22): on klein leave clocks and floor shadows out and draw them in code. [tested] b1 scene_01, scene_06; b2 scene_22
 16. Do content QC on raw images; cleanup/upscale never fixes content. [tested] art300/scene_07
 17. Do not use Z-Image Turbo for coloring line art. [tested] zimage_s02
 18. Treat exact counts (three spikes) as approximate; judge silhouette identity instead. [hypothesis, weak] KOTA
+19. On klein, more than one child per generation breaks "who does what": roles swap (attacker/defender), the hero's sweatband and wristbands bleed onto others, gaze and camera words are ignored. Use the composite route: one child per layer with that child's own sheet, sizes and depth set in compose. [tested] b2 batch 1, 10 of 10 REDO
+20. Klein cannot draw a ball in motion from a verb (dribble -> kick, bounce -> disc, pass -> held, miss -> scores). Write the frozen pose with empty hands and draw the ball in code (tools/composite.py shape "ball" with motion strokes). [tested] b2 scene_05, 06, 11, 14, 22
+21. Name the hero's signature accessories only inside his own clause; write "bare forehead and bare wrists" for every other child, and remove generic accessory words (wristbands) from the shared style block. [tested] b2 scene_05, 06, 18, 19, 21
+22. A blind PASS proves nothing about the story: blind readers missed every role swap and gaze failure; the spec-aware judge caught them. [tested] b2 batch 1
 
 ## Details
 
