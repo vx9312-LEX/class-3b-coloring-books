@@ -1,0 +1,14 @@
+{
+ "target": "7",
+ "seed": 707,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 4296,
+ "mode": "v2-page",
+ "refs": [
+  "ref_1_daichi_j.png",
+  "ref_2_kota_j.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Daichi. Reference image 2 is the design sheet of Kota. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nWide eye-level view of exactly four children in a quiet school gym after practice: a long empty wooden floor, an open double door in the far wall. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth, from image 1, a full head taller than the small boy, rests his open right hand on his chest and looks down at him with kind eyes and a gentle, worried frown. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 2, turns half away, hugs one basketball to his chest with both arms and pouts at the floor. Far away in the door, in the gap between them, a ponytailed girl with a big bow and a tiny boy with a floppy tuft and a towel round his neck, both in team T-shirts, walk out with lowered heads, seen from behind. Exactly four children are in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}

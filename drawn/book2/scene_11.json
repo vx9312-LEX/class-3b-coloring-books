@@ -1,0 +1,14 @@
+{
+ "target": "11",
+ "seed": 1111,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 4354,
+ "mode": "v2-page",
+ "refs": [
+  "ref_1_kota_j.png",
+  "ref_2_aiko_j.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Kota. Reference image 2 is the design sheet of Aiko. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nA wide eye-level side view of a school gym at practice, with exactly two children: wooden floor lines, a short section of wall bars, three outline training cones, a hoop far away at the left edge. At the left, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, turned three-quarter right, has just pushed a two-handed chest pass, arms straight out, one foot forward, frowning with doubt. The one basketball flies flat at chest height in the right third toward the right edge, with three plain motion lines. In the centre, farther back, Aiko, the girl with the high ponytail tied with a big bow from image 2, raises one finger high, calling out with a proud smile, her notebook under her other arm. Exactly two children are in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}

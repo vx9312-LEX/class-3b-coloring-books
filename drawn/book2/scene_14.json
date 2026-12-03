@@ -1,0 +1,14 @@
+{
+ "target": "14",
+ "seed": 1414,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 3219,
+ "mode": "v2-page",
+ "refs": [
+  "ref_1_kota_j.png",
+  "ref_2_daichi_j.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Kota. Reference image 2 is the design sheet of Daichi. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nLow view from knee height across an outdoor school basketball court on a sunny afternoon: painted ground lines, three cones with outlined stripes, the hoop on a tall pole far behind, a low fence. Four children in star team T-shirts and shorts. In the middle, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth and not spiky, from image 2, stands feet wide, knees bent, tongue out, bouncing one basketball between his legs with his right hand, his left hand open behind his knee to catch it; a thin dashed zig-zag outline shows the ball's path. At the left, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, crouches even lower, both fists pumped, grinning proudly. Far behind, small, Aiko, a girl with a high ponytail and big bow, claps, and Kenta, a boy with swept-back spiky hair and a bare forehead, laughs with one fist up. Exactly four children are in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}

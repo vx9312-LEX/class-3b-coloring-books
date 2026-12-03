@@ -1,0 +1,14 @@
+{
+ "target": "21",
+ "seed": 2121,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 2537,
+ "mode": "v2-page",
+ "refs": [
+  "ref_1_kota_j.png",
+  "ref_2_pip.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Kota. Reference image 2 is the design sheet of Pip. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nLow view from floor height on a gym court: floorboards and a painted free-throw line in front, a plain wall with a string of plain triangle pennants behind. Exactly four children. Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in a Riverside jersey with one simple curved wave line drawn as an outline, sits on the floor with one knee up, his left hand flat on the floor, reaching his bare right hand up, smiling gratefully. Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in a star T-shirt, bends over him smiling kindly, his open right hand a finger-width from Pip's. One basketball lies alone at the right edge. Far behind, Mina, a tall girl with long loose hair, and Aiko, a smaller ponytail girl with a bow, clap. Exactly four children are in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}

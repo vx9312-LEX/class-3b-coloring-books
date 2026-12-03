@@ -1,0 +1,14 @@
+{
+ "target": "22",
+ "seed": 2222,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 2125,
+ "mode": "v2-page",
+ "refs": [
+  "ref_1_kota_j.png",
+  "ref_2_mina.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Kota. Reference image 2 is the design sheet of Mina. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nSeen from just behind a jumping boy: a gym court with exactly three children, the hoop high at the left, a round wall clock at the top centre with a plain face, no numbers, its one hand almost straight up. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a star-outline T-shirt, faces us and passes the one basketball forward with both arms toward the right front, smiling at his friend. Behind him at the left, Mina, the tall girl with long straight loose hair from image 2, in a T-shirt with three curved wave lines, stretches both long arms high above his head, surprised. At the right front, nearest to us, seen from behind, Sho, the smallest boy with bare messy hair in one tall tuft, jumps with open hands up to catch the ball, an oval shadow outline under him. Exactly three children are in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, wristbands, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}
