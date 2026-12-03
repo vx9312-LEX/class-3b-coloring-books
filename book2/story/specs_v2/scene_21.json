@@ -89,7 +89,7 @@
     "MINA"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Mina from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines on the chest, shorts, socks and sneakers, stands facing the viewer and claps her hands in front of her chest, smiling happily. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Mina from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines across the chest, shorts, socks and sneakers, her long straight hair loose, clean thin outlines and normal round eyes, stands facing the viewer and claps her hands in front of her chest, smiling happily, her head turned a little to the left side of the picture. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "aiko",
@@ -116,7 +116,7 @@
     "PIP"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Pip from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines on the chest, shorts, socks and sneakers, with a plain cuff on his left wrist only and nothing on his forehead, sits on the floor where he fell, side view facing left, one knee up, his left hand flat on the floor behind him, his bare right hand reaching up toward the upper left, open, looking up to the upper left with a grateful little smile."
+   "prompt": "Exactly one child on plain white paper. Pip from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines across the chest, shorts, socks and sneakers, with short fluffy curly hair lying close to his head, round cheeks and big shy eyes, a plain cuff on his left wrist only and nothing on his forehead, sits on the floor where he fell, side view facing left: one knee up, the other leg flat on the floor with both shins and both sneakers visible, his left hand flat on the floor behind him, his right arm reaching up toward the upper left with a bent elbow and an open hand with five fingers, looking up to the upper left with a grateful little smile."
   }
  ],
  "compose": [
@@ -159,6 +159,7 @@
   "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
  ],
  "review": [
-  "2026-12-04: bg redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands"
+  "2026-12-04: bg redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
+  "2026-12-04 batch 3: Pip's own curls (not Kota's crest), Mina's wave lines and clean eyes"
  ]
 }

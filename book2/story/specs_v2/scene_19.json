@@ -6,14 +6,14 @@
  ],
  "route": "composite",
  "outfit": "jersey",
- "story_sentence": "During the time-out the five teammates stand in a tight ring and stack their hands in one pile in the middle, Kota's wristband hand on top, and shout together, Kota and big Daichi facing us with open-mouthed determined grins.",
+ "story_sentence": "At the end of the time-out the five teammates stand in a tight ring and shout ONE TEAM!, all ten arms thrown up together from the middle of the ring, Kota and big Daichi facing us with wide open happy shouts.",
  "named": [
   {
    "id": "KOTA",
    "ref": "KOTA_J",
    "face_visible": true,
    "where": "far side of the ring, centre-left, facing us",
-   "action": "stretches his right arm into the middle; his hand with the wristband lies on top of the hand pile",
+   "action": "throws both arms straight up from the middle of the ring, his wristbands high",
    "emotion": "determined grin, mouth open in a shout",
    "props": [],
    "layer": "kota"
@@ -23,7 +23,7 @@
    "ref": "DAICHI_J",
    "face_visible": true,
    "where": "far side of the ring, centre-right beside Kota, facing us, his head a full head higher than Kota's",
-   "action": "stretches his big right hand into the middle of the pile",
+   "action": "throws both arms straight up from the middle of the ring",
    "emotion": "determined wide grin, mouth open in a shout",
    "props": [],
    "layer": "daichi"
@@ -33,7 +33,7 @@
    "ref": "AIKO_J",
    "face_visible": false,
    "where": "foreground left edge, back view, cut by the page edge at the shoulder",
-   "action": "stretches one arm into the middle of the pile",
+   "action": "seen from behind, throws both arms up toward the middle",
    "emotion": "eager (body leaning in)",
    "props": [],
    "layer": "aiko"
@@ -43,7 +43,7 @@
    "ref": "SHO_J",
    "face_visible": false,
    "where": "bottom centre edge, back view, only his head with the tall tuft, shoulders and one arm visible, lower than the hand pile",
-   "action": "reaches one arm up into the bottom of the pile",
+   "action": "seen from behind, jumps a little with both arms up toward the middle",
    "emotion": "excited (arm stretched high, head tipped up)",
    "props": [],
    "layer": "sho"
@@ -53,7 +53,7 @@
    "ref": "KENTA_J",
    "face_visible": false,
    "where": "foreground right edge, back view, cut by the page edge at the shoulder",
-   "action": "stretches one arm into the middle of the pile",
+   "action": "seen from behind, throws both arms up toward the middle",
    "emotion": "eager (body leaning in)",
    "props": [],
    "layer": "kenta"
@@ -69,10 +69,9 @@
   "max": 5
  },
  "props": {
-  "hand pile": 1,
   "team bench": 1,
   "water bottle": 2,
-  "towel": 2,
+  "towel": 1,
   "basketball": 0
  },
  "setting": "sideline of the gym court during the time-out: the team bench with two folded towels and two water bottles behind the ring, a plain wall above",
@@ -80,11 +79,11 @@
   "shot": "medium",
   "angle": "over-shoulder"
  },
- "idea": "five arms meet in the middle like the five points of the star on their jerseys, the hand with Kota's wristband lies on top of the pile, and we look in between three very different heads of hair: a ponytail with a bow, a tiny tuft and swept-back spikes",
+ "idea": "ten raised hands meet in one bunch above the middle of the ring like the burst at the top of a firework, and we look up between three very different heads of hair: a ponytail with a bow, a tiny tuft and swept-back spikes",
  "reality": [
-  "Daichi's head is a full head higher than Kota's; Sho, the smallest, is only a head and one arm at the bottom centre, so he hides neither the pile nor the two faces",
-  "exactly five arms meet in one pile at the children's chest height, one simple mitten-like hand from each child, and only Kota's top hand has a wristband",
-  "a time-out at the bench: nobody holds a ball, all five wear the star team T-shirts, and the shout shows only as open mouths"
+  "Daichi's head is a full head higher than Kota's; Sho, the smallest, stands at the bottom centre and hides neither face",
+  "every raised arm runs unbroken from a shoulder to an open five-fingered hand; nobody holds a ball",
+  "a time-out at the bench: all five wear the star team T-shirts and the shout shows only as open mouths"
  ],
  "prompt_scene": "Over-the-shoulder medium view at a school gym sideline: a long bench behind with two folded towels and two water bottles. Exactly five children stand in a tight ring, all in team T-shirts with one star drawn as an outline. Across the ring, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, shouts with a determined grin, his wristband hand on top of the pile. Beside him, Daichi, the tallest and broadest boy, with a short rounded crew cut, NOT spiky, from image 2, a head taller, shouts too. In front, seen from behind: Aiko, a girl with a high ponytail and big bow, at the left edge; Kenta, a boy with swept-back spiky hair, at the right edge; Sho, the smallest boy with one tall tuft, only his head and raised arm at the bottom centre. Five simple hands stack in the middle at chest height. Exactly five children are in the picture.",
  "layers": [
@@ -102,7 +101,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with the white sweatband on his forehead and a wristband on each wrist drawn as outlines, faces the viewer and leans forward, his right arm stretched forward and down toward the bottom centre of the picture with the open hand palm-down, his left arm bent at his side, a determined grin with his mouth wide open, shouting."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, front view, standing on both feet: both arms thrown straight up high above the head, both hands open with five spread fingers, leaning a little to the right side of the picture; head tilted up, eyes looking up at his raised hands, mouth wide open in a happy shout, a determined grin."
   },
   {
    "id": "daichi",
@@ -111,7 +110,7 @@
     "DAICHI_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, faces the viewer and leans forward, his right arm stretched forward and down toward the bottom centre of the picture with the open hand palm-down, a determined wide grin with his mouth wide open, shouting. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, front view, standing on both feet: both arms thrown straight up high above the head, both hands open with five spread fingers, leaning a little to the left side of the picture; head tilted up, eyes looking up at his raised hands, mouth wide open in a big happy shout. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "aiko",
@@ -120,7 +119,7 @@
     "AIKO_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: she leans forward and stretches her right arm forward and up to the upper right, the open hand palm-down. We see the back of her head with the high ponytail and its big ribbon bow and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: she stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers, her arms leaning toward the upper right of the picture; her long high ponytail, tied with a big ribbon bow on top of her head, hangs down her back to her shoulder blades, and her hair covers the whole back of her head. The face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "kenta",
@@ -129,7 +128,7 @@
     "KENTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: he leans forward and stretches his left arm forward and up to the upper left, the open hand palm-down. We see the back of his head with the swept-back spiky hair and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: he stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers, his arms leaning toward the upper left of the picture; we see the back of his head with his swept-back spiky hair; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "sho",
@@ -138,14 +137,7 @@
     "SHO_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Sho from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: he stretches his right arm straight up, the open hand palm-down, his head tipped up. We see the back of his head with the tall tuft of messy hair and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
-  },
-  {
-   "id": "pile",
-   "kind": "object",
-   "refs": [],
-   "people": 0,
-   "prompt": "A close-up of five open hands stacked palm-down in one tower, each hand lying flat on the back of the hand below it, seen from the side. Five forearms point outward from the tower in five different directions like the spokes of a wheel, each forearm cut off at the elbow by a short plain sleeve edge. The top hand wears one wristband drawn as an outline; the other four wrists are bare. The picture shows only these hands and forearms in the middle; everything around them is blank white."
+   "prompt": "Exactly one child on plain white paper. Sho from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: he jumps a little with both arms thrown straight up high above the head, both hands open with five spread fingers; we see the back of his head with the tall tuft of messy hair; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   }
  ],
  "compose": [
@@ -182,13 +174,6 @@
    "x": 0.33,
    "y": 0.68,
    "h": 0.6
-  },
-  {
-   "layer": "pile",
-   "x": 0.34,
-   "y": 0.44,
-   "h": 0.2,
-   "file": "scene_19_pile_s2_fix"
   }
  ],
  "review_notes": [
@@ -196,6 +181,7 @@
  ],
  "review": [
   "2026-12-04: bg redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
-  "2026-12-04: pile redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands"
+  "2026-12-04: pile redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
+  "2026-12-04 batch 3: hand pile dropped (lesson 29); the ONE TEAM! shout with all arms up"
  ]
 }

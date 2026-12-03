@@ -28,7 +28,7 @@ import numpy as np
 REPO = pathlib.Path(__file__).resolve().parent.parent
 ROOT = pathlib.Path(os.environ["BOOK_DIR"]).resolve() if os.environ.get("BOOK_DIR") else REPO
 SCALE = 2            # work at 2x the generated size so pasted lines stay smooth
-SEAL = 4             # px (at generated size) used to seal gaps in outlines before the flood fill
+SEAL = 6             # px (at generated size) used to seal gaps in outlines before the flood fill
 HALO = 3             # px white halo kept around a figure
 
 
@@ -221,7 +221,12 @@ def main():
     items = [(path(c), c.get("x"), c.get("y"), c.get("h"), c.get("flip")) for c in comp[1:] if "layer" in c]
     shapes = [c for c in comp if "shape" in c]
     erase = [c["erase"] for c in comp if "erase" in c]
-    compose(path(comp[0]), items, a.out or (raw / f"scene_{n:02d}.png"), shapes, erase)
+    out = pathlib.Path(a.out or (raw / f"scene_{n:02d}.png"))
+    compose(path(comp[0]), items, out, shapes, erase)
+    if not a.out:   # keep the cleaned print file in step with the raw page (a stale art300 fooled the gate twice)
+        import subprocess
+        subprocess.run([sys.executable, str(REPO / "tools" / "process.py"), str(out)], check=True,
+                       stdout=subprocess.DEVNULL)
 
 
 if __name__ == "__main__":

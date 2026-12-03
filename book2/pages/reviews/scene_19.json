@@ -1,42 +1,42 @@
 {
  "image": "book2/pages/raw/scene_19.png",
  "scene": 19,
- "model": "FLUX.2 klein 4B with approved team sheets",
+ "model": "composite: FLUX.2 klein 4B layers (one child per layer, own sheet) + code-drawn ball, hand pile cropped from a klein object layer, assembled by tools/composite.py",
  "expected": {
   "story_sentence": "During the time-out the five teammates stand in a tight ring and stack their hands in one pile in the middle, Kota's wristband hand on top, and shout together, Kota and big Daichi facing us with open-mouthed determined grins.",
   "named": {
    "KOTA": {
-    "signature": "tall upswept crest of three big sharp spikes, white sweatband across forehead, wristband on each wrist",
-    "action": "far side centre-left facing us, right arm stretched into the middle, his wristband hand on top of the hand pile",
+    "signature": "small boy, tall crest of spiky hair, white sweatband on forehead, wristband on each wrist",
+    "action": "stretches his right arm into the middle; his hand with the wristband lies on top of the hand pile",
     "emotion": "determined grin, mouth open in a shout",
-    "outfit": "star team T-shirt, shorts, crew socks, sneakers",
+    "outfit": "star team T-shirt, shorts, sneakers",
     "props": []
    },
    "DAICHI": {
-    "signature": "tallest and broadest, messy crown of short spiky hair with scalloped fringe, bandage on one knee",
-    "action": "far side centre-right beside Kota, a full head higher, big right hand into the middle of the pile",
+    "signature": "tallest, broadest boy, short rounded crew cut with dark sides (not spiky), knee bandage",
+    "action": "stretches his big right hand into the middle of the pile",
     "emotion": "determined wide grin, mouth open in a shout",
-    "outfit": "star team T-shirt, shorts, crew socks, sneakers",
+    "outfit": "star team T-shirt, shorts, sneakers",
     "props": []
    },
    "AIKO": {
-    "signature": "high ponytail with big ribbon bow, three-point bangs",
-    "action": "foreground left edge, back view, cut at shoulder, one arm stretched into the pile",
-    "emotion": "eager, leaning in",
+    "signature": "girl with high ponytail and big bow",
+    "action": "back view at left edge, stretches one arm into the middle of the pile",
+    "emotion": "eager (body leaning in)",
     "outfit": "star team T-shirt",
     "props": []
    },
    "SHO": {
-    "signature": "messy hair with ONE tall spiky tuft, smallest",
-    "action": "bottom centre edge, back view, head and one raised arm reaching up into the bottom of the pile",
-    "emotion": "excited, arm stretched high, head tipped up",
+    "signature": "smallest boy, one tall messy tuft",
+    "action": "back view bottom centre, only head and one arm, reaches up into the bottom of the pile",
+    "emotion": "excited (arm stretched high, head tipped up)",
     "outfit": "star team T-shirt",
     "props": []
    },
    "KENTA": {
-    "signature": "short spiky hair swept up and back in five large points",
-    "action": "foreground right edge, back view, cut at shoulder, one arm stretched into the pile",
-    "emotion": "eager, leaning in",
+    "signature": "swept-back spiky hair",
+    "action": "back view at right edge, stretches one arm into the middle of the pile",
+    "emotion": "eager (body leaning in)",
     "outfit": "star team T-shirt",
     "props": []
    }
@@ -52,23 +52,22 @@
    "towel": 2,
    "basketball": 0
   },
-  "setting": "sideline of the gym court during the time-out: team bench with two folded towels and two water bottles behind the ring, plain wall above",
+  "setting": "sideline of the gym court during the time-out: the team bench with two folded towels and two water bottles behind the ring, a plain wall above",
   "idea": "five arms meet in the middle like the five points of the star on their jerseys, the hand with Kota's wristband lies on top of the pile, and we look in between three very different heads of hair: a ponytail with a bow, a tiny tuft and swept-back spikes"
  },
- "blind_readback": "6 children in a circle near a bench: cap boy (worried, sweat drop) back-left; spiky headband boy in star shirt shouting and reaching in; taller star-shirt boy with shin bandage touching hands with him; ponytail girl with bow seen from behind front-left; spiky-haired boy seen from behind at bottom centre (cut off); black-haired boy front-right looking surprised. Bench holds towels and a bottle, another bottle on floor. Messy joined hands, stray shoe and stray loop at right boy's shorts are the main oddities.",
+ "blind_readback": "Five people: two boys standing facing viewer on a wooden deck in front of a bench (left one with headband and wristband, right one arms spread), and three children seen from behind in the foreground (girl with ponytail bow at left, spiky-haired child bottom centre, arm-only child at right edge) all in star T-shirts, reaching into a messy central pile of hands with floating sleeves.",
  "observed": {
-  "people_total": 6,
+  "people_total": 5,
   "named_counts": {
    "KOTA": 1,
    "DAICHI": 1,
    "AIKO": 1,
    "SHO": 1,
-   "KENTA": 0
+   "KENTA": 1
   },
   "lookalike_pairs": [],
   "signature_misuse": [
-   "Unplanned extra boy back-left in a sideways cap with a sweat drop (no roster id, not in spec)",
-   "Front-right boy faces the viewer with messy black-filled hair, not Kenta's swept-back five points and not a back view - reads as an unnamed extra, so Kenta is missing"
+   "The only wristband cuff in the hand pile sits on the hand at the end of Aiko's arm, so Kota's wristband reads as worn by Aiko (the pile's wristband hand is not Kota's)"
   ],
   "roles": {
    "KOTA": {
@@ -76,58 +75,61 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Headband + tall crest + star shirt + wristbands: clearly Kota, shouting fiercely (frown rather than grin but reads determined). But his left hand only touches Daichi's hand at waist height; there is no hand pile and his hand is not on top."
+    "note": "Determined open-mouthed grin is right, but his wristband hand points down at the bench at far left, nowhere near the pile; his hand is not on top. His left arm is unreadable (hidden behind his body / merged with Daichi's hand)."
    },
    "DAICHI": {
     "action_ok": false,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Tallest boy with leg bandage and star shirt, shouting; hand meets Kota's at waist height in a messy two-hand touch, not a pile. Head is higher but not a full head above Kota's (Kota's crest is as high)."
+    "note": "Recognisable (crew cut with dark sides, knee bandage, about a head taller than Kota). Both arms are spread wide with open hands, not stretched into the pile; his right hand has 2-3 extra finger shapes fused under it."
    },
    "AIKO": {
-    "action_ok": false,
+    "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": false,
     "prop_ok": true,
-    "note": "Ponytail and bow back view at left edge is right, but her arms hang down (not reaching into the pile) and her T-shirt is a plain ringer tee - star not visible (back view, acceptable) yet sleeve style differs from the star shirts."
+    "note": "Back view with ponytail and bow at left edge, arm reaches into the pile; but the arm ends in a long separate rolled sleeve cuff with a wristband, not her short T-shirt sleeve."
    },
    "SHO": {
     "action_ok": false,
-    "emotion_ok": false,
+    "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Bottom-centre back-view head is present but has an all-round spiky crown rather than one tall tuft, and no raised arm reaching into the pile; head not tipped up."
+    "note": "Back view with messy tuft at bottom centre, but his raised hand waves in the air below and left of the pile, not reaching into it."
    },
    "KENTA": {
     "action_ok": false,
-    "emotion_ok": false,
-    "outfit_ok": false,
+    "emotion_ok": true,
+    "outfit_ok": true,
     "prop_ok": true,
-    "note": "Not present: the front-right child faces us with black hair and hanging arms; no swept-back-spikes back view at the right edge."
+    "note": "Only an overlong arm, a sleeve and a couple of hair spikes at the right edge; the swept-back hair is not readable, and his hand floats beside the pile without touching it."
    }
   },
   "props": {
-   "hand pile": 0,
+   "hand pile": 1,
    "team bench": 1,
-   "water bottle": 2,
+   "water bottle": 0,
    "towel": 1,
-   "basketball": 0
+   "basketball": 1
   },
   "hands": {
-   "visible": 3,
-   "wrong": 2,
-   "note": "Centre meeting: Kota's open splayed hand and Daichi's mitten hand overlap with a scribble of tiny marks between fingers; no grip, digit count unreadable. Front-right boy's hanging fist plausible. Hands at waist height, not chest."
+   "visible": 8,
+   "wrong": 3,
+   "note": "Kota 1 (ok), Daichi 2 (right one fused with extra fingers), Aiko's pile hand (5 digits but stiff glove-like), one more sleeved pile hand with no visible owner, one orphan hand at the bottom of the pile with no arm (wrist trails into scribbles), Sho 1 (ok), Kenta 1 (ok). Wrong: Daichi right, the ownerless sleeved hand, the orphan hand."
   },
   "limb_errors": [
-   "Centre clasp fingers merge into a scribble (Kota/Daichi hands)",
-   "Kota's second sneaker floats far left behind the ponytail girl's head, disconnected stance",
-   "Stray curved loop at the front-right boy's shorts hem",
-   "Ponytail girl's left arm not visible",
-   "Cap boy has no lower body or hands visible"
+   "Orphan hand at the bottom of the pile (fingers pointing right) with no arm or owner; its wrist trails into scribble lines on the floor near Kota's shoe",
+   "A second sleeved forearm in the pile floats with no body attached",
+   "Daichi's right hand has 2-3 extra finger shapes fused under the palm",
+   "Kota's left arm missing/unreadable - the sleeve ends and a line merges toward Daichi's hand",
+   "Kenta's arm from sleeve to wrist is overlong",
+   "Aiko's arm ends in a long rolled sleeve cuff that does not match her short sleeve"
   ],
   "text_marks": [
-   "small '2'-like squiggle between the joined hands"
+   "'N'-like scribble in the bottom-left corner",
+   "star-burst crack mark on Kota's shorts",
+   "scribble lines on the floor under the pile"
   ],
   "setting_ok": true,
   "story_match": false
@@ -137,67 +139,67 @@
    "id": "H1",
    "item": "proportions fit the age and sheets",
    "result": "pass",
-   "note": "Full figures about 3.0-3.2 heads, close to house style."
+   "note": "Kota about 3.7 heads, Daichi about 3.4 heads; inside the house band; foreground kids cropped."
   },
   {
    "id": "H2",
    "item": "relative heights",
-   "result": "fail",
-   "note": "Spec reality: Daichi a full head higher than Kota. Kota's crest reaches as high as Daichi's head; Daichi's face is only slightly higher."
+   "result": "pass",
+   "note": "Daichi stands about a head higher than Kota, as the spec's reality line asks; Sho is low at the bottom centre."
   },
   {
    "id": "H3",
-   "item": "joints bend correctly, hands on correct sides",
-   "result": "pass",
-   "note": "Elbows and knees natural."
+   "item": "joints bend right, hands on correct sides",
+   "result": "fail",
+   "note": "Kota's left arm missing/merged; Kenta's arm overlong; ownerless forearms in the pile."
   },
   {
    "id": "H4",
    "item": "contact is real",
    "result": "fail",
-   "note": "The central hands overlap without gripping; fingers scribble; no stacked pile. Spec reality of five arms meeting in one pile at chest height fails (only two arms, at waist height)."
+   "note": "The hands do not stack palm on back: they float side by side and overlap without resting; Kota and Daichi are not in the pile at all; spec says exactly five arms meet in one pile at chest height - only about three hands are near it and two of them have no owner."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "Standing figures grounded; Kota's far shoe looks disconnected but stance plausible."
+   "note": "Both standing boys have both feet flat on the floor."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "pass",
-   "note": "Bench, towels, bottles fit depth."
+   "note": "Bench at knee height fits the children; the half-hidden ball is about head size."
   },
   {
    "id": "H7",
    "item": "physics",
-   "result": "pass",
-   "note": "Static, ponytail hangs."
+   "result": "na",
+   "note": "No thrown objects."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
-   "result": "fail",
-   "note": "Kota glares at the viewer, Daichi shouts sideways, cap boy looks aside; the group does not focus on the pile or a shared shout."
+   "result": "pass",
+   "note": "Kota and Daichi look toward the foreground group and the middle."
   },
   {
    "id": "H9",
-   "item": "emotion reads in face and body",
+   "item": "emotion in face and body",
    "result": "pass",
-   "note": "Shouting determined faces; but the three front kids' hanging arms read passive."
+   "note": "Open-mouthed determined grins and reaching arms read as team spirit."
   },
   {
    "id": "H10",
-   "item": "behaviour and clothing fit place",
+   "item": "behaviour and clothing fit the place",
    "result": "fail",
-   "note": "Spec: all five wear star team T-shirts. The cap boy and front-right boy wear plain ringer tees; the cap is not team kit; extra child at the time-out."
+   "note": "Spec reality: time-out at the bench, nobody holds a ball - but a round ball shape sits behind the pile; Aiko's long rolled cuff does not fit her short-sleeved team T-shirt. Team T-shirts otherwise correct."
   },
   {
    "id": "H11",
-   "item": "real group variety",
+   "item": "group looks real, no clones",
    "result": "pass",
-   "note": "Distinct hair and headwear, different heights; no clones."
+   "note": "Ponytail girl, small headband boy, big crew-cut boy, tuft back view and a right-edge fragment differ in silhouette; Sho's messy tuft is close to Kota's spikes in style but Kota has the headband and tall crest. Kenta is too cropped to add variety."
   },
   {
    "id": "H12",
@@ -207,13 +209,13 @@
   }
  ],
  "variety": {
-  "camera": "slightly high-angle medium group shot (scene 18 was an eye-level close-up)",
+  "camera": "over-shoulder, medium shot, slightly high angle (scene 18 was a close-up at eye level)",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
   "survived": false,
-  "note": "No five-arm star-like hand pile, Kota's wristband hand is not on top, and the foreground does not show the three planned hair types (Kenta's swept-back spikes are missing; Sho's single tuft became a full spiky crown)."
+  "note": "The star of five arms is not there: Kota's and Daichi's arms do not reach the middle, Sho waves away from it, the pile is a jumble of fused and ownerless hands, and the wristband hand on top belongs to Aiko's arm. Kenta's swept-back hair is cut off, so the 'three very different heads of hair' reads only as two."
  },
  "lineart": {
   "width_px": 2100,
@@ -228,52 +230,53 @@
   "line_pt": 2.69
  },
  "code_fixable": [
-  "small '2'-like squiggle between the joined hands",
-  "stray loop at the front-right boy's shorts hem",
-  "stray diagonal line from the bench's right end"
+  "erase the 'N'-like scribble in the bottom-left corner",
+  "erase the star-burst crack mark on Kota's shorts",
+  "erase the scribble lines under the pile"
+ ],
+ "judge_notes": [
+  "The CLEANED file book2/pages/art300/scene_19.png (2026-12-03 20:33) is STALE: it shows an older, different composite (six children, a cap-wearing boy, no hand pile) and does not match raw/scene_19.png (2026-12-04 01:18). The review judges the raw composite that both readers saw; the lineart numbers come from the stale file and must be re-run after cleaning the current raw.",
+  "Readers agreed on almost everything; settled: the round shape behind the pile is a half-hidden ball (counted 1); five children present, each named child once (Kenta only as an arm fragment); Daichi is about a head taller than Kota (inspector's 'about 20% bigger' fits the spec, not an error).",
+  "Both readers missed: the bench props - no water bottles and only one unclear stack of towels/books; the wristband cuff in the pile is on Aiko's arm; neither Kota's nor Daichi's hand is in the pile at all."
  ],
  "lesson": {
-  "learned": "A five-child ring with three back-view foreground kids and a central hand pile was too much structure for FLUX.2 klein 4B: it added a sixth child (cap boy), turned one planned back view into a face-forward extra, and reduced the pile to a messy two-hand touch at waist height because the model has no reliable concept of stacked hands.",
-  "apply": "Redesign the page instead of re-rolling words: make the hand pile the subject seen from a low angle or top-down (five forearms with mitten hands converging, Kota's wristband hand on top, faces of Kota and Daichi above), or composite the pile in code; keep at most two face-visible children and describe each back-view child by one silhouette feature plus 'seen from behind'.",
-  "detect": "Count heads first (6 vs 5), then count arms that enter the centre (2 vs 5) and check whose hand is on top and at what height; a front-edge child with a visible face where the spec says back view means an identity was replaced.",
-  "when": "Any group-gesture page (huddles, hand stacks, high fives, group hugs) with four or more children, especially with the 4B klein route and several back-view named characters."
+  "learned": "A hand pile cannot be made by pasting a separately drawn pile of hands between separately drawn children, because the pile's forearms point in fixed directions that never line up with the children's arms, so the result has orphan hands, floating sleeves and children whose arms reach elsewhere.",
+  "apply": "For any page where several children touch one shared object or each other, draw the contact as one layer that includes the arms up to the shoulders (or pose each child layer so its arm ends exactly at a planned pile point and draw the hands in code as simple mitten shapes), and place each child's shoulder on a spoke line drawn to the pile centre before composing.",
+  "detect": "Zoom on the contact zone and trace every hand back to a shoulder: any hand without a continuous arm to a named child, any sleeve without a body, or a named child whose hand ends away from the contact point is a fail; also check that the wristband in the pile is on the arm of the child who owns it.",
+  "when": "Composite-route pages with group contact: team hand stacks, handshakes, high-fives, hugs, several hands on one ball or trophy - whenever more than one layer must meet at one point."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "KENTA is missing",
-   "6 people, spec allows at most 5",
-   "signature feature on the wrong person: Unplanned extra boy back-left in a sideways cap with a sweat drop (no roster id, not in spec)",
-   "signature feature on the wrong person: Front-right boy faces the viewer with messy black-filled hair, not Kenta's swept-back five points and not a back view - reads as an unnamed extra, so Kenta is missing",
-   "limb error: Centre clasp fingers merge into a scribble (Kota/Daichi hands)",
-   "limb error: Kota's second sneaker floats far left behind the ponytail girl's head, disconnected stance",
-   "limb error: Stray curved loop at the front-right boy's shorts hem",
-   "limb error: Ponytail girl's left arm not visible",
-   "limb error: Cap boy has no lower body or hands visible",
-   "text or logo-like mark: small '2'-like squiggle between the joined hands",
-   "KOTA: wrong action (Headband + tall crest + star shirt + wristbands: clearly Kota, shouting fiercely (frown rather than grin but reads determined). But his left hand only touches Daichi's hand at waist height; there is no hand pile and his hand is not on top.)",
-   "DAICHI: wrong action (Tallest boy with leg bandage and star shirt, shouting; hand meets Kota's at waist height in a messy two-hand touch, not a pile. Head is higher but not a full head above Kota's (Kota's crest is as high).)",
-   "AIKO: wrong action (Ponytail and bow back view at left edge is right, but her arms hang down (not reaching into the pile) and her T-shirt is a plain ringer tee - star not visible (back view, acceptable) yet sleeve style differs from the star shirts.)",
-   "AIKO: wrong outfit (Ponytail and bow back view at left edge is right, but her arms hang down (not reaching into the pile) and her T-shirt is a plain ringer tee - star not visible (back view, acceptable) yet sleeve style differs from the star shirts.)",
-   "SHO: wrong action (Bottom-centre back-view head is present but has an all-round spiky crown rather than one tall tuft, and no raised arm reaching into the pile; head not tipped up.)",
-   "SHO: wrong emotion (Bottom-centre back-view head is present but has an all-round spiky crown rather than one tall tuft, and no raised arm reaching into the pile; head not tipped up.)",
-   "KENTA: wrong action (Not present: the front-right child faces us with black hair and hanging arms; no swept-back-spikes back view at the right edge.)",
-   "KENTA: wrong emotion (Not present: the front-right child faces us with black hair and hanging arms; no swept-back-spikes back view at the right edge.)",
-   "KENTA: wrong outfit (Not present: the front-right child faces us with black hair and hanging arms; no swept-back-spikes back view at the right edge.)",
-   "hand pile: 0 drawn, spec says 1",
+   "signature feature on the wrong person: The only wristband cuff in the hand pile sits on the hand at the end of Aiko's arm, so Kota's wristband reads as worn by Aiko (the pile's wristband hand is not Kota's)",
+   "limb error: Orphan hand at the bottom of the pile (fingers pointing right) with no arm or owner; its wrist trails into scribble lines on the floor near Kota's shoe",
+   "limb error: A second sleeved forearm in the pile floats with no body attached",
+   "limb error: Daichi's right hand has 2-3 extra finger shapes fused under the palm",
+   "limb error: Kota's left arm missing/unreadable - the sleeve ends and a line merges toward Daichi's hand",
+   "limb error: Kenta's arm from sleeve to wrist is overlong",
+   "limb error: Aiko's arm ends in a long rolled sleeve cuff that does not match her short sleeve",
+   "text or logo-like mark: 'N'-like scribble in the bottom-left corner",
+   "text or logo-like mark: star-burst crack mark on Kota's shorts",
+   "text or logo-like mark: scribble lines on the floor under the pile",
+   "KOTA: wrong action (Determined open-mouthed grin is right, but his wristband hand points down at the bench at far left, nowhere near the pile; his hand is not on top. His left arm is unreadable (hidden behind his body / merged with Daichi's hand).)",
+   "DAICHI: wrong action (Recognisable (crew cut with dark sides, knee bandage, about a head taller than Kota). Both arms are spread wide with open hands, not stretched into the pile; his right hand has 2-3 extra finger shapes fused under it.)",
+   "AIKO: wrong outfit (Back view with ponytail and bow at left edge, arm reaches into the pile; but the arm ends in a long separate rolled sleeve cuff with a wristband, not her short T-shirt sleeve.)",
+   "SHO: wrong action (Back view with messy tuft at bottom centre, but his raised hand waves in the air below and left of the pile, not reaching into it.)",
+   "KENTA: wrong action (Only an overlong arm, a sleeve and a couple of hair spikes at the right edge; the swept-back hair is not readable, and his hand floats beside the pile without touching it.)",
+   "water bottle: 0 drawn, spec says 2",
    "towel: 1 drawn, spec says 2",
-   "2 hand(s) with a wrong finger count (Centre meeting: Kota's open splayed hand and Daichi's mitten hand overlap with a scribble of tiny marks between fingers; no grip, digit count unreadable. Front-right boy's hanging fist plausible. Hands at waist height, not chest.)",
+   "basketball: 1 drawn, spec says 0",
+   "3 hand(s) with a wrong finger count (Kota 1 (ok), Daichi 2 (right one fused with extra fingers), Aiko's pile hand (5 digits but stiff glove-like), one more sleeved pile hand with no visible owner, one orphan hand at the bottom of the pile with no arm (wrist trails into scribbles), Sho 1 (ok), Kenta 1 (ok). Wrong: Daichi right, the ownerless sleeved hand, the orphan hand.)",
    "the picture does not tell the scene's story (law 6)",
-   "real-life check H2 failed: Spec reality: Daichi a full head higher than Kota. Kota's crest reaches as high as Daichi's head; Daichi's face is only slightly higher.",
-   "real-life check H4 failed: The central hands overlap without gripping; fingers scribble; no stacked pile. Spec reality of five arms meeting in one pile at chest height fails (only two arms, at waist height).",
-   "real-life check H8 failed: Kota glares at the viewer, Daichi shouts sideways, cap boy looks aside; the group does not focus on the pile or a shared shout.",
-   "real-life check H10 failed: Spec: all five wear star team T-shirts. The cap boy and front-right boy wear plain ringer tees; the cap is not team kit; extra child at the time-out.",
+   "real-life check H3 failed: Kota's left arm missing/merged; Kenta's arm overlong; ownerless forearms in the pile.",
+   "real-life check H4 failed: The hands do not stack palm on back: they float side by side and overlap without resting; Kota and Daichi are not in the pile at all; spec says exactly five arms meet in one pile at chest height - only about three hands are near it and two of them have no owner.",
+   "real-life check H10 failed: Spec reality: time-out at the bench, nobody holds a ball - but a round ball shape sits behind the pile; Aiko's long rolled cuff does not fit her short-sleeved team T-shirt. Team T-shirts otherwise correct.",
    "the page's idea line is not visible (law 7)"
   ],
   "fix": [
-   "fix in code: small '2'-like squiggle between the joined hands",
-   "fix in code: stray loop at the front-right boy's shorts hem",
-   "fix in code: stray diagonal line from the bench's right end"
+   "fix in code: erase the 'N'-like scribble in the bottom-left corner",
+   "fix in code: erase the star-burst crack mark on Kota's shorts",
+   "fix in code: erase the scribble lines under the pile"
   ],
   "incomplete": [],
   "warnings": []
