@@ -1,24 +1,24 @@
 {
  "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/pages/raw/scene_08.png",
  "scene": 8,
- "model": "Gemini 3.1 Flash Image (Figma), text only, second attempt with the reviewers' fixes",
+ "model": "Gemini 3.1 Flash Image (Figma), text only, attempt 3 (Kenta pencil now 'behind his visible ear', no jacket; Daichi shirt untucked no belt)",
  "expected": {
-  "story_sentence": "After school Kenta and Daichi have finished the Sun Team banner (a big bright sun) and leave it by the open window to dry, next to the paper flowers, standing proudly behind the table.",
+  "story_sentence": "After school Kenta and Daichi have finished the Sun Team banner with a big bright sun and leave it by the open window to dry next to the paper flowers, standing proudly behind the desk.",
   "named": {
    "KENTA": {
-    "signature": "spiky hair in five large sharp points swept up and back, two short pointed bangs, thick determined eyebrows, exactly ONE small square bandage only on the cheek on the picture's left side (other cheek bare), pencil behind his right ear",
-    "action": "stands proudly behind the table with his hands on his hips",
+    "signature": "short spiky hair swept up and back in five large sharp points, two short pointed bangs, thick determined eyebrows, clean cheeks with no bandage or mark, a pencil tucked behind his visible ear; no jacket",
+    "action": "stands behind the wide desk with his hands on his hips",
     "emotion": "proud, determined",
-    "outfit": "white short-sleeved collared shirt, loose diagonal-striped necktie, shorts, knee socks, sneakers",
+    "outfit": "white short-sleeved collared shirt with bare forearms and no jacket or blazer, loose diagonal-striped necktie (shorts, knee socks, sneakers hidden by the desk)",
     "props": [
-     "pencil behind ear"
+     "pencil behind his visible ear"
     ]
    },
    "DAICHI": {
-    "signature": "tallest and broadest kid, messy crown of short spiky hair with scalloped fringe, small friendly eyes, wide grin, bandage on one knee",
-    "action": "stands proudly behind the table giving a thumbs-up",
+    "signature": "tallest and broadest kid, messy crown of short spiky hair with a scalloped fringe, small friendly eyes, wide grin, bandage on one knee (hidden by desk)",
+    "action": "gives a thumbs-up with one hand while his other arm hangs out of sight behind the desk; clearly taller and broader than Kenta",
     "emotion": "happy, proud",
-    "outfit": "untucked white short-sleeved shirt, striped necktie, shorts, sneakers",
+    "outfit": "untucked white short-sleeved shirt hanging loose over the waistband with NO belt visible, striped necktie (shorts, sneakers hidden by the desk)",
     "props": []
    }
   },
@@ -27,16 +27,18 @@
    "max": 2
   },
   "props": {
-   "table": 1,
-   "paper banner with smiling sun": 1,
+   "wide desk": 1,
+   "flat paper banner with smiling sun": 1,
+   "paint pots": 2,
+   "paintbrush": 1,
    "box of paper flowers": 1,
    "open window": 1,
-   "setting sun outside": 1
+   "real setting sun outside": 1
   },
-  "setting": "classroom after school by an open window; through the window rooftops, trees and a real setting sun with simple rays mirroring the banner sun; table in front of the boys with all four legs drawn; eye-level shot",
+  "setting": "classroom after school; wide desk as long as both boys with its front edge at their waist, only upper bodies above it; open window behind showing rooftops, trees and the real setting sun lined up above the painted sun on the banner; eye-level shot",
   "idea": ""
  },
- "blind_readback": "2 people: left spiky-haired boy with pencil over ear and cheek bandages, hands on hips, confident smile; right messy-haired stocky boy grinning with thumbs-up, knee bandage, other hand hidden behind box. Same school uniforms, not clones. Objects: 1 table with smiling-sun runner, 1 cardboard box with 4 flowers, open window with sun, 2 houses, trees. No text. Odd: hidden hand, speed lines indoors, slightly off table leg perspective.",
+ "blind_readback": "2 boys in school uniform with striped ties stand behind a desk in front of an open window with a sunny town view. Left: smaller spiky-haired boy, pencil behind his ear, fists on hips, confident smirk. Right: bigger boy with shaggy hair, smiling, left-hand thumbs-up, right hand hidden. On the desk: a curled paper with a smiling sun, 2 paint jars, 1 brush, and a box of about 7 daisies. No text.",
  "observed": {
   "people_total": 2,
   "named_counts": {
@@ -47,106 +49,105 @@
   "signature_misuse": [],
   "roles": {
    "KENTA": {
-    "action_ok": false,
-    "emotion_ok": true,
-    "outfit_ok": false,
-    "prop_ok": true,
-    "note": "Hands on hips and proud smirk are right, pencil at his right ear is right. But his signature is broken: he has TWO cheek bandages (a square cross plaster on the picture-left cheek AND a second strip plaster on the picture-right cheek); the character text says exactly one, picture-left only, and this was the fix asked for on this redraw. Action fails on placement: he does not stand behind the table, he straddles its left end (his left leg is under the tabletop and banner, between the front-left and back-left legs, while his right foot is in front of the table)."
-   },
-   "DAICHI": {
     "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Scalloped spiky fringe, wide grin, knee bandage, untucked shirt and striped tie match the sheet; thumbs-up correct; stands behind the right end of the table. Only slightly taller than Kenta and not clearly broader, so 'tallest and broadest' is weak but not wrong. His other hand is hidden behind the flower box."
+    "note": "Five big swept spikes, two pointed bangs, heavy brows, clean cheeks (only blush strokes), confident smirk, both fists on hips. Pencil is clearly drawn behind the one ear that is visible (picture-left; zoom s08v3_head) - matches the new 'behind his visible ear' wording. White short-sleeved shirt, bare forearms, no jacket, striped tie. His shirt is tucked into a belt, which his design does not forbid."
+   },
+   "DAICHI": {
+    "action_ok": true,
+    "emotion_ok": true,
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "Scalloped messy spiky crown, small dot eyes, blush smile (closed-mouth rather than a wide grin, but reads happy), thumbs-up with his left hand, right arm hangs down to the desk edge; clearly taller (head top ~75 px higher) and broader than Kenta as asked. Outfit still breaks the spec: zoom s08v3_belt shows a belt with belt loops across his right side and the shirt tucked into it there; only his left side has an untucked flap with a button. The spec says the shirt hangs loose over the waistband with NO belt visible. Third attempt in a row with a drawn belt on Daichi."
    }
   },
   "props": {
-   "table": 1,
-   "paper banner with smiling sun": 1,
+   "wide desk": 1,
+   "flat paper banner with smiling sun": 1,
+   "paint pots": 2,
+   "paintbrush": 1,
    "box of paper flowers": 1,
    "open window": 1,
-   "setting sun outside": 1
+   "real setting sun outside": 1
   },
   "hands": {
-   "visible": 3,
+   "visible": 4,
    "wrong": 0,
-   "note": "Kenta: two fists on hips (the picture-left one is a mitten fist, not counted); Daichi: thumbs-up hand correct, other hand hidden behind the box."
+   "note": "Kenta right fist on hip clear; Kenta left hand at hip partly drawn (a few finger strokes, plausible, digits not countable). Daichi thumbs-up clean (thumb + 4 curled fingers). Daichi's hanging right hand meets the desk edge with only knuckle strokes showing - occluded, not malformed."
   },
-  "limb_errors": [
-   "Kenta's left leg (picture right) stands inside the table footprint, under the tabletop and banner, while the tabletop edge runs at his upper-thigh height: table and body occupy the same space.",
-   "Table depth is inconsistent: back-left leg ends far above the front feet line and Kenta's two feet sit on opposite sides of the table's front edge."
-  ],
+  "limb_errors": [],
   "text_marks": [],
   "setting_ok": true,
-  "story_match": false
+  "story_match": true
  },
  "human_reality": [
   {
    "id": "H1",
    "item": "proportions fit the age and the approved sheets",
    "result": "pass",
-   "note": "About 3.3-3.6 heads including hair for both boys; Daichi is close to his approved sheet (about 3.2 from the skull); within half a head."
+   "note": "Waist-up; about 3.5-4 heads estimated from head to belt, within half a head of the house style. Daichi reads as the big kid of the class (gentle giant per his sheet), still a child face."
   },
   {
    "id": "H2",
    "item": "relative heights match sheets and life",
    "result": "pass",
-   "note": "Daichi slightly taller than Kenta; no adult. The gap is smaller than 'tallest kid in class' suggests but acceptable."
+   "note": "Daichi visibly taller (about a third of a head) and broader, as his sheet and the spec ask; no adults."
   },
   {
    "id": "H3",
    "item": "joints bend correctly, hands on correct sides",
    "result": "pass",
-   "note": "Elbows out on the hip fists, thumbs-up arm folded correctly."
+   "note": "Hands-on-hips elbows flare outward correctly; thumbs-up on Daichi's left arm bends naturally; hanging arm ends near hip/desk level."
   },
   {
    "id": "H4",
    "item": "contact is real",
-   "result": "fail",
-   "note": "Kenta's leg and hips intersect the left end of the table: one foot in front of the table, the other under it, tabletop at thigh height."
+   "result": "pass",
+   "note": "Kenta's fists rest on his belt/hips; nobody intersects the desk; Daichi's hanging hand is occluded by the desk edge, spatially correct."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "Both stand square on two feet."
+   "note": "Both stand upright; feet hidden by the desk as the spec intends (vertical strokes under the desk read as desk legs and legs, ambiguous but not wrong)."
   },
   {
    "id": "H6",
    "item": "object scale and space",
-   "result": "fail",
-   "note": "Small table's footprint and leg depths conflict with where Kenta stands; perspective of back legs vs feet inconsistent."
+   "result": "pass",
+   "note": "Desk spans both boys with top at hip/waist height; pots, brush, banner and flower box are child-sized craft items."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "pass",
-   "note": "Ties and the banner hang straight down; nothing moving."
+   "note": "Ties hang straight, both banner ends curl as asked, paint drips run down pot outsides."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
    "result": "pass",
-   "note": "Both look at the reader while showing off finished work; fits a 'proud presentation' moment, though nobody glances at the banner."
+   "note": "Both look at the reader, presenting the finished banner - a 'look what we made' moment; the spec gives no gaze target. The inspector's fail is noted as a weaker shared-attention read, not a real-life error (same call as the earlier review of this page)."
   },
   {
    "id": "H9",
    "item": "emotion reads in face and body",
    "result": "pass",
-   "note": "Proud smirk with hands on hips; open grin with thumbs-up."
+   "note": "Kenta: fists on hips + smirk = proud/determined. Daichi: thumbs-up + blush smile = happy/proud."
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit place and time",
    "result": "pass",
-   "note": "School uniforms in a classroom, shoes on."
+   "note": "School uniforms in a classroom after a craft project."
   },
   {
    "id": "H11",
    "item": "group looks like a real group, no clones",
    "result": "pass",
-   "note": "Different hair silhouettes, expressions, poses and bandages."
+   "note": "Different hair silhouettes, heights, builds, faces and poses."
   },
   {
    "id": "H12",
@@ -156,43 +157,37 @@
   }
  ],
  "variety": {
-  "camera": "eye-level, medium-full shot (scene 7 was a high angle over a five-child lunch table)",
+  "camera": "eye-level, medium shot (waist-up behind a desk); scene 7 is a slightly high angle over a five-child lunch table",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
   "survived": true,
-  "note": "No v2 idea line exists; the image description's visual rhyme (real setting sun in the window mirroring the smiling sun on the banner) is visibly there."
+  "note": "No v2 idea line; the description's visual rhyme is present: the real setting sun in the window (x~470) sits directly above the painted smiling sun on the banner (x~460)."
  },
  "lineart": {
   "width_px": 2100,
   "height_px": 2625,
   "dpi": 300,
-  "ink_coverage": 0.139,
-  "solid_black_in2": 0.09,
+  "ink_coverage": 0.136,
+  "solid_black_in2": 0.01,
   "grey": 0.0,
-  "regions": 83,
-  "tiny_regions": 69,
-  "line_px": 8.8,
-  "line_pt": 2.11
+  "regions": 66,
+  "tiny_regions": 59,
+  "line_px": 11.2,
+  "line_pt": 2.69
  },
  "code_fixable": [],
  "lesson": {
-  "learned": "Asking for 'a table in front of them' with 'all four legs drawn' made the model draw a small narrow table placed between two standing boys, so one boy's legs end up inside the table's footprint, and the long banner draped over the edge reads as a tablecloth rather than the children's finished artwork; the one-sided bandage rule also slipped back to two plasters because the model's default for this spiky-hair design is bandages on both cheeks.",
-  "apply": "Next time give the table a stated size and depth relative to the children ('a wide classroom desk as long as both boys side by side, its front edge at their waist, both boys fully behind it with their feet hidden by the desk'), show the banner as a flat paper sheet with curled ends and a paintbrush or paint pots beside it so it reads as handmade, and write Kenta's face as 'left cheek (picture left): one square bandage; right cheek: bare, no bandage' while editing from the approved Kenta sheet instead of text only.",
-  "detect": "Trace each child's two feet against the table's four leg tips: if one foot is in front of the front edge and the other is under the top, the body intersects the table; count cheek plasters on Kenta face by face in a zoomed crop; ask a blind reader to name the object on the table and fail if they call the banner a cloth or runner.",
-  "when": "Any page where children stand behind or beside furniture (desks, tables, counters, benches) and any page whose story centres on an object the children made, especially with text-only Gemini generations of Kenta where signature details drift between attempts."
+  "learned": "Rewording the pencil as 'behind his visible ear' fixed Kenta on the first try because it no longer asks the model for a picture side it tends to mirror, and adding 'no jacket' kept bare forearms; but 'shirt hangs loose over the waistband with no belt' only half worked - Gemini drew one untucked flap and kept its default belt with loops on the other side, because a waist-up desk framing puts the waistline right above the desk edge where the model's school-uniform prior draws a belt.",
+  "apply": "For Daichi in waist-up framings, describe the hem positively and fully ('his shirt hem hangs straight down over his trousers all the way around, covering his whole waist') rather than negating a belt, or lower the desk edge so it hides the waist, or edit from the approved Daichi sheet so the untucked hem is copied from pixels; keep using relative wording ('visible ear') for one-sided signatures.",
+  "detect": "Zoom across the whole waistline of every character whose sheet says untucked, both sides of the tie: any horizontal belt band or belt loops, even on one side only, fails the outfit; check one-sided signatures against the visible-side wording, not a fixed picture side.",
+  "when": "Every Book 1 page showing Daichi from the waist up or full body, especially text-only Gemini attempts and desk/table framings where the waist sits just above a horizontal edge."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "limb error: Kenta's left leg (picture right) stands inside the table footprint, under the tabletop and banner, while the tabletop edge runs at his upper-thigh height: table and body occupy the same space.",
-   "limb error: Table depth is inconsistent: back-left leg ends far above the front feet line and Kenta's two feet sit on opposite sides of the table's front edge.",
-   "KENTA: wrong action (Hands on hips and proud smirk are right, pencil at his right ear is right. But his signature is broken: he has TWO cheek bandages (a square cross plaster on the picture-left cheek AND a second strip plaster on the picture-right cheek); the character text says exactly one, picture-left only, and this was the fix asked for on this redraw. Action fails on placement: he does not stand behind the table, he straddles its left end (his left leg is under the tabletop and banner, between the front-left and back-left legs, while his right foot is in front of the table).)",
-   "KENTA: wrong outfit (Hands on hips and proud smirk are right, pencil at his right ear is right. But his signature is broken: he has TWO cheek bandages (a square cross plaster on the picture-left cheek AND a second strip plaster on the picture-right cheek); the character text says exactly one, picture-left only, and this was the fix asked for on this redraw. Action fails on placement: he does not stand behind the table, he straddles its left end (his left leg is under the tabletop and banner, between the front-left and back-left legs, while his right foot is in front of the table).)",
-   "the picture does not tell the scene's story (law 6)",
-   "real-life check H4 failed: Kenta's leg and hips intersect the left end of the table: one foot in front of the table, the other under it, tabletop at thigh height.",
-   "real-life check H6 failed: Small table's footprint and leg depths conflict with where Kenta stands; perspective of back legs vs feet inconsistent."
+   "DAICHI: wrong outfit (Scalloped messy spiky crown, small dot eyes, blush smile (closed-mouth rather than a wide grin, but reads happy), thumbs-up with his left hand, right arm hangs down to the desk edge; clearly taller (head top ~75 px higher) and broader than Kenta as asked. Outfit still breaks the spec: zoom s08v3_belt shows a belt with belt loops across his right side and the shirt tucked into it there; only his left side has an untucked flap with a button. The spec says the shirt hangs loose over the waistband with NO belt visible. Third attempt in a row with a drawn belt on Daichi.)"
   ],
   "fix": [],
   "incomplete": [],
