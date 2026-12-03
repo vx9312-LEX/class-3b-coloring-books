@@ -1,0 +1,11 @@
+{
+ "target": "19/pile",
+ "seed": 1919,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 1127,
+ "mode": "v2-object",
+ "refs": [],
+ "prompt": "Five children's open hands stacked flat on top of each other in one pile, seen from the side: five hands palm-down, one on top of another, each with a short piece of forearm coming from a different direction; the top hand wears one wristband drawn as an outline, the other four wrists are bare. Only hands and forearms, no bodies and no faces.\n\nThe object is drawn alone on a completely blank white background: no people, no scenery, nothing else.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}

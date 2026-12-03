@@ -1,0 +1,11 @@
+{
+ "target": "22/bg",
+ "seed": 2222,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 1133,
+ "mode": "v2-background",
+ "refs": [],
+ "prompt": "A school gym court during a game: painted floor lines on the wooden floor, a basketball backboard with hoop and net high on the wall at the left, a plain wall, open empty floor. Empty, with no people, no balls and no clock.\n\nThe scene is empty: there are no people and no animals anywhere in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}

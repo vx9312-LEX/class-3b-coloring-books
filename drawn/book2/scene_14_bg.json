@@ -1,0 +1,11 @@
+{
+ "target": "14/bg",
+ "seed": 1414,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 939,
+ "mode": "v2-background",
+ "refs": [],
+ "prompt": "An outdoor school basketball court on a sunny afternoon, seen from low near the ground: painted ground lines, three training cones drawn as outlines with stripes standing on the ground at the left, a basketball hoop on a tall pole standing on the ground far behind at the right, a low fence and the school building with big windows behind. The court is empty, with no people and no balls.\n\nThe scene is empty: there are no people and no animals anywhere in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}
