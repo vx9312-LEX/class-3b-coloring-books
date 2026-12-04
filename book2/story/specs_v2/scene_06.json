@@ -66,7 +66,7 @@
    "kind": "background",
    "refs": [],
    "people": 0,
-   "prompt": "An empty school gym seen from the side at a slightly high three-quarter view: the backboard and the round hoop rim high at the upper left, the net drawn as outlines hanging straight down and empty, a long wooden floor with the painted key and a big painted free-throw circle on the floor at the right, a plain wall with windows behind. The gym is empty, with no people and no balls."
+   "prompt": "An empty school gym seen from high above, from just above and behind the basketball hoop: the round hoop rim and its empty net drawn as outlines in the top foreground of the picture, and far below them the wooden floor with the painted key and a big painted free-throw circle, large and whole in the lower half of the picture, with empty floor all around it. The gym is empty, with no people and no balls."
   },
   {
    "id": "kota",
@@ -84,7 +84,7 @@
     "KENTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, three-quarter view with his chest and face turned to the left side of the picture: eyebrows raised high, a big friendly smile with his mouth open, calling; his left hand cupped beside his mouth, his right arm raised high with the open hand waving; feet apart. Eager and happy. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, his body and his face both turned three-quarter toward the left side of the picture: eyebrows raised high, a big friendly smile with his mouth open, calling; his left hand cupped beside his mouth; his right arm raised high with the open hand waving, a thumb and four spread fingers; feet apart, both sneakers flat on the floor. Eager and happy. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   }
  ],
  "compose": [
@@ -126,6 +126,7 @@
   "2026-12-04: Kenta's call drawn as hand-at-mouth plus a high wave (3/3 seeds); the story line is unchanged",
   "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
   "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
-  "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)"
+  "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)",
+  "2026-12-04 batch 11: gate 5/6/7/17 action parts (legs, turn, both forearms, lean, drooping pom-poms, high camera)"
  ]
 }
