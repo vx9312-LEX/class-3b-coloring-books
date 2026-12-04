@@ -2683,7 +2683,7 @@
       "PIP"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Pip from image 1, in the Riverside team shirt from image 1 with three wavy lines drawn as outlines across the chest, shorts, socks and sneakers, his short messy hair and round cheeks as in image 1, a plain cuff on his left wrist and nothing on his forehead, sits on the floor where he fell, side view facing left: one knee bent up, the other leg stretched flat on the floor in front of him with its shin and sneaker fully visible, his left hand flat on the floor behind him, his right arm reaching up toward the upper left with a bent elbow and an open hand with five fingers, looking up to the upper left with a grateful little smile."
+     "prompt": "Exactly one child on plain white paper. Pip from image 1, in the Riverside team shirt from image 1 with three wavy lines drawn as outlines across the chest, shorts, white socks and sneakers, his short messy hair and round cheeks as in image 1, a plain cuff on his left wrist and nothing on his forehead, sits on the floor where he fell, side view facing left: his right knee bent up with that sneaker flat on the floor; his left leg lies straight along the floor toward the left, knee down, its whole shin, sock and second sneaker drawn fully; two legs and two sneakers in total; his left hand flat on the floor behind him; his right arm reaching up toward the upper left with a bent elbow and an open hand, a thumb and four fingers; looking up to the upper left with a grateful little smile; the insides of the shorts drawn white."
     }
    ],
    "compose": [
@@ -2730,7 +2730,8 @@
    "review": [
     "2026-12-04: bg redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
     "2026-12-04 batch 3: Pip's own curls (not Kota's crest), Mina's wave lines and clean eyes",
-    "2026-12-04 batch 4: Pip and Mina from the fixed wave-shirt sheets; far girls three and a half heads tall, turned to the boys"
+    "2026-12-04 batch 4: Pip and Mina from the fixed wave-shirt sheets; far girls three and a half heads tall, turned to the boys",
+    "2026-12-04 batch 5b: Pip re-roll with the second leg described concretely (3/3 seeds merged or stumped legs)"
    ]
   },
   {
