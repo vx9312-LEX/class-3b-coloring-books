@@ -13,7 +13,7 @@
    "ref": "KOTA_J",
    "face_visible": true,
    "where": "left third, three-quarter view facing right so his frown is visible, the far hoop behind him at the left edge",
-   "action": "has just pushed a two-handed chest pass toward the right: both arms stretched straight out in front at chest height, hands open with thumbs turned down, his front foot stepping forward",
+   "action": "has just pushed a two-handed chest pass toward the right: both arms stretched straight out at chest height, both hands open with spread fingers, palms toward the right, his front foot stepping forward",
    "emotion": "doubtful frown, eyebrows knitted, but trying",
    "props": [
     "basketball (just left his hands)"
@@ -92,7 +92,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view, body turned to the right: he has just made a two-handed chest pass to the right: both arms stretched straight out in front of his chest toward the right side of the picture, the two hands side by side a hand-width apart, each on its own wrist, palms facing outward and thumbs pointing down; right foot stepping forward; eyebrows knitted in a doubtful frown, but trying. His hands are empty."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view, body turned to the right, both arms fully visible from the shoulders: he has just made a two-handed chest pass to the right: both arms stretched straight out toward the right side of the picture at chest height, both hands open with all five fingers spread, palms pushed flat toward the right, the two hands apart with a gap between them, neither hand touching the other; right foot stepping forward; eyebrows knitted in a doubtful frown. His hands are empty."
   }
  ],
  "compose": [
@@ -127,6 +127,7 @@
  ],
  "review": [
   "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
-  "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
+  "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
+  "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
  ]
 }

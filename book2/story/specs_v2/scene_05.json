@@ -13,7 +13,7 @@
    "ref": "KOTA_J",
    "face_visible": true,
    "where": "middle distance, centre, in the gap between the two raised hands, whole body visible",
-   "action": "dribbles one basketball at full speed toward the basket and the viewer, leaning forward, the ball in mid-bounce just below his right hand beside his front foot, left arm swinging back",
+   "action": "dribbles one basketball at full speed toward the basket and the viewer, leaning forward, his open right hand on top of the ball as it bounces beside his right knee, left arm swinging back",
    "emotion": "fierce, focused, eyes locked on the rim above",
    "props": [
     "basketball"
@@ -87,7 +87,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, runs straight toward the viewer while dribbling: body leaning forward, left sneaker flat on the floor, right foot lifted behind him; his right arm hangs down at his side with the open hand flat, palm facing the floor, at the height of his right knee, as if pushing a ball down; his left fist pumps at his chest; each visible hand has a thumb and four fingers; eyes look straight ahead past the viewer, fierce and focused. His hands are empty."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view turned to the left of the picture, running fast while dribbling one basketball drawn as a white outline with its curved seam lines: the ball bounces low beside his right knee and his right hand is open wide on top of the ball, fingers spread over it; his left arm swings back; body leaning forward, one sneaker on the floor and the other lifted behind; eyes fixed ahead, fierce and focused."
   },
   {
    "id": "daichi",
@@ -143,6 +143,7 @@
  ],
  "review": [
   "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
-  "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
+  "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
+  "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
  ]
 }
