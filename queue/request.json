@@ -1,20 +1,18 @@
 {
  "book": "book2",
  "targets": [
-  "21/pip~21",
-  "21/pip~22",
-  "21/pip~23",
-  "21/pip~24",
-  "21/pip~25",
-  "21/pip~26",
-  "14/daichi~18",
-  "14/daichi~19",
-  "14/daichi~20",
-  "14/daichi~21",
-  "14/daichi~22",
-  "14/daichi~23"
+  "22/kota~16",
+  "22/kota~17",
+  "22/kota~18",
+  "22/kota~19",
+  "22/kota~20",
+  "22/kota~21",
+  "19/aiko~17",
+  "19/aiko~18",
+  "19/aiko~19",
+  "19/aiko~20"
  ],
  "size": "816x1024",
  "quant": "Q8_0",
- "run": 28
+ "run": 29
 }

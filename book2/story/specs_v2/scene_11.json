@@ -13,7 +13,7 @@
    "ref": "KOTA_J",
    "face_visible": true,
    "where": "left third, three-quarter view facing right so his frown is visible, the far hoop behind him at the left edge",
-   "action": "pushes a two-handed chest pass toward the right: both arms stretched out, both open hands on the back of the ball as it leaves his fingertips, his front foot stepping forward",
+   "action": "has just made a one-handed push pass toward the right: his right arm stretched out with the open hand, his front foot stepping forward, the ball flying away to the right",
    "emotion": "doubtful frown, eyebrows knitted, but trying",
    "props": [
     "basketball (just left his hands)"
@@ -92,7 +92,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing right: he pushes one basketball drawn as a white outline with its curved seam lines away from his chest toward the right with both hands: both arms stretched straight out toward the right, one arm just above the other, both open hands pressed against the back of the ball, fingers spread, the ball just leaving his fingertips; his right foot steps forward to the right; eyebrows knitted in a doubtful frown, eyes on the ball."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter view turned to the right: he has just made a one-handed push pass to the right: his right arm stretched straight out toward the right with the open hand, five fingers spread, palm toward the right; his left arm hangs at his side with a loose fist; his right foot steps toward the right; eyebrows knitted in a doubtful frown, eyes to the right. His hands are empty."
   }
  ],
  "compose": [
@@ -130,6 +130,7 @@
   "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
   "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
   "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)",
-  "2026-12-04 batch 10: the ball in the layer ties both hands; hair strands on the back of the head"
+  "2026-12-04 batch 10: the ball in the layer ties both hands; hair strands on the back of the head",
+  "2026-12-04 batch 13: one-handed push pass (Klein draws no two-handed pass); 18 grip as drawn; 19/aiko cheek turn"
  ]
 }

@@ -44,6 +44,29 @@ def drop_inside(im, box):
     im.paste(Image.fromarray(a))
 
 
+def hair_back(  # tried on 19/aiko s13: code strands read as a fan, not hair; kept for reference, not used
+d, centre, R, crown, n=9, width=3):
+    """Hair strands over a bald-looking back of the head: curves from the crown (by the bow) fanning down to a
+    scalloped nape hairline, kept inside the head circle."""
+    import math
+    cx, cy = centre
+    ends = []
+    for k in range(n):
+        th = math.radians(165 - k * (165 - 55) / (n - 1))           # from lower left round to lower right
+        ends.append((cx + 0.9 * R * math.cos(th), cy + 0.9 * R * math.sin(th)))
+    for e in ends:
+        mx, my = (crown[0] + e[0]) / 2, (crown[1] + e[1]) / 2
+        ox, oy = mx - cx, my - cy                                     # bow the strand outward from the centre
+        L = math.hypot(ox, oy) or 1
+        ctrl = (mx + 0.35 * R * ox / L, my + 0.35 * R * oy / L)
+        pts = [((1 - t) ** 2 * crown[0] + 2 * (1 - t) * t * ctrl[0] + t * t * e[0],
+                (1 - t) ** 2 * crown[1] + 2 * (1 - t) * t * ctrl[1] + t * t * e[1]) for t in [i / 20 for i in range(21)]]
+        d.line(pts, fill=0, width=width, joint="curve")
+    for a, b in zip(ends, ends[1:]):                                   # scalloped nape hairline
+        mid = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + 0.06 * R)
+        d.line([a, mid, b], fill=0, width=width, joint="curve")
+
+
 FIX = {
     # 7/kota s10: a star on the back of the T-shirt (sheet: the star is on the chest only) -> erase it
     "scene_07_kota_s10": lambda im, d: d.rectangle((430, 455, 491, 572), fill=255),
