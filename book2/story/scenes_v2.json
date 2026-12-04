@@ -1996,7 +1996,7 @@
       "NANA"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Nana from image 1, in her school uniform, sits on a short plain wooden bench drawn as outlines, front view, head bowed and shoulders low, worried, her eyes looking to the right side of the picture. In her lap she holds two big round cheer pom-poms drawn as outlines of many thin strips, white inside, hanging limp toward the floor."
+     "prompt": "Exactly one child on plain white paper. Nana from image 1, in her school uniform, sits on a short plain wooden bench drawn as outlines, front view, head bowed and shoulders low, worried, her eyes looking to the right side of the picture. She holds two separate round cheer pom-poms, one in each hand, resting on her knees: each pom-pom is a round puff drawn as an outline with a few thin strip lines and white inside, no black."
     },
     {
      "id": "yumi",
@@ -2014,7 +2014,7 @@
       "KOTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing right: he jumps with both feet off the ground and knees bent, both arms stretched up toward the upper right with both hands open, five spread fingers each, as if the ball has just left his fingertips; eyes wide looking up to the upper right, mouth open in surprise. His hands are empty."
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing right: he jumps with both feet off the ground and knees bent, both arms stretched up toward the upper right, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand, as if the ball has just left his fingertips; eyes wide looking up to the upper right, mouth open in surprise. His hands are empty."
     },
     {
      "id": "mina",
@@ -2076,7 +2076,8 @@
     "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
    ],
    "review": [
-    "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)"
+    "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
+    "2026-12-04 batch 7: gate 17/18/19/22 layer faults re-rolled (digits, star, look-alike hair, legs)"
    ]
   },
   {
@@ -2186,7 +2187,7 @@
       "KOTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper, seen from the waist up. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, front view, close: he holds one basketball tight against his chest; the backs of both hands face the viewer, four fingers of each hand curled over the top and sides of the ball, the thumbs underneath; his body faces the viewer but his head turns to his right and his eyes slide sideways to look back over his shoulder to the right side of the picture; knitted eyebrows, tense and unsure, one sweat drop on his cheek drawn as an outline."
+     "prompt": "Exactly one child on plain white paper, seen from the waist up. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, front view, close: he holds one basketball low in front of his belly with both hands, so the big star outline on the chest of his T-shirt shows clearly above the ball; the backs of both hands face the viewer with the fingers curled round the ball; his body faces the viewer but his head turns to his right and his eyes slide sideways to look over his shoulder to the right side of the picture; knitted eyebrows, tense and unsure, one sweat drop on his cheek drawn as an outline."
     }
    ],
    "compose": [
@@ -2199,33 +2200,50 @@
      "pts": [
       [
        0.0,
-       0.445
+       0.6
       ],
       [
        1.0,
-       0.445
+       0.6
       ]
      ]
     },
     {
      "layer": "daichi",
-     "x": 0.03,
-     "y": 0.17,
+     "x": 0.58,
+     "y": 0.33,
      "h": 0.27,
      "hollow": true
     },
     {
      "layer": "aiko",
-     "x": 0.76,
-     "y": 0.2,
-     "h": 0.24
+     "x": 0.8,
+     "y": 0.36,
+     "h": 0.24,
+     "hollow": true
     },
     {
      "layer": "kota",
-     "x": 0.12,
+     "x": 0.0,
      "y": 0.2,
      "h": 1.25,
      "file": "scene_18_kota_s9"
+    },
+    {
+     "erase": [
+      0.0,
+      0.7,
+      1.0,
+      0.82
+     ]
+    },
+    {
+     "erase": [
+      0.0,
+      0.4,
+      1.0,
+      0.47
+     ]
     }
    ],
    "review_notes": [
@@ -2233,7 +2251,8 @@
    ],
    "review": [
     "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
-    "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
+    "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
+    "2026-12-04 batch 7: gate 17/18/19/22 layer faults re-rolled (digits, star, look-alike hair, legs)"
    ]
   },
   {
@@ -2348,7 +2367,7 @@
       "DAICHI_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, front view, standing on both feet: both arms thrown straight up high above the head, both hands open with five spread fingers; head tilted up, mouth wide open in a big happy shout, his hair drawn only as outlines with white inside. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, both sleeves plain with no letters, seen from the hips up, front view: both arms thrown straight up high above the head, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand; head tilted up, mouth wide open in a big happy shout, his messy short spiky hair drawn only as outlines with white inside. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     },
     {
      "id": "aiko",
@@ -2357,7 +2376,7 @@
       "AIKO_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: she stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers; her long high ponytail with a big ribbon bow hangs forward over her right shoulder, and the back of her head is smooth round hair that ends in one smooth curved line above a bare neck. The face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a team T-shirt seen from the back, the back of the T-shirt and both sleeves plain with no star, no letters and nothing on them, knee-length shorts, white socks and sneakers, seen from directly behind: she stands on both feet with both arms thrown straight up high above the head, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand; her long high ponytail with a big ribbon bow hangs forward over her right shoulder, and the back of her head is smooth round hair that ends in one smooth curved line above a bare neck. The face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     },
     {
      "id": "kenta",
@@ -2366,7 +2385,7 @@
       "KENTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from behind and a little from his left side: he stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers; his head is turned so his left cheek, left ear and the tip of his nose show in profile, his swept-back spiky hair points backward. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a team T-shirt seen from the back, the back of the T-shirt and both sleeves plain with no star, no letters and nothing on them, knee-length shorts, white socks and sneakers, seen from behind and a little from his left side: he stands on both feet with both arms thrown straight up high above the head, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand; his head is turned so his left cheek, left ear and the tip of his nose show in profile; his hair is combed straight back: long flat spikes lying back along the head and pointing down to his nape, none standing up. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     },
     {
      "id": "sho",
@@ -2375,7 +2394,7 @@
       "SHO_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Sho from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: he jumps a little with both arms thrown straight up high above the head, both hands open with five spread fingers; we see the back of his head with the tall tuft of messy hair; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Sho from image 1, in a team T-shirt seen from the back, the back of the T-shirt and both sleeves plain with no star, no letters and nothing on them, knee-length shorts, white socks and sneakers, seen from directly behind: he jumps a little with both arms thrown straight up high above the head, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand; we see the back of his head: his hair is short and close to the head all round, with ONE single tall tuft standing straight up from the top of his head like a candle flame; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     }
    ],
    "compose": [
@@ -2442,7 +2461,8 @@
     "2026-12-04: bg redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
     "2026-12-04: pile redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
     "2026-12-04 batch 3: hand pile dropped (lesson 29); the ONE TEAM! shout with all arms up",
-    "2026-12-04 batch 4: clean Daichi sheet; back views told apart by silhouette; ring recomposed with hidden far legs and code bottles"
+    "2026-12-04 batch 4: clean Daichi sheet; back views told apart by silhouette; ring recomposed with hidden far legs and code bottles",
+    "2026-12-04 batch 7: gate 17/18/19/22 layer faults re-rolled (digits, star, look-alike hair, legs)"
    ]
   },
   {
@@ -2849,7 +2869,7 @@
       "MINA"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Mina from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines on the chest, shorts, socks and sneakers, jumps facing the viewer with both knees bent and both feet tucked up off the ground, both long arms stretched straight up with open hands, five spread fingers each; her eyes turned down to the left side of the picture, surprised, mouth a small round O. Her hands are empty. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Mina from image 1, in the Riverside team shirt from image 1 with three wavy lines drawn as outlines across the chest, shorts, socks and sneakers, her long straight hair loose, jumps facing the viewer with both arms stretched straight up, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand; both knees bent and both legs tucked up under her, two legs each with its own sneaker; her eyebrows raised high and her eyes wide, looking down to the left side of the picture, surprised, mouth a small round O. Her hands are empty. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     },
     {
      "id": "kota",
@@ -2858,7 +2878,7 @@
       "KOTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view, body turned toward the right side of the picture: he has just thrown a two-handed chest pass to the right: both arms stretched straight out from his chest toward the right with both hands open, five spread fingers, thumbs down; two arms and two hands clearly visible; front foot stepping forward to the right; eyes looking to the right after the ball; a bright, generous smile. His hands are empty."
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view, body turned to the right, both arms fully visible from the shoulders: he has just thrown a two-handed chest pass to the right: both arms stretched straight out toward the right side of the picture at chest height, both hands open with all five fingers spread, palms pushed flat toward the right, the two hands apart with a gap between them, neither hand touching the other; front foot stepping forward to the right; eyes looking to the right after the ball; a bright, generous smile. His hands are empty."
     },
     {
      "id": "sho",
@@ -2867,7 +2887,7 @@
       "SHO_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Sho from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: he leaps high off the floor with all his might, both knees bent and both feet tucked up behind him, the soles of both sneakers showing, both arms raised up in front of him with open hands and spread fingers, reaching for something high in front of him; his whole body including both feet inside the picture. We see the back of his head with the tall tuft of messy hair; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Sho from image 1, in a team T-shirt seen from the back, the back of the T-shirt and both sleeves plain with no star, no letters and nothing on them, knee-length shorts, white socks and sneakers, seen from directly behind: he leaps high off the floor with both knees bent and both feet tucked up behind him, the soles of both sneakers showing, both arms raised up in front of him, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand, reaching for something high in front of him; his whole body including both feet inside the picture. We see the back of his head: his hair is short and close to the head all round, with ONE single tall tuft standing straight up from the top of his head like a candle flame; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     }
    ],
    "compose": [
@@ -2921,7 +2941,8 @@
     "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
    ],
    "review": [
-    "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)"
+    "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
+    "2026-12-04 batch 7: gate 17/18/19/22 layer faults re-rolled (digits, star, look-alike hair, legs)"
    ]
   },
   {

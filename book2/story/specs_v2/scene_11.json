@@ -92,7 +92,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view, body turned to the right, both arms fully visible from the shoulders: he has just made a two-handed chest pass to the right: both arms stretched straight out toward the right side of the picture at chest height, both hands open with all five fingers spread, palms pushed flat toward the right, the two hands apart with a gap between them, neither hand touching the other; right foot stepping forward; eyebrows knitted in a doubtful frown. His hands are empty."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, front view: he has just made a two-handed chest pass to the right side of the picture: both arms stretched out side by side toward the right at chest height, the left arm and the right arm both fully visible, both hands open with five spread fingers, palms facing the right, a gap between the two hands; his right foot steps toward the right; his head turned to the right, eyebrows knitted in a doubtful frown. His hands are empty."
   }
  ],
  "compose": [
@@ -128,6 +128,7 @@
  "review": [
   "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
   "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
-  "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
+  "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
+  "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)"
  ]
 }
