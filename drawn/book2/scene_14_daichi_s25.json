@@ -1,0 +1,13 @@
+{
+ "target": "14/daichi~25",
+ "seed": 51414,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 2158,
+ "mode": "v2-figure",
+ "refs": [
+  "ref_1_daichi_j.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Daichi. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nExactly one child on plain white paper. Daichi from image 1, a big round head, a chubby round body and short thick arms as in image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, a wide white bandage wrapped around his left knee between the shorts hem and the top of the sock, body turned three-quarter toward the left: feet wide apart and both sneakers flat on the floor, knees deeply bent, body bent forward; one basketball drawn as a white outline with its curved seam lines bounces on the floor between his feet, as wide as his head, and his right hand is open on top of the ball, fingers spread over it; his left hand is a plain open hand with a thumb and four fingers, low beside his left knee; head bent, eyes looking down at the ball, tongue out in concentration. Bare forehead and bare wrists: nothing on the head and nothing on the wrists.\n\nThe figures stand on a completely blank white background: full bodies visible from the top of the hair to the shoes, no ground line, no shadow, no scenery, nothing else in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}
