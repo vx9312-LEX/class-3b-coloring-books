@@ -56,7 +56,7 @@
  "idea": "Kota's very first pass flies away from the hoop behind him and out toward the right edge of the page, so the reader has to turn the page to see who catches it, while Aiko's single raised finger says 'one new rule'",
  "reality": [
   "a pass, not a shot: the ball travels flat at chest height away from the hoop, about one child-head wide, already in the right third of the page and clear of Aiko's body",
-  "a chest pass ends with both arms straight forward and thumbs turned down, the front foot stepping toward the pass",
+  "a one-handed push pass ends with the passing arm straight forward and the open palm facing the pass, the front foot stepping toward it",
   "Aiko stands farther back, so her feet are a little higher on the page and she looks slightly smaller; both wear star-outline team T-shirts, shorts and sneakers for practice"
  ],
  "prompt_scene": "A wide eye-level side view of a school gym at practice, with exactly two children: wooden floor lines, a short section of wall bars, three outline training cones, a hoop far away at the left edge. At the left, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, turned three-quarter right, has just pushed a two-handed chest pass, arms straight out, one foot forward, frowning with doubt. The one basketball flies flat at chest height in the right third toward the right edge, with three plain motion lines. In the centre, farther back, Aiko, the girl with the high ponytail tied with a big bow from image 2, raises one finger high, calling out with a proud smile, her notebook under her other arm. Exactly two children are in the picture.",
@@ -74,7 +74,7 @@
    "kind": "background",
    "refs": [],
    "people": 0,
-   "prompt": "An architectural line drawing of the side of an indoor sports hall at eye level: a wooden floor with two painted lines; on the back wall a short section of wall bars; on the floor at the right exactly three training cones in a row, each an outline cone with two open stripes; at the far left a basketball backboard mounted high on the wall, its hoop and net near the top edge of the picture, far above the floor. The floor is bare; the only objects are the wall bars, the three cones and the hoop."
+   "prompt": "An architectural line drawing of the side of an indoor sports hall, seen straight from the side at eye level: the line where the back wall meets the wooden floor runs straight and level across the whole picture at a little below the middle, the floor below it with two painted lines running level across; on the back wall in the middle a short section of wall bars standing on the floor; on the floor at the far right exactly three training cones in a row, each an outline cone with two open stripes; at the far left a basketball backboard mounted high on the wall, its hoop and net near the top edge of the picture. Open empty floor in the middle and at the left. No people, no balls."
   },
   {
    "id": "aiko",
@@ -92,7 +92,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter view turned to the right: he has just made a one-handed push pass to the right: his right arm stretched straight out toward the right with the open hand, five fingers spread, palm toward the right; his left arm hangs at his side with a loose fist; his right foot steps toward the right; eyebrows knitted in a doubtful frown, eyes to the right. His hands are empty."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter view turned to the right: he has just made a one-handed push pass to the right: his right arm stretched straight out toward the right, the hand open with the palm toward the right, four fingers together pointing up and the thumb apart from them; his left arm hangs at his side with a loose fist; his right foot steps toward the right; eyebrows knitted in a doubtful frown, eyes to the right. His hands are empty."
   }
  ],
  "compose": [
@@ -102,22 +102,22 @@
   },
   {
    "layer": "aiko",
-   "x": 0.45,
-   "y": 0.24,
-   "h": 0.45,
-   "file": "scene_11_aiko_s4"
+   "x": 0.55,
+   "y": 0.21,
+   "h": 0.42,
+   "file": "scene_11_aiko_s7"
   },
   {
    "layer": "kota",
    "x": 0.04,
    "y": 0.38,
    "h": 0.58,
-   "file": "scene_11_kota_s5"
+   "file": "scene_11_kota_s20"
   },
   {
    "shape": "ball",
-   "x": 0.9,
-   "y": 0.42,
+   "x": 0.89,
+   "y": 0.6,
    "h": 0.07,
    "motion": "right"
   }
@@ -131,6 +131,7 @@
   "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
   "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)",
   "2026-12-04 batch 10: the ball in the layer ties both hands; hair strands on the back of the head",
-  "2026-12-04 batch 13: one-handed push pass (Klein draws no two-handed pass); 18 grip as drawn; 19/aiko cheek turn"
+  "2026-12-04 batch 13: one-handed push pass (Klein draws no two-handed pass); 18 grip as drawn; 19/aiko cheek turn",
+  "2026-12-04 batch 14: 11/kota five digits named; bg as a level side view with open floor"
  ]
 }

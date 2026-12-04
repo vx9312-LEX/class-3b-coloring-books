@@ -1,24 +1,24 @@
 {
- "image": "C:/Users/vx931/AppData/Local/Claude-Data/anthropicpbc.claude_fnn82j28hfe8t/scratch-workspaces/393df7ac-6e67-40aa-a07a-b90763b7849e/efc1141a-4ae2-4403-8811-81107b749b5a/scratch-2026-11-29-edcf67/book2/pages/raw/scene_11.png",
+ "image": "book2/pages/raw/scene_11.png",
  "scene": 11,
- "model": "FLUX.2 klein 4B layers (batch 2 seeds s3-s5 picked) composed by tools/composite.py with code ball, erase, floor line and hollow",
+ "model": "FLUX.2 klein 4B layers (layer_pick with action tick) + code composite",
  "expected": {
   "story_sentence": "Aiko calls out her new rule with one finger raised, and Kota, still frowning with doubt, makes his very first pass: the ball flies away from the hoop toward a teammate beyond the right edge of the page.",
   "named": {
    "KOTA": {
-    "signature": "small boy, tall crest of three big spikes, white forehead sweatband, a plain wristband on each wrist (only Kota has these)",
-    "action": "has just pushed a two-handed chest pass to the right: both arms straight out at chest height, hands open with thumbs turned down, front foot stepping forward; three-quarter view facing right, hoop far behind him at the left edge",
+    "signature": "tall three-spike crest of hair, white sweatband on forehead, plain wristband on each wrist (only Kota has these)",
+    "action": "has just made a one-handed push pass toward the right: right arm stretched out with open hand, front foot stepping forward, ball flying away to the right",
     "emotion": "doubtful frown, eyebrows knitted, but trying",
-    "outfit": "team T-shirt with outline star, shorts, socks, sneakers",
+    "outfit": "team T-shirt with outline star, knee-length shorts, white socks, sneakers",
     "props": [
      "basketball (just left his hands)"
     ]
    },
    "AIKO": {
-    "signature": "high ponytail tied with a big bow, bare forehead and wrists",
-    "action": "centre, a few steps farther back, facing the reader turned toward Kota; calls out with mouth open, right index finger raised high, closed blank notebook tucked under her left arm",
+    "signature": "high ponytail tied with a big bow, leaf hair clip",
+    "action": "calls out her rule, mouth open, right hand raised high with index finger up, closed blank notebook tucked under her left arm",
     "emotion": "proud, encouraging smile, eyes on Kota",
-    "outfit": "team T-shirt with outline star, shorts, socks, sneakers",
+    "outfit": "team T-shirt with outline star, shorts, socks, sneakers; bare forehead and wrists",
     "props": [
      "notebook"
     ]
@@ -34,10 +34,10 @@
    "training cone": 3,
    "hoop": 1
   },
-  "setting": "school gym at practice, side view across the court: wooden floor with two painted lines, a short section of wall bars on the back wall, three outline training cones in a row on the floor, the hoop with backboard far away at the left edge behind Kota",
+  "setting": "school gym at practice, side view: wooden floor with two painted lines, short section of wall bars on the back wall, three outline training cones in a row, hoop with backboard far away at the left behind Kota",
   "idea": "Kota's very first pass flies away from the hoop behind him and out toward the right edge of the page, so the reader has to turn the page to see who catches it, while Aiko's single raised finger says 'one new rule'"
  },
- "blind_readback": "2 children in a gym corner. Left foreground: spiky-haired boy with headband and wristband, star T-shirt and shorts, striding right with one arm out, palm up, determined face. Right midground: girl with long ponytail, big bow and leaf clip, star T-shirt and shorts, holding a book or clipboard under her left arm, right index finger pointing up, happy open mouth. Objects: 1 backboard with hoop and net, 1 basketball on a wall rail, 3 striped cones, 1 book. No text. Problems: the girl seems pinned to the wall-floor line with a cone tip touching her shoe, the ball's support is unclear, and the boy's far arm is not shown.",
+ "blind_readback": "Two children in matching star T-shirts in a gym corner: left foreground a spiky-haired boy with headband and wristbands, frowning, stepping forward with one arm stretched out open-handed; right midground a ponytailed girl with a bow, smiling and pointing up, a notebook under her arm. Basketball hoop on left wall, one basketball with motion lines near the girl, three striped cones on the floor, a rail structure behind her. Girl and ball appear above the floor line (floating/grounding error). No text. Story read: 'a frowning, determined boy strides forward with his hand thrust out while a cheerful girl holding a notebook points upward and a basketball rolls past the cones behind them' - the boy's gesture read as 'stop/wait', not as a pass.",
  "observed": {
   "people_total": 2,
   "named_counts": {
@@ -51,15 +51,15 @@
     "action_ok": false,
     "emotion_ok": true,
     "outfit_ok": true,
-    "prop_ok": false,
-    "note": "Frown, sweatband, crest, wristband and star tee are right. But the pose reads as reaching / asking for the ball (near hand palm up, thumb up), not a finished chest pass with thumbs down; the two hands are fused into one cluster. The ball is not near his hands or on a flat path from them: it sits at the far wall depth beside the wall bars, so nothing shows it 'just left his hands'."
+    "prop_ok": true,
+    "note": "Right arm straight out with open palm and front foot stepping, but the ball is ~700 px away beside Aiko's feet with its speed lines starting there, so nothing ties ball to hand; the blind reader read a 'stop/wait' gesture, not a pass. Frown reads more angry than doubtful but acceptable. Outstretched hand has 6 digits. Sweatband, crest and two wristbands match KOTA_J."
    },
    "AIKO": {
     "action_ok": true,
-    "emotion_ok": false,
+    "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Raised index finger, open calling mouth, notebook under the left arm, star tee: all right. Her smile is happy, but her eyes look at the reader, not at Kota, so the 'encouraging, eyes on Kota' part is lost. Her shoes stand on the tip of the front cone (depth contradiction)."
+    "note": "Right hand raised with index finger up, mouth open, closed blank notebook held at her left side under the arm; smiling and looking toward Kota. Bare forehead and wrists. But she is placed floating on the wall (feet above the floor line)."
    }
   },
   "props": {
@@ -71,14 +71,13 @@
   "hands": {
    "visible": 4,
    "wrong": 1,
-   "note": "Kota: the far hand has no wrist or forearm of its own; its four spread fingers grow out of the near (wristband) hand's palm, reading as one hand with about 6 digits. Aiko: pointing hand correct; book hand is a mitten fist (simple, not counted wrong)."
+   "note": "Kota's outstretched open hand: thumb plus five separate fingers = 6 digits (confirmed at 4x zoom). Kota's other hand is a simple fist; Aiko's pointing hand and notebook hand are fine."
   },
   "limb_errors": [
-   "Kota: far hand fused into the near palm with no visible wrist/forearm; the two hands read as one hand with about 6 digits",
-   "Aiko: tip of the nearest cone (whose base stands in front of her) is drawn behind her right shoe, so she seems to stand on the cone"
+   "Kota's outstretched hand has 6 digits (thumb + 5 fingers)"
   ],
   "text_marks": [],
-  "setting_ok": true,
+  "setting_ok": false,
   "story_match": false
  },
  "human_reality": [
@@ -86,119 +85,114 @@
    "id": "H1",
    "item": "proportions fit the age and sheets",
    "result": "pass",
-   "note": "Both about 3.9-4.0 heads by the inspector's measure, within about half a head of the 3.2-3.6 house band; layers were drawn from the approved KOTA_J / AIKO_J sheets."
+   "note": "Kota about 4.4 heads vs about 4.1 on KOTA_J measured the same way (skull top to sole), within half a head; Aiko similar to her sheet."
   },
   {
    "id": "H2",
    "item": "relative heights",
-   "result": "pass",
-   "note": "No adult; Kota bigger because he is in front, Aiko smaller farther back, as the spec asks."
+   "result": "na",
+   "note": "Two children at different depths, no adult; Aiko's depth placement is broken (see H4) so comparison is unreliable."
   },
   {
    "id": "H3",
    "item": "joints bend right, hands on correct sides",
-   "result": "fail",
-   "note": "Kota's far hand merges into the near palm with no forearm; arm continuity broken."
+   "result": "pass",
+   "note": "Elbows and knees fold naturally; Kota's extended hand shows the thumb on top as it should for that side; Aiko's raised arm fine."
   },
   {
    "id": "H4",
    "item": "contact is real",
    "result": "fail",
-   "note": "Aiko's right shoe overlaps the tip of a cone that stands in front of her; her feet sit on the wall-floor seam instead of the floor in depth."
+   "note": "Aiko's sneakers (y about 1280) sit well above the right-hand wall/floor junction (y about 1400-1520 at her x): she stands on the wall face. The wall-bar structure behind her also ends above the floor."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "fail",
-   "note": "Kota's stride is fine; Aiko appears perched on the cone tip / pinned to the wall seam."
+   "note": "Aiko is standing still with no floor under her feet, i.e. floating; Kota is mid-step and fine."
   },
   {
    "id": "H6",
    "item": "object scale",
-   "result": "fail",
-   "note": "The hoop rim is only about one child-height above the floor (target about 2x); the hoop is large and near, not 'far away'."
+   "result": "pass",
+   "note": "Ball about one child head wide; rim high on the wall, well above the children."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "fail",
-   "note": "Spec reality: the ball must travel flat at chest height away from Kota. It sits at the back wall beside the wall bars, far from his hands and at another depth, so it reads as resting on the bar with speed lines and no source."
+   "note": "Spec reality: the pass must fly flat at chest height from Kota. The ball with horizontal speed lines sits beside Aiko's floating feet, against the wall plane, far from Kota's hand and with no path back to him, so it reads as rolling on the wall rather than a pass he just released. Net hangs down correctly."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
-   "result": "fail",
-   "note": "Aiko looks at the reader, not at Kota; Kota looks right at empty space, not following a ball."
+   "result": "pass",
+   "note": "Kota looks toward the right (toward the ball/Aiko); Aiko looks toward Kota while calling out."
   },
   {
    "id": "H9",
-   "item": "emotion reads in face and body",
+   "item": "emotion in face and body",
    "result": "pass",
-   "note": "Kota's doubtful frown matches 'frowning but trying' in the spec; Aiko's joy reads in face and raised arm."
+   "note": "Kota knitted brows and frown with a stepping body; Aiko open smile with raised arm."
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit place",
    "result": "pass",
-   "note": "Team star T-shirts, shorts, sneakers in a gym with hoop, cones and wall bars."
+   "note": "Gym with hoop, cones, wall bars; both in star team T-shirts, shorts, socks, sneakers."
   },
   {
    "id": "H11",
-   "item": "group looks real",
+   "item": "group variety",
    "result": "pass",
-   "note": "Two clearly different children; matching tees read as team uniform."
+   "note": "Spiky crest + sweatband boy vs long ponytail + bow girl; shared star shirt is the team outfit."
   },
   {
    "id": "H12",
-   "item": "safe and gentle",
+   "item": "safe and gentle for children",
    "result": "pass",
-   "note": "Nothing unsafe."
+   "note": "Nothing unsafe or frightening."
   }
  ],
  "variety": {
-  "camera": "eye-level, wide (gym corner, three-quarter)",
+  "camera": "eye-level, wide (gym corner); previous page 10 is full shot over-shoulder at the bench",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
   "survived": false,
-  "note": "The raised finger 'one new rule' survives, but the pass flying away from the hoop toward the right edge does not: the ball sits at the back wall next to Aiko's depth, far from Kota's hands, so no pass is read and the page-turn hook is lost."
+  "note": "Aiko's single raised finger reads clearly, but the pass flying out to the right edge does not: the ball looks like it rolls beside Aiko rather than leaving Kota's hand, so the 'turn the page to see who catches it' idea is lost."
  },
  "lineart": {
   "width_px": 2100,
   "height_px": 2625,
   "dpi": 300,
-  "ink_coverage": 0.097,
-  "solid_black_in2": 0.03,
+  "ink_coverage": 0.093,
+  "solid_black_in2": 0.01,
   "grey": 0.0,
-  "regions": 52,
-  "tiny_regions": 133,
-  "line_px": 11.2,
-  "line_pt": 2.69
+  "regions": 49,
+  "tiny_regions": 136,
+  "line_px": 8.8,
+  "line_pt": 2.11
  },
  "code_fixable": [],
  "lesson": {
-  "learned": "When the composite places the code ball by page coordinates only (x 0.9, y 0.42), it lands at the depth of the back wall next to the wall bars, so a stranger reads it as resting on the bar, not as a pass from the foreground boy; and a figure layer pasted at a fixed y on top of the background can put a farther child's feet over a nearer cone's tip.",
-  "apply": "In compose, put the flying ball on a line drawn from the passer's hands (same height as his chest, between his hands and the right edge, in front of every background object), and place each figure's feet on open floor checked against the background's object boxes (no cone or rail within a foot-width), moving the cones or the figure until clear; for Kota's chest pass, pick a layer seed where two separate hands each have their own wrist.",
-  "detect": "After compose, draw a straight line from the passer's hands to the ball: if it crosses the wall line or the ball touches a background object, the pass will not read; zoom each figure's feet and check no background outline is drawn behind a shoe; zoom outstretched hands and count wrists (2) before accepting a figure layer.",
-  "when": "Every composite page with a moving object drawn in code (passes, throws, shots) and every page where a farther figure stands near floor props such as cones, chairs or benches; also any two-hand forward gesture from FLUX klein figure layers."
+  "learned": "Composite placement put Aiko's layer at y=0.21 with h=0.42, so her feet land at about 63% of the page height, while this background's floor/wall junction on the right is at about 70-74%; because the code places figures by fixed fractions and not by the background's actual floor line, the farther-back child ends up standing on the wall, and the code-drawn ball at y=0.60 inherits the same error and separates from Kota's hand.",
+  "apply": "Before compositing, detect the floor line of the chosen background at each figure's x (the lowest long wall/floor edge) and set each figure's y so its soles sit 1-4% of page height below that line; draw the code ball on the straight line from the passer's palm toward the right edge at palm height, within about two ball widths of the hand plus motion lines behind it, and re-roll the Kota layer for a hand with exactly thumb + four fingers.",
+  "detect": "In the composite, compare each figure's lowest sole pixel with the background floor/wall junction at the same x (soles above the junction = floating), measure the gap between the passer's palm and the ball (more than ~3 ball widths = no visible pass), and count digits on every open hand at 4x zoom; a blind reader saying 'stop gesture' instead of 'pass' confirms the ball is disconnected.",
+  "when": "Every composite-route page with a background that has a visible floor/wall corner, especially when a figure is placed 'farther back' (smaller and higher on the page) and whenever a code-drawn ball must read as just thrown or passed by a figure from a separate layer."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "limb error: Kota: far hand fused into the near palm with no visible wrist/forearm; the two hands read as one hand with about 6 digits",
-   "limb error: Aiko: tip of the nearest cone (whose base stands in front of her) is drawn behind her right shoe, so she seems to stand on the cone",
-   "KOTA: wrong action (Frown, sweatband, crest, wristband and star tee are right. But the pose reads as reaching / asking for the ball (near hand palm up, thumb up), not a finished chest pass with thumbs down; the two hands are fused into one cluster. The ball is not near his hands or on a flat path from them: it sits at the far wall depth beside the wall bars, so nothing shows it 'just left his hands'.)",
-   "KOTA: wrong prop (Frown, sweatband, crest, wristband and star tee are right. But the pose reads as reaching / asking for the ball (near hand palm up, thumb up), not a finished chest pass with thumbs down; the two hands are fused into one cluster. The ball is not near his hands or on a flat path from them: it sits at the far wall depth beside the wall bars, so nothing shows it 'just left his hands'.)",
-   "AIKO: wrong emotion (Raised index finger, open calling mouth, notebook under the left arm, star tee: all right. Her smile is happy, but her eyes look at the reader, not at Kota, so the 'encouraging, eyes on Kota' part is lost. Her shoes stand on the tip of the front cone (depth contradiction).)",
-   "1 hand(s) with a wrong finger count (Kota: the far hand has no wrist or forearm of its own; its four spread fingers grow out of the near (wristband) hand's palm, reading as one hand with about 6 digits. Aiko: pointing hand correct; book hand is a mitten fist (simple, not counted wrong).)",
+   "limb error: Kota's outstretched hand has 6 digits (thumb + 5 fingers)",
+   "KOTA: wrong action (Right arm straight out with open palm and front foot stepping, but the ball is ~700 px away beside Aiko's feet with its speed lines starting there, so nothing ties ball to hand; the blind reader read a 'stop/wait' gesture, not a pass. Frown reads more angry than doubtful but acceptable. Outstretched hand has 6 digits. Sweatband, crest and two wristbands match KOTA_J.)",
+   "1 hand(s) with a wrong finger count (Kota's outstretched open hand: thumb plus five separate fingers = 6 digits (confirmed at 4x zoom). Kota's other hand is a simple fist; Aiko's pointing hand and notebook hand are fine.)",
+   "wrong setting",
    "the picture does not tell the scene's story (law 6)",
-   "real-life check H3 failed: Kota's far hand merges into the near palm with no forearm; arm continuity broken.",
-   "real-life check H4 failed: Aiko's right shoe overlaps the tip of a cone that stands in front of her; her feet sit on the wall-floor seam instead of the floor in depth.",
-   "real-life check H5 failed: Kota's stride is fine; Aiko appears perched on the cone tip / pinned to the wall seam.",
-   "real-life check H6 failed: The hoop rim is only about one child-height above the floor (target about 2x); the hoop is large and near, not 'far away'.",
-   "real-life check H7 failed: Spec reality: the ball must travel flat at chest height away from Kota. It sits at the back wall beside the wall bars, far from his hands and at another depth, so it reads as resting on the bar with speed lines and no source.",
-   "real-life check H8 failed: Aiko looks at the reader, not at Kota; Kota looks right at empty space, not following a ball.",
+   "real-life check H4 failed: Aiko's sneakers (y about 1280) sit well above the right-hand wall/floor junction (y about 1400-1520 at her x): she stands on the wall face. The wall-bar structure behind her also ends above the floor.",
+   "real-life check H5 failed: Aiko is standing still with no floor under her feet, i.e. floating; Kota is mid-step and fine.",
+   "real-life check H7 failed: Spec reality: the pass must fly flat at chest height from Kota. The ball with horizontal speed lines sits beside Aiko's floating feet, against the wall plane, far from Kota's hand and with no path back to him, so it reads as rolling on the wall rather than a pass he just released. Net hangs down correctly.",
    "the page's idea line is not visible (law 7)"
   ],
   "fix": [],

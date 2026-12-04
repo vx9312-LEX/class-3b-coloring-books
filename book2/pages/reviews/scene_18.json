@@ -1,31 +1,31 @@
 {
  "image": "book2/pages/raw/scene_18.png",
  "scene": 18,
- "model": "FLUX.2 klein 4B layers + code composite",
+ "model": "FLUX.2 klein 4B layers (layer_pick with action tick) + code composite",
  "expected": {
   "story_sentence": "Kota grips the ball tight and wonders whether to play alone, and his eyes turn toward Daichi and Aiko, who wave and call to him from behind.",
   "named": {
    "KOTA": {
-    "signature": "tall upswept crest of three big sharp spikes, white sweatband across the forehead, a wristband on each wrist; star team T-shirt",
-    "action": "grips one basketball tight against his chest with both hands; head turned a little, eyes slide sideways back over his shoulder toward the voices behind him",
-    "emotion": "tense and unsure: knitted eyebrows, a sweat drop on his cheek",
-    "outfit": "star team T-shirt (KOTA_J)",
+    "signature": "small boy, tall crest of big spiky hair, white sweatband on forehead, wristband on each wrist, star team T-shirt",
+    "action": "grips one basketball tight against his chest with both hands; head turned a little, eyes slide sideways back toward the voices",
+    "emotion": "tense and unsure: knitted eyebrows, sweat drop on cheek",
+    "outfit": "star team T-shirt (jersey)",
     "props": [
      "basketball"
     ]
    },
    "DAICHI": {
-    "signature": "biggest broadest kid, messy crown of short spiky hair with scalloped fringe, bandage on one knee",
-    "action": "far behind, small, left beside Kota's head, waves both arms high",
+    "signature": "big broad boy, messy short spiky hair, knee bandage, visibly bigger than Aiko",
+    "action": "far behind, small, LEFT side of the picture beside Kota's head; waves both arms high",
     "emotion": "eager, calling",
-    "outfit": "star team T-shirt, shorts, socks, sneakers (DAICHI_J)",
+    "outfit": "star team T-shirt (jersey)",
     "props": []
    },
    "AIKO": {
-    "signature": "long straight hair in one high ponytail with a big ribbon bow, pointed bangs",
-    "action": "far behind, small, right beside Kota's head, cups one hand at her mouth and waves the other",
+    "signature": "girl with high ponytail and a big bow",
+    "action": "far behind, small, RIGHT side beside Kota's head; cups one hand at her mouth and waves the other",
     "emotion": "eager, calling",
-    "outfit": "star team T-shirt, shorts, socks, sneakers (AIKO_J)",
+    "outfit": "star team T-shirt (jersey)",
     "props": []
    }
   },
@@ -37,9 +37,9 @@
    "basketball": 1
   },
   "setting": "gym court during the game, kept very simple: one floor line and a plain wall with a pennant string far behind",
-  "idea": "the ball fills the bottom of the page and Kota's eyes are caught at the very moment they slide sideways back over his shoulder; above each of his shoulders a small waving friend appears, like two good thoughts - the same two friends he ran past on page 5"
+  "idea": "the ball fills the bottom of the page and Kota's eyes are caught at the very moment they slide sideways back over his shoulder; above each of his shoulders a small waving friend appears, like two good thoughts"
  },
- "blind_readback": "3 people: 2 small cheering kids in star T-shirts and shorts in the back (left boy with short messy hair and both arms up smiling; right girl with ponytail, ear-like shapes, one fist up and hand at mouth, face muddy), and 1 large foreground boy with huge spiky hair, headband and wristbands, sweating and frowning with determination, holding one big ball with both hands. Bunting of about 10 pennants across the top, plain lines for ledge/wall, no text. Story: A nervous but determined boy holds a ball tightly while two friends behind him cheer him on under festive bunting.",
+ "blind_readback": "3 children: front-left spiky-haired boy with headband, wristbands and star shirt, holding a large ball with both hands at his belly, frowning with a sweat drop, eyes turned right; back-right boy in star shirt and shorts cheering with both arms up, smiling; back-right girl with ponytail and cat-ear-like shapes, one arm raised, hand at mouth calling. Bunting of ~9 flags overhead, plain floor line, no text. Odd: lumpy ball edge by right hand, overlapping flags at far right, smudgy eyes on the girl, style mismatch between front and back figures.",
  "observed": {
   "people_total": 3,
   "named_counts": {
@@ -53,23 +53,23 @@
    "KOTA": {
     "action_ok": true,
     "emotion_ok": true,
-    "outfit_ok": false,
-    "prop_ok": true,
-    "note": "Crest of spikes, sweatband and both wristbands are there; knitted brows, frown and sweat drops read tense. He grips one ball with both hands (held at belly height rather than against the chest) and his eyes slide to the viewer's right toward Aiko, head barely turned - acceptable. OUTFIT FAILS: his T-shirt is plain with NO star on the chest (both readers saw a 'plain crew-neck T-shirt'), while both friends wear the star team shirt, so the hero is not in the team jersey the spec and KOTA_J require. The ball has a single curved seam and does not clearly read as a basketball (weak, counted as the one ball)."
+    "outfit_ok": true,
+    "prop_ok": false,
+    "note": "Grips the ball with both hands at belly / lower chest, sweatband and both wristbands present, eyes slide to the right toward the friends, knitted brows and outline sweat drop: action and emotion read. But the ball is a plain seamless disc whose lower outline runs into the shirt and the page edge, with a lumpy notch by his left thumb - it reads as 'a big ball', not a basketball."
    },
    "DAICHI": {
-    "action_ok": true,
+    "action_ok": false,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Messy spiky crown with fringe, bandaged shin/knee, star tee, shorts, sneakers; both arms high, open smiling mouth. Taller than Aiko (about 560 vs 490 px), though leaner than the chubby DAICHI_J sheet. Kota's big hair spike covers his right leg."
+    "note": "Messy short spiky hair, knee bandage, star tee, waves both arms high with open mouth: identity and mood read, and he is taller than Aiko. But he stands on the RIGHT half (x about 0.58-0.79), beside Aiko, not on the left side above Kota's left shoulder as the spec places him. At this size his eyes and both hands are filled black blobs."
    },
    "AIKO": {
     "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "High ponytail with a bow (the bow loops read like cat ears), star tee and shorts; one hand at her mouth, the other arm raised in a fist rather than an open wave. Face is heavily blackened around eyes and the hand merges with the mouth, so the calling expression is hard to read, but the gesture is there."
+    "note": "High ponytail, star tee, one hand raised waving, other hand at the mouth: action reads by body. The bow is shrunk into two pointed loops that read as cat ears, and her face (eyes, mouth, hand at mouth) melts into a black mass, so the calling face itself is unreadable."
    }
   },
   "props": {
@@ -78,9 +78,12 @@
   "hands": {
    "visible": 2,
    "wrong": 0,
-   "note": "Kota's two hands on the ball: thumb plus four fingers each; the viewer-right hand's lowest finger has a small doubled inner loop (messy, not a sixth digit). Daichi's and Aiko's hands are tiny fist blobs, not counted."
+   "note": "Kota's two hands are counted: each shows four fingers on the ball front plus a thumb on top (viewer-right thumb lumpy but present). The four background hands are tiny filled black mitten blobs with no countable digits (not counted under the mitten rule, but they look poor on a coloring page); Aiko's hand at mouth merges into her face."
   },
-  "limb_errors": [],
+  "limb_errors": [
+   "Aiko: the hand at her mouth merges with the face into one black mass",
+   "Daichi and Aiko: raised hands are filled black blobs with no readable fingers (downscale thickened the lines)"
+  ],
   "text_marks": [],
   "setting_ok": true,
   "story_match": true
@@ -88,69 +91,69 @@
  "human_reality": [
   {
    "id": "H1",
-   "item": "proportions fit the age",
+   "item": "proportions fit the age and sheets",
    "result": "pass",
-   "note": "Daichi about 3.5 heads, Aiko about 2.9-3.0 (borderline short); Kota cropped at waist with a normal child head and shoulders."
+   "note": "Background kids about 3.2 heads (house band); Kota is a cropped close-up matching the KOTA_J head design."
   },
   {
    "id": "H2",
    "item": "relative heights",
    "result": "pass",
-   "note": "Daichi is visibly taller than Aiko as the spec asks; Kota is large only because he is near the camera."
+   "note": "Daichi visibly taller than Aiko (spec reality fact 3 holds), though not much broader."
   },
   {
    "id": "H3",
    "item": "joints bend correctly",
    "result": "pass",
-   "note": "No reversed joints; Kota's forearms are foreshortened toward the ball."
+   "note": "Raised elbows and Aiko's bent arm fold naturally; Kota's forearms foreshortened but plausible."
   },
   {
    "id": "H4",
-   "item": "contact is real / feet on the same floor",
+   "item": "contact is real",
    "result": "fail",
-   "note": "Spec reality: 'the two friends are small because they stand far away on the same floor, feet on the ground'. Their feet stand on a line at y~905, ABOVE Kota's eye line (y~1170) in an eye-level shot, so they read as standing on a raised ledge or stage, not on the same floor; a second double line lower behind Kota adds a separate unexplained ground. Kota's hands do touch the ball (fingers over it)."
+   "note": "Kota's hands sit on the ball's sides but the ball has a lumpy notch at his left thumb and no lower outline (it melts into the shirt), so 'fingers wrap around it' is weak; Aiko's hand-to-mouth contact is an unreadable black mass. Feet of the far kids meet the floor line (spec fact 2 holds)."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "Both background kids stand square on two feet."
+   "note": "Both far kids stand square on the floor line."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "pass",
-   "note": "Ball about 1.15 times Kota's head width, matching the 'about as wide as his head' fact."
+   "note": "Ball about one head wide (spec fact 1 size part holds); no hoop in view."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "pass",
-   "note": "Bunting sags correctly; nothing in motion."
+   "note": "Bunting sags; ponytail hangs."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
    "result": "pass",
-   "note": "Kota's eyes slide sideways toward Aiko's side; both friends face him."
+   "note": "Kota's eyes slide right toward the two friends; friends face him."
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
-   "result": "pass",
-   "note": "Kota tense: knitted brows, frown, sweat; Daichi joyful raised arms; Aiko muddy face but calling gesture."
+   "result": "fail",
+   "note": "Kota reads tense (brows, sweat drop, clutched ball) and Daichi reads eager, but Aiko's face is black mush, so her calling emotion is only in her arm pose; eyes on both far kids are filled blobs."
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit place",
    "result": "pass",
-   "note": "Sports clothes at an event with bunting; but the hero's shirt lacks the team star (recorded as outfit fail under roles)."
+   "note": "All three in star team tees on game day."
   },
   {
    "id": "H11",
    "item": "group looks real",
    "result": "pass",
-   "note": "Three different hair silhouettes, heights and builds; no clones."
+   "note": "Different hair, sex and height."
   },
   {
    "id": "H12",
@@ -160,46 +163,53 @@
   }
  ],
  "variety": {
-  "camera": "eye-level close-up (chest/waist up) - page 17 was a low-angle full shot of a jump block",
+  "camera": "close-up, eye-level (page 17 was full shot, low angle; different main pose)",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
-  "survived": true,
-  "note": "The ball fills the lower page, Kota's eyes are caught mid-glance sideways, and one small waving friend appears on each side of his head like two good thoughts - the idea is visible, though the friends sit above his hair rather than over his shoulders."
+  "survived": false,
+  "note": "The glance part of the idea is there, but the 'one small waving friend above EACH of his shoulders, like two good thoughts' is lost: compose put both friends together on the right half (x 0.58 and 0.80), so the page reads as boy left, friends right. The ball also does not fill the page bottom as a recognisable basketball."
  },
  "lineart": {
   "width_px": 2100,
   "height_px": 2625,
   "dpi": 300,
-  "ink_coverage": 0.107,
-  "solid_black_in2": 0.96,
+  "ink_coverage": 0.102,
+  "solid_black_in2": 0.97,
   "grey": 0.0,
   "regions": 26,
-  "tiny_regions": 46,
+  "tiny_regions": 47,
   "line_px": 17.6,
   "line_pt": 4.22
  },
  "code_fixable": [
-  "solid black blobs on Aiko's face (eyes/mouth) - hollow",
-  "small stray squiggles on the front of both background kids' shorts and dots on Aiko's knees - erase"
+  "Re-composite only (no redraw): move the Daichi layer to the left of Kota's hair crest (above his left shoulder, x about 0.03-0.15 is blocked by the hair, so shrink or move the crest) and redraw the ball shape in code with seams and a full outline",
+  "Background layers were downscaled after thick-line cleanup: re-scale the daichi/aiko layers before line thickening (or thin lines after scaling) so eyes and hands do not fill black",
+  "Small stray line segment of a pennant cut by Kota's hair near x 460, y 410-435"
  ],
  "lesson": {
-  "learned": "Kota's close-up layer came back in a plain T-shirt because the 'waist up, close, front view' framing with the ball over the chest let the model drop the star that the layer prompt named, and the composite put the far friends' floor line above the hero's eye level, which breaks the eye-level perspective so they look like they stand on a ledge.",
-  "apply": "In close-up hero layers keep the star visible by holding the ball LOW (belly) and stating 'the outline star on his chest is visible above the ball', and in compose place the far friends' floor line BELOW the hero's eye line (for an eye-level shot, far children's heads sit near the hero's eye height and their feet lower) instead of high on the page.",
-  "detect": "In the layer gate, check the hero's chest for the team star before compositing; in the composite, draw a horizontal through the hero's eyes and fail the page if far figures' feet sit above it in an eye-level shot.",
-  "when": "Every close-up or medium hero page in jersey scenes, and every composite that mixes a near large figure with far small figures on the same floor."
+  "learned": "Placing both far friends on the right in compose (x 0.58 and 0.80) broke the spec's left/right placement and the 'one friend over each shoulder' idea even though every layer was good, because the spiky crest fills the left half and there was no room left for Daichi there; and scaling a full-figure layer down to about a quarter of the page after line cleanup turns eyes and hands into solid black blobs.",
+  "apply": "When a close-up hero fills one side, plan the far friends' x positions in the spec around the hero's silhouette (e.g. put Kota at centre-bottom with the crest between the two friends, or mirror him so each shoulder has open sky), draw a code ball with seams and a closed outline when the layer ball is plain, and downscale small background figures BEFORE thickening lines (or use a thinner line pass for layers under 0.3 page height).",
+  "detect": "Compare each named character's x-range in the composite with the spec's 'where' left/right words, zoom background faces to 3x and check that eyes are rings not filled dots, and check that the held ball has seam lines and a closed outline.",
+  "when": "Every composite close-up page with small far figures (pages 18, 5, 21 style), especially when layers are shrunk below about 0.3 of page height or when the spec ties the idea to a left/right arrangement."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "KOTA: wrong outfit (Crest of spikes, sweatband and both wristbands are there; knitted brows, frown and sweat drops read tense. He grips one ball with both hands (held at belly height rather than against the chest) and his eyes slide to the viewer's right toward Aiko, head barely turned - acceptable. OUTFIT FAILS: his T-shirt is plain with NO star on the chest (both readers saw a 'plain crew-neck T-shirt'), while both friends wear the star team shirt, so the hero is not in the team jersey the spec and KOTA_J require. The ball has a single curved seam and does not clearly read as a basketball (weak, counted as the one ball).)",
-   "real-life check H4 failed: Spec reality: 'the two friends are small because they stand far away on the same floor, feet on the ground'. Their feet stand on a line at y~905, ABOVE Kota's eye line (y~1170) in an eye-level shot, so they read as standing on a raised ledge or stage, not on the same floor; a second double line lower behind Kota adds a separate unexplained ground. Kota's hands do touch the ball (fingers over it)."
+   "limb error: Aiko: the hand at her mouth merges with the face into one black mass",
+   "limb error: Daichi and Aiko: raised hands are filled black blobs with no readable fingers (downscale thickened the lines)",
+   "KOTA: wrong prop (Grips the ball with both hands at belly / lower chest, sweatband and both wristbands present, eyes slide to the right toward the friends, knitted brows and outline sweat drop: action and emotion read. But the ball is a plain seamless disc whose lower outline runs into the shirt and the page edge, with a lumpy notch by his left thumb - it reads as 'a big ball', not a basketball.)",
+   "DAICHI: wrong action (Messy short spiky hair, knee bandage, star tee, waves both arms high with open mouth: identity and mood read, and he is taller than Aiko. But he stands on the RIGHT half (x about 0.58-0.79), beside Aiko, not on the left side above Kota's left shoulder as the spec places him. At this size his eyes and both hands are filled black blobs.)",
+   "real-life check H4 failed: Kota's hands sit on the ball's sides but the ball has a lumpy notch at his left thumb and no lower outline (it melts into the shirt), so 'fingers wrap around it' is weak; Aiko's hand-to-mouth contact is an unreadable black mass. Feet of the far kids meet the floor line (spec fact 2 holds).",
+   "real-life check H9 failed: Kota reads tense (brows, sweat drop, clutched ball) and Daichi reads eager, but Aiko's face is black mush, so her calling emotion is only in her arm pose; eyes on both far kids are filled blobs.",
+   "the page's idea line is not visible (law 7)"
   ],
   "fix": [
-   "solid black 0.96 sq in -> lineart.py hollow",
-   "fix in code: solid black blobs on Aiko's face (eyes/mouth) - hollow",
-   "fix in code: small stray squiggles on the front of both background kids' shorts and dots on Aiko's knees - erase"
+   "solid black 0.97 sq in -> lineart.py hollow",
+   "fix in code: Re-composite only (no redraw): move the Daichi layer to the left of Kota's hair crest (above his left shoulder, x about 0.03-0.15 is blocked by the hair, so shrink or move the crest) and redraw the ball shape in code with seams and a full outline",
+   "fix in code: Background layers were downscaled after thick-line cleanup: re-scale the daichi/aiko layers before line thickening (or thin lines after scaling) so eyes and hands do not fill black",
+   "fix in code: Small stray line segment of a pennant cut by Kota's hair near x 460, y 410-435"
   ],
   "incomplete": [],
   "warnings": []

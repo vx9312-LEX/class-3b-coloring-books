@@ -91,9 +91,10 @@ def place(canvas, ink, mask, x, y, hgt, flip, target_stroke, rot=0):
     s = hgt / ink.shape[0]
     size = (max(1, round(ink.shape[1] * s)), max(1, round(hgt)))
     soft = cv2.resize((ink * 255).astype(np.uint8), size, interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC)
-    ink2 = (soft > 96).astype(np.uint8)
+    ink2 = (soft > (140 if s < 0.5 else 96)).astype(np.uint8)   # small far figures: keep eyes and fingers open
     mask2 = (cv2.resize((mask * 255).astype(np.uint8), size, interpolation=cv2.INTER_AREA) > 100).astype(np.uint8)
-    grow = target_stroke - stroke_px(ink2)
+    far = min(1.0, max(0.45, hgt / (0.5 * canvas.shape[0])))       # a figure under half the page gets lighter lines
+    grow = target_stroke * far - stroke_px(ink2)
     if grow >= 1.5:                                        # match the background's line weight
         r = int(round(grow / 2))
         ink2 = cv2.dilate(ink2, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1)))
@@ -221,6 +222,24 @@ def draw_under(canvas, c, target):
         cv2.polylines(canvas, [pts], False, 1, max(2, int(round(target))), cv2.LINE_8)
 
 
+def draw_seams(canvas, c, target):
+    """{"shape": "seams", "x", "y" = centre, "h" = diameter}: basketball seam lines on a ball the model drew without
+    them. Lines go only on white paper inside the circle and stop short of every existing line (fingers stay clean)."""
+    H, W = canvas.shape
+    cx, cy, r = c["x"] * W, c["y"] * H, c["h"] * H / 2
+    t = max(2, int(round(target * 2 / 3)))
+    tmp = np.zeros_like(canvas)
+    pt = lambda x, y: (int(round(x)), int(round(y)))
+    cv2.line(tmp, pt(cx - r, cy), pt(cx + r, cy), 1, t, cv2.LINE_8)
+    cv2.ellipse(tmp, pt(cx, cy), (int(r * 0.35), int(r)), 0, 0, 360, 1, t, cv2.LINE_8)
+    for sgn in (-1, 1):
+        cv2.ellipse(tmp, pt(cx + sgn * r * 1.15, cy), (int(r * 0.75), int(r * 1.05)), 0, 0, 360, 1, t, cv2.LINE_8)
+    inside = np.zeros_like(canvas)
+    cv2.circle(inside, pt(cx, cy), int(r * 0.97), 1, -1)
+    keep_off = cv2.dilate((canvas > 0).astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3 * t, 3 * t)))
+    canvas[(tmp > 0) & (inside > 0) & (keep_off == 0)] = 1
+
+
 def draw_mark(canvas, c, target):
     """Team chest marks the model drops on small far figures, drawn on top of the shirt:
     {"shape": "star", "x", "y" = centre, "h" = height}: a five-pointed outline star, white inside.
@@ -303,6 +322,8 @@ def compose(bg_path, items, out_path, shapes=(), erase=()):
             draw_path(canvas, c, target)
         elif c["shape"] in ("star", "waves"):
             draw_mark(canvas, c, target)
+        elif c["shape"] == "seams":
+            draw_seams(canvas, c, target)
         else:
             draw_shape(canvas, c, target)
         report.append({"shape": c["shape"], "at": [c.get("x"), c.get("y")], "h": c.get("h")})
