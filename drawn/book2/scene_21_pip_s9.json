@@ -1,0 +1,13 @@
+{
+ "target": "21/pip~9",
+ "seed": 20121,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 2013,
+ "mode": "v2-figure",
+ "refs": [
+  "ref_1_pip.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Pip. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nExactly one child on plain white paper. Pip from image 1, in the Riverside team shirt from image 1 with three wavy lines drawn as outlines across the chest, shorts, white socks and sneakers, his short messy hair and round cheeks as in image 1, a plain cuff on his left wrist and nothing on his forehead, sits on the floor where he fell, side view facing left: his right knee bent up with that sneaker flat on the floor; his left leg lies straight along the floor toward the left, knee down, its whole shin, sock and second sneaker drawn fully; two legs and two sneakers in total; his left hand flat on the floor behind him; his right arm reaching up toward the upper left with a bent elbow and an open hand, a thumb and four fingers; looking up to the upper left with a grateful little smile; the insides of the shorts drawn white.\n\nThe figures stand on a completely blank white background: full bodies visible from the top of the hair to the shoes, no ground line, no shadow, no scenery, nothing else in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}
