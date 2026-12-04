@@ -4668,5 +4668,265 @@
     ]
    }
   ]
+ },
+ "scene_21_aiko_s12": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 26121,
+    "seconds": 2178,
+    "refs": [
+     "ref_1_aiko_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_pip_s19": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 40121,
+    "seconds": 3037,
+    "refs": [
+     "ref_1_pip.png"
+    ]
+   }
+  ]
+ },
+ "scene_14_daichi_s17": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 35414,
+    "seconds": 2691,
+    "refs": [
+     "ref_1_daichi_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_mina_s12": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 26121,
+    "seconds": 1984,
+    "refs": [
+     "ref_1_mina.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_aiko_s9": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 20121,
+    "seconds": 2182,
+    "refs": [
+     "ref_1_aiko_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_aiko_s11": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 24121,
+    "seconds": 2191,
+    "refs": [
+     "ref_1_aiko_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_mina_s11": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 24121,
+    "seconds": 1241,
+    "refs": [
+     "ref_1_mina.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_aiko_s10": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 22121,
+    "seconds": 2145,
+    "refs": [
+     "ref_1_aiko_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_mina_s10": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 22121,
+    "seconds": 1360,
+    "refs": [
+     "ref_1_mina.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_pip_s18": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 38121,
+    "seconds": 2697,
+    "refs": [
+     "ref_1_pip.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_mina_s9": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 20121,
+    "seconds": 3118,
+    "refs": [
+     "ref_1_mina.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_kota_s7": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 16121,
+    "seconds": 1940,
+    "refs": [
+     "ref_1_kota_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_14_daichi_s16": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 33414,
+    "seconds": 2690,
+    "refs": [
+     "ref_1_daichi_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_pip_s17": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 36121,
+    "seconds": 2183,
+    "refs": [
+     "ref_1_pip.png"
+    ]
+   }
+  ]
+ },
+ "scene_14_daichi_s15": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 31414,
+    "seconds": 2694,
+    "refs": [
+     "ref_1_daichi_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_pip_s20": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 42121,
+    "seconds": 2172,
+    "refs": [
+     "ref_1_pip.png"
+    ]
+   }
+  ]
+ },
+ "scene_14_daichi_s14": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 29414,
+    "seconds": 2697,
+    "refs": [
+     "ref_1_daichi_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_kota_s6": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 14121,
+    "seconds": 1899,
+    "refs": [
+     "ref_1_kota_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_kota_s9": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 20121,
+    "seconds": 1579,
+    "refs": [
+     "ref_1_kota_j.png"
+    ]
+   }
+  ]
+ },
+ "scene_21_kota_s8": {
+  "attempts": [
+   {
+    "source": "github-actions sd.cpp flux2-klein-4b",
+    "run": "47277372997",
+    "seed": 18121,
+    "seconds": 1933,
+    "refs": [
+     "ref_1_kota_j.png"
+    ]
+   }
+  ]
  }
 }
