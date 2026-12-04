@@ -1,20 +1,14 @@
 {
  "book": "book2",
  "targets": [
-  "5/kota~22",
-  "5/kota~23",
-  "5/kota~24",
-  "5/kota~25",
-  "5/kota~26",
-  "5/kota~27",
-  "7/kota~18",
-  "7/kota~19",
-  "7/kota~20",
-  "7/kota~21",
-  "7/kota~22",
-  "7/kota~23"
+  "14/daichi~24",
+  "14/daichi~25",
+  "14/daichi~26",
+  "14/daichi~27",
+  "14/daichi~28",
+  "14/daichi~29"
  ],
  "size": "816x1024",
  "quant": "Q8_0",
- "run": 32
+ "run": 33
 }

@@ -116,7 +116,7 @@
     "PIP"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Pip from image 1, in the Riverside team shirt from image 1 with three big wavy lines drawn as outlines across the chest, shorts, socks and sneakers, his short messy hair and round cheeks as in image 1, nothing on his forehead, sits on the floor where he fell, side view facing left: both knees together pointing up, both sneakers flat on the floor close to his bottom, two shins and two sneakers; his left hand flat on the floor behind him with a plain white cuff drawn as an outline around that wrist; his right arm reaching up toward the upper left with the hand open, a thumb and four spread fingers; looking up to the upper left with a grateful little smile."
+   "prompt": "Exactly one child on plain white paper. Pip from image 1, in the Riverside team shirt from image 1 with three big wavy lines drawn as outlines across the chest, shorts, socks and sneakers, his short messy hair and round cheeks as in image 1, nothing on his forehead, sits on the floor where he fell, three-quarter view facing left: his knees bent with both heels on the floor in front of him; his left hand flat on the floor behind him with a plain white cuff drawn as an outline around that wrist; his bare right arm reaching up toward the upper left with the hand open, a thumb and four spread fingers; looking up to the upper left with a grateful little smile."
   }
  ],
  "compose": [
@@ -128,27 +128,29 @@
    "x": 0.815,
    "y": 0.39,
    "h": 0.22,
-   "file": "scene_21_mina_s6"
+   "file": "scene_21_mina_s11"
   },
   {
    "layer": "aiko",
    "x": 0.895,
    "y": 0.42,
    "h": 0.19,
-   "file": "scene_21_aiko_s7"
+   "file": "scene_21_aiko_s10"
   },
   {
    "layer": "kota",
    "x": 0.08,
    "y": 0.25,
-   "h": 0.62
+   "h": 0.62,
+   "file": "scene_21_kota_s8"
   },
   {
    "layer": "pip",
    "x": 0.455,
    "y": 0.475,
    "h": 0.38,
-   "file": "scene_21_pip_s13_fix"
+   "file": "scene_21_pip_s24_fix",
+   "hollow": true
   },
   {
    "shape": "ball",
@@ -168,6 +170,7 @@
   "2026-12-04 batch 5b: Pip re-roll with the second leg described concretely (3/3 seeds merged or stumped legs)",
   "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
   "2026-12-04 batch 9: gate 14/21 layer faults (ball in layer, sheet build, two shoes, clear chest marks)",
-  "2026-12-04 batch 12: layer prompts back in line with the spec (claps); 21/pip and 14/daichi re-rolled"
+  "2026-12-04 batch 12: layer prompts back in line with the spec (claps); 21/pip and 14/daichi re-rolled",
+  "2026-12-04: Pip s24 picked (one cuff erased in code on the raised wrist); layer prompt matched to it (heels on the floor in front of him)"
  ]
 }

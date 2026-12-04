@@ -23,7 +23,7 @@
    "ref": "DAICHI_J",
    "face_visible": true,
    "where": "centre, the biggest figure",
-   "action": "stands with feet wide apart, knees bent and both feet flat, his open right hand on top of the one basketball as it bounces on the floor between his feet, his left hand open low behind his left knee",
+   "action": "stands with feet wide apart, knees bent and both feet flat, his open right hand on top of the one basketball as it bounces on the floor between his feet, his left hand resting on his left knee, tongue out",
    "emotion": "tongue out in concentration",
    "props": [
     "basketball"
@@ -110,7 +110,7 @@
     "DAICHI_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Daichi from image 1, a big round head, a chubby round body and short thick arms as in image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, a wide white bandage wrapped around his left knee between the shorts hem and the top of the sock, body turned three-quarter toward the left: feet wide apart and both sneakers flat on the floor, knees deeply bent, body bent forward; one basketball drawn as a white outline with its curved seam lines bounces on the floor between his feet, as wide as his head, and his right hand is open on top of the ball, fingers spread over it; his left hand is a plain open hand with a thumb and four fingers, low beside his left knee; head bent, eyes looking down at the ball, tongue out in concentration. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Daichi from image 1, a big round head, a chubby round body and short thick arms as in image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, a wide white bandage wrapped around his left knee between the shorts hem and the top of the sock, front view: feet wide apart and both sneakers flat on the floor, knees bent, body bent forward; one basketball drawn as a white outline with its curved seam lines bounces on the floor between his feet, as wide as his head, and his right hand is open on top of the ball, a thumb and four spread fingers; his left hand rests flat on his left knee; head bowed, eyes looking down at the ball, tongue out in concentration. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "kota",
@@ -169,6 +169,7 @@
   "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
   "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
   "2026-12-04 batch 9: gate 14/21 layer faults (ball in layer, sheet build, two shoes, clear chest marks)",
-  "2026-12-04 batch 12: layer prompts back in line with the spec (claps); 21/pip and 14/daichi re-rolled"
+  "2026-12-04 batch 12: layer prompts back in line with the spec (claps); 21/pip and 14/daichi re-rolled",
+  "2026-12-04 batch 17: Daichi's free hand on his knee, head bowed to the ball"
  ]
 }

@@ -88,6 +88,11 @@ FIX = {
     "scene_14_daichi_s11": lambda im, d: band(d, 712, 742, (508, 596), (511, 595)),
     # 18/kota s14: a jagged notch in the ball outline by his left thumb -> wipe it and redraw the smooth arc
     "scene_18_kota_s14": lambda im, d: redraw_arc(im, d, (411, 599), (77, 81), 232, 334),
+    # 21/pip s24: a second cuff on the raised right wrist (the sheet has one cuff, on the left wrist) -> erase the
+    # band and continue the two forearm edges through it
+    "scene_21_pip_s24": lambda im, d: (d.polygon([(204, 339), (248, 307), (276, 335), (231, 372)], fill=255),
+                                       d.line([(209, 334), (236, 374)], fill=0, width=7),
+                                       d.line([(250, 308), (274, 340)], fill=0, width=7)),
     # 21/pip s13: no cuff on his left wrist (the hand flat on the floor) -> a cuff band on that forearm
     "scene_21_pip_s13": lambda im, d: band(d, 712, 742, (640, 680), (644, 684), bow=3),
 }
