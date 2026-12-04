@@ -1,36 +1,36 @@
 {
  "image": "book2/pages/raw/scene_14.png",
  "scene": 14,
- "model": "composite: FLUX.2 klein 4B layers (one child per layer, own sheet) + code-drawn ball/clock, assembled by tools/composite.py",
+ "model": "FLUX.2 klein 4B layers (batch 2 seeds s3-s5 picked) composed by tools/composite.py with code ball, erase, floor line and hollow",
  "expected": {
   "story_sentence": "Big Daichi bounces the ball between his legs with his tongue out while small Kota crouches beside him and coaches him proudly, and two friends far behind clap and laugh.",
   "named": {
    "KOTA": {
-    "signature": "small boy, tall crest of spiky hair, white sweatband on forehead, a wristband on each wrist",
-    "action": "crouches low in a dribbling stance beside Daichi, both fists pumped, cheering him through the move",
+    "signature": "tall upswept crest of three big spikes, white sweatband on forehead, a wristband on each wrist, small",
+    "action": "crouches low beside Daichi, both fists pumped, cheering",
     "emotion": "proud grin",
-    "outfit": "star team T-shirt, shorts, socks, sneakers",
+    "outfit": "star team T-shirt, knee-length shorts, white crew socks, sneakers",
     "props": []
    },
    "DAICHI": {
-    "signature": "tallest and broadest boy, messy spiky top with dark under-patches (as on DAICHI_J sheet), bandage on one knee/shin",
-    "action": "feet wide, knees bent, feet flat, pushing the one basketball down with his right hand so it bounces between his feet, left hand open low behind left knee",
+    "signature": "tallest and broadest, chubby big-headed build, messy crown of short spiky hair with scalloped fringe, white bandage on one knee",
+    "action": "feet wide, knees bent, both feet flat, right hand pushes the one ball down so it bounces on the floor between his feet, left hand open low behind his left knee ready to catch",
     "emotion": "tongue out in concentration",
-    "outfit": "star team T-shirt, shorts, socks, sneakers",
+    "outfit": "star team T-shirt, knee-length shorts, white crew socks, sneakers, knee bandage",
     "props": [
      "basketball"
     ]
    },
    "AIKO": {
-    "signature": "girl with high ponytail and big bow",
-    "action": "claps her hands, far behind at the right, small",
+    "signature": "high ponytail with big ribbon bow, pointed bangs",
+    "action": "far behind, small, claps her hands",
     "emotion": "happy",
     "outfit": "star team T-shirt and shorts",
     "props": []
    },
    "KENTA": {
-    "signature": "boy with swept-back spiky hair, bare forehead",
-    "action": "laughs with one fist up, far behind at the right beside Aiko",
+    "signature": "short spiky hair swept up and back in five points, bare forehead",
+    "action": "far behind beside Aiko, laughs with one fist up",
     "emotion": "laughing",
     "outfit": "star team T-shirt and shorts",
     "props": []
@@ -45,10 +45,10 @@
    "training cone": 3,
    "hoop": 1
   },
-  "setting": "the outdoor school basketball court of page 2 on a sunny afternoon, seen from knee height: painted ground lines, three training cones with outlined stripes, the hoop on its tall pole far behind at the right, a low fence and the school building with big windows behind",
+  "setting": "the outdoor school basketball court on a sunny afternoon, seen from knee height: painted ground lines, three training cones with outlined stripes, the hoop on its tall pole far behind at the right, a low fence and the school building with big windows behind",
   "idea": "on the same recess court where Kota once zoomed past Daichi alone, big Daichi's wide legs now make a bridge for the ball, and the smallest player crouches even lower than him as the proud coach"
  },
- "blind_readback": "4 children on an outdoor school basketball court. Front left: spiky-haired boy with headband, wristbands, freckles, crouching and cheering with both fists. Center: big stocky boy in a star shirt, knees bent, tongue out, hands on thighs, a basketball in midair between his feet with motion lines. Background: ponytail girl with a bow clasping her hands happily, and a spiky-haired boy pumping one fist beside the hoop. School windows at left, fence at back. No text. Oddities: ball not held, globe-like ball seams, odd pale shape at center boy's shirt hem, fragmented star on left boy's shirt.",
+ "blind_readback": "Four kids on a school basketball court: a big spiky-haired boy in a star tee dribbling a ball in a wide stance with tongue out (center), a crouching headband boy pumping fists (front left), and a ponytail girl with clasped hands plus a fist-raising laughing boy at the fence behind. One hoop on the right, three cones, fence and building behind. No text. Story: a determined boy with his tongue out practises dribbling a basketball around cones on the school court while a crouching friend cheers him on with both fists and two more friends cheer from the fence.",
  "observed": {
   "people_total": 4,
   "named_counts": {
@@ -65,170 +65,168 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Crouches low at left with both fists pumped and a proud open grin; sweatband and two wristbands present. His shirt star is broken into fragments by his arms. He crouches in front of a slanted bench-like plank that is not in the spec and his seat on it is ambiguous."
+    "note": "Crouches low at front left, both fists pumped at chest, open-mouth proud grin, looking up-right at Daichi; sweatband, spiky crest and two wristbands present. His chest star is broken into segments behind his arm (minor)."
    },
    "DAICHI": {
     "action_ok": false,
     "emotion_ok": true,
-    "outfit_ok": true,
-    "prop_ok": false,
-    "note": "Feet wide, knees bent, tongue out - but both hands hook over the hem of his shorts; no hand pushes the ball and no left hand waits behind the knee. The ball hangs alone in mid-air between his ankles with fall lines, so he is not dribbling. He looks at the reader, not at the ball. A white V panel under the shirt hem reads like briefs showing."
+    "outfit_ok": false,
+    "prop_ok": true,
+    "note": "Tongue out, wide stance, knees bent, feet flat: right. But the ball sits pressed against his shorts hem at crotch height under his fingertips, far from the floor, with no dashed bounce path, so it reads as held, not bounced between the feet; his left hand is out at hip height to the side, not low behind his left knee; his eyes look sideways, not at the ball. Outfit: the signature knee bandage is missing (both knees bare above striped socks), and his build is slimmer than the chubby big-headed sheet."
    },
    "AIKO": {
     "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Far right behind, small, ponytail with bow, hands clasped/clapping under chin, happy. Face visible (spec said not needed) - harmless."
+    "note": "Small at the fence, high ponytail with bow, clapping/clasped hands at chest, happy open mouth, star tee and shorts. Placed far behind at the LEFT, not the right as the spec said (compose put her there). Face crude, eyes heavy black."
    },
    "KENTA": {
     "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Far right by the hoop pole, swept spiky hair, bare forehead, right fist high, eyes shut laughing."
+    "note": "Small at the fence beside Aiko, swept-up spiky hair, one fist raised, laughing with eyes shut, star tee and shorts. Also at the left, not the right."
    }
   },
   "props": {
    "basketball": 1,
-   "training cone": 0,
+   "training cone": 3,
    "hoop": 1
   },
   "hands": {
-   "visible": 8,
-   "wrong": 0,
-   "note": "Kota two fists ok; Daichi two large mitten-like hands hooked over the shorts hem, plausible; Aiko clasped hands a small blob (uncountable, not wrong); Kenta two fists ok."
+   "visible": 7,
+   "wrong": 1,
+   "note": "Daichi's open left hand (viewer right) is a lumpy claw: thumb plus about three fused bent digits, finger count unreadable at full size. Kota's two fists fine; Daichi's dribbling hand shows four fingers, thumb hidden (ok); Aiko's clasped hands and Kenta's belly hand too small to count (not counted); Kenta's raised fist fine."
   },
   "limb_errors": [
-   "Daichi: arms slightly long for an upright torso, hands reaching the shorts hem at lower thigh (borderline)."
+   "Daichi's left (guard) hand has fused, lumpy digits with no readable count"
   ],
   "text_marks": [],
   "setting_ok": true,
-  "story_match": false
+  "story_match": true
  },
  "human_reality": [
   {
    "id": "H1",
    "item": "proportions fit the age and sheets",
    "result": "pass",
-   "note": "Daichi matches DAICHI_J (stocky, about 3.1 heads in this crouch), Kota matches KOTA_J, background kids about 3.5-4 heads."
+   "note": "Children 3.3-3.8 heads, house style. Daichi is a little leaner and longer than his chubby 3-head sheet but within about half a head."
   },
   {
    "id": "H2",
    "item": "relative heights",
    "result": "pass",
-   "note": "Daichi is the biggest figure; Kota crouches clearly lower than Daichi's head; Aiko and Kenta are small because they are far back. Spec reality fact 2 met."
+   "note": "No adults. Kota crouching is clearly lower than Daichi's head (spec reality met); Aiko and Kenta are small because far back, feet on the ground; Kenta slightly taller than Aiko."
   },
   {
    "id": "H3",
-   "item": "joints, arm length, hand sides",
+   "item": "joints bend correctly",
    "result": "pass",
-   "note": "No backward joints; Daichi's arms borderline long for an upright torso."
+   "note": "Elbows and knees bend naturally; arms come out of sleeves correctly."
   },
   {
    "id": "H4",
    "item": "contact real",
-   "result": "fail",
-   "note": "The ball touches nothing - no hand, no floor. Kota's bottom hovers in front of a slanted bench plank without clearly resting on it."
+   "result": "pass",
+   "note": "All feet on the ground, Kota's heels down in the squat; Daichi's fingertips rest on top of the ball. Ball overlaps the shorts hem (crammed against the body)."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "All standing figures planted; Kota's deep crouch with flat feet is possible."
+   "note": "Wide low stance and deep squat are both balanced."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "fail",
-   "note": "Ball about 135 px vs Daichi's face about 300-320 px wide: about 0.45 head, spec reality says about one child-head wide. Hoop rim only about 1.5 times Kenta's height above the ground (should be about 2)."
+   "note": "Ball about one face wide (ok). The hoop rim stands only about 1.2-1.4 child-heights above its ground point when child size is interpolated by depth between the fence kids (feet y~1390 px, ~400 px tall) and Daichi (feet ~2200 px, ~1520 px tall): about 1.6 m, not the 2.4-3 m 'tall pole far behind' the spec asks for. Both inspectors flagged it; I measured it again and agree it reads low."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "fail",
-   "note": "The ball drops straight down from crotch height with motion lines and no source; no dashed zig-zag path from right hand to floor to left hand as the spec's reality fact requires."
+   "note": "Spec reality: the ball bounces on the floor between his feet with a dashed zig-zag path to his open left hand behind his knee. Observed: the ball hangs at crotch height pressed against the shorts with no bounce path and no floor contact, and the catching hand is out at the hip; the bounce is not shown."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
-   "result": "fail",
-   "note": "The moment is the ball, yet Daichi looks straight at the reader, Aiko at the reader, Kenta has eyes shut; only Kota looks at Daichi. Nobody looks at the ball."
+   "result": "pass",
+   "note": "Kota and both fence kids look at Daichi. Daichi glances sideways toward Kota rather than down at the ball; acceptable for a dribble but weaker than the spec's concentration."
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
    "result": "pass",
-   "note": "Cheering bodies and faces on Kota, Aiko, Kenta; Daichi's frown plus tongue reads as concentration."
+   "note": "Daichi tongue out and focused brows; Kota open-mouth proud grin with pumped fists; Aiko clapping, Kenta laughing with fist up."
   },
   {
    "id": "H10",
-   "item": "behaviour and clothing fit place",
+   "item": "behaviour and clothing fit",
    "result": "pass",
-   "note": "All four in star team T-shirts, shorts, sneakers on the court (spec reality fact 3)."
+   "note": "Star team T-shirts, shorts, sneakers on an outdoor court with cones."
   },
   {
    "id": "H11",
-   "item": "group looks like a real group",
+   "item": "group looks real, no copies",
    "result": "pass",
-   "note": "Same team shirts are required by the spec; the three spiky-haired boys differ clearly in build and accessories (stocky Daichi with bandage, small Kota with sweatband and wristbands, far Kenta bare forehead); Aiko long hair and bow. Low hair-type variety noted."
+   "note": "Matching team T-shirts are what the spec asks for. Silhouettes differ: Kota tall three-spike crest plus headband and wristbands, crouching; Daichi big and broad with a scalloped fringe; Kenta swept-back points with bare forehead, small and far; Aiko ponytail and bow. No clones. Variety of builds is modest (no glasses), which is the cast design, not a copy."
   },
   {
    "id": "H12",
    "item": "safe and gentle",
-   "result": "fail",
-   "note": "A white V-shaped panel under Daichi's shirt hem at the crotch reads like underwear showing over the shorts - something a parent would frown at on a coloring page."
+   "result": "pass",
+   "note": "Nothing unsafe or frightening."
   }
  ],
  "variety": {
-  "camera": "full shot, roughly eye-level to slightly low (spec: full, low); previous page 13 is medium eye-level with arms-up block poses",
+  "camera": "low angle (knee height), full shot; previous page 13 is eye-level medium at the gym whiteboard with arms-up blocking",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
   "survived": false,
-  "note": "Kota does crouch lower than Daichi, but Daichi's legs are not a 'bridge for the ball': he stands with hands on his shorts while a tiny ball falls between his ankles, so the coaching/dribble idea does not read. Three training cones are missing and an unplanned bench appears."
+  "note": "The idea needs Daichi's wide legs to make a bridge for the BALL bouncing on the floor between his feet. The legs are wide, but the ball hangs high against his shorts and never reaches the floor, so the bridge image is lost; Kota crouching lower than Daichi as the proud coach does survive."
  },
  "lineart": {
   "width_px": 2100,
   "height_px": 2625,
   "dpi": 300,
-  "ink_coverage": 0.102,
-  "solid_black_in2": 0.14,
+  "ink_coverage": 0.121,
+  "solid_black_in2": 0.06,
   "grey": 0.0,
-  "regions": 87,
-  "tiny_regions": 106,
-  "line_px": 8.0,
-  "line_pt": 1.92
+  "regions": 76,
+  "tiny_regions": 245,
+  "line_px": 11.2,
+  "line_pt": 2.69
  },
  "code_fixable": [
-  "Pale rectangle from the Daichi layer behind his lower legs cuts the court lines (composite mask edge) - fixable in tools/composite.py",
-  "Ball size and seam pattern (code-drawn): enlarge to about one head wide and draw standard basketball seams"
+  "stray scribble mark on the front of Aiko's shorts",
+  "background building roof line runs through Aiko's hair bow (erase the line inside her silhouette)",
+  "Kota's chest star is broken into disconnected segments (could be closed in code)"
  ],
  "lesson": {
-  "learned": "Drawing the ball in code does not make a dribble readable when the figure layer's hand pose is wrong: Daichi's layer came back with hands hooked over the shorts hem (a generic 'hands on knees' stance), so the code ball floated with no source and the whole story beat (Daichi learning the lightning dribble) was lost; the layer also drew a white V panel at the crotch that reads as underwear.",
-  "apply": "For any page where a code-drawn prop must meet a hand, reject the figure layer at layer level unless one hand is clearly open palm-down and separated from the body at the planned ball height, place the code ball touching that palm (or on the floor under it with the spec's dashed path), size it from the measured head width (ball diameter = about 1.0 x face width), and add 'shirt hem straight over the shorts waistband' to figure prompts to avoid the crotch-panel artifact.",
-  "detect": "Before compositing, crop each figure layer and check hand position against the spec's action (where is each palm, is it free of the clothing?); after compositing, measure ball diameter vs face width and confirm the ball touches a hand or the floor; count every spec prop (cones were 0 of 3 here) on the background layer before it is accepted.",
-  "when": "Every composite page with a code-drawn ball or other held/moving prop (dribbles, passes, catches), every bent-knee sporty stance in shorts, and every background layer whose spec lists countable props."
+  "learned": "When the Daichi layer was allowed to draw the ball itself (the code ball was removed), the model put the ball where hands usually hold balls, pressed against the shorts at crotch height, so the page lost the floor bounce that the story sentence and the idea line both depend on; and the knee bandage vanished because the layer prompt never named it, while striped socks were added.",
+  "apply": "For any dribble page keep the figure's hands empty in the layer and draw the ball in code on the floor line between the feet (bottom of the ball touching the floor, about one head wide) with a dashed zig-zag from the palm; write every below-the-neck signature (Daichi's white knee bandage) into that character's layer prompt; place the hoop pole so the rim stands at least twice the child height measured at the pole's own depth.",
+  "detect": "Measure the gap between the ball's bottom and the line joining the two soles (it must be near zero for a bounce), check the knees of DAICHI against the sheet for the bandage, and interpolate child height by foot y between the background kids and the hero to get the rim-to-child ratio (here about 1.3, needed 2).",
+  "when": "Every composite page with a ball in motion, with Daichi in shorts, or with a hoop in the background, especially low-angle full shots where depth makes rim height and ball contact easy to misjudge."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "limb error: Daichi: arms slightly long for an upright torso, hands reaching the shorts hem at lower thigh (borderline).",
-   "DAICHI: wrong action (Feet wide, knees bent, tongue out - but both hands hook over the hem of his shorts; no hand pushes the ball and no left hand waits behind the knee. The ball hangs alone in mid-air between his ankles with fall lines, so he is not dribbling. He looks at the reader, not at the ball. A white V panel under the shirt hem reads like briefs showing.)",
-   "DAICHI: wrong prop (Feet wide, knees bent, tongue out - but both hands hook over the hem of his shorts; no hand pushes the ball and no left hand waits behind the knee. The ball hangs alone in mid-air between his ankles with fall lines, so he is not dribbling. He looks at the reader, not at the ball. A white V panel under the shirt hem reads like briefs showing.)",
-   "training cone: 0 drawn, spec says 3",
-   "the picture does not tell the scene's story (law 6)",
-   "real-life check H4 failed: The ball touches nothing - no hand, no floor. Kota's bottom hovers in front of a slanted bench plank without clearly resting on it.",
-   "real-life check H6 failed: Ball about 135 px vs Daichi's face about 300-320 px wide: about 0.45 head, spec reality says about one child-head wide. Hoop rim only about 1.5 times Kenta's height above the ground (should be about 2).",
-   "real-life check H7 failed: The ball drops straight down from crotch height with motion lines and no source; no dashed zig-zag path from right hand to floor to left hand as the spec's reality fact requires.",
-   "real-life check H8 failed: The moment is the ball, yet Daichi looks straight at the reader, Aiko at the reader, Kenta has eyes shut; only Kota looks at Daichi. Nobody looks at the ball.",
-   "real-life check H12 failed: A white V-shaped panel under Daichi's shirt hem at the crotch reads like underwear showing over the shorts - something a parent would frown at on a coloring page.",
+   "limb error: Daichi's left (guard) hand has fused, lumpy digits with no readable count",
+   "DAICHI: wrong action (Tongue out, wide stance, knees bent, feet flat: right. But the ball sits pressed against his shorts hem at crotch height under his fingertips, far from the floor, with no dashed bounce path, so it reads as held, not bounced between the feet; his left hand is out at hip height to the side, not low behind his left knee; his eyes look sideways, not at the ball. Outfit: the signature knee bandage is missing (both knees bare above striped socks), and his build is slimmer than the chubby big-headed sheet.)",
+   "DAICHI: wrong outfit (Tongue out, wide stance, knees bent, feet flat: right. But the ball sits pressed against his shorts hem at crotch height under his fingertips, far from the floor, with no dashed bounce path, so it reads as held, not bounced between the feet; his left hand is out at hip height to the side, not low behind his left knee; his eyes look sideways, not at the ball. Outfit: the signature knee bandage is missing (both knees bare above striped socks), and his build is slimmer than the chubby big-headed sheet.)",
+   "1 hand(s) with a wrong finger count (Daichi's open left hand (viewer right) is a lumpy claw: thumb plus about three fused bent digits, finger count unreadable at full size. Kota's two fists fine; Daichi's dribbling hand shows four fingers, thumb hidden (ok); Aiko's clasped hands and Kenta's belly hand too small to count (not counted); Kenta's raised fist fine.)",
+   "real-life check H6 failed: Ball about one face wide (ok). The hoop rim stands only about 1.2-1.4 child-heights above its ground point when child size is interpolated by depth between the fence kids (feet y~1390 px, ~400 px tall) and Daichi (feet ~2200 px, ~1520 px tall): about 1.6 m, not the 2.4-3 m 'tall pole far behind' the spec asks for. Both inspectors flagged it; I measured it again and agree it reads low.",
+   "real-life check H7 failed: Spec reality: the ball bounces on the floor between his feet with a dashed zig-zag path to his open left hand behind his knee. Observed: the ball hangs at crotch height pressed against the shorts with no bounce path and no floor contact, and the catching hand is out at the hip; the bounce is not shown.",
    "the page's idea line is not visible (law 7)"
   ],
   "fix": [
-   "fix in code: Pale rectangle from the Daichi layer behind his lower legs cuts the court lines (composite mask edge) - fixable in tools/composite.py",
-   "fix in code: Ball size and seam pattern (code-drawn): enlarge to about one head wide and draw standard basketball seams"
+   "fix in code: stray scribble mark on the front of Aiko's shorts",
+   "fix in code: background building roof line runs through Aiko's hair bow (erase the line inside her silhouette)",
+   "fix in code: Kota's chest star is broken into disconnected segments (could be closed in code)"
   ],
   "incomplete": [],
   "warnings": []

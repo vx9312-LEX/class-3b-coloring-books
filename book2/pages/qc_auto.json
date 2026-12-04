@@ -476,19 +476,19 @@
   "file": "scene_17.png"
  },
  "scene_19.png": {
-  "solid_black_in2": 0.1,
+  "solid_black_in2": 0.04,
   "largest_cores_px": [
-   1253,
-   292,
-   179
+   284,
+   216,
+   174
   ],
   "raw_gray_frac": 0.0,
-  "ink_coverage": 0.103,
+  "ink_coverage": 0.105,
   "tiny_white_islands": 59,
-  "colorable_regions": 33,
+  "colorable_regions": 31,
   "flags": [],
-  "specks_removed": 64,
-  "fills_opened": 1,
+  "specks_removed": 54,
+  "fills_opened": 0,
   "file": "scene_19.png"
  },
  "scene_05.png": {
@@ -3138,5 +3138,293 @@
   "specks_removed": 10,
   "fills_opened": 0,
   "file": "scene_06_kenta_s5.png"
+ },
+ "scene_19_aiko_s6.png": {
+  "solid_black_in2": 0.16,
+  "largest_cores_px": [
+   1229,
+   503,
+   396
+  ],
+  "raw_gray_frac": 0.0001,
+  "ink_coverage": 0.063,
+  "tiny_white_islands": 5,
+  "colorable_regions": 24,
+  "flags": [],
+  "specks_removed": 0,
+  "fills_opened": 0,
+  "file": "scene_19_aiko_s6.png"
+ },
+ "scene_21_mina_s7.png": {
+  "solid_black_in2": 0.01,
+  "largest_cores_px": [
+   142,
+   101,
+   39
+  ],
+  "raw_gray_frac": 0.0004,
+  "ink_coverage": 0.046,
+  "tiny_white_islands": 33,
+  "colorable_regions": 27,
+  "flags": [],
+  "specks_removed": 9,
+  "fills_opened": 0,
+  "file": "scene_21_mina_s7.png"
+ },
+ "scene_21_aiko_s8.png": {
+  "solid_black_in2": 0.11,
+  "largest_cores_px": [
+   851,
+   361,
+   353
+  ],
+  "raw_gray_frac": 0.0001,
+  "ink_coverage": 0.068,
+  "tiny_white_islands": 17,
+  "colorable_regions": 28,
+  "flags": [],
+  "specks_removed": 1,
+  "fills_opened": 0,
+  "file": "scene_21_aiko_s8.png"
+ },
+ "scene_21_pip_s7.png": {
+  "solid_black_in2": 0.12,
+  "largest_cores_px": [
+   1020,
+   969,
+   298
+  ],
+  "raw_gray_frac": 0.0002,
+  "ink_coverage": 0.086,
+  "tiny_white_islands": 22,
+  "colorable_regions": 26,
+  "flags": [],
+  "specks_removed": 11,
+  "fills_opened": 1,
+  "file": "scene_21_pip_s7.png"
+ },
+ "scene_21_pip_s8.png": {
+  "solid_black_in2": 0.13,
+  "largest_cores_px": [
+   1527,
+   609,
+   468
+  ],
+  "raw_gray_frac": 0.0004,
+  "ink_coverage": 0.08,
+  "tiny_white_islands": 20,
+  "colorable_regions": 31,
+  "flags": [],
+  "specks_removed": 9,
+  "fills_opened": 1,
+  "file": "scene_21_pip_s8.png"
+ },
+ "scene_19_daichi_s8.png": {
+  "solid_black_in2": 0.19,
+  "largest_cores_px": [
+   1113,
+   970,
+   494
+  ],
+  "raw_gray_frac": 0.0004,
+  "ink_coverage": 0.065,
+  "tiny_white_islands": 12,
+  "colorable_regions": 36,
+  "flags": [],
+  "specks_removed": 4,
+  "fills_opened": 0,
+  "file": "scene_19_daichi_s8.png"
+ },
+ "scene_19_kenta_s7.png": {
+  "solid_black_in2": 0.01,
+  "largest_cores_px": [
+   76,
+   22,
+   17
+  ],
+  "raw_gray_frac": 0.0002,
+  "ink_coverage": 0.05,
+  "tiny_white_islands": 6,
+  "colorable_regions": 21,
+  "flags": [],
+  "specks_removed": 6,
+  "fills_opened": 0,
+  "file": "scene_19_kenta_s7.png"
+ },
+ "scene_19_aiko_s8.png": {
+  "solid_black_in2": 0.07,
+  "largest_cores_px": [
+   696,
+   350,
+   236
+  ],
+  "raw_gray_frac": 0.0001,
+  "ink_coverage": 0.055,
+  "tiny_white_islands": 7,
+  "colorable_regions": 21,
+  "flags": [],
+  "specks_removed": 20,
+  "fills_opened": 0,
+  "file": "scene_19_aiko_s8.png"
+ },
+ "scene_21_aiko_s7.png": {
+  "solid_black_in2": 0.14,
+  "largest_cores_px": [
+   1681,
+   825,
+   221
+  ],
+  "raw_gray_frac": 0.0001,
+  "ink_coverage": 0.065,
+  "tiny_white_islands": 32,
+  "colorable_regions": 29,
+  "flags": [],
+  "specks_removed": 0,
+  "fills_opened": 0,
+  "file": "scene_21_aiko_s7.png"
+ },
+ "scene_21_pip_s6.png": {
+  "solid_black_in2": 0.08,
+  "largest_cores_px": [
+   752,
+   406,
+   170
+  ],
+  "raw_gray_frac": 0.0002,
+  "ink_coverage": 0.08,
+  "tiny_white_islands": 25,
+  "colorable_regions": 28,
+  "flags": [],
+  "specks_removed": 10,
+  "fills_opened": 1,
+  "file": "scene_21_pip_s6.png"
+ },
+ "scene_21_mina_s6.png": {
+  "solid_black_in2": 0.01,
+  "largest_cores_px": [
+   131,
+   80,
+   72
+  ],
+  "raw_gray_frac": 0.0003,
+  "ink_coverage": 0.051,
+  "tiny_white_islands": 24,
+  "colorable_regions": 25,
+  "flags": [],
+  "specks_removed": 6,
+  "fills_opened": 0,
+  "file": "scene_21_mina_s6.png"
+ },
+ "scene_19_aiko_s7.png": {
+  "solid_black_in2": 0.07,
+  "largest_cores_px": [
+   564,
+   297,
+   141
+  ],
+  "raw_gray_frac": 0.0,
+  "ink_coverage": 0.058,
+  "tiny_white_islands": 7,
+  "colorable_regions": 25,
+  "flags": [],
+  "specks_removed": 0,
+  "fills_opened": 0,
+  "file": "scene_19_aiko_s7.png"
+ },
+ "scene_19_kenta_s8.png": {
+  "solid_black_in2": 0.06,
+  "largest_cores_px": [
+   618,
+   364,
+   98
+  ],
+  "raw_gray_frac": 0.0001,
+  "ink_coverage": 0.051,
+  "tiny_white_islands": 8,
+  "colorable_regions": 18,
+  "flags": [],
+  "specks_removed": 3,
+  "fills_opened": 0,
+  "file": "scene_19_kenta_s8.png"
+ },
+ "scene_19_daichi_s7.png": {
+  "solid_black_in2": 0.3,
+  "largest_cores_px": [
+   2320,
+   1212,
+   746
+  ],
+  "raw_gray_frac": 0.0008,
+  "ink_coverage": 0.065,
+  "tiny_white_islands": 10,
+  "colorable_regions": 33,
+  "flags": [],
+  "specks_removed": 4,
+  "fills_opened": 0,
+  "file": "scene_19_daichi_s7.png"
+ },
+ "scene_21_mina_s8.png": {
+  "solid_black_in2": 0.01,
+  "largest_cores_px": [
+   174,
+   107,
+   51
+  ],
+  "raw_gray_frac": 0.0003,
+  "ink_coverage": 0.048,
+  "tiny_white_islands": 37,
+  "colorable_regions": 29,
+  "flags": [],
+  "specks_removed": 3,
+  "fills_opened": 0,
+  "file": "scene_21_mina_s8.png"
+ },
+ "scene_19_kenta_s6.png": {
+  "solid_black_in2": 0.12,
+  "largest_cores_px": [
+   907,
+   833,
+   765
+  ],
+  "raw_gray_frac": 0.0003,
+  "ink_coverage": 0.05,
+  "tiny_white_islands": 3,
+  "colorable_regions": 19,
+  "flags": [],
+  "specks_removed": 3,
+  "fills_opened": 0,
+  "file": "scene_19_kenta_s6.png"
+ },
+ "scene_19_daichi_s6.png": {
+  "solid_black_in2": 0.19,
+  "largest_cores_px": [
+   1390,
+   1171,
+   598
+  ],
+  "raw_gray_frac": 0.0004,
+  "ink_coverage": 0.064,
+  "tiny_white_islands": 12,
+  "colorable_regions": 35,
+  "flags": [],
+  "specks_removed": 2,
+  "fills_opened": 1,
+  "file": "scene_19_daichi_s6.png"
+ },
+ "scene_21_aiko_s6.png": {
+  "solid_black_in2": 0.04,
+  "largest_cores_px": [
+   233,
+   136,
+   79
+  ],
+  "raw_gray_frac": 0.0002,
+  "ink_coverage": 0.067,
+  "tiny_white_islands": 31,
+  "colorable_regions": 28,
+  "flags": [],
+  "specks_removed": 3,
+  "fills_opened": 0,
+  "file": "scene_21_aiko_s6.png"
  }
 }

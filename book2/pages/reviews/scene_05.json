@@ -1,29 +1,29 @@
 {
  "image": "book2/pages/raw/scene_05.png",
  "scene": 5,
- "model": "composite: FLUX.2 klein 4B layers (one child per layer, own sheet) + code-drawn ball/clock, assembled by tools/composite.py",
+ "model": "FLUX.2 klein 4B layers (batch 2 seeds s3-s5 picked) composed by tools/composite.py with code ball, erase, floor line and hollow",
  "expected": {
   "story_sentence": "At practice Kota dribbles fast down the empty court toward the basket all by himself and runs past his two open teammates, who raise their hands for the ball.",
   "named": {
    "KOTA": {
-    "signature": "tall upswept crest of three big sharp spikes, white sweatband on forehead, a wristband on each wrist (team T-shirt with star)",
+    "signature": "tall upswept crest of three big spikes, white sweatband on forehead, wristband on each wrist",
     "action": "dribbles one basketball at full speed toward the basket and the viewer, leaning forward, ball in mid-bounce just below his right hand beside his front foot, left arm swinging back",
     "emotion": "fierce, focused, eyes locked on the rim above",
-    "outfit": "team T-shirt with outline star, knee-length shorts, white socks, sneakers",
+    "outfit": "team T-shirt with star outline on chest, shorts, sneakers",
     "props": [
      "basketball"
     ]
    },
    "DAICHI": {
-    "signature": "tallest and broadest boy, messy crown of short spiky hair (back view), bare head and wrists",
-    "action": "back view from the waist up at the left foreground, raises his left hand high and open calling for the ball",
+    "signature": "tallest and broadest kid, messy short spiky hair, bare forehead and bare wrists",
+    "action": "back view from the waist up at left foreground, raises left hand high and open calling for the ball",
     "emotion": "eager (raised hand, body leaning toward Kota)",
     "outfit": "team T-shirt",
     "props": []
    },
    "AIKO": {
-    "signature": "high ponytail tied with a big ribbon bow (back view), smaller than Daichi, bare wrists",
-    "action": "back view from the waist up at the right foreground, raises her right hand high and open calling for the ball",
+    "signature": "long high ponytail tied with a big ribbon bow, bare wrists",
+    "action": "back view from the waist up at right foreground, raises right hand high and open calling for the ball",
     "emotion": "eager (raised hand, body leaning toward Kota)",
     "outfit": "team T-shirt",
     "props": []
@@ -37,10 +37,10 @@
    "basketball": 1,
    "hoop net": 1
   },
-  "setting": "school gym seen from under the basket at a child's chest height: long empty wooden floor with painted lines behind Kota, wall bars and tall windows on the far wall, hoop net hanging into the top edge",
+  "setting": "school gym seen from under the basket at a child's chest height: long empty wooden floor with painted lines behind Kota, wall bars and tall windows, hoop net hanging into the top edge",
   "idea": "the raised open hands of his own two teammates stand at the left and right edges like the two posts of an open gate, and Kota charges through the middle with his eyes on the net hanging at the top edge, past both of them"
  },
- "blind_readback": "Black-and-white line-art coloring page, gym interior. 3 children: front-left back-view boy with messy spiky hair and star shirt; center boy running toward viewer with tall spiky hair, headband, two wristbands, star T-shirt, shorts, sneakers, fierce shouting face; front-right back-view child with hair bow and star shirt, raising one open hand. One basketball on the floor beside the center boy (not in his hands), one hanging hoop with net, no text. Unclear stray hook/curve at far top-left edge. Story read: 'A determined boy in a headband charges down the gym court toward two teammates seen from behind, one of whom raises a hand as if calling for a pass, while a basketball bounces on the floor beside him.'",
+ "blind_readback": "Three children in a gym. Front left: spiky-haired boy from behind, star on his shirt back, one arm up open-handed, one down in a fist. Centre: angry/determined spiky-haired boy with headband, wristbands, star T-shirt, shorts and sneakers running toward us, knee up, a basketball floating by his shin, fists clenched. Front right: long-haired girl with a big bow, from behind, one arm up open-handed, one down in a fist. A net hoop without backboard hangs at the top. No text. Story told: a determined boy in a headband charges down the gym court with the basketball while two teammates, seen from behind, raise their hands to call for a pass.",
  "observed": {
   "people_total": 3,
   "named_counts": {
@@ -56,21 +56,21 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": false,
-    "note": "He runs toward the viewer with both hands clenched into fists held out at hip height; neither hand is open over the ball. The code-drawn ball sits on the floor about a forearm's length to his left (viewer's left), away from both hands, so it reads as a loose ball, not a dribble. His crest is one very tall single spike plus small spikes, not three big spikes. Face fierce and shouting fits; eyes look at the viewer/teammates rather than up at the rim. Sweatband and two wristbands present, team star shirt correct."
+    "note": "Running toward us with a fierce face, crest, sweatband and both wristbands all correct. But it is not a dribble: his right hand hangs loosely curled at hip height and his left is a fist at the chest; the code ball floats beside his front shin at knee height, touching neither hand nor floor, so it reads as kneeing/kicking the ball. Eyes look at the viewer, not up at the rim."
    },
    "DAICHI": {
-    "action_ok": false,
-    "emotion_ok": false,
+    "action_ok": true,
+    "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Back view at left foreground with messy spiky hair and star team T-shirt, but his raised left hand is cropped off the left edge: only a small hooked curl (fingertips) and one long curve of the forearm survive at x 0-40, y 960-1300, which both readers took for an unexplained stray shape. Neither reader saw him calling for the ball; he reads as standing still, so the 'gate post' and eager mood are lost."
+    "note": "Back view at left with messy spiky hair, bare head and wrists, left hand raised open. Team T-shirt, but the model put the chest star on his BACK (layer error), which makes his shirt look the same as Kota's front. Shoulders only slightly wider than Aiko's; he does not read as clearly the broadest child."
    },
    "AIKO": {
     "action_ok": true,
     "emotion_ok": true,
-    "outfit_ok": false,
+    "outfit_ok": true,
     "prop_ok": true,
-    "note": "Back view at right foreground with star team T-shirt, raising one open five-digit hand toward the centre (that arm is her inner, left-side arm from behind; spec wanted the right hand at the right edge, still reads as calling for the ball). Her signature high ponytail is missing: only a big bow on a smooth round head plus spiky nape hair, so the blind reader read 'rounded short hair with a bow (could read as cat ears)'. The raised arm comes straight out of the shirt with no sleeve edge."
+    "note": "Back view at right, long ponytail with big bow, plain team T-shirt back, right hand raised; the raised hand has only 4 digits (thumb + 3 fingers)."
    }
   },
   "props": {
@@ -78,139 +78,130 @@
    "hoop net": 1
   },
   "hands": {
-   "visible": 3,
-   "wrong": 0,
-   "note": "Kota: two closed fists, no extra parts. Aiko: one raised open hand, 4 fingers + thumb. Daichi's raised hand is cut off by the frame except a fingertip curl (not counted as a visible hand)."
+   "visible": 6,
+   "wrong": 1,
+   "note": "Kota 2 (loose hand at hip, fist at chest), Daichi 2 (raised open hand with 5 digits, low fist), Aiko 2 (raised open hand with only 4 digits = wrong, low fist). Daichi's raised hand may have the thumb on the outer side (palm toward viewer); the lobes are ambiguous, noted under H3, not counted here."
   },
   "limb_errors": [
-   "Daichi's raised left arm is cropped by the left edge so only an orphan curl and a long curved line remain - reads as a stray unexplained shape, not an arm",
-   "Aiko's raised arm has no sleeve edge and grows straight out of the T-shirt",
-   "Kota's arms are short and stiff, held out to the sides with fists, under one head length shoulder to fist"
+   "Aiko's raised right hand has 4 digits (one finger missing)"
   ],
   "text_marks": [],
   "setting_ok": true,
-  "story_match": false
+  "story_match": true
  },
  "human_reality": [
   {
    "id": "H1",
    "item": "proportions fit the age and sheets",
    "result": "pass",
-   "note": "Kota about 3.6 heads without the crest, inside the 3.2-3.6 house band; arms a little stubby. Back views are cropped."
+   "note": "Kota about 3.35 heads, inside the 3.2-3.6 house band; the two cropped back views share the same child style."
   },
   {
    "id": "H2",
    "item": "relative heights",
-   "result": "fail",
-   "note": "Spec reality: the broad crew-cut boy has higher, wider shoulders than the ponytail girl. Here Daichi's and Aiko's back views are about the same size and shoulder height; nothing marks Daichi as the biggest."
+   "result": "pass",
+   "note": "No adults; Daichi's shoulders are a little higher and wider than Aiko's as the spec asks, though the difference is weak."
   },
   {
    "id": "H3",
-   "item": "joints bend the right way",
-   "result": "pass",
-   "note": "Kota's elbows and knees bend naturally, stride readable. Aiko's raised arm long but plausible in perspective."
+   "item": "joints bend right; hands on correct sides",
+   "result": "fail",
+   "note": "Elbows and knees bend correctly, but Daichi's raised left hand seems to show its thumb on the outer side (palm facing the viewer instead of Kota), and Aiko's raised hand is missing a finger."
   },
   {
    "id": "H4",
    "item": "contact is real",
    "result": "fail",
-   "note": "Spec reality: ball bounces just below his dribbling hand. The ball is on the floor away from both of Kota's fists; no hand touches or is over the ball. Aiko's raised arm has no sleeve join."
+   "note": "Spec reality: the ball bounces just below his dribbling hand. Observed: no hand is over the ball; it hangs by his shin touching nothing."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "Kota mid-stride, front sneaker planted, back foot lifted."
+   "note": "Kota is clearly mid-stride with the back foot near the floor; the foreground kids stand upright."
   },
   {
    "id": "H6",
    "item": "object scale",
-   "result": "pass",
-   "note": "Ball about 0.65 of Kota's head width and slightly behind him; acceptable with depth. Hoop high at the top edge."
+   "result": "fail",
+   "note": "Spec reality: ball about as wide as Kota's head. Observed: ball about 110 px vs head about 200 px (0.55 head). The code ball (h 0.05) is too small. Rim has no backboard and hangs on struts from the frame top (minor)."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "fail",
-   "note": "A dribbled ball should be under the hand with a bounce cue; this ball rests on the floor to the side with no arc, so the dribble physics are not shown."
+   "note": "The ball is frozen in mid-air at knee height with no hand above it and no bounce cue; it cannot be in a dribble there. Net hangs down correctly."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
    "result": "pass",
-   "note": "Kota looks ahead toward the teammates/viewer; teammates face him. Spec wanted eyes on the rim, but gaze is coherent."
+   "note": "Kota looks ahead toward the viewer and the teammates; both teammates face Kota. (Spec wanted his eyes on the rim; he looks straight ahead instead, which still reads.)"
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
    "result": "pass",
-   "note": "Kota's fierce shouting face and charging body agree; Aiko's raised hand reads eager. Daichi's eagerness is lost (counted under roles)."
+   "note": "Furrowed brows, gritted shouting mouth, fist and charging stride read as fierce focus; the teammates' raised open hands read as eager calls."
   },
   {
    "id": "H10",
-   "item": "behaviour and clothing fit",
+   "item": "behaviour and clothing fit the place",
    "result": "pass",
-   "note": "Gym practice, team star T-shirts, shorts and sneakers."
+   "note": "Gym practice, all three in team T-shirts, shorts and sneakers."
   },
   {
    "id": "H11",
-   "item": "group looks real, no clones",
-   "result": "fail",
-   "note": "The two back views share nearly identical jagged spiky nape hair and the same size; Aiko lacks her ponytail so the girl reads as a round blank head with a bow. Not a real-looking varied pair."
+   "item": "group looks real",
+   "result": "pass",
+   "note": "Three different hair silhouettes (spiky crest + sweatband, messy short spikes, long ponytail with bow); no clones, though Daichi's back star makes his shirt echo Kota's."
   },
   {
    "id": "H12",
    "item": "safe and gentle",
    "result": "pass",
-   "note": "Nothing unsafe."
+   "note": "Sporty intensity only; nothing dangerous."
   }
  ],
  "variety": {
-  "camera": "over-shoulder from under the basket, full shot of Kota with two cropped back views in the foreground (scene 4 was a wide eye-level class-photo row)",
+  "camera": "over-shoulder, low (chest height), full shot of Kota between two cropped foreground back views; scene 4 was wide eye-level class photo",
   "same_as_previous_page": false,
-  "distinct_silhouettes": false
+  "distinct_silhouettes": true
  },
  "creativity": {
-  "survived": false,
-  "note": "The gate needs two raised hands at the left and right edges. Only Aiko's hand is up; Daichi's is cropped off the frame, so there is one post, not a gate. The net at the top edge and the long empty court survive."
+  "survived": true,
+  "note": "The two raised open hands frame the left and right edges like gate posts and Kota charges through the gap under the net at the top edge; only his eyes look at us instead of the net."
  },
  "lineart": {
   "width_px": 2100,
   "height_px": 2625,
   "dpi": 300,
-  "ink_coverage": 0.107,
-  "solid_black_in2": 0.0,
+  "ink_coverage": 0.138,
+  "solid_black_in2": 0.01,
   "grey": 0.0,
-  "regions": 89,
-  "tiny_regions": 144,
-  "line_px": 8.0,
-  "line_pt": 1.92
+  "regions": 76,
+  "tiny_regions": 116,
+  "line_px": 8.8,
+  "line_pt": 2.11
  },
  "code_fixable": [],
  "lesson": {
-  "learned": "In an over-the-shoulder composite, placing a back-view layer far off the page edge (Daichi at x -0.14, h 0.95) crops away the raised arm that carries its whole role, and a code-drawn ball placed at a fixed point does not become a dribble unless the runner layer's hand is open and directly above it, so the gate idea and the dribble both disappeared although every layer was correct on its own.",
-  "apply": "Before compose, take the bounding box of each figure's key gesture (raised hand, dribbling hand) from the layer and require it to sit at least 3 percent inside the page; place the code ball by the runner's measured open-hand position (ball top just below the palm) instead of a fixed x/y; and prompt the back-view layers with their signature silhouette words (Aiko: 'a long high ponytail hanging down her back from the bow'; Daichi: 'much wider shoulders, the biggest child') plus a sleeve edge on the raised arm.",
-  "detect": "Both blind readers called Daichi's cropped hand an 'unidentified curl at the left edge' and said the ball was 'not in his hands'; check after composite.py that every spec action's body part is inside the frame and that the ball centre is within one ball width under an open hand, and ask whether a reader names the girl's ponytail.",
-  "when": "Every composite page where a figure is pushed off-edge for foreground framing, every dribble or catch page with a code-drawn ball, and every back-view page where identity rests on a hair silhouette (ponytail, bow, crew cut)."
+  "learned": "Placing the code ball by a fixed compose coordinate (x 0.44, y 0.60, h 0.05) without measuring where Kota's drawn hand and head ended up produced a ball half a head wide floating at his shin, because the figure layer drew the dribbling hand loosely at the hip instead of palm-down at knee height, so the composite contradicted both the dribble and the ball-size reality fact.",
+  "apply": "Before composing a code ball, read the placed figure's bounding box and head width from composite.py, set the ball diameter to 1.0x that head width, and place it directly below the dribbling hand's lowest point (a short gap for mid-bounce); if the picked figure layer has no palm-down open hand, pick another seed instead of moving the ball; also add 'the back of the T-shirt is plain' to every back-view layer prompt (it worked for Aiko, its absence put a star on Daichi's back) and reject back-view hand seeds with fewer than 5 visible digits.",
+  "detect": "Measure ball width / head width in the composed image (must be about 1.0) and check the vertical line from the dribbling hand to the ball (no other body part between them, hand open and above); zoom each raised open hand to 4x and count lobes; look at the back of every back-view shirt for a chest emblem copied there.",
+  "when": "Every composite page where a prop is drawn in code next to a figure drawn by the model (dribbles, passes, catches), and every back-view figure with a raised open hand or a team shirt, especially foreground figures cropped large where a missing finger is very visible."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "limb error: Daichi's raised left arm is cropped by the left edge so only an orphan curl and a long curved line remain - reads as a stray unexplained shape, not an arm",
-   "limb error: Aiko's raised arm has no sleeve edge and grows straight out of the T-shirt",
-   "limb error: Kota's arms are short and stiff, held out to the sides with fists, under one head length shoulder to fist",
-   "KOTA: wrong action (He runs toward the viewer with both hands clenched into fists held out at hip height; neither hand is open over the ball. The code-drawn ball sits on the floor about a forearm's length to his left (viewer's left), away from both hands, so it reads as a loose ball, not a dribble. His crest is one very tall single spike plus small spikes, not three big spikes. Face fierce and shouting fits; eyes look at the viewer/teammates rather than up at the rim. Sweatband and two wristbands present, team star shirt correct.)",
-   "KOTA: wrong prop (He runs toward the viewer with both hands clenched into fists held out at hip height; neither hand is open over the ball. The code-drawn ball sits on the floor about a forearm's length to his left (viewer's left), away from both hands, so it reads as a loose ball, not a dribble. His crest is one very tall single spike plus small spikes, not three big spikes. Face fierce and shouting fits; eyes look at the viewer/teammates rather than up at the rim. Sweatband and two wristbands present, team star shirt correct.)",
-   "DAICHI: wrong action (Back view at left foreground with messy spiky hair and star team T-shirt, but his raised left hand is cropped off the left edge: only a small hooked curl (fingertips) and one long curve of the forearm survive at x 0-40, y 960-1300, which both readers took for an unexplained stray shape. Neither reader saw him calling for the ball; he reads as standing still, so the 'gate post' and eager mood are lost.)",
-   "DAICHI: wrong emotion (Back view at left foreground with messy spiky hair and star team T-shirt, but his raised left hand is cropped off the left edge: only a small hooked curl (fingertips) and one long curve of the forearm survive at x 0-40, y 960-1300, which both readers took for an unexplained stray shape. Neither reader saw him calling for the ball; he reads as standing still, so the 'gate post' and eager mood are lost.)",
-   "AIKO: wrong outfit (Back view at right foreground with star team T-shirt, raising one open five-digit hand toward the centre (that arm is her inner, left-side arm from behind; spec wanted the right hand at the right edge, still reads as calling for the ball). Her signature high ponytail is missing: only a big bow on a smooth round head plus spiky nape hair, so the blind reader read 'rounded short hair with a bow (could read as cat ears)'. The raised arm comes straight out of the shirt with no sleeve edge.)",
-   "the picture does not tell the scene's story (law 6)",
-   "real-life check H2 failed: Spec reality: the broad crew-cut boy has higher, wider shoulders than the ponytail girl. Here Daichi's and Aiko's back views are about the same size and shoulder height; nothing marks Daichi as the biggest.",
-   "real-life check H4 failed: Spec reality: ball bounces just below his dribbling hand. The ball is on the floor away from both of Kota's fists; no hand touches or is over the ball. Aiko's raised arm has no sleeve join.",
-   "real-life check H7 failed: A dribbled ball should be under the hand with a bounce cue; this ball rests on the floor to the side with no arc, so the dribble physics are not shown.",
-   "real-life check H11 failed: The two back views share nearly identical jagged spiky nape hair and the same size; Aiko lacks her ponytail so the girl reads as a round blank head with a bow. Not a real-looking varied pair.",
-   "two people share a silhouette (law 4)",
-   "the page's idea line is not visible (law 7)"
+   "limb error: Aiko's raised right hand has 4 digits (one finger missing)",
+   "KOTA: wrong action (Running toward us with a fierce face, crest, sweatband and both wristbands all correct. But it is not a dribble: his right hand hangs loosely curled at hip height and his left is a fist at the chest; the code ball floats beside his front shin at knee height, touching neither hand nor floor, so it reads as kneeing/kicking the ball. Eyes look at the viewer, not up at the rim.)",
+   "KOTA: wrong prop (Running toward us with a fierce face, crest, sweatband and both wristbands all correct. But it is not a dribble: his right hand hangs loosely curled at hip height and his left is a fist at the chest; the code ball floats beside his front shin at knee height, touching neither hand nor floor, so it reads as kneeing/kicking the ball. Eyes look at the viewer, not up at the rim.)",
+   "1 hand(s) with a wrong finger count (Kota 2 (loose hand at hip, fist at chest), Daichi 2 (raised open hand with 5 digits, low fist), Aiko 2 (raised open hand with only 4 digits = wrong, low fist). Daichi's raised hand may have the thumb on the outer side (palm toward viewer); the lobes are ambiguous, noted under H3, not counted here.)",
+   "real-life check H3 failed: Elbows and knees bend correctly, but Daichi's raised left hand seems to show its thumb on the outer side (palm facing the viewer instead of Kota), and Aiko's raised hand is missing a finger.",
+   "real-life check H4 failed: Spec reality: the ball bounces just below his dribbling hand. Observed: no hand is over the ball; it hangs by his shin touching nothing.",
+   "real-life check H6 failed: Spec reality: ball about as wide as Kota's head. Observed: ball about 110 px vs head about 200 px (0.55 head). The code ball (h 0.05) is too small. Rim has no backboard and hangs on struts from the frame top (minor).",
+   "real-life check H7 failed: The ball is frozen in mid-air at knee height with no hand above it and no bounce cue; it cannot be in a dribble there. Net hangs down correctly."
   ],
   "fix": [],
   "incomplete": [],

@@ -1,20 +1,20 @@
 {
  "image": "book2/pages/raw/scene_06.png",
  "scene": 6,
- "model": "composite: FLUX.2 klein 4B layers (one child per layer, own sheet) + code-drawn ball/clock, assembled by tools/composite.py",
+ "model": "FLUX.2 klein 4B layers (batch 2 seeds s3-s5 picked) composed by tools/composite.py with code ball, erase, floor line and hollow",
  "expected": {
-  "story_sentence": "Kota's lone shot bounces off the rim and he looks up surprised, while Kenta stands wide open in the painted circle calling to him with his arms spread.",
+  "story_sentence": "Kota's lone shot bounces off the rim and he looks up surprised, while Kenta stands wide open in the painted circle calling to him with one hand at his mouth and the other waving high.",
   "named": {
    "KOTA": {
     "signature": "small boy (same height as Sho); tall upswept crest of three big sharp spikes, white sweatband across the forehead, a wristband on each wrist",
-    "action": "has just landed from his jump shot, both feet on the floor, right shooting arm still raised high in the follow-through, left arm low at his side",
+    "action": "has just landed from his jump shot, both feet on the floor, his right shooting arm still raised high in the follow-through, left arm low at his side",
     "emotion": "surprised, wide eyes and open mouth, staring up at the ball",
     "outfit": "team T-shirt with outlined star, knee-length shorts, white crew socks, sneakers",
     "props": []
    },
    "KENTA": {
     "signature": "average height; short spiky hair swept up and back in five large points, two short pointed bangs, thick eyebrows; bare forehead and bare wrists, no pencil in the team outfit",
-    "action": "alone in the middle of the painted free-throw circle, far from Kota, spreads both arms wide with open hands, turned toward Kota, calling for the ball",
+    "action": "alone in the middle of the painted free-throw circle, far from Kota, cups one hand at his mouth and waves the other arm high with an open hand, turned toward Kota, calling for the ball",
     "emotion": "eager, mouth open, calling to Kota",
     "outfit": "team T-shirt with outlined star, knee-length shorts, white crew socks, sneakers",
     "props": []
@@ -31,7 +31,7 @@
   "setting": "school gym seen steeply from just above and behind the hoop: the round rim and big-holed net, drawn as outlines, fill the top foreground; the wooden floor with the painted free-throw circle lies far below",
   "idea": "two rings that rhyme: at the top the ball bounces up off the rim's ring without going in, while at the bottom Kenta stands wide open inside the painted ring with empty floor all around him and empty hands spread wide"
  },
- "blind_readback": "Two spiky-haired boys in matching star T-shirts and shorts in an indoor gym: left boy (headband, two wristbands) leans back reaching up with an open hand, mouth open in surprise, looking at a basketball in the air beside the hoop; right boy (no headband) stands facing us with both arms spread wide, shouting with a fierce face. One ball, one hoop with net on an odd arched backboard, a big window on the right. Odd: an unidentifiable blob smear on the floor in the middle, a stray floating stroke above the left boy's hair, unusual backboard shape. No text.",
+ "blind_readback": "2 kids in a gym: left boy with headband and wristbands, arm up, surprised, looking up at the ball; right boy, taller, spiky hair, arm up waving/cheering with other hand at mouth. Same star shirts and shorts. 1 ball in air near hoop with net and arched backboard, big window right. Odd: a blank erased patch in the floor lines at center; no shooter shown.",
  "observed": {
   "people_total": 2,
   "named_counts": {
@@ -46,14 +46,14 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Sweatband, crest and both wristbands correct; both feet on the floor, right arm raised, eyes up-right at the ball, round open mouth (surprise reads well). But the raised hand is an open palm facing the viewer like a wave, not a shooting follow-through (no bent wrist, fingers not dropping toward the rim), and he stands in a wide crouch leaning back; both readers read 'reaching up in surprise / wave', neither read that he had just shot."
+    "note": "Correct Kota (three-spike crest, white sweatband, wristband on each wrist, star team T-shirt). Both feet flat, right arm raised, head tilted back, round open mouth, eyes up at the ball: surprise reads well. But the raised hand is a flat open palm facing the viewer with fingers up (a wave / reach), not a shooting follow-through (no bent 'swan-neck' wrist). Neither blind reader read that he had just shot: the blind reader explicitly says 'no shooter is shown'."
    },
    "KENTA": {
     "action_ok": true,
-    "emotion_ok": false,
+    "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Correct Kenta (swept-back points, two bangs, bare forehead and wrists, no pencil), arms spread wide with open empty hands, standing inside the painted circle with empty floor around him. But the body faces the viewer, not Kota, and the face carries the sheet's scowl (brows pulled down) with an open shouting mouth: both readers read angry/intense shouting, not eager calling for a pass."
+    "note": "Correct Kenta from KENTA_J (swept-back points, two bangs, thick brows, bare forehead and wrists, no pencil). Hand cupped at the mouth plus left arm waving high with open hand, head and chest turned three-quarter to the picture-left (Kota's side), brows raised, happy open mouth: eager calling (blind reader: 'calling out', 'happy, excited'). Weak spot: his feet stand on the near edge of the painted circle, in front of it, not in its middle."
    }
   },
   "props": {
@@ -63,7 +63,7 @@
   "hands": {
    "visible": 4,
    "wrong": 0,
-   "note": "Kota raised hand open, thumb + 4 = 5; Kota lower left hand a closed fist with scribbly knuckle marks (not countable, no extra digits); Kenta both hands open, 5 digits each, long rubbery fingers but correct."
+   "note": "Kota raised right hand: thumb + 4. Kota left hand: closed fist at his side. Kenta raised hand: thumb + 4. Kenta hand at mouth: curled fingers, no extra digits. Both readers agree 0 wrong."
   },
   "limb_errors": [],
   "text_marks": [],
@@ -75,120 +75,116 @@
    "id": "H1",
    "item": "proportions fit the age and the sheets",
    "result": "pass",
-   "note": "Both about 3.6 heads, inside the 3.2-3.6 house band; faces and builds match KOTA_J and KENTA_J."
+   "note": "Both about 3.6-3.8 heads below the hair (inspector's 4.1 counts the spikes); faces and builds match KOTA_J and KENTA_J."
   },
   {
    "id": "H2",
    "item": "relative heights",
-   "result": "fail",
-   "note": "Kota is 'small, the same height as Sho' and Kenta 'average height', yet Kota is drawn about 940 px tall vs Kenta about 730 px while standing only about 100 px nearer on the floor: the hero reads as the BIGGER boy. Compose scales (kota h 0.48 vs kenta h 0.42) invert the cast heights."
+   "result": "pass",
+   "note": "Re-measured: Kota about 730 px from headband top to sole, Kenta about 770 px from crown to sole, and Kota's feet are about 50 px nearer, so Kota is slightly smaller than Kenta as the cast says (small vs average). The difference is small; the inspector called it equal and the blind reader called Kenta taller. The earlier inverted heights (h 0.48 vs 0.42) are fixed."
   },
   {
    "id": "H3",
    "item": "joints bend right, hands on correct sides",
    "result": "pass",
-   "note": "Elbows and knees bend naturally; thumbs on plausible sides."
+   "note": "Elbows and knees natural; both raised palms show thumbs toward the midline."
   },
   {
    "id": "H4",
    "item": "contact real",
    "result": "pass",
-   "note": "All four sneakers meet the floor; nobody holds anything."
+   "note": "All four sneakers on the floor; Kenta's fingers touch his lips; nothing held."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "Kota's wide bent-knee stance supported by both feet; Kenta stands square."
+   "note": "Both stand on two feet, weight centred (Kota 'has just landed')."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "pass",
-   "note": "Ball about half the rim width; rim high above both children (spec reality fact 1 met)."
+   "note": "Ball about 0.6 of the rim width (spec: about half); rim far above both heads (spec reality fact 1 met as far as depth allows)."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "pass",
-   "note": "Ball beside the rim/backboard outside the net with streaks pointing up-right, net hangs down. Bounce-off reads only weakly (readers saw it as 'flying toward the hoop')."
+   "note": "Speed strokes sit lower-left of the ball, so it moves up and to the right, away from the front of the rim and outside the net (the inspector read them as coming down; looked again: they trail behind an up-right motion). Net hangs down. A bounce-off is plausible but not unmistakable."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
-   "result": "fail",
-   "note": "Kota looks at the ball (good) but Kenta faces and looks at the viewer, not at Kota; spec reality fact 3 says his face is turned to Kota. The two boys do not relate."
+   "result": "pass",
+   "note": "Kota stares up at the ball. Kenta's head and chest are turned three-quarter to the picture-left, toward Kota's side, eyes looking left-forward; not a perfect eye line to Kota but turned to him, not to the ball. Inspector's 'he should look at the ball' does not apply: the spec wants him calling to Kota."
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
    "result": "pass",
-   "note": "Kota surprised in face and body; Kenta's body is open and calling. (His face reads angry rather than eager; recorded under roles.)"
+   "note": "Kota: head back, open O mouth, surprise. Kenta: open chest, raised waving arm, smile, eager."
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit the place",
    "result": "pass",
-   "note": "Team T-shirts, shorts, socks, sneakers in a gym at practice; no pencil on Kenta."
+   "note": "Team T-shirts, shorts, socks, sneakers at practice; no pencil."
   },
   {
    "id": "H11",
    "item": "group looks like a real group",
    "result": "pass",
-   "note": "Identical team outfit is required by the spec; hair silhouettes differ (Kota's central three-spike crest over a sweatband vs Kenta's swept-back flame with two bangs) plus sweatband/wristbands. Both readers still felt 'near-twins' because height and build are also the same (see H2)."
+   "note": "Identical team outfit is required. Hair silhouettes differ (Kota's central three-spike crest over a sweatband vs Kenta's swept-back flame with two bangs), plus sweatband/wristbands, different faces and different poses (reach vs wave + hand at mouth). The blind reader told them apart easily ('mild risk only'); the inspector's clone call over-weights the required uniform."
   },
   {
    "id": "H12",
    "item": "safe and gentle",
    "result": "pass",
-   "note": "Nothing dangerous; Kenta's scowl is mild."
+   "note": "Nothing unsafe; no pencil."
   }
  ],
  "variety": {
-  "camera": "side three-quarter view, slightly high, full shot (NOT the spec's steep high angle from above the hoop; the bg layer prompt already changed it)",
+  "camera": "side three-quarter view, slightly high, full shot (not the spec's steep view from above the hoop; the bg layer prompt changed it); scene 5 was an over-shoulder full shot from under the basket",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
-  "survived": true,
-  "note": "Weakly: both rings are on the page (rim upper left, painted circle lower right with Kenta inside it and empty floor around him), but without the steep view from above the rhyme is not obvious, and the ball reads as near the rim rather than bouncing off it."
+  "survived": false,
+  "note": "Both rings exist (rim upper left, painted circle lower right) but the rhyme is not visible: there is no steep top-down view, the ball does not clearly bounce off the rim, and Kenta stands at the front edge of the circle rather than alone in its middle with empty floor around him."
+ },
+ "code_fixable": [
+  "blank erased rectangle in the floor centre (about x 770-930, y 1210-1340 on the raw 1632 px image): floor plank lines stop at its edges and a cut curved stub remains at its left; re-join the plank lines in code",
+  "T-shaped stub of a court marking at the right edge (about x 1450-1630, y 1590-1650 raw)"
+ ],
+ "lesson": {
+  "learned": "Moving Kota's raised hand into an open palm facing the viewer made the follow-through read as a wave, so with no other shooting cue on the page both readers concluded that nobody had shot the ball, and the 'shoots by himself and misses' story fell apart even though every count, height and face was right; meanwhile Kenta's new hand-at-mouth plus high wave worked because it is a gesture children recognise instantly as calling.",
+  "apply": "For a just-shot moment, draw the shooting hand from the side with the wrist bent forward and fingers hanging down toward the rim (the 'gooseneck'), point the arm at the rim not straight up, and add a code-drawn dotted arc from Kota's hand to the rim and on to the bouncing ball so the path from shooter to miss is visible; place the calling friend's feet inside the painted circle by setting his compose y so his soles sit above the circle's front edge.",
+  "detect": "Ask the blind reader 'who threw the ball?': if the answer is 'no shooter shown' or 'unclear', the shot gesture failed; check the shooting hand for a bent wrist and fingers pointing down, and check that the friend's soles lie inside the painted ring's outline in the composite.",
+  "when": "Every page whose story turns on a shot, pass or throw that has already left the hand (shots, misses, passes in flight), and every composite where a figure must stand inside a floor marking such as the free-throw circle or the key."
  },
  "lineart": {
   "width_px": 2100,
   "height_px": 2625,
   "dpi": 300,
-  "ink_coverage": 0.117,
-  "solid_black_in2": 0.03,
+  "ink_coverage": 0.103,
+  "solid_black_in2": 0.01,
   "grey": 0.0,
-  "regions": 73,
-  "tiny_regions": 137,
+  "regions": 28,
+  "tiny_regions": 162,
   "line_px": 8.8,
   "line_pt": 2.11
- },
- "code_fixable": [
-  "stray open stroke above Kota's crest (about x 370-470, y 960-1060)",
-  "spatula/hand-shaped blob lying on the floor centre (about x 740-960, y 1240-1300), a background-layer artifact; erase and re-join the floor lines",
-  "T-shaped bracket mark on the floor at the right edge (about x 1450-1530, y 1580-1640)"
- ],
- "lesson": {
-  "learned": "In a composite the compose height 'h' sets who looks bigger, so giving the hero (the small boy) h 0.48 and his average-height friend h 0.42 with almost the same floor depth turned the small hero into the biggest child, and keeping each sheet's default face (Kenta's scowl) made a friendly call read as an angry shout because the layer prompt asked for 'eager' without body facts that override the sheet expression.",
-  "apply": "Before composing, compute each figure's h from cast height times a depth factor from its foot y (Kota = Sho height, about 0.9 of Kenta at equal depth) and assert in compose that the small hero is never taller on the page than a nearer-or-equal-depth average friend; for a calling teammate write 'eyebrows raised, smiling open mouth, head and chest turned toward the boy on the left, one hand cupped near the mouth' instead of 'eager', and for a shot follow-through write 'wrist bent forward, fingers pointing down toward the rim'.",
-  "detect": "Measure head-top to sole of each figure and the foot y in the composite (here 940 px vs 730 px with only 100 px depth difference) against the cast heights in story.json, and let a blind reader name each child's mood: if two readers say 'angry' for a spec 'eager', or 'wave' for a spec 'shot', the gesture or face is wrong.",
-  "when": "Every composite page with two or more children of different cast heights (Kota, Sho, Daichi, Pip, Mina) and every page where a sheet with a strong default expression (Kenta, Kota) must play a different mood, especially game moments built on one specific gesture such as a shot, pass call or catch."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "KOTA: wrong action (Sweatband, crest and both wristbands correct; both feet on the floor, right arm raised, eyes up-right at the ball, round open mouth (surprise reads well). But the raised hand is an open palm facing the viewer like a wave, not a shooting follow-through (no bent wrist, fingers not dropping toward the rim), and he stands in a wide crouch leaning back; both readers read 'reaching up in surprise / wave', neither read that he had just shot.)",
-   "KENTA: wrong emotion (Correct Kenta (swept-back points, two bangs, bare forehead and wrists, no pencil), arms spread wide with open empty hands, standing inside the painted circle with empty floor around him. But the body faces the viewer, not Kota, and the face carries the sheet's scowl (brows pulled down) with an open shouting mouth: both readers read angry/intense shouting, not eager calling for a pass.)",
+   "KOTA: wrong action (Correct Kota (three-spike crest, white sweatband, wristband on each wrist, star team T-shirt). Both feet flat, right arm raised, head tilted back, round open mouth, eyes up at the ball: surprise reads well. But the raised hand is a flat open palm facing the viewer with fingers up (a wave / reach), not a shooting follow-through (no bent 'swan-neck' wrist). Neither blind reader read that he had just shot: the blind reader explicitly says 'no shooter is shown'.)",
    "the picture does not tell the scene's story (law 6)",
-   "real-life check H2 failed: Kota is 'small, the same height as Sho' and Kenta 'average height', yet Kota is drawn about 940 px tall vs Kenta about 730 px while standing only about 100 px nearer on the floor: the hero reads as the BIGGER boy. Compose scales (kota h 0.48 vs kenta h 0.42) invert the cast heights.",
-   "real-life check H8 failed: Kota looks at the ball (good) but Kenta faces and looks at the viewer, not at Kota; spec reality fact 3 says his face is turned to Kota. The two boys do not relate."
+   "the page's idea line is not visible (law 7)"
   ],
   "fix": [
-   "fix in code: stray open stroke above Kota's crest (about x 370-470, y 960-1060)",
-   "fix in code: spatula/hand-shaped blob lying on the floor centre (about x 740-960, y 1240-1300), a background-layer artifact; erase and re-join the floor lines",
-   "fix in code: T-shaped bracket mark on the floor at the right edge (about x 1450-1530, y 1580-1640)"
+   "fix in code: blank erased rectangle in the floor centre (about x 770-930, y 1210-1340 on the raw 1632 px image): floor plank lines stop at its edges and a cut curved stub remains at its left; re-join the plank lines in code",
+   "fix in code: T-shaped stub of a court marking at the right edge (about x 1450-1630, y 1590-1650 raw)"
   ],
   "incomplete": [],
   "warnings": []

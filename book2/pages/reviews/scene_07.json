@@ -1,35 +1,35 @@
 {
  "image": "book2/pages/raw/scene_07.png",
  "scene": 7,
- "model": "composite: FLUX.2 klein 4B layers (one child per layer, own sheet) + code-drawn ball/clock, assembled by tools/composite.py",
+ "model": "FLUX.2 klein 4B layers (batch 2 seeds s3-s5 picked) composed by tools/composite.py with code ball, erase, floor line and hollow",
  "expected": {
   "story_sentence": "Tall Daichi gently tells Kota they are a team, but Kota turns away hugging the ball, and two friends quietly walk out of the gym.",
   "named": {
    "DAICHI": {
-    "signature": "tallest and broadest boy, messy crown of short spiky hair with scalloped fringe, bandage on one knee, bare forehead and wrists",
-    "action": "rests his open right hand on his own chest and looks down at Kota; left arm hangs relaxed",
+    "signature": "tallest, broadest chubby boy, messy crown of short spiky hair with scalloped fringe, bandage on one knee, star team T-shirt",
+    "action": "open right hand resting on his own chest, looking down at Kota, left arm relaxed at side",
     "emotion": "gentle, worried frown with kind eyes (not angry)",
-    "outfit": "team T-shirt with outline star, knee-length shorts, white socks, sneakers",
+    "outfit": "team T-shirt with outline star, shorts, white socks, sneakers",
     "props": []
    },
    "KOTA": {
-    "signature": "tall upswept crest of three big sharp spikes, white sweatband on forehead, a wristband on each wrist, small",
+    "signature": "small boy, tall crest of three big spikes, white sweatband on forehead, wristband on each wrist",
     "action": "turned half away from Daichi, hugs one basketball against his chest with both arms, shoulder toward Daichi",
     "emotion": "pouting, eyes on the floor",
-    "outfit": "team T-shirt with outline star, knee-length shorts, white socks, sneakers",
+    "outfit": "team T-shirt with outline star, shorts, white socks, sneakers",
     "props": [
      "basketball"
     ]
    },
    "AIKO": {
-    "signature": "one high ponytail with a big ribbon bow (back view)",
-    "action": "walks out through the far open double door, seen from behind, small and far",
+    "signature": "high ponytail with a big bow",
+    "action": "walks out through the open double door, seen from behind, small and far, framed between Daichi and Kota",
     "emotion": "quiet, head lowered",
     "outfit": "team T-shirt and shorts",
     "props": []
    },
    "SHO": {
-    "signature": "smallest far figure, one floppy messy tuft, small towel around his neck, no sweatband or wristbands",
+    "signature": "smallest far figure, one floppy messy tuft, small towel around his neck",
     "action": "walks out beside Aiko through the door, seen from behind",
     "emotion": "quiet, head lowered",
     "outfit": "team T-shirt and shorts",
@@ -50,7 +50,7 @@
   "setting": "school gym after practice: a long stretch of empty wooden floor, an open double door in the far wall",
   "idea": "the two friends leaving are framed exactly in the gap between tall Daichi and small Kota, and Kota hugs the ball like a shield with his shoulder turned to his teammate"
  },
- "blind_readback": "4 children: front-left stocky boy (spiky hair with black shaved side, star tee, hand on chest, worried look, bandaged knee); two back-view kids walking out the open double doors (girl with pigtails and bow, spiky-haired boy, both star tees); front-right small boy with very tall spiky hair and headband hugging a ball over his lower face, frowning. Gym with four high windows. No text. Oddities: right boy's oversized flaring hair spikes, his small size vs the left boy at same depth, one hand hidden.",
+ "blind_readback": "Four children in a school gym. Front left: a bigger spiky-haired boy in a star T-shirt and shorts with a bandaged knee, hand on his chest, worried face, eyes to the right. Front right: a smaller boy with a headband, tall spiky hair and wristband in a matching star T-shirt, hugging a ball, serious face, eyes to the left. Back: a ponytail girl with a bow and a small spiky-haired boy, both seen from behind, walking toward open double doors. High row of four windows. No text. Floor perspective lines are inconsistent at the sides.",
  "observed": {
   "people_total": 4,
   "named_counts": {
@@ -67,28 +67,28 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Hand flat on chest, left arm hangs with a loose fist, worried frown, eyes turned sideways toward Kota (not really down at him). Knee bandage present. Hair has a solid black shaved-side patch not on his sheet (code-fixable fill)."
+    "note": "Matches DAICHI_J sheet (spiky crown with scalloped fringe, knee bandage, star T-shirt). Hand on chest, other arm hanging in a loose fist, worried frown with blush, eyes turned to Kota. Hand on chest has only 4 digits (3 fingers + thumb)."
    },
    "KOTA": {
     "action_ok": false,
     "emotion_ok": false,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Looked again: he faces viewer's RIGHT (ear on the left of his head), so he is turned away from Daichi with his shoulder toward him - both readers wrongly said he faces left. But the ball is pressed up against his mouth and nose, not hugged to his chest, and only one arm/hand shows. His eyes look sideways ahead under angry brows, not at the floor, and the pout is hidden by the ball: reads as an angry scowl, not a pout."
+    "note": "Sweatband, crest of spikes, wristband, star T-shirt: correct Kota. He holds the ball low against his belly, but he is NOT turned away: body three-quarter toward the viewer/left and his eyes look sideways straight at Daichi with a grumpy frown, not a pout at the floor. The ball is a plain sphere with one curved seam (reads as a beach ball or volleyball more than a basketball), but it is one ball held in both hands."
    },
    "AIKO": {
     "action_ok": true,
     "emotion_ok": true,
-    "outfit_ok": false,
+    "outfit_ok": true,
     "prop_ok": true,
-    "note": "Back view walking out with a bow, star tee and shorts; but the hair reads as two side tails, and the back of her head is a blank bald circle with no hair drawn - her hair look is broken."
+    "note": "High ponytail with big bow, seen from behind walking to the door, small and far, in the gap between the two boys. Head not clearly lowered but face hidden; quiet."
    },
    "SHO": {
     "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": false,
-    "note": "Smallest far figure with a messy tuft, walking beside Aiko. The towel round his neck is missing: what readers called a cape/flap is a second star shape on his back merged with the collar; no towel can be read."
+    "note": "Small boy with a messy tuft, seen from behind beside Aiko, distinct from Kota (no sweatband). The towel does not read: only a small collar/hood-like fold at the neck, both readers saw a collar or hood, not a towel over the shoulders."
    }
   },
   "props": {
@@ -97,142 +97,138 @@
    "towel": 0
   },
   "hands": {
-   "visible": 6,
-   "wrong": 2,
-   "note": "Daichi's chest hand (largest hand on the page) has 3 fingers + thumb = 4 digits (zoom confirmed). Kota's one visible hand under the ball is a lumpy mitten-ish shape whose fingers cannot be counted cleanly; his second arm is hidden behind the ball (plausible for a side view). Daichi's hanging fist and the far kids' small fists are fine."
+   "visible": 4,
+   "wrong": 1,
+   "note": "Daichi's hand on his chest: 3 finger lobes + a thumb = 4 digits (confirmed on zoom). Daichi's hanging fist fine; Kota's front hand 4 fingers + thumb, far hand wraps the ball edge. The two far children's hands are mitten-small and not counted."
   },
   "limb_errors": [
-   "Daichi: chest hand has only 4 digits (one finger missing).",
-   "Aiko: back of head drawn as a bare white circle with tails stuck on at the sides (no hair over the skull).",
-   "Kota: only one arm/hand visible, hand under the ball is an indistinct mitten."
+   "Daichi's hand on his chest has 4 digits instead of 5"
   ],
-  "text_marks": [],
+  "text_marks": [
+   "tiny two-bump stray mark under the door lintel above the open doorway (no letters)"
+  ],
   "setting_ok": true,
   "story_match": true
  },
  "human_reality": [
   {
    "id": "H1",
-   "item": "proportions fit the age",
+   "item": "proportions fit the age and the sheets",
    "result": "pass",
-   "note": "Measured: Daichi about 3.4-3.5 heads (head ~390 px, skull top ~620 to sole ~1950), Kota about 3.4 heads (skull to sole ~940 px, head ~280 px). Inspector's 4.1 included hair spikes. Both within the house band."
+   "note": "Daichi matches his chubby big-headed DAICHI_J sheet (~3-4 heads); Kota ~4 heads, slightly taller-bodied than house style but within half a head; far children ~3.5 heads."
   },
   {
    "id": "H2",
    "item": "relative heights",
-   "result": "fail",
-   "note": "Both feet at y~1950, same depth: Daichi ~1330 px vs Kota ~940 px skull-to-sole, ratio about 1.4. The spec asked a full head taller, but classmates of 7-8 differ about 1.2x; Kota is also drawn at a much larger head-to-body scale, so Daichi reads as a teen next to a toddler-sized boy (both readers flagged it)."
+   "result": "pass",
+   "note": "Spec requires Daichi a full head taller and broader than Kota (gentle giant). He is about 1.4x Kota's height on the same floor line: large, but that is the designed contrast, not a teen. The inspector's fail did not know the sheets. Far pair same size as each other, small for depth."
   },
   {
    "id": "H3",
-   "item": "joints bend correctly, hands on correct sides",
-   "result": "fail",
-   "note": "Joints bend fine, but Daichi's chest hand has 4 digits and Kota's only hand is a blob; Aiko's skull is bald from behind (anatomy error)."
+   "item": "joints bend correctly",
+   "result": "pass",
+   "note": "Elbows and knees natural; hanging fist ends at upper thigh."
   },
   {
    "id": "H4",
-   "item": "contact real",
+   "item": "contact is real",
    "result": "pass",
-   "note": "Chest hand rests on chest; Kota's hand under the ball supports it; all feet on the floor."
+   "note": "Hand rests on chest; Kota's two hands grip the ball; all feet on the floor."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "Foreground boys stand square; far pair in walking stride."
+   "note": "All four stand with weight on both feet."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "pass",
-   "note": "Ball about as wide as Kota's head (spec reality fact met)."
+   "note": "Ball about one Kota-head wide, as the spec's reality line asks; doors and windows fit a gym."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "na",
-   "note": "Nothing moving."
+   "note": "Static scene; ponytail hangs down."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
    "result": "pass",
-   "note": "Daichi glances toward Kota; Kota looks away to the right; far kids face the door."
+   "note": "Daichi looks to Kota; Kota looks sideways back at Daichi (the inspector misread Kota's eyes as looking at an empty corner). The exchange between them reads; it is not the spec's eyes-to-floor though (logged as an emotion/action miss)."
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
    "result": "pass",
-   "note": "Daichi worried with hand on chest; Kota's scowl plus ball hug reads sulky (though not the asked pout/eyes-down)."
+   "note": "Daichi worried with hand on heart; Kota sulky frown, ball held close. Body language is mild (no hunched shoulders) but readable."
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit place",
    "result": "pass",
-   "note": "Team star tees, shorts, socks, sneakers in the gym after practice."
+   "note": "Team T-shirts, shorts, sneakers in a gym after practice."
   },
   {
    "id": "H11",
-   "item": "group looks real",
+   "item": "group looks like a real group",
    "result": "pass",
-   "note": "Four distinct silhouettes and heights; no clones. Far boy has no sweatband/wristbands, so he cannot be read as a second Kota."
+   "note": "Four distinct silhouettes: big crown-hair boy, headband crest boy, ponytail girl with bow, small tuft boy."
   },
   {
    "id": "H12",
    "item": "safe and gentle",
    "result": "pass",
-   "note": "Nothing unsafe or frightening."
+   "note": "Nothing unsafe; knee bandage is mild."
   }
  ],
  "variety": {
-  "camera": "eye-level wide (previous page: high-angle full)",
+  "camera": "eye-level wide (previous page 6: high-angle full shot from above the hoop)",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
   "survived": true,
-  "note": "The two leaving friends are framed in the open doors exactly in the gap between big Daichi and small Kota, and Kota turns away clutching the ball like a shield - the idea is visible, though the ball sits over his face rather than his chest."
+  "note": "The two leaving friends sit exactly in the gap between tall Daichi and small Kota, framed by the open double door with the floor lines converging on them; that part works well. Kota holds the ball in front of him, but his shoulder is not turned to Daichi, so the 'shield' half is weak."
  },
  "lineart": {
   "width_px": 2100,
   "height_px": 2625,
   "dpi": 300,
-  "ink_coverage": 0.096,
-  "solid_black_in2": 0.14,
+  "ink_coverage": 0.114,
+  "solid_black_in2": 0.04,
   "grey": 0.0,
-  "regions": 75,
-  "tiny_regions": 70,
+  "regions": 67,
+  "tiny_regions": 89,
   "line_px": 8.8,
   "line_pt": 2.11
  },
  "code_fixable": [
-  "Daichi's solid black shaved-side hair patch (lineart.py hollow)",
-  "NOTE: art300/scene_07.png (2026-12-03 20:33) is STALE - it is the older single-pass picture, not this composite raw (2026-12-04 00:40); re-run the cleanup before any lineart check counts."
+  "erase the tiny two-bump stray mark under the door lintel",
+  "small notch artifact on the left side of Kota's hair crest where it meets the headband"
  ],
  "lesson": {
-  "learned": "The composite route fixed the count and clone problems on this page (exactly four distinct children, no signature leaks, idea framing in the door gap), but per-layer prompts still lost small props and fine anatomy: Sho's towel became a second back-star flap, Aiko's back-view head came out bald, Daichi's flat chest hand got 4 digits, and Kota's ball rose to his face because 'hug like a shield' plus 'head lowered' made the model press his face into the ball.",
-  "apply": "For back-view layers write the hair as covering the whole back of the head ('the back of her head fully covered by straight hair gathered into one high ponytail'), drop the star for back views ('plain back, no star on the back') and draw a small towel in code like the ball if the layer misses it twice; for a chest hug write 'ball held low at his belly, chin above the ball, mouth and eyes visible looking down at the floor'; for a flat hand on the chest prefer 'fingers hidden, palm side seen edge-on' or a fist; and set compose heights so the tall kid is at most about 1.25x the small kid when both stand at the same floor line.",
-  "detect": "Zoom every hand larger than ~150 px and count digits; zoom every back-view head for hair over the skull; check each spec prop (towel) is present as its own shape, not merged into a shirt mark; measure skull-top-to-sole of children whose feet share one floor line and flag ratios above ~1.25; also compare file times of raw vs art300 so the lineart check runs on the current picture.",
-  "when": "Every composite page with back-view far children, small worn props (towels, bows, clips), flat open hands on the body, held balls near the face, and two foreground children of different designed heights standing at the same depth."
+  "learned": "Composing one child per layer fixed the identity problems on this page (four distinct children, no clones, signatures on the right people, friends framed in the door gap), but the layer generator still decides gaze and hands: Kota's layer came back looking sideways at the viewer-left instead of pouting at the floor, and Daichi's hand on chest came back with four digits, so the composed page can only be as right as the layer seeds picked.",
+  "apply": "Before composing, gate each figure layer on its own for the spec's gaze direction, body turn and digit count (zoom every visible hand), and for a 'turns away' pose ask for the face in profile or lost-profile looking DOWN with the shoulder toward the other child rather than a three-quarter face; draw the basketball in code with the two crossing seam curves so it reads as a basketball, and give Sho's towel as two hanging towel ends over the chest so it cannot read as a collar.",
+  "detect": "Zoom crops at 2x on every hand (count lobes + thumb) and on each face to read where the pupils point; compare the pupils' direction with the spec's 'eyes on' line; ask whether a blind reader names the prop (both readers called Sho's towel a collar/hood and the ball a beach/volleyball).",
+  "when": "Every composite page where a named child must look at or away from something specific, any page with a hand placed on the body (hand on chest, hand on shoulder), and any page whose prop identity (basketball, towel) carries the story."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "limb error: Daichi: chest hand has only 4 digits (one finger missing).",
-   "limb error: Aiko: back of head drawn as a bare white circle with tails stuck on at the sides (no hair over the skull).",
-   "limb error: Kota: only one arm/hand visible, hand under the ball is an indistinct mitten.",
-   "KOTA: wrong action (Looked again: he faces viewer's RIGHT (ear on the left of his head), so he is turned away from Daichi with his shoulder toward him - both readers wrongly said he faces left. But the ball is pressed up against his mouth and nose, not hugged to his chest, and only one arm/hand shows. His eyes look sideways ahead under angry brows, not at the floor, and the pout is hidden by the ball: reads as an angry scowl, not a pout.)",
-   "KOTA: wrong emotion (Looked again: he faces viewer's RIGHT (ear on the left of his head), so he is turned away from Daichi with his shoulder toward him - both readers wrongly said he faces left. But the ball is pressed up against his mouth and nose, not hugged to his chest, and only one arm/hand shows. His eyes look sideways ahead under angry brows, not at the floor, and the pout is hidden by the ball: reads as an angry scowl, not a pout.)",
-   "AIKO: wrong outfit (Back view walking out with a bow, star tee and shorts; but the hair reads as two side tails, and the back of her head is a blank bald circle with no hair drawn - her hair look is broken.)",
-   "SHO: wrong prop (Smallest far figure with a messy tuft, walking beside Aiko. The towel round his neck is missing: what readers called a cape/flap is a second star shape on his back merged with the collar; no towel can be read.)",
+   "limb error: Daichi's hand on his chest has 4 digits instead of 5",
+   "text or logo-like mark: tiny two-bump stray mark under the door lintel above the open doorway (no letters)",
+   "KOTA: wrong action (Sweatband, crest of spikes, wristband, star T-shirt: correct Kota. He holds the ball low against his belly, but he is NOT turned away: body three-quarter toward the viewer/left and his eyes look sideways straight at Daichi with a grumpy frown, not a pout at the floor. The ball is a plain sphere with one curved seam (reads as a beach ball or volleyball more than a basketball), but it is one ball held in both hands.)",
+   "KOTA: wrong emotion (Sweatband, crest of spikes, wristband, star T-shirt: correct Kota. He holds the ball low against his belly, but he is NOT turned away: body three-quarter toward the viewer/left and his eyes look sideways straight at Daichi with a grumpy frown, not a pout at the floor. The ball is a plain sphere with one curved seam (reads as a beach ball or volleyball more than a basketball), but it is one ball held in both hands.)",
+   "SHO: wrong prop (Small boy with a messy tuft, seen from behind beside Aiko, distinct from Kota (no sweatband). The towel does not read: only a small collar/hood-like fold at the neck, both readers saw a collar or hood, not a towel over the shoulders.)",
    "towel: 0 drawn, spec says 1",
-   "2 hand(s) with a wrong finger count (Daichi's chest hand (largest hand on the page) has 3 fingers + thumb = 4 digits (zoom confirmed). Kota's one visible hand under the ball is a lumpy mitten-ish shape whose fingers cannot be counted cleanly; his second arm is hidden behind the ball (plausible for a side view). Daichi's hanging fist and the far kids' small fists are fine.)",
-   "real-life check H2 failed: Both feet at y~1950, same depth: Daichi ~1330 px vs Kota ~940 px skull-to-sole, ratio about 1.4. The spec asked a full head taller, but classmates of 7-8 differ about 1.2x; Kota is also drawn at a much larger head-to-body scale, so Daichi reads as a teen next to a toddler-sized boy (both readers flagged it).",
-   "real-life check H3 failed: Joints bend fine, but Daichi's chest hand has 4 digits and Kota's only hand is a blob; Aiko's skull is bald from behind (anatomy error)."
+   "1 hand(s) with a wrong finger count (Daichi's hand on his chest: 3 finger lobes + a thumb = 4 digits (confirmed on zoom). Daichi's hanging fist fine; Kota's front hand 4 fingers + thumb, far hand wraps the ball edge. The two far children's hands are mitten-small and not counted.)"
   ],
   "fix": [
-   "fix in code: Daichi's solid black shaved-side hair patch (lineart.py hollow)",
-   "fix in code: NOTE: art300/scene_07.png (2026-12-03 20:33) is STALE - it is the older single-pass picture, not this composite raw (2026-12-04 00:40); re-run the cleanup before any lineart check counts."
+   "fix in code: erase the tiny two-bump stray mark under the door lintel",
+   "fix in code: small notch artifact on the left side of Kota's hair crest where it meets the headband"
   ],
   "incomplete": [],
   "warnings": []

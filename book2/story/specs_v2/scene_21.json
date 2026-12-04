@@ -128,13 +128,14 @@
    "x": 0.6,
    "y": 0.38,
    "h": 0.24,
-   "file": "scene_21_mina_s4"
+   "file": "scene_21_mina_s6"
   },
   {
    "layer": "aiko",
    "x": 0.82,
    "y": 0.41,
-   "h": 0.21
+   "h": 0.21,
+   "file": "scene_21_aiko_s7"
   },
   {
    "layer": "kota",
@@ -151,9 +152,9 @@
   },
   {
    "shape": "ball",
-   "x": 0.93,
-   "y": 0.95,
-   "h": 0.08,
+   "x": 0.92,
+   "y": 0.9,
+   "h": 0.125,
    "motion": "right"
   }
  ],
