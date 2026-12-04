@@ -23,7 +23,7 @@
    "ref": "KENTA_J",
    "face_visible": true,
    "where": "lower right, alone in the middle of the painted free-throw circle, far from Kota",
-   "action": "cups one hand at his mouth and waves the other arm high with an open hand, turned toward Kota, calling for the ball",
+   "action": "cups one hand at his mouth and waves the other arm high with an open hand, his head turned toward Kota, calling for the ball",
    "emotion": "eager, mouth open, calling to Kota",
    "props": [],
    "layer": "kenta"
@@ -45,7 +45,7 @@
  "setting": "school gym seen steeply from just above and behind the hoop: the round rim and big-holed net, drawn as outlines, fill the top foreground; the wooden floor with the painted free-throw circle lies far below",
  "camera": {
   "shot": "full",
-  "angle": "high"
+  "angle": "eye-level"
  },
  "idea": "two rings that rhyme: at the top the ball bounces up off the rim's ring without going in, while at the bottom Kenta stands wide open inside the painted ring with empty floor all around him and empty hands spread wide",
  "reality": [
@@ -84,7 +84,7 @@
     "KENTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, his body and his face both turned three-quarter toward the left side of the picture: eyebrows raised high, a big friendly smile with his mouth open, calling; his left hand cupped beside his mouth; his right arm raised high with the open hand waving, a thumb and four spread fingers; feet apart, both sneakers flat on the floor. Eager and happy. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, his head turned three-quarter toward the left side of the picture: eyebrows raised high, a big friendly smile with his mouth open, calling; his left hand cupped beside his mouth; his right arm raised high with the open hand waving; feet apart, both sneakers flat on the floor. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   }
  ],
  "compose": [
@@ -127,6 +127,7 @@
   "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
   "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
   "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)",
-  "2026-12-04 batch 11: gate 5/6/7/17 action parts (legs, turn, both forearms, lean, drooping pom-poms, high camera)"
+  "2026-12-04 batch 11: gate 5/6/7/17 action parts (legs, turn, both forearms, lean, drooping pom-poms, high camera)",
+  "2026-12-04 batch 16: drawings that tell the story become the design (spec matched); 5/kota and 7/kota re-rolled"
  ]
 }

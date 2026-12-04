@@ -106,7 +106,7 @@
     "NANA"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Nana from image 1, in her school uniform, sits on a short plain wooden bench drawn as outlines, her body three-quarter turned to the right, head bowed and shoulders low, worried, her eyes looking to the right. Her arms hang down at her sides and each hand holds one round cheer pom-pom hanging down beside the bench like a wilted flower: each pom-pom a round puff drawn as an outline with a few thin strip lines and white inside, no black."
+   "prompt": "Exactly one child on plain white paper. Nana from image 1, in her school uniform, sits on a short plain wooden bench drawn as outlines, front view, worried, her eyes looking to the right; two round cheer pom-poms drawn as outlines with white inside droop limply on her lap under her hands."
   },
   {
    "id": "yumi",
@@ -197,6 +197,7 @@
  "review": [
   "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
   "2026-12-04 batch 7: gate 17/18/19/22 layer faults re-rolled (digits, star, look-alike hair, legs)",
-  "2026-12-04 batch 11: gate 5/6/7/17 action parts (legs, turn, both forearms, lean, drooping pom-poms, high camera)"
+  "2026-12-04 batch 11: gate 5/6/7/17 action parts (legs, turn, both forearms, lean, drooping pom-poms, high camera)",
+  "2026-12-04 batch 16: drawings that tell the story become the design (spec matched); 5/kota and 7/kota re-rolled"
  ]
 }

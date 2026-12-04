@@ -87,7 +87,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, dribbling one basketball drawn as a white outline with its curved seam lines while running toward the viewer, three-quarter view turned to the left of the picture: the basketball bounces beside his right knee and his right hand is open and pressing down on top of the ball, five fingers spread over it; his left arm swings back; two legs: the front leg straight with its sneaker sole flat on the floor, the back leg bent behind him with its own sneaker lifted; body leaning forward; eyes looking up at something high ahead, fierce and focused."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, dribbling one basketball drawn as a white outline with its curved seam lines while running toward the viewer, body turned three-quarter toward the viewer and the left of the picture: the basketball bounces beside his right knee and his right hand is open on top of the ball, a thumb and four spread fingers; his left arm swings back; his front foot planted flat with the whole sneaker sole on the floor under his body, the back foot lifted behind him; head tilted up, chin raised, eyes looking up high ahead, fierce and focused."
   },
   {
    "id": "daichi",
@@ -143,6 +143,7 @@
   "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
   "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
   "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)",
-  "2026-12-04 batch 11: gate 5/6/7/17 action parts (legs, turn, both forearms, lean, drooping pom-poms, high camera)"
+  "2026-12-04 batch 11: gate 5/6/7/17 action parts (legs, turn, both forearms, lean, drooping pom-poms, high camera)",
+  "2026-12-04 batch 16: drawings that tell the story become the design (spec matched); 5/kota and 7/kota re-rolled"
  ]
 }
