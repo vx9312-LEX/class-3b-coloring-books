@@ -110,7 +110,7 @@
     "DAICHI_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, front view, standing on both feet: both arms thrown straight up high above the head, both hands open with five spread fingers, leaning a little to the left side of the picture; head tilted up, eyes looking up at his raised hands, mouth wide open in a big happy shout. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, front view, standing on both feet: both arms thrown straight up high above the head, both hands open with five spread fingers; head tilted up, mouth wide open in a big happy shout, his hair drawn only as outlines with white inside. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "aiko",
@@ -119,7 +119,7 @@
     "AIKO_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: she stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers, her arms leaning toward the upper right of the picture; her long high ponytail, tied with a big ribbon bow on top of her head, hangs down her back to her shoulder blades, and her hair covers the whole back of her head. The face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: she stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers; her long high ponytail with a big ribbon bow hangs forward over her right shoulder, and the back of her head is smooth round hair that ends in one smooth curved line above a bare neck. The face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "kenta",
@@ -128,7 +128,7 @@
     "KENTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: he stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers, his arms leaning toward the upper left of the picture; we see the back of his head with his swept-back spiky hair; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from behind and a little from his left side: he stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers; his head is turned so his left cheek, left ear and the tip of his nose show in profile, his swept-back spiky hair points backward. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "sho",
@@ -149,31 +149,36 @@
    "layer": "kota",
    "x": 0.16,
    "y": 0.12,
-   "h": 0.55
+   "h": 0.55,
+   "file": "scene_19_kota_s4"
   },
   {
    "layer": "daichi",
    "x": 0.47,
    "y": 0.06,
-   "h": 0.6
+   "h": 0.6,
+   "file": "scene_19_daichi_s4"
   },
   {
    "layer": "aiko",
-   "x": -0.16,
+   "x": -0.12,
    "y": 0.45,
-   "h": 0.85
+   "h": 0.8,
+   "file": "scene_19_aiko_s5"
   },
   {
    "layer": "kenta",
-   "x": 0.72,
-   "y": 0.45,
-   "h": 0.85
+   "x": 0.6,
+   "y": 0.47,
+   "h": 0.8,
+   "file": "scene_19_kenta_s4"
   },
   {
    "layer": "sho",
-   "x": 0.33,
-   "y": 0.68,
-   "h": 0.6
+   "x": 0.31,
+   "y": 0.66,
+   "h": 0.55,
+   "file": "scene_19_sho_s4"
   }
  ],
  "review_notes": [
@@ -182,6 +187,7 @@
  "review": [
   "2026-12-04: bg redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
   "2026-12-04: pile redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
-  "2026-12-04 batch 3: hand pile dropped (lesson 29); the ONE TEAM! shout with all arms up"
+  "2026-12-04 batch 3: hand pile dropped (lesson 29); the ONE TEAM! shout with all arms up",
+  "2026-12-04 batch 4: clean Daichi sheet; back views told apart by silhouette; ring recomposed with hidden far legs and code bottles"
  ]
 }

@@ -9,7 +9,7 @@ How it works: every figure layer is black line art on blank white. The outside w
 image border (after sealing small gaps in the outlines), so everything else is the figure's silhouette. The
 silhouette (with a thin white halo) is scaled, its lines are thickened to match the background's line weight,
 and it is pasted over the background, later layers covering earlier ones. Output is pure black and white.
-compose entries: {"layer": id, "x": left, "y": top, "h": height}  as fractions of the page; "flip": true mirrors;
+compose entries: {"layer": id, "x": left, "y": top, "h": height}  as fractions of the page; "flip": true mirrors; "rot": degrees tilts;
                  "file": stem picks a chosen candidate (e.g. scene_03_kota_s2), --pick overrides it.
                  {"shape": "ball"|"clock", "x", "y" (centre), "h" (diameter), "motion", "angle"} is drawn in code on top
                  (a ball in flight or under a palm, a clock with one hand and no numbers: things klein gets wrong).
@@ -76,7 +76,7 @@ def cutout(ink):
     return (ink * keep)[y0:y1, x0:x1], keep[y0:y1, x0:x1]
 
 
-def place(canvas, ink, mask, x, y, hgt, flip, target_stroke):
+def place(canvas, ink, mask, x, y, hgt, flip, target_stroke, rot=0):
     s = hgt / ink.shape[0]
     size = (max(1, round(ink.shape[1] * s)), max(1, round(hgt)))
     soft = cv2.resize((ink * 255).astype(np.uint8), size, interpolation=cv2.INTER_AREA if s < 1 else cv2.INTER_CUBIC)
@@ -89,6 +89,16 @@ def place(canvas, ink, mask, x, y, hgt, flip, target_stroke):
         mask2 = np.maximum(mask2, ink2)
     if flip:
         ink2, mask2 = ink2[:, ::-1], mask2[:, ::-1]
+    if rot:                                                # tilt a figure toward the action (degrees, + = clockwise)
+        h0, w0 = ink2.shape
+        M = cv2.getRotationMatrix2D((w0 / 2, h0 / 2), -rot, 1.0)
+        c, s_ = abs(M[0, 0]), abs(M[0, 1])
+        w1, h1 = int(h0 * s_ + w0 * c), int(h0 * c + w0 * s_)
+        M[0, 2] += (w1 - w0) / 2
+        M[1, 2] += (h1 - h0) / 2
+        ink2 = cv2.warpAffine(ink2, M, (w1, h1), flags=cv2.INTER_NEAREST)
+        mask2 = cv2.warpAffine(mask2, M, (w1, h1), flags=cv2.INTER_NEAREST)
+        x, y = x - (w1 - w0) / 2, y - (h1 - h0) / 2      # keep the same centre
     H, W = canvas.shape
     x0, y0 = int(round(x)), int(round(y))
     xa, ya, xb, yb = max(x0, 0), max(y0, 0), min(x0 + ink2.shape[1], W), min(y0 + ink2.shape[0], H)
@@ -98,7 +108,9 @@ def place(canvas, ink, mask, x, y, hgt, flip, target_stroke):
     sub_m = mask2[ya - y0:yb - y0, xa - x0:xb - x0]
     region = canvas[ya:yb, xa:xb]
     region[sub_m > 0] = sub_i[sub_m > 0]
-    return (xa, ya, xb, yb)
+    full_i, full_m = np.zeros_like(canvas, bool), np.zeros_like(canvas, bool)
+    full_i[ya:yb, xa:xb], full_m[ya:yb, xa:xb] = sub_i > 0, sub_m > 0
+    return (xa, ya, xb, yb), full_i, full_m
 
 
 def draw_shape(canvas, c, target):
@@ -134,7 +146,7 @@ def draw_shape(canvas, c, target):
             cv2.line(canvas, pt(sx, sy), pt(sx + ux * L, sy + uy * L), 1, max(2, t * 2 // 3), cv2.LINE_8)
 
 
-UNDER = ("shadow", "line")      # code shapes drawn on the background, before the figures
+UNDER = ("shadow", "line", "bottle")      # code shapes drawn on the background, before the figures
 
 
 def draw_under(canvas, c, target):
@@ -142,6 +154,18 @@ def draw_under(canvas, c, target):
     {"shape": "line", "pts": [[x, y], [x, y], ...]}: a floor line or edge (page fractions)."""
     H, W = canvas.shape
     t = max(2, int(round(target * 2 / 3)))
+    if c["shape"] == "bottle":                    # "x" = centre, "y" = bottom, "h" = height: a plain water bottle
+        h = c["h"] * H
+        w, cx, yb = 0.36 * h, c["x"] * W, c["y"] * H
+        body = np.array([[cx - w / 2, yb], [cx - w / 2, yb - 0.72 * h], [cx - w / 4, yb - 0.84 * h],
+                         [cx + w / 4, yb - 0.84 * h], [cx + w / 2, yb - 0.72 * h], [cx + w / 2, yb]], np.int32)
+        cap = np.array([[cx - w / 4, yb - 0.84 * h], [cx - w / 4, yb - h], [cx + w / 4, yb - h],
+                        [cx + w / 4, yb - 0.84 * h]], np.int32)
+        T = max(2, int(round(target)))
+        for poly in (body, cap):
+            cv2.fillPoly(canvas, [poly], 0)
+            cv2.polylines(canvas, [poly], True, 1, T, cv2.LINE_8)
+        return
     if c["shape"] == "shadow":
         cv2.ellipse(canvas, (int(c["x"] * W), int(c["y"] * H)), (int(c["w"] * W / 2), int(c["h"] * H / 2)),
                     0, 0, 360, 1, t, cv2.LINE_8)
@@ -177,16 +201,29 @@ def compose(bg_path, items, out_path, shapes=(), erase=()):
         if c["shape"] in UNDER:
             draw_under(canvas, c, target)
     report = []
-    for i, (path, x, y, h, flip) in enumerate(items):
+    placed = []
+    for i, (path, x, y, h, flip, *rest) in enumerate(items):
         ink, mask = cutout(to_bw(path))
         hgt = (h or 0.5) * H
         if x is None:
             x = (0.05 + 0.9 * i / max(len(items), 1))
         if y is None:
             y = 0.95 - (h or 0.5)
-        box = place(canvas, ink, mask, x * W, y * H, hgt, bool(flip), target)
+        box, full_i, full_m = place(canvas, ink, mask, x * W, y * H, hgt, bool(flip), target, (rest or [0])[0] or 0)
+        placed.append((len(report), box, full_i, full_m))
         report.append({"layer": pathlib.Path(path).stem, "box_frac": [round(box[0] / W, 3), round(box[1] / H, 3), round(box[2] / W, 3), round(box[3] / H, 3)],
                        "aspect_w_over_h": round(ink.shape[1] / ink.shape[0], 3)})
+    for k, (ri, box, full_i, _) in enumerate(placed):     # occlusion: how much of each figure later figures hide
+        later = np.zeros_like(canvas, bool)
+        for _, _, _, m in placed[k + 1:]:
+            later |= m
+        tot = full_i.sum()
+        top = full_i.copy()
+        top[box[1] + int(0.15 * (box[3] - box[1])):, :] = False   # the top 15%: raised hands, heads
+        hid, hid_top = (full_i & later).sum() / max(tot, 1), (top & later).sum() / max(top.sum(), 1)
+        report[ri]["hidden"], report[ri]["hidden_top15"] = round(float(hid), 3), round(float(hid_top), 3)
+        if hid_top > 0.10:
+            print(f"WARNING: {report[ri]['layer']}: {hid_top:.0%} of its top (hands/head) is hidden by a later layer")
     for c in shapes:
         if c["shape"] in UNDER:
             continue
@@ -218,7 +255,7 @@ def main():
     raw = ROOT / "pages" / "raw"
     path = lambda c: raw / (picks.get(c["layer"], c.get("file", f"scene_{n:02d}_{c['layer']}")) + ".png")
     comp = spec["compose"]
-    items = [(path(c), c.get("x"), c.get("y"), c.get("h"), c.get("flip")) for c in comp[1:] if "layer" in c]
+    items = [(path(c), c.get("x"), c.get("y"), c.get("h"), c.get("flip"), c.get("rot", 0)) for c in comp[1:] if "layer" in c]
     shapes = [c for c in comp if "shape" in c]
     erase = [c["erase"] for c in comp if "erase" in c]
     out = pathlib.Path(a.out or (raw / f"scene_{n:02d}.png"))

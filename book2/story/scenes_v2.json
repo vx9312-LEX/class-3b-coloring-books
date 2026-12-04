@@ -2296,7 +2296,7 @@
       "DAICHI_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, front view, standing on both feet: both arms thrown straight up high above the head, both hands open with five spread fingers, leaning a little to the left side of the picture; head tilted up, eyes looking up at his raised hands, mouth wide open in a big happy shout. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, front view, standing on both feet: both arms thrown straight up high above the head, both hands open with five spread fingers; head tilted up, mouth wide open in a big happy shout, his hair drawn only as outlines with white inside. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     },
     {
      "id": "aiko",
@@ -2305,7 +2305,7 @@
       "AIKO_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: she stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers, her arms leaning toward the upper right of the picture; her long high ponytail, tied with a big ribbon bow on top of her head, hangs down her back to her shoulder blades, and her hair covers the whole back of her head. The face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: she stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers; her long high ponytail with a big ribbon bow hangs forward over her right shoulder, and the back of her head is smooth round hair that ends in one smooth curved line above a bare neck. The face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     },
     {
      "id": "kenta",
@@ -2314,7 +2314,7 @@
       "KENTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: he stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers, his arms leaning toward the upper left of the picture; we see the back of his head with his swept-back spiky hair; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from behind and a little from his left side: he stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers; his head is turned so his left cheek, left ear and the tip of his nose show in profile, his swept-back spiky hair points backward. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     },
     {
      "id": "sho",
@@ -2335,31 +2335,36 @@
      "layer": "kota",
      "x": 0.16,
      "y": 0.12,
-     "h": 0.55
+     "h": 0.55,
+     "file": "scene_19_kota_s4"
     },
     {
      "layer": "daichi",
      "x": 0.47,
      "y": 0.06,
-     "h": 0.6
+     "h": 0.6,
+     "file": "scene_19_daichi_s4"
     },
     {
      "layer": "aiko",
-     "x": -0.16,
+     "x": -0.12,
      "y": 0.45,
-     "h": 0.85
+     "h": 0.8,
+     "file": "scene_19_aiko_s5"
     },
     {
      "layer": "kenta",
-     "x": 0.72,
-     "y": 0.45,
-     "h": 0.85
+     "x": 0.6,
+     "y": 0.47,
+     "h": 0.8,
+     "file": "scene_19_kenta_s4"
     },
     {
      "layer": "sho",
-     "x": 0.33,
-     "y": 0.68,
-     "h": 0.6
+     "x": 0.31,
+     "y": 0.66,
+     "h": 0.55,
+     "file": "scene_19_sho_s4"
     }
    ],
    "review_notes": [
@@ -2368,7 +2373,8 @@
    "review": [
     "2026-12-04: bg redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
     "2026-12-04: pile redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
-    "2026-12-04 batch 3: hand pile dropped (lesson 29); the ONE TEAM! shout with all arms up"
+    "2026-12-04 batch 3: hand pile dropped (lesson 29); the ONE TEAM! shout with all arms up",
+    "2026-12-04 batch 4: clean Daichi sheet; back views told apart by silhouette; ring recomposed with hidden far legs and code bottles"
    ]
   },
   {
@@ -2535,7 +2541,7 @@
      "ref": "KOTA_J",
      "face_visible": true,
      "where": "left half, standing and bending down over Pip",
-     "action": "has stopped running and bends forward with his open right hand, wristband drawn as an outline, held out to Pip, the two hands a finger-width apart",
+     "action": "has stopped running and bends forward with his open hand nearest us, wristband drawn as an outline, held out to Pip, the two hands a finger-width apart",
      "emotion": "kind, caring smile",
      "props": [],
      "layer": "kota"
@@ -2611,7 +2617,7 @@
       "MINA"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Mina from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines across the chest, shorts, socks and sneakers, her long straight hair loose, clean thin outlines and normal round eyes, stands facing the viewer and claps her hands in front of her chest, smiling happily, her head turned a little to the left side of the picture. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Mina from image 1, in the Riverside team shirt from image 1 with three wavy lines drawn as outlines across the chest, shorts, socks and sneakers, a big head and a short body, about three and a half heads tall like a young child, her long straight hair loose, her hands empty, three-quarter view with her body and whole head turned toward the left side of the picture, her eyes on something at the left, she claps her hands in front of her chest, smiling happily, both sneakers drawn as outlines with white inside. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     },
     {
      "id": "aiko",
@@ -2620,7 +2626,7 @@
       "AIKO_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands facing the viewer and claps her hands in front of her chest, smiling happily. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, a big head and a short body, about three and a half heads tall like a young child, her high ponytail with the big ribbon bow, three-quarter view with her body and whole head turned toward the left side of the picture, her eyes on something at the left, she claps her hands in front of her chest, smiling happily. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     },
     {
      "id": "kota",
@@ -2638,7 +2644,7 @@
       "PIP"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Pip from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines across the chest, shorts, socks and sneakers, with short fluffy curly hair lying close to his head, round cheeks and big shy eyes, a plain cuff on his left wrist only and nothing on his forehead, sits on the floor where he fell, side view facing left: one knee up, the other leg flat on the floor with both shins and both sneakers visible, his left hand flat on the floor behind him, his right arm reaching up toward the upper left with a bent elbow and an open hand with five fingers, looking up to the upper left with a grateful little smile."
+     "prompt": "Exactly one child on plain white paper. Pip from image 1, in the Riverside team shirt from image 1 with three wavy lines drawn as outlines across the chest, shorts, socks and sneakers, his short messy hair and round cheeks as in image 1, a plain cuff on his left wrist and nothing on his forehead, sits on the floor where he fell, side view facing left: one knee bent up, the other leg stretched flat on the floor in front of him with its shin and sneaker fully visible, his left hand flat on the floor behind him, his right arm reaching up toward the upper left with a bent elbow and an open hand with five fingers, looking up to the upper left with a grateful little smile."
     }
    ],
    "compose": [
@@ -2649,7 +2655,8 @@
      "layer": "mina",
      "x": 0.6,
      "y": 0.38,
-     "h": 0.24
+     "h": 0.24,
+     "file": "scene_21_mina_s4"
     },
     {
      "layer": "aiko",
@@ -2660,20 +2667,21 @@
     {
      "layer": "kota",
      "x": 0.08,
-     "y": 0.22,
+     "y": 0.25,
      "h": 0.62
     },
     {
      "layer": "pip",
-     "x": 0.5,
-     "y": 0.55,
-     "h": 0.38
+     "x": 0.49,
+     "y": 0.5,
+     "h": 0.38,
+     "file": "scene_21_pip_s3"
     },
     {
      "shape": "ball",
      "x": 0.93,
-     "y": 0.91,
-     "h": 0.06,
+     "y": 0.95,
+     "h": 0.08,
      "motion": "right"
     }
    ],
@@ -2682,7 +2690,8 @@
    ],
    "review": [
     "2026-12-04: bg redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
-    "2026-12-04 batch 3: Pip's own curls (not Kota's crest), Mina's wave lines and clean eyes"
+    "2026-12-04 batch 3: Pip's own curls (not Kota's crest), Mina's wave lines and clean eyes",
+    "2026-12-04 batch 4: Pip and Mina from the fixed wave-shirt sheets; far girls three and a half heads tall, turned to the boys"
    ]
   },
   {

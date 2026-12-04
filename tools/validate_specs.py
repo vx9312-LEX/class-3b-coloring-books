@@ -165,7 +165,9 @@ def check(spec, story, v2, E, W):
                     E.append(f"{L}: bad code shape {cpos}")
                 elif sh in ("line", "path") and len(cpos.get("pts", [])) < 2:
                     E.append(f"{L}: {sh} needs at least two points")
-                elif sh not in ("ball", "clock", "shadow", "line", "path"):
+                elif sh == "bottle" and not 0.02 <= cpos.get("h", 0) <= 0.2:
+                    E.append(f"{L}: bad bottle {cpos}")
+                elif sh not in ("ball", "clock", "shadow", "line", "path", "bottle"):
                     E.append(f"{L}: unknown code shape {sh}")
                 continue
             if cpos.get("layer") not in layers:
