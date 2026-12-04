@@ -83,7 +83,7 @@
     "AIKO_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands facing the viewer with her head and eyes turned to the left side of the picture: her right hand raised high with only the index finger pointing up, a closed notebook with a plain blank cover tucked under her left arm, mouth open calling out, a proud, encouraging smile. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, three-quarter view with her body and whole head turned toward the left side of the picture, eyes on something at the left: her right hand raised high with only the index finger pointing up, a closed notebook with a plain blank cover tucked under her left arm, mouth open calling out, a proud, encouraging smile. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "kota",
@@ -92,7 +92,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view, body facing the viewer and turned a little to the right: he has just made a two-handed chest pass to the right: both arms stretched straight out in front of his chest toward the right side of the picture, both hands open with five spread fingers and the thumbs pointing down; two arms and two hands clearly visible; right foot stepping forward; eyebrows knitted in a doubtful frown, but trying. His hands are empty."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view, body turned to the right: he has just made a two-handed chest pass to the right: both arms stretched straight out in front of his chest toward the right side of the picture, the two hands side by side a hand-width apart, each on its own wrist, palms facing outward and thumbs pointing down; right foot stepping forward; eyebrows knitted in a doubtful frown, but trying. His hands are empty."
   }
  ],
  "compose": [
@@ -126,6 +126,7 @@
   "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
  ],
  "review": [
-  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)"
+  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
+  "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
  ]
 }

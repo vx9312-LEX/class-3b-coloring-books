@@ -110,7 +110,7 @@
     "DAICHI_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, front view, dribbling a ball between his legs: feet wide apart, both knees deeply bent, body bent forward; his right arm reaches down between his knees with the open hand flat and palm facing the ground at knee height, the hand away from his shorts; his left arm reaches back behind his left knee with the open hand ready; head bent forward, eyes looking down at the ground between his feet; tongue out in concentration. The T-shirt hem hangs straight over the waistband. His hands are empty. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, a white bandage wrapped around his left knee, front view: feet wide apart, both knees deeply bent, body bent forward; his right arm reaches down between his knees with the open hand flat, palm facing the ground at knee height, away from his shorts; his left arm reaches back behind his left knee with the open hand ready; each visible hand has a thumb and four fingers; head bent forward, eyes looking down at the ground between his feet; tongue out in concentration. His hands are empty. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "kota",
@@ -159,6 +159,7 @@
  ],
  "review": [
   "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
-  "2026-12-04: daichi s5 draws the ball under his hand between his feet; code ball removed"
+  "2026-12-04: daichi s5 draws the ball under his hand between his feet; code ball removed",
+  "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
  ]
 }

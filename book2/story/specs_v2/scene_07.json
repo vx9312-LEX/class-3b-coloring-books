@@ -110,7 +110,7 @@
     "SHO_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Sho from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: he walks away from the viewer with slow steps, arms hanging at his sides. A small white towel, drawn as an outline, lies across the back of his neck and over both shoulders. We see the back of his head with the tall tuft of messy hair; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Sho from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with no star and nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: he walks away from the viewer with slow steps, arms hanging at his sides. A long white towel hangs around his neck: its two long ends with fringed tips hang down over both shoulders to the middle of his back. We see the back of his head with the tall tuft of messy hair; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "daichi",
@@ -119,7 +119,7 @@
     "DAICHI_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, stands upright in a three-quarter view turned to the right, looking down to the right with a gentle, worried frown and kind eyes; his right hand rests open and flat on his own chest, fingers together, and his left arm hangs relaxed at his side. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, a white bandage wrapped around his left knee, stands upright in a three-quarter view turned to the right, looking down to the right with a gentle, worried frown and kind eyes; his right hand rests open and flat on his own chest, the thumb on top and four fingers together pointing across the chest; his left arm hangs relaxed at his side. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "kota",
@@ -128,7 +128,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter view facing right: he holds one basketball low against his belly with both arms wrapped around it, his chin above the ball, his mouth visible in a small pout, eyes looking down at the floor to the right, shoulders hunched."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, turned away from the viewer in a lost profile, seen from behind his left shoulder: he hugs one basketball against his chest with both arms, his head bowed, only his cheek, the tip of his nose and a pouting lower lip showing, eyes looking down at the floor, shoulders hunched."
   }
  ],
  "compose": [
@@ -168,6 +168,7 @@
   "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
  ],
  "review": [
-  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)"
+  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
+  "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
  ]
 }

@@ -75,7 +75,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter view facing left, has just landed after a shot: both sneakers flat on the floor, his right arm stretched straight up high above his head with the wrist bent forward so the fingers point down like a swan's neck, his left hand low at his side; head tilted back, eyes looking up to the upper left, surprised, round open mouth. His hands are empty."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing left, has just landed after a shot: both sneakers flat on the floor, his right arm stretched up and forward toward the upper left with the wrist bent forward so the fingers hang down like a swan's neck, his left hand low at his side; head tilted back, eyes looking up to the upper left, surprised, round open mouth. His hands are empty."
   },
   {
    "id": "kenta",
@@ -123,6 +123,7 @@
  ],
  "review": [
   "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
-  "2026-12-04: Kenta's call drawn as hand-at-mouth plus a high wave (3/3 seeds); the story line is unchanged"
+  "2026-12-04: Kenta's call drawn as hand-at-mouth plus a high wave (3/3 seeds); the story line is unchanged",
+  "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
  ]
 }

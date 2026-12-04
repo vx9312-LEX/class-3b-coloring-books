@@ -87,7 +87,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, runs straight toward the viewer while dribbling: body leaning forward, left sneaker flat on the floor, right foot lifted behind him; his right arm hangs down at his side with the open hand flat, palm facing the floor, five fingers spread, at the height of his right knee, as if pushing a ball down; his left fist pumps at his chest; eyes look straight ahead past the viewer, fierce and focused. His hands are empty."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, runs straight toward the viewer while dribbling: body leaning forward, left sneaker flat on the floor, right foot lifted behind him; his right arm hangs down at his side with the open hand flat, palm facing the floor, at the height of his right knee, as if pushing a ball down; his left fist pumps at his chest; each visible hand has a thumb and four fingers; eyes look straight ahead past the viewer, fierce and focused. His hands are empty."
   },
   {
    "id": "daichi",
@@ -96,7 +96,7 @@
     "DAICHI_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, seen from directly behind: he stands with feet apart, his left arm raised straight up high with the open hand and spread fingers, his right arm relaxed at his side. We see the back of his head with its messy short hair and the back; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with no star and nothing on it, knee-length shorts, white socks and sneakers, a white bandage wrapped around his left knee, seen from directly behind: he stands with feet apart, his left arm raised straight up high with the open hand, the thumb on the side nearest his head and four spread fingers, his right arm relaxed at his side. We see the back of his head with its messy short hair drawn only as outlines; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "aiko",
@@ -105,7 +105,7 @@
     "AIKO_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: her long high ponytail, tied with a big ribbon bow on top of her head, hangs down her back to her shoulder blades, and her hair covers the whole back of her head. Her right arm is raised straight up high with the short sleeve edge showing and the open hand with five spread fingers; her left arm hangs at her side. The face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with no star and nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: her long high ponytail, tied with a big ribbon bow on top of her head, hangs down her back to her shoulder blades. Her right arm is raised straight up high with the open hand, a thumb and four spread fingers; her left arm hangs at her side. The face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   }
  ],
  "compose": [
@@ -142,6 +142,7 @@
   }
  ],
  "review": [
-  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)"
+  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
+  "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
  ]
 }
