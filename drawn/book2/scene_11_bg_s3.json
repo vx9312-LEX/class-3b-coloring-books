@@ -1,0 +1,11 @@
+{
+ "target": "11/bg~3",
+ "seed": 7111,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 1332,
+ "mode": "v2-background",
+ "refs": [],
+ "prompt": "An architectural line drawing of the side of an indoor sports hall at eye level: a wooden floor with two painted lines; on the back wall a short section of wall bars; on the floor at the right exactly three training cones in a row, each an outline cone with two open stripes; at the far left a basketball backboard mounted high on the wall, its hoop and net near the top edge of the picture, far above the floor. The floor is bare; the only objects are the wall bars, the three cones and the hoop.\n\nThe scene is empty: there are no people and no animals anywhere in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}

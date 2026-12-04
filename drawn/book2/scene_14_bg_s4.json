@@ -1,0 +1,11 @@
+{
+ "target": "14/bg~4",
+ "seed": 9414,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 1081,
+ "mode": "v2-background",
+ "refs": [],
+ "prompt": "An architectural line drawing of an outdoor school basketball court on a sunny afternoon, seen from a low point: painted ground lines; on the ground at the left exactly three training cones, each an outline with two open stripes; at the right a tall pole with the backboard and hoop high up near the top edge of the picture; a low fence and a school building with big windows behind. The ground is bare; the only objects on it are the three cones and the hoop pole.\n\nThe scene is empty: there are no people and no animals anywhere in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}

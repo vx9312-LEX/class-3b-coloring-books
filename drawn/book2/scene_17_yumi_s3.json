@@ -1,0 +1,13 @@
+{
+ "target": "17/yumi~3",
+ "seed": 7717,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 2679,
+ "mode": "v2-figure",
+ "refs": [
+  "ref_1_yumi.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Yumi. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nExactly one child on plain white paper. Yumi from image 1, in her school uniform, with big round glasses drawn as outlines over her eyes, stands in a front view holding a flat clipboard up with both hands so its top edge is just under her nose and it covers her mouth; her worried eyes look to the right side of the picture over the clipboard.\n\nThe figures stand on a completely blank white background: full bodies visible from the top of the hair to the shoes, no ground line, no shadow, no scenery, nothing else in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}
