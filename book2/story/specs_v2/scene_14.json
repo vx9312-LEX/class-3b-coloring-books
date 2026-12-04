@@ -110,7 +110,7 @@
     "DAICHI_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, a white bandage wrapped around his left knee, three-quarter front view: feet wide apart and both sneakers flat on the floor, knees deeply bent, body bent forward; one basketball drawn as a white outline with its curved seam lines is bouncing on the floor between his feet and his right hand is open on top of the ball, fingers spread over it; his left hand is open with five spread fingers, low behind his left knee; head bent, eyes looking down at the ball, tongue out in concentration. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Daichi from image 1, a big round head, a chubby round body and short thick arms as in image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, a wide white bandage wrapped around his left knee between the shorts hem and the top of the sock, three-quarter front view: feet wide apart and both sneakers flat on the floor, knees deeply bent, body bent forward; one basketball drawn as a white outline with its curved seam lines bounces on the floor between his feet, as wide as his head, and his right hand is open on top of the ball, fingers spread over it; his left hand is open, low behind his left knee; head bent, eyes looking down at the ball, tongue out in concentration. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "kota",
@@ -144,7 +144,7 @@
    "x": 0.3,
    "y": 0.27,
    "h": 0.63,
-   "file": "scene_14_daichi_s5",
+   "file": "scene_14_daichi_s11_fix",
    "hollow": true
   },
   {
@@ -152,6 +152,12 @@
    "x": 0.02,
    "y": 0.56,
    "h": 0.4
+  },
+  {
+   "shape": "ball",
+   "x": 0.59,
+   "y": 0.8,
+   "h": 0.085
   }
  ],
  "review_notes": [
@@ -161,6 +167,7 @@
   "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
   "2026-12-04: daichi s5 draws the ball under his hand between his feet; code ball removed",
   "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
-  "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
+  "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
+  "2026-12-04 batch 9: gate 14/21 layer faults (ball in layer, sheet build, two shoes, clear chest marks)"
  ]
 }

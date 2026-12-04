@@ -590,7 +590,7 @@
       "KOTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view turned to the left of the picture, running fast while dribbling one basketball drawn as a white outline with its curved seam lines: the ball bounces low beside his right knee and his right hand is open wide on top of the ball, fingers spread over it; his left arm swings back; body leaning forward, one sneaker on the floor and the other lifted behind; eyes fixed ahead, fierce and focused."
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, dribbling one basketball drawn as a white outline with its curved seam lines while running toward the viewer, three-quarter view turned to the left of the picture: the basketball bounces beside his right knee and his right hand is open and pressing down on top of the ball, five fingers spread over it; his left arm swings back, the hand loose; body leaning forward, one sneaker on the floor and the other lifted behind; eyes looking ahead and up, fierce and focused."
     },
     {
      "id": "daichi",
@@ -647,7 +647,8 @@
    "review": [
     "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
     "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
-    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
+    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
+    "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)"
    ]
   },
   {
@@ -727,7 +728,7 @@
       "KOTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing left, has just landed after a shot: both sneakers flat on the floor, his right arm stretched high toward the upper left with the hand open, palm facing forward, a thumb and four fingers spread wide; his left arm hangs low at his side; head tilted back, eyes looking up to the upper left, surprised, round open mouth. His hands are empty."
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing left, has just landed after a shot: both sneakers flat on the floor, his right arm stretched high toward the upper left with the hand open, palm facing forward, four fingers spread and the thumb sticking out to the side, apart from the fingers; his left arm hangs low at his side; head tilted back, eyes looking up to the upper left, surprised, round open mouth. His hands are empty."
     },
     {
      "id": "kenta",
@@ -777,7 +778,8 @@
     "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
     "2026-12-04: Kenta's call drawn as hand-at-mouth plus a high wave (3/3 seeds); the story line is unchanged",
     "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
-    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
+    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
+    "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)"
    ]
   },
   {
@@ -795,7 +797,7 @@
      "ref": "DAICHI_J",
      "face_visible": true,
      "where": "left foreground, standing, a full head taller than Kota",
-     "action": "leans a little toward Kota with both hands clasped behind his back and looks down at him gently",
+     "action": "leans a little toward Kota with both hands in the pockets of his shorts and looks down at him gently",
      "emotion": "gentle, worried frown with kind eyes (not angry)",
      "props": [],
      "layer": "daichi"
@@ -901,7 +903,7 @@
       "DAICHI_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, a white bandage wrapped around his left knee, three-quarter view turned to the right, leaning a little forward toward the right, both hands clasped behind his back so they are hidden, looking down to the right with a gentle, worried frown and kind eyes, his mouth a little open as he speaks softly. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, a white bandage wrapped around his left knee, three-quarter view turned to the right, leaning a little forward toward the right, both hands pushed into the pockets of his shorts so the hands are hidden, looking down to the right with a gentle, worried frown and kind eyes, his mouth a little open as he speaks softly. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     },
     {
      "id": "kota",
@@ -952,7 +954,8 @@
    "review": [
     "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
     "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
-    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
+    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
+    "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)"
    ]
   },
   {
@@ -1254,7 +1257,7 @@
       "KOTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view, body turned to the right, both arms fully visible from the shoulders: he has just made a two-handed chest pass to the right: both arms stretched straight out toward the right side of the picture at chest height, both hands open with all five fingers spread, palms pushed flat toward the right, the two hands apart with a gap between them, neither hand touching the other; right foot stepping forward; eyebrows knitted in a doubtful frown. His hands are empty."
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, front view: he has just made a two-handed chest pass to the right side of the picture: both arms stretched out side by side toward the right at chest height, the left arm and the right arm both fully visible, both hands open with five spread fingers, palms facing the right, a gap between the two hands; his right foot steps toward the right; his head turned to the right, eyebrows knitted in a doubtful frown. His hands are empty."
     }
    ],
    "compose": [
@@ -1290,7 +1293,8 @@
    "review": [
     "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
     "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
-    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
+    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
+    "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)"
    ]
   },
   {
@@ -1616,7 +1620,7 @@
      "x": 0.3,
      "y": 0.27,
      "h": 0.63,
-     "file": "scene_14_daichi_s5",
+     "file": "scene_14_daichi_s11_fix",
      "hollow": true
     },
     {
@@ -1624,6 +1628,12 @@
      "x": 0.02,
      "y": 0.56,
      "h": 0.4
+    },
+    {
+     "shape": "ball",
+     "x": 0.59,
+     "y": 0.8,
+     "h": 0.085
     }
    ],
    "review_notes": [
@@ -2741,16 +2751,16 @@
     },
     {
      "layer": "mina",
-     "x": 0.6,
-     "y": 0.38,
-     "h": 0.24,
+     "x": 0.815,
+     "y": 0.39,
+     "h": 0.22,
      "file": "scene_21_mina_s6"
     },
     {
      "layer": "aiko",
-     "x": 0.82,
-     "y": 0.41,
-     "h": 0.21,
+     "x": 0.895,
+     "y": 0.42,
+     "h": 0.19,
      "file": "scene_21_aiko_s7"
     },
     {
@@ -2761,10 +2771,10 @@
     },
     {
      "layer": "pip",
-     "x": 0.49,
-     "y": 0.5,
+     "x": 0.455,
+     "y": 0.475,
      "h": 0.38,
-     "file": "scene_21_pip_s3"
+     "file": "scene_21_pip_s13_fix"
     },
     {
      "shape": "ball",
@@ -2772,6 +2782,19 @@
      "y": 0.9,
      "h": 0.125,
      "motion": "right"
+    },
+    {
+     "shape": "waves",
+     "x": 0.848,
+     "y": 0.432,
+     "h": 0.012,
+     "w": 0.03
+    },
+    {
+     "shape": "star",
+     "x": 0.935,
+     "y": 0.452,
+     "h": 0.015
     }
    ],
    "review_notes": [

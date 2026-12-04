@@ -221,6 +221,28 @@ def draw_under(canvas, c, target):
         cv2.polylines(canvas, [pts], False, 1, max(2, int(round(target))), cv2.LINE_8)
 
 
+def draw_mark(canvas, c, target):
+    """Team chest marks the model drops on small far figures, drawn on top of the shirt:
+    {"shape": "star", "x", "y" = centre, "h" = height}: a five-pointed outline star, white inside.
+    {"shape": "waves", "x", "y" = centre, "h" = height of the three lines' block, "w" = width}: three wavy lines."""
+    H, W = canvas.shape
+    t = max(2, int(round(target * 0.6)))
+    cx, cy, h = c["x"] * W, c["y"] * H, c["h"] * H
+    if c["shape"] == "star":
+        R, r = h / 2, h / 2 * 0.42
+        pts = np.array([[cx + (R if k % 2 == 0 else r) * np.sin(k * np.pi / 5),
+                         cy - (R if k % 2 == 0 else r) * np.cos(k * np.pi / 5)] for k in range(10)], np.int32)
+        cv2.fillPoly(canvas, [pts], 0)
+        cv2.polylines(canvas, [pts], True, 1, t, cv2.LINE_8)
+        return
+    w = c.get("w", 1.4 * c["h"] * H / W) * W
+    for k in range(3):
+        y = cy - h / 2 + k * h / 2
+        xs = np.linspace(cx - w / 2, cx + w / 2, 40)
+        pts = np.array([[x, y + h * 0.12 * np.sin(2 * np.pi * (x - xs[0]) / (w / 2))] for x in xs], np.int32)
+        cv2.polylines(canvas, [pts], False, 1, t, cv2.LINE_8)
+
+
 def draw_path(canvas, c, target):
     """{"shape": "path", "pts": [[x, y], ...]}: a dashed line (the way a ball travels), drawn on top."""
     H, W = canvas.shape
@@ -279,9 +301,11 @@ def compose(bg_path, items, out_path, shapes=(), erase=()):
             continue
         if c["shape"] == "path":
             draw_path(canvas, c, target)
+        elif c["shape"] in ("star", "waves"):
+            draw_mark(canvas, c, target)
         else:
             draw_shape(canvas, c, target)
-        report.append({"shape": c["shape"], "at": [c["x"], c["y"]], "h": c["h"]})
+        report.append({"shape": c["shape"], "at": [c.get("x"), c.get("y")], "h": c.get("h")})
     out = np.where(canvas > 0, 0, 255).astype(np.uint8)
     pathlib.Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     cv2.imwrite(str(out_path), out)

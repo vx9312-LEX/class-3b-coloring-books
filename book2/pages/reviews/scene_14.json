@@ -1,29 +1,29 @@
 {
  "image": "book2/pages/raw/scene_14.png",
  "scene": 14,
- "model": "FLUX.2 klein 4B layers (batch 2 seeds s3-s5 picked) composed by tools/composite.py with code ball, erase, floor line and hollow",
+ "model": "FLUX.2 klein 4B layers + code composite + code layer repairs",
  "expected": {
   "story_sentence": "Big Daichi bounces the ball between his legs with his tongue out while small Kota crouches beside him and coaches him proudly, and two friends far behind clap and laugh.",
   "named": {
    "KOTA": {
-    "signature": "tall upswept crest of three big spikes, white sweatband on forehead, a wristband on each wrist, small",
-    "action": "crouches low beside Daichi, both fists pumped, cheering",
+    "signature": "tall upswept crest of three sharp spikes, white sweatband across forehead, a wristband on each wrist",
+    "action": "crouches low beside Daichi, both fists pumped, cheering him through the move",
     "emotion": "proud grin",
-    "outfit": "star team T-shirt, knee-length shorts, white crew socks, sneakers",
+    "outfit": "star team T-shirt, knee-length shorts, white socks, sneakers",
     "props": []
    },
    "DAICHI": {
-    "signature": "tallest and broadest, chubby big-headed build, messy crown of short spiky hair with scalloped fringe, white bandage on one knee",
-    "action": "feet wide, knees bent, both feet flat, right hand pushes the one ball down so it bounces on the floor between his feet, left hand open low behind his left knee ready to catch",
+    "signature": "tallest and broadest, chubby big-headed build, messy crown of short spiky hair with scalloped fringe, bandage on one knee",
+    "action": "feet wide, knees bent, both feet flat, open right hand on top of the one ball bouncing on the floor between his feet, left hand open low behind his left knee",
     "emotion": "tongue out in concentration",
-    "outfit": "star team T-shirt, knee-length shorts, white crew socks, sneakers, knee bandage",
+    "outfit": "star team T-shirt, knee-length shorts, white socks, sneakers, white knee bandage",
     "props": [
      "basketball"
     ]
    },
    "AIKO": {
-    "signature": "high ponytail with big ribbon bow, pointed bangs",
-    "action": "far behind, small, claps her hands",
+    "signature": "high ponytail with big ribbon bow, three-point bangs",
+    "action": "far behind at the right, small, claps her hands",
     "emotion": "happy",
     "outfit": "star team T-shirt and shorts",
     "props": []
@@ -45,10 +45,10 @@
    "training cone": 3,
    "hoop": 1
   },
-  "setting": "the outdoor school basketball court on a sunny afternoon, seen from knee height: painted ground lines, three training cones with outlined stripes, the hoop on its tall pole far behind at the right, a low fence and the school building with big windows behind",
+  "setting": "the outdoor school basketball court on a sunny afternoon, seen from knee height: painted ground lines, three striped training cones, the hoop on its tall pole far behind at the right, a low fence and the school building behind",
   "idea": "on the same recess court where Kota once zoomed past Daichi alone, big Daichi's wide legs now make a bridge for the ball, and the smallest player crouches even lower than him as the proud coach"
  },
- "blind_readback": "Four kids on a school basketball court: a big spiky-haired boy in a star tee dribbling a ball in a wide stance with tongue out (center), a crouching headband boy pumping fists (front left), and a ponytail girl with clasped hands plus a fist-raising laughing boy at the fence behind. One hoop on the right, three cones, fence and building behind. No text. Story: a determined boy with his tongue out practises dribbling a basketball around cones on the school court while a crouching friend cheers him on with both fists and two more friends cheer from the fence.",
+ "blind_readback": "Four children on a school basketball court: a large spiky-haired boy with a star shirt crouches dribbling (ball floating below his open hands, tongue out); a smaller spiky-haired boy with headband and wristbands squats by three cones with fists clenched; in the background by the fence a ponytail girl with a bow clasps her hands and a spiky-haired boy pumps a fist laughing. All wear star T-shirts and shorts. One hoop, one ball, three cones.",
  "observed": {
   "people_total": 4,
   "named_counts": {
@@ -65,28 +65,28 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Crouches low at front left, both fists pumped at chest, open-mouth proud grin, looking up-right at Daichi; sweatband, spiky crest and two wristbands present. His chest star is broken into segments behind his arm (minor)."
+    "note": "Crest, sweatband and two wristbands present; squats low by the cones with both fists pumped and a big grin, looking up at Daichi. Reads as cheering more than coaching, but fits 'cheering him through the move'."
    },
    "DAICHI": {
     "action_ok": false,
     "emotion_ok": true,
-    "outfit_ok": false,
-    "prop_ok": true,
-    "note": "Tongue out, wide stance, knees bent, feet flat: right. But the ball sits pressed against his shorts hem at crotch height under his fingertips, far from the floor, with no dashed bounce path, so it reads as held, not bounced between the feet; his left hand is out at hip height to the side, not low behind his left knee; his eyes look sideways, not at the ball. Outfit: the signature knee bandage is missing (both knees bare above striped socks), and his build is slimmer than the chubby big-headed sheet."
+    "outfit_ok": true,
+    "prop_ok": false,
+    "note": "Feet wide, knees bent, feet flat and tongue out are right, but neither hand is on the ball: both open hands hang in front of his knees, and the left hand is NOT behind the left knee. The code-drawn ball floats at shin height between his feet, touching neither hand nor floor, and there is no dashed zig-zag path, so 'bounces the ball' does not read as a dribble. A band below the viewer-right knee stands in for the bandage (low, reads like a sock stripe). His build is lean and long-armed, not the chubby big-headed sheet."
    },
    "AIKO": {
     "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Small at the fence, high ponytail with bow, clapping/clasped hands at chest, happy open mouth, star tee and shorts. Placed far behind at the LEFT, not the right as the spec said (compose put her there). Face crude, eyes heavy black."
+    "note": "Ponytail with bow, hands together at chest (clap), happy open mouth. She stands far behind at the LEFT rather than the right, and her face is visible (spec said not); identity and role still read."
    },
    "KENTA": {
     "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Small at the fence beside Aiko, swept-up spiky hair, one fist raised, laughing with eyes shut, star tee and shorts. Also at the left, not the right."
+    "note": "Swept-up spiky hair, bare forehead, eyes squeezed shut laughing, right fist high, other hand on belly. Far behind, left of centre rather than right."
    }
   },
   "props": {
@@ -95,12 +95,13 @@
    "hoop": 1
   },
   "hands": {
-   "visible": 7,
-   "wrong": 1,
-   "note": "Daichi's open left hand (viewer right) is a lumpy claw: thumb plus about three fused bent digits, finger count unreadable at full size. Kota's two fists fine; Daichi's dribbling hand shows four fingers, thumb hidden (ok); Aiko's clasped hands and Kenta's belly hand too small to count (not counted); Kenta's raised fist fine."
+   "visible": 4,
+   "wrong": 0,
+   "note": "Countable hands: Daichi's two open hands (thumb plus 4 fingers each, crude and uneven but not wrong in count) and Kota's two fists (read correctly). The four background hands are too small to count and are not counted."
   },
   "limb_errors": [
-   "Daichi's left (guard) hand has fused, lumpy digits with no readable count"
+   "Daichi: arms too long and thin, fingertips hang to knee level, arm about twice the shoulder-to-hip length",
+   "Daichi: neither hand touches the ball; the ball floats between and below the hands"
   ],
   "text_marks": [],
   "setting_ok": true,
@@ -109,69 +110,69 @@
  "human_reality": [
   {
    "id": "H1",
-   "item": "proportions fit the age and sheets",
-   "result": "pass",
-   "note": "Children 3.3-3.8 heads, house style. Daichi is a little leaner and longer than his chubby 3-head sheet but within about half a head."
+   "item": "proportions fit the age and the approved sheets",
+   "result": "fail",
+   "note": "Daichi is drawn lean with long thin limbs, not the chubby big-headed ~3-head build of DAICHI_J; the two background kids are ~2.7 heads (chibi), below the house band."
   },
   {
    "id": "H2",
    "item": "relative heights",
    "result": "pass",
-   "note": "No adults. Kota crouching is clearly lower than Daichi's head (spec reality met); Aiko and Kenta are small because far back, feet on the ground; Kenta slightly taller than Aiko."
+   "note": "Daichi is clearly the biggest, Kota crouching is well below Daichi's head as the spec asks, and the back pair are small because they are far away. Kota is nearer the viewer yet much smaller, which exaggerates the size gap but matches 'smallest kid vs gentle giant'."
   },
   {
    "id": "H3",
-   "item": "joints bend correctly",
-   "result": "pass",
-   "note": "Elbows and knees bend naturally; arms come out of sleeves correctly."
+   "item": "joints, arm length, sides",
+   "result": "fail",
+   "note": "Daichi's hanging arms reach his knees; at roughly twice his shoulder-to-hip length they are too long. Elbows and knees bend correctly; thumbs on the correct sides."
   },
   {
    "id": "H4",
-   "item": "contact real",
-   "result": "pass",
-   "note": "All feet on the ground, Kota's heels down in the squat; Daichi's fingertips rest on top of the ball. Ball overlaps the shorts hem (crammed against the body)."
+   "item": "contact",
+   "result": "fail",
+   "note": "The ball touches neither hand nor the court; the spec puts his right hand on top of the ball. Feet are all on the ground."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "Wide low stance and deep squat are both balanced."
+   "note": "Daichi in a wide stable stance, Kota on both feet in a squat, background kids stand flat."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "fail",
-   "note": "Ball about one face wide (ok). The hoop rim stands only about 1.2-1.4 child-heights above its ground point when child size is interpolated by depth between the fence kids (feet y~1390 px, ~400 px tall) and Daichi (feet ~2200 px, ~1520 px tall): about 1.6 m, not the 2.4-3 m 'tall pole far behind' the spec asks for. Both inspectors flagged it; I measured it again and agree it reads low."
+   "note": "The ball is about 180 px across against Daichi's ~330 px face, about half a head; the spec and real life want about one child-head wide. Hoop and cones are fine."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "fail",
-   "note": "Spec reality: the ball bounces on the floor between his feet with a dashed zig-zag path to his open left hand behind his knee. Observed: the ball hangs at crotch height pressed against the shorts with no bounce path and no floor contact, and the catching hand is out at the hip; the bounce is not shown."
+   "note": "The ball hangs mid-air with no motion lines and no dashed bounce path, so it reads as floating, not bouncing. The net hangs correctly."
   },
   {
    "id": "H8",
-   "item": "gaze and attention",
+   "item": "gaze",
    "result": "pass",
-   "note": "Kota and both fence kids look at Daichi. Daichi glances sideways toward Kota rather than down at the ball; acceptable for a dribble but weaker than the spec's concentration."
+   "note": "Daichi looks down at the ball, Kota looks up at Daichi, the back pair face the play."
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
    "result": "pass",
-   "note": "Daichi tongue out and focused brows; Kota open-mouth proud grin with pumped fists; Aiko clapping, Kenta laughing with fist up."
+   "note": "Daichi's frown plus tongue reads as concentration; Kota's fists and grin read proud; back pair clearly happy and laughing."
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit",
    "result": "pass",
-   "note": "Star team T-shirts, shorts, sneakers on an outdoor court with cones."
+   "note": "All four in star team T-shirts, shorts and sneakers on a school court, as the spec says."
   },
   {
    "id": "H11",
-   "item": "group looks real, no copies",
+   "item": "group variety",
    "result": "pass",
-   "note": "Matching team T-shirts are what the spec asks for. Silhouettes differ: Kota tall three-spike crest plus headband and wristbands, crouching; Daichi big and broad with a scalloped fringe; Kenta swept-back points with bare forehead, small and far; Aiko ponytail and bow. No clones. Variety of builds is modest (no glasses), which is the cast design, not a copy."
+   "note": "Identical star T-shirts are the spec'd team outfit. Hair and silhouette differ: ponytail girl, swept-back spiky Kenta, crest-plus-headband Kota, big messy-crown Daichi; sizes differ strongly. Three spiky-haired boys is a mild weakness, but none is a copy."
   },
   {
    "id": "H12",
@@ -181,53 +182,47 @@
   }
  ],
  "variety": {
-  "camera": "low angle (knee height), full shot; previous page 13 is eye-level medium at the gym whiteboard with arms-up blocking",
+  "camera": "full shot, low-ish eye level (previous page 13: medium, eye-level)",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
-  "survived": false,
-  "note": "The idea needs Daichi's wide legs to make a bridge for the BALL bouncing on the floor between his feet. The legs are wide, but the ball hangs high against his shorts and never reaches the floor, so the bridge image is lost; Kota crouching lower than Daichi as the proud coach does survive."
+  "survived": true,
+  "note": "Daichi's wide bent legs frame the ball like a bridge and Kota crouches lower than him beside the cones; the bridge reads, though the ball's motion and the coach role are weak."
  },
  "lineart": {
   "width_px": 2100,
   "height_px": 2625,
   "dpi": 300,
-  "ink_coverage": 0.121,
-  "solid_black_in2": 0.06,
+  "ink_coverage": 0.126,
+  "solid_black_in2": 0.04,
   "grey": 0.0,
-  "regions": 76,
-  "tiny_regions": 245,
+  "regions": 75,
+  "tiny_regions": 251,
   "line_px": 11.2,
   "line_pt": 2.69
  },
- "code_fixable": [
-  "stray scribble mark on the front of Aiko's shorts",
-  "background building roof line runs through Aiko's hair bow (erase the line inside her silhouette)",
-  "Kota's chest star is broken into disconnected segments (could be closed in code)"
- ],
+ "code_fixable": [],
  "lesson": {
-  "learned": "When the Daichi layer was allowed to draw the ball itself (the code ball was removed), the model put the ball where hands usually hold balls, pressed against the shorts at crotch height, so the page lost the floor bounce that the story sentence and the idea line both depend on; and the knee bandage vanished because the layer prompt never named it, while striped socks were added.",
-  "apply": "For any dribble page keep the figure's hands empty in the layer and draw the ball in code on the floor line between the feet (bottom of the ball touching the floor, about one head wide) with a dashed zig-zag from the palm; write every below-the-neck signature (Daichi's white knee bandage) into that character's layer prompt; place the hoop pole so the rim stands at least twice the child height measured at the pole's own depth.",
-  "detect": "Measure the gap between the ball's bottom and the line joining the two soles (it must be near zero for a bounce), check the knees of DAICHI against the sheet for the bandage, and interpolate child height by foot y between the background kids and the hero to get the rim-to-child ratio (here about 1.3, needed 2).",
-  "when": "Every composite page with a ball in motion, with Daichi in shorts, or with a hoop in the background, especially low-angle full shots where depth makes rim height and ball contact easy to misjudge."
+  "learned": "Drawing the ball as a separate code shape after the figure layer was generated left it floating between Daichi's hanging hands, because the figure layer had no hand pose over a ball, so the dribble, the contact and the ball size all failed at once even though everyone else on the page was right.",
+  "apply": "For any dribble page, put the ball inside the figure layer with the hand on top of it (or regenerate the layer until the palm is over the ball), size it to about one head width of that child, and only then add a thin dashed bounce path in code from palm to floor; never place a code ball where no hand points at it.",
+  "detect": "Crop the hand-and-ball area and check three numbers: gap between palm and ball top is under a finger width, ball diameter is at least 0.9 of the child's face width, and a dashed or motion line connects the ball to the floor; a blind reader saying 'floats' or 'not touching either hand' is the signal.",
+  "when": "On every composite page where a code-drawn prop (ball, book, cup) must be held, bounced or caught by a model-drawn figure, and especially for the big Daichi layer whose generated arms tend to hang long and empty."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "limb error: Daichi's left (guard) hand has fused, lumpy digits with no readable count",
-   "DAICHI: wrong action (Tongue out, wide stance, knees bent, feet flat: right. But the ball sits pressed against his shorts hem at crotch height under his fingertips, far from the floor, with no dashed bounce path, so it reads as held, not bounced between the feet; his left hand is out at hip height to the side, not low behind his left knee; his eyes look sideways, not at the ball. Outfit: the signature knee bandage is missing (both knees bare above striped socks), and his build is slimmer than the chubby big-headed sheet.)",
-   "DAICHI: wrong outfit (Tongue out, wide stance, knees bent, feet flat: right. But the ball sits pressed against his shorts hem at crotch height under his fingertips, far from the floor, with no dashed bounce path, so it reads as held, not bounced between the feet; his left hand is out at hip height to the side, not low behind his left knee; his eyes look sideways, not at the ball. Outfit: the signature knee bandage is missing (both knees bare above striped socks), and his build is slimmer than the chubby big-headed sheet.)",
-   "1 hand(s) with a wrong finger count (Daichi's open left hand (viewer right) is a lumpy claw: thumb plus about three fused bent digits, finger count unreadable at full size. Kota's two fists fine; Daichi's dribbling hand shows four fingers, thumb hidden (ok); Aiko's clasped hands and Kenta's belly hand too small to count (not counted); Kenta's raised fist fine.)",
-   "real-life check H6 failed: Ball about one face wide (ok). The hoop rim stands only about 1.2-1.4 child-heights above its ground point when child size is interpolated by depth between the fence kids (feet y~1390 px, ~400 px tall) and Daichi (feet ~2200 px, ~1520 px tall): about 1.6 m, not the 2.4-3 m 'tall pole far behind' the spec asks for. Both inspectors flagged it; I measured it again and agree it reads low.",
-   "real-life check H7 failed: Spec reality: the ball bounces on the floor between his feet with a dashed zig-zag path to his open left hand behind his knee. Observed: the ball hangs at crotch height pressed against the shorts with no bounce path and no floor contact, and the catching hand is out at the hip; the bounce is not shown.",
-   "the page's idea line is not visible (law 7)"
+   "limb error: Daichi: arms too long and thin, fingertips hang to knee level, arm about twice the shoulder-to-hip length",
+   "limb error: Daichi: neither hand touches the ball; the ball floats between and below the hands",
+   "DAICHI: wrong action (Feet wide, knees bent, feet flat and tongue out are right, but neither hand is on the ball: both open hands hang in front of his knees, and the left hand is NOT behind the left knee. The code-drawn ball floats at shin height between his feet, touching neither hand nor floor, and there is no dashed zig-zag path, so 'bounces the ball' does not read as a dribble. A band below the viewer-right knee stands in for the bandage (low, reads like a sock stripe). His build is lean and long-armed, not the chubby big-headed sheet.)",
+   "DAICHI: wrong prop (Feet wide, knees bent, feet flat and tongue out are right, but neither hand is on the ball: both open hands hang in front of his knees, and the left hand is NOT behind the left knee. The code-drawn ball floats at shin height between his feet, touching neither hand nor floor, and there is no dashed zig-zag path, so 'bounces the ball' does not read as a dribble. A band below the viewer-right knee stands in for the bandage (low, reads like a sock stripe). His build is lean and long-armed, not the chubby big-headed sheet.)",
+   "real-life check H1 failed: Daichi is drawn lean with long thin limbs, not the chubby big-headed ~3-head build of DAICHI_J; the two background kids are ~2.7 heads (chibi), below the house band.",
+   "real-life check H3 failed: Daichi's hanging arms reach his knees; at roughly twice his shoulder-to-hip length they are too long. Elbows and knees bend correctly; thumbs on the correct sides.",
+   "real-life check H4 failed: The ball touches neither hand nor the court; the spec puts his right hand on top of the ball. Feet are all on the ground.",
+   "real-life check H6 failed: The ball is about 180 px across against Daichi's ~330 px face, about half a head; the spec and real life want about one child-head wide. Hoop and cones are fine.",
+   "real-life check H7 failed: The ball hangs mid-air with no motion lines and no dashed bounce path, so it reads as floating, not bouncing. The net hangs correctly."
   ],
-  "fix": [
-   "fix in code: stray scribble mark on the front of Aiko's shorts",
-   "fix in code: background building roof line runs through Aiko's hair bow (erase the line inside her silhouette)",
-   "fix in code: Kota's chest star is broken into disconnected segments (could be closed in code)"
-  ],
+  "fix": [],
   "incomplete": [],
   "warnings": []
  }

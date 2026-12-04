@@ -1,36 +1,36 @@
 {
  "image": "book2/pages/raw/scene_21.png",
  "scene": 21,
- "model": "FLUX.2 klein 4B layers (seeds picked from s3-s5) composed by tools/composite.py",
+ "model": "FLUX.2 klein 4B layers + code composite + code layer repairs",
  "expected": {
   "story_sentence": "Little Pip from Riverside sits on the floor after falling and looks up gratefully, while Kota bends down and holds out his hand to help him up, the ball rolling away forgotten, and two girls far behind, one from each team, clap.",
   "named": {
    "KOTA": {
-    "signature": "tall upswept crest of three big spikes, white forehead sweatband, a wristband on each wrist; star team T-shirt",
-    "action": "bends forward, open right hand held out to Pip a finger-width from Pip's hand",
+    "signature": "tall crest of spiky hair, white forehead sweatband, wristbands (only he has the crest and sweatband)",
+    "action": "stopped, bends forward holding his open hand out to Pip, hands a finger-width apart",
     "emotion": "kind, caring smile",
-    "outfit": "star team T-shirt, knee-length shorts, white socks, sneakers",
+    "outfit": "star team T-shirt, shorts, socks, sneakers",
     "props": []
    },
    "PIP": {
-    "signature": "smallest boy, short messy/fluffy hair, round cheeks, big eyes, sweatband/cuff on one (left) wrist; Riverside wave jersey",
-    "action": "sits on the floor where he fell, one knee up, left hand flat on floor, bare right hand reaching up to Kota",
+    "signature": "smallest boy, short messy hair, round cheeks, cuff on left wrist only",
+    "action": "sits where he fell, one knee up, left hand flat on floor, bare right hand reaching up to Kota",
     "emotion": "grateful little smile, looking up",
-    "outfit": "Riverside team T-shirt with wave line(s), shorts, socks, sneakers",
+    "outfit": "Riverside wave jersey, shorts, socks, sneakers",
     "props": []
    },
    "MINA": {
-    "signature": "tall girl, long straight loose hair, straight bangs, one upward strand; Riverside wave jersey",
+    "signature": "tall girl with long loose straight hair",
     "action": "far behind at the left, claps",
     "emotion": "happy",
-    "outfit": "Riverside team T-shirt with wave lines",
+    "outfit": "Riverside wave jersey",
     "props": []
    },
    "AIKO": {
-    "signature": "high ponytail with big bow, pointed bangs, small hair clip; star team T-shirt",
+    "signature": "smaller girl with high ponytail and big bow",
     "action": "far behind at the right, claps",
     "emotion": "happy",
-    "outfit": "star team T-shirt, shorts, socks, sneakers",
+    "outfit": "star T-shirt",
     "props": []
    }
   },
@@ -45,7 +45,7 @@
   "setting": "gym court during the game seen from floor height: floorboards with the free-throw line in the foreground, a plain wall with a pennant string behind",
   "idea": "from floor height the smallest boy of his team looks big and kind as he bends down, and the ball he has let go rolls away alone at the page edge while a star-jersey hand and a wave-jersey hand are a finger-width apart"
  },
- "blind_readback": "4 children in a gym under pennant bunting: left, a spiky-haired boy with headband and star shirt bends to offer his hand; right, a spiky-haired boy in a swoosh jersey sits on the floor reaching up to take it; in the back, two small girls (long loose hair; ponytail with bow and star shirt) clasp hands and cheer; a basketball rolls away at bottom right. No text. Doubts: sitting boy's second foot not visible, a floor line crosses his hip.",
+ "blind_readback": "4 people: 2 boys in front (standing boy with headband and star shirt offering a hand; fallen seated boy reaching up), 2 girls behind on the right clapping (long loose hair; ponytail with bow). Gym floor, bunting, 1 rolling basketball. Main defect: the seated boy's hair lines cut through the long-haired girl's legs and merge with her feet.",
  "observed": {
   "people_total": 4,
   "named_counts": {
@@ -62,28 +62,28 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Crest, forehead sweatband, wristbands on both wrists and star T-shirt all present; bends forward with an open palm-up hand a finger-width from Pip's. He reaches with his LEFT (far-side) hand, not the right the spec named; as a help-up gesture this still reads correctly. Brows a little stern but the smile reads kind."
+    "note": "Bends forward, open hand a finger-width from Pip's; sweatband, crest, star T-shirt, wristbands. Brows are drawn a bit stern but the smile reads kind."
    },
    "PIP": {
-    "action_ok": true,
+    "action_ok": false,
     "emotion_ok": true,
-    "outfit_ok": false,
+    "outfit_ok": true,
     "prop_ok": true,
-    "note": "Sits on the floor, one knee up, other hand flat on the floor behind him, right hand reaching up; grateful little smile with a sweat drop. But his signature wrist sweatband/cuff is missing (both wrists bare), his jersey carries one crescent/swoosh emblem that reads logo-like rather than the wave line(s) of the Riverside jersey, and the second leg (knee pad) has no visible shin/sneaker though the layer asked for both sneakers."
+    "note": "Sits with one knee up, hand on floor, reaches up, small smile, wave jersey. But the second leg has no foot (only one sneaker for two shins), not the stretched leg with its own sneaker the spec asked for; his back-hair spikes are composited over Mina's legs."
    },
    "MINA": {
     "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": false,
     "prop_ok": true,
-    "note": "Tall girl, long loose hair, upward strand: she is Mina and she is taller than Aiko. Hands pressed together at chest (clap pose). Her shirt is a plain T-shirt with scribbled hatch marks: no Riverside wave lines, so the 'one girl from each team' part of the story is lost. Sneakers filled solid black. Faces the viewer instead of the boys."
+    "note": "Tall, long loose hair, claps happily, but her shirt is plain: no wave lines, so she does not read as a Riverside player. Her shorts, legs and feet are sliced by Pip's zigzag hair outline (layer collision) and her feet do not reach the floor cleanly."
    },
    "AIKO": {
     "action_ok": true,
     "emotion_ok": true,
-    "outfit_ok": true,
+    "outfit_ok": false,
     "prop_ok": true,
-    "note": "High ponytail with big bow, star T-shirt, hands together at chest, happy open-mouth smile. Her hair clip is star-shaped rather than the olive leaf (tiny). Faces the viewer instead of the boys."
+    "note": "Ponytail with bow, smaller than Mina, claps happily, but her T-shirt has no star, so the one-from-each-team idea is lost."
    }
   },
   "props": {
@@ -92,16 +92,14 @@
   },
   "hands": {
    "visible": 6,
-   "wrong": 0,
-   "note": "Kota's reaching hand 5 digits, palm up; Kota's knee hand a loose fist (plausible, stray cuff line at wrist). Pip's reaching hand 5 digits; Pip's floor hand mitten-simple (not counted). Girls' clasped hands too small to count, nothing clearly wrong."
+   "wrong": 1,
+   "note": "Kota's reaching hand: thumb and index raised, then flat bands, so it reads as about 4 digits (ambiguous). Pip's reaching hand has 5. Kota's knee hand and Pip's floor hand read OK. The girls' clapping hands are tiny and not counted as wrong."
   },
   "limb_errors": [
-   "Pip: folded second leg ends at the knee pad with no visible shin or sneaker (the layer asked for both shins and both sneakers visible); reads as a missing lower leg to a child",
-   "Mina: scribbly hatch/smudge marks on shoulder, hands and shorts, and odd stray marks on the legs"
+   "Pip: two shins but only one sneaker; the folded leg's foot is missing and merges into the raised leg's shoe",
+   "Mina: her lower legs and feet are cut by Pip's hair outline and merge into it, so her feet are unreadable (composite depth collision)"
   ],
-  "text_marks": [
-   "Pip's jersey: one solid crescent/swoosh emblem that reads like a sports brand logo instead of a simple wave line"
-  ],
+  "text_marks": [],
   "setting_ok": true,
   "story_match": true
  },
@@ -109,126 +107,118 @@
   {
    "id": "H1",
    "item": "proportions fit the age and sheets",
-   "result": "fail",
-   "note": "Kota about 3.6-4 heads and Pip with a large head fit the house style, but the two far girls are about 4.4-4.8 heads (Aiko should match the boys' 3.2-3.6), so the background layers use a different body style."
+   "result": "pass",
+   "note": "Kota about 3.8 heads bent, Pip about 3.3, Mina about 3.2, Aiko about 3 heads at distance; within the house 3.2-3.6 band allowing for distance and bending. Inspector's 2.7 for Aiko is a little low; she is small but not off-sheet."
   },
   {
    "id": "H2",
    "item": "relative heights",
    "result": "pass",
-   "note": "Bending Kota is clearly higher than seated Pip, whose head is below Kota's chest; Mina is taller than Aiko; far girls smaller by depth. No adults."
+   "note": "Bending Kota is clearly higher than seated Pip, whose head is below Kota's chest. Mina taller than Aiko as the spec asks. No adults."
   },
   {
    "id": "H3",
    "item": "joints bend right",
-   "result": "pass",
-   "note": "Elbows and knees fold naturally; thumbs on plausible sides on both reaching hands."
+   "result": "fail",
+   "note": "Pip's second leg has no foot of its own; two shins end in one shoe."
   },
   {
    "id": "H4",
    "item": "contact real",
-   "result": "pass",
-   "note": "Feet on floor, Pip's bottom and palm on the floor, the two hands a finger-width apart (moment before the grip). Help-up uses Kota's left and Pip's right hand, which is fine for a help-up."
+   "result": "fail",
+   "note": "Mina's feet are lost inside Pip's hair outline, so she does not stand on the floor readably; the hands a finger-width apart are what the spec asked."
   },
   {
    "id": "H5",
    "item": "balance",
    "result": "pass",
-   "note": "Kota leans with weight over both feet and a hand on his knee; Pip braced on his hand."
+   "note": "Kota's weight over both feet; Pip supported by seat and hand."
   },
   {
    "id": "H6",
    "item": "object scale",
-   "result": "fail",
-   "note": "Spec reality: the ball should be about one child-head wide. The code-drawn ball at the bottom-right (nearest to camera) is about 170 px wide while Pip's head is about 250 px: about 0.65 of a head, too small for the foreground."
+   "result": "pass",
+   "note": "Ball about one child head wide."
   },
   {
    "id": "H7",
    "item": "physics",
    "result": "pass",
-   "note": "Ball has speed lines rolling away toward the page edge, touched by nobody; bunting sags."
+   "note": "Ball rolls right with motion lines; pennant string sags."
   },
   {
    "id": "H8",
-   "item": "gaze and attention",
-   "result": "fail",
-   "note": "Kota and Pip look at each other (good), but both girls look straight out at the viewer, not at the help-up they are clapping for; Mina's layer asked for her head turned toward the boys."
+   "item": "gaze",
+   "result": "pass",
+   "note": "Kota looks down at Pip; Pip looks up toward Kota (pupils up, close enough); girls face the boys."
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
    "result": "pass",
-   "note": "Kota kind smile with forward lean; Pip grateful smile looking up with sweat drop; girls happy with hands together."
+   "note": "Kind helping lean and smile; Pip smiles reaching up; girls clap with open mouths."
   },
   {
    "id": "H10",
    "item": "behaviour and clothing fit place",
    "result": "fail",
-   "note": "Spec reality: Pip and Mina wear wave jerseys. Mina wears a plain shirt and Pip's emblem is a logo-like swoosh, so the two teams are not readable; Pip also lacks his wrist sweatband."
+   "note": "Spec reality: Aiko wears a star T-shirt and Mina a wave jersey; both girls' shirts are plain, so the team outfits are wrong."
   },
   {
    "id": "H11",
-   "item": "real group, no clones",
+   "item": "group variety",
    "result": "pass",
-   "note": "Girls differ in hair silhouette (loose long hair vs ponytail with bow), height and shirt; boys differ in hair (crest + headband vs messy, no headband), size and shirt. The girls share the same hands-together pose, which the spec requested (both clap); not clones."
+   "note": "Four distinct silhouettes: headband crest boy, messy-haired seated boy, tall loose-haired girl, small ponytail-bow girl. Girls share pose but differ in height and hair."
   },
   {
    "id": "H12",
    "item": "safe and gentle",
    "result": "pass",
-   "note": "Kind sporting moment, nothing scary."
+   "note": "A kind helping-up moment."
   }
  ],
  "variety": {
-  "camera": "medium shot, near eye-level / slightly low (scene 20 was wide, high corner)",
+  "camera": "medium shot, near eye-level (spec asked low); previous page wide high",
   "same_as_previous_page": false,
   "distinct_silhouettes": true
  },
  "creativity": {
   "survived": true,
-  "note": "The finger-width gap between Kota's hand and Pip's hand and the lone ball rolling off the bottom-right edge are both there; the 'star-jersey hand and wave-jersey hand' half is weakened because Pip's wave jersey reads as a swoosh logo, and the camera is closer to eye level than floor height."
+  "note": "Bending Kota looks big and kind, the ball rolls alone at the right edge, and a star-shirt hand and a wave-jersey hand are a finger-width apart. The low floor-height view is weak, but the idea reads."
  },
  "lineart": {
   "width_px": 2100,
   "height_px": 2625,
   "dpi": 300,
-  "ink_coverage": 0.095,
-  "solid_black_in2": 0.08,
+  "ink_coverage": 0.111,
+  "solid_black_in2": 0.09,
   "grey": 0.0,
-  "regions": 53,
-  "tiny_regions": 104,
-  "line_px": 11.2,
-  "line_pt": 2.69
+  "regions": 65,
+  "tiny_regions": 163,
+  "line_px": 12.0,
+  "line_pt": 2.88
  },
- "code_fixable": [
-  "Mina's solid black sneakers -> lineart.py hollow",
-  "Mina's scribbly hatch marks on shoulder/hands/shorts -> erase in code",
-  "Ball size: the ball is a code-drawn shape, so its h can be raised in the compose step (about 0.12-0.13) without redrawing"
- ],
+ "code_fixable": [],
  "lesson": {
-  "learned": "Composing one child per layer fixed the identity problems of the earlier tries (no wrong helper, no duplicate crest, Mina taller than Aiko), but team-jersey marks and small signature items like Pip's wrist cuff are still dropped or turned into a brand-like swoosh by FLUX klein, because the reference sheet's plain shirt and hair outweigh the words 'three wavy lines' and 'cuff on his left wrist'.",
-  "apply": "Draw team emblems (the Riverside wave lines, the star) and tiny signature items in code as a compose overlay on the shirt/wrist box, or make a MINA_J and PIP_J sheet in the wave jersey with the cuff first; give the far figures a head turn written as 'looking at the two boys to the left of the picture' and set the code ball h to at least the seated child's head width (about 0.12-0.13 of page height for this layout).",
-  "detect": "Zoom on every jersey chest and both wrists of each named child and check the team mark against the spec's outfit line; measure the ball width against the nearest child's head in pixels; check where background figures' eyes point relative to the focal action.",
-  "when": "Every two-team page (scenes with Riverside players), every composite page with far background figures who react to a foreground moment, and every page where a code-drawn prop must match a real-life scale fact."
+  "learned": "Placing Pip's layer (y 0.475) so his spiky back hair overlaps Mina's feet (bottom about 0.605) made the composite draw his hair lines straight through her legs, because the compositor pastes outlines over each other without hiding the farther figure behind the nearer one's filled silhouette.",
+  "apply": "In compose, keep every far figure's box fully clear of nearer figures' boxes (Mina's feet above Pip's hair top, or shift her left/right), or have the compositor white-fill each nearer layer's silhouette before pasting so it occludes what is behind; also name the shirt marks (star / three wave lines) as the first clause of each far girl's prompt and reject seeds where the mark is missing.",
+  "detect": "Zoom the region where two layer boxes overlap and look for zigzag lines crossing clothing or feet that vanish into another figure; at layer_pick, check each girl's chest for the star or wave lines before compositing.",
+  "when": "Every composite page with depth overlap between a near foreground figure and small background figures, and every page where team identity rests on a small chest mark drawn on a distant figure."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "limb error: Pip: folded second leg ends at the knee pad with no visible shin or sneaker (the layer asked for both shins and both sneakers visible); reads as a missing lower leg to a child",
-   "limb error: Mina: scribbly hatch/smudge marks on shoulder, hands and shorts, and odd stray marks on the legs",
-   "text or logo-like mark: Pip's jersey: one solid crescent/swoosh emblem that reads like a sports brand logo instead of a simple wave line",
-   "PIP: wrong outfit (Sits on the floor, one knee up, other hand flat on the floor behind him, right hand reaching up; grateful little smile with a sweat drop. But his signature wrist sweatband/cuff is missing (both wrists bare), his jersey carries one crescent/swoosh emblem that reads logo-like rather than the wave line(s) of the Riverside jersey, and the second leg (knee pad) has no visible shin/sneaker though the layer asked for both sneakers.)",
-   "MINA: wrong outfit (Tall girl, long loose hair, upward strand: she is Mina and she is taller than Aiko. Hands pressed together at chest (clap pose). Her shirt is a plain T-shirt with scribbled hatch marks: no Riverside wave lines, so the 'one girl from each team' part of the story is lost. Sneakers filled solid black. Faces the viewer instead of the boys.)",
-   "real-life check H1 failed: Kota about 3.6-4 heads and Pip with a large head fit the house style, but the two far girls are about 4.4-4.8 heads (Aiko should match the boys' 3.2-3.6), so the background layers use a different body style.",
-   "real-life check H6 failed: Spec reality: the ball should be about one child-head wide. The code-drawn ball at the bottom-right (nearest to camera) is about 170 px wide while Pip's head is about 250 px: about 0.65 of a head, too small for the foreground.",
-   "real-life check H8 failed: Kota and Pip look at each other (good), but both girls look straight out at the viewer, not at the help-up they are clapping for; Mina's layer asked for her head turned toward the boys.",
-   "real-life check H10 failed: Spec reality: Pip and Mina wear wave jerseys. Mina wears a plain shirt and Pip's emblem is a logo-like swoosh, so the two teams are not readable; Pip also lacks his wrist sweatband."
+   "limb error: Pip: two shins but only one sneaker; the folded leg's foot is missing and merges into the raised leg's shoe",
+   "limb error: Mina: her lower legs and feet are cut by Pip's hair outline and merge into it, so her feet are unreadable (composite depth collision)",
+   "PIP: wrong action (Sits with one knee up, hand on floor, reaches up, small smile, wave jersey. But the second leg has no foot (only one sneaker for two shins), not the stretched leg with its own sneaker the spec asked for; his back-hair spikes are composited over Mina's legs.)",
+   "MINA: wrong outfit (Tall, long loose hair, claps happily, but her shirt is plain: no wave lines, so she does not read as a Riverside player. Her shorts, legs and feet are sliced by Pip's zigzag hair outline (layer collision) and her feet do not reach the floor cleanly.)",
+   "AIKO: wrong outfit (Ponytail with bow, smaller than Mina, claps happily, but her T-shirt has no star, so the one-from-each-team idea is lost.)",
+   "1 hand(s) with a wrong finger count (Kota's reaching hand: thumb and index raised, then flat bands, so it reads as about 4 digits (ambiguous). Pip's reaching hand has 5. Kota's knee hand and Pip's floor hand read OK. The girls' clapping hands are tiny and not counted as wrong.)",
+   "real-life check H3 failed: Pip's second leg has no foot of its own; two shins end in one shoe.",
+   "real-life check H4 failed: Mina's feet are lost inside Pip's hair outline, so she does not stand on the floor readably; the hands a finger-width apart are what the spec asked.",
+   "real-life check H10 failed: Spec reality: Aiko wears a star T-shirt and Mina a wave jersey; both girls' shirts are plain, so the team outfits are wrong."
   ],
-  "fix": [
-   "fix in code: Mina's solid black sneakers -> lineart.py hollow",
-   "fix in code: Mina's scribbly hatch marks on shoulder/hands/shorts -> erase in code",
-   "fix in code: Ball size: the ball is a code-drawn shape, so its h can be raised in the compose step (about 0.12-0.13) without redrawing"
-  ],
+  "fix": [],
   "incomplete": [],
   "warnings": []
  }
