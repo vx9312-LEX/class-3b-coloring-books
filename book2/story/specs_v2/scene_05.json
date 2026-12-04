@@ -117,28 +117,25 @@
    "x": 0.36,
    "y": 0.26,
    "h": 0.42,
-   "file": "scene_05_kota_s3"
+   "file": "scene_05_kota_s17"
   },
   {
    "layer": "daichi",
    "x": 0.02,
    "y": 0.5,
    "h": 0.7,
-   "hollow": true
+   "hollow": true,
+   "file": "scene_05_daichi_s6",
+   "rot": 6
   },
   {
    "layer": "aiko",
    "x": 0.55,
    "y": 0.5,
    "h": 0.7,
-   "file": "scene_05_aiko_s4",
-   "flip": true
-  },
-  {
-   "shape": "ball",
-   "x": 0.44,
-   "y": 0.6,
-   "h": 0.05
+   "file": "scene_05_aiko_s6",
+   "flip": true,
+   "rot": -6
   }
  ],
  "review": [

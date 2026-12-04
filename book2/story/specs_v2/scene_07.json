@@ -147,21 +147,23 @@
    "x": 0.5,
    "y": 0.43,
    "h": 0.19,
-   "file": "scene_07_sho_s4"
+   "file": "scene_07_sho_s7"
   },
   {
    "layer": "daichi",
    "x": 0.0,
    "y": 0.27,
    "h": 0.7,
-   "hollow": true
+   "hollow": true,
+   "file": "scene_07_daichi_s16",
+   "rot": -5
   },
   {
    "layer": "kota",
    "x": 0.6,
    "y": 0.4,
    "h": 0.57,
-   "file": "scene_07_kota_s3"
+   "file": "scene_07_kota_s10_fix"
   }
  ],
  "review_notes": [

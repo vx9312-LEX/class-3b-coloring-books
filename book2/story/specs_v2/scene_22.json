@@ -13,7 +13,7 @@
    "ref": "KOTA_J",
    "face_visible": true,
    "where": "centre, middle distance, facing us and Sho, an empty stretch of floor between him and Sho",
-   "action": "has just pushed a two-handed pass forward: both arms stretched out toward Sho, hands open, the ball already in the air between them",
+   "action": "pushes a two-handed pass forward toward Sho: both arms stretched out, both open hands on the back of the ball as it leaves his fingertips",
    "emotion": "bright, generous smile, eyes on his friend Sho, not on the hoop",
    "props": [
     "basketball (in the air, just left his hands)"
@@ -91,7 +91,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view, body turned to the right, both arms fully visible from the shoulders: he has just thrown a two-handed chest pass to the right: both arms stretched straight out toward the right side of the picture at chest height, both hands open with all five fingers spread, palms pushed flat toward the right, the two hands apart with a gap between them, neither hand touching the other; front foot stepping forward to the right; eyes looking to the right after the ball; a bright, generous smile. His hands are empty."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing right: he pushes one basketball drawn as a white outline with its curved seam lines away from his chest toward the right with both hands: both arms stretched straight out toward the right, one arm just above the other, both open hands pressed against the back of the ball, fingers spread, the ball just leaving his fingertips; his right foot steps forward to the right; eyes looking to the right after the ball; a bright, generous smile."
   },
   {
    "id": "sho",
@@ -155,6 +155,7 @@
  ],
  "review": [
   "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
-  "2026-12-04 batch 7: gate 17/18/19/22 layer faults re-rolled (digits, star, look-alike hair, legs)"
+  "2026-12-04 batch 7: gate 17/18/19/22 layer faults re-rolled (digits, star, look-alike hair, legs)",
+  "2026-12-04 batch 10: the ball in the layer ties both hands; hair strands on the back of the head"
  ]
 }
