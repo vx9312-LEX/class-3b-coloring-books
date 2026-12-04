@@ -85,7 +85,7 @@
   "every raised arm runs unbroken from a shoulder to an open five-fingered hand; nobody holds a ball",
   "a time-out at the bench: all five wear the star team T-shirts and the shout shows only as open mouths"
  ],
- "prompt_scene": "Over-the-shoulder medium view at a school gym sideline: a long bench behind with two folded towels and two water bottles. Exactly five children stand in a tight ring, all in team T-shirts with one star drawn as an outline. Across the ring, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, shouts with a determined grin, his wristband hand on top of the pile. Beside him, Daichi, the tallest and broadest boy, with a short rounded crew cut, NOT spiky, from image 2, a head taller, shouts too. In front, seen from behind: Aiko, a girl with a high ponytail and big bow, at the left edge; Kenta, a boy with swept-back spiky hair, at the right edge; Sho, the smallest boy with one tall tuft, only his head and raised arm at the bottom centre. Five simple hands stack in the middle at chest height. Exactly five children are in the picture.",
+ "prompt_scene": "Over-the-shoulder medium view at a school gym sideline: a long bench behind with two folded towels and two water bottles. Exactly five children stand in a tight ring, all in team T-shirts with one star drawn as an outline. Across the ring, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, shouts with a determined grin, his wristband hand on top of the pile. Beside him, Daichi, the tallest and broadest boy, with messy short spiky hair drawn as outlines, from image 2, a head taller, shouts too. In front, seen from behind: Aiko, a girl with a high ponytail and big bow, at the left edge; Kenta, a boy with swept-back spiky hair, at the right edge; Sho, the smallest boy with one tall tuft, only his head and raised arm at the bottom centre. Five simple hands stack in the middle at chest height. Exactly five children are in the picture.",
  "layers": [
   {
    "id": "bg",
@@ -160,41 +160,41 @@
   {
    "layer": "daichi",
    "file": "scene_19_daichi_s8",
-   "x": 0.4,
-   "y": 0.1,
-   "h": 0.66,
+   "x": 0.42,
+   "y": 0.13,
+   "h": 0.62,
    "rot": -6
   },
   {
    "layer": "kota",
    "file": "scene_19_kota_s4",
-   "x": 0.14,
-   "y": 0.2,
-   "h": 0.56,
+   "x": 0.1,
+   "y": 0.19,
+   "h": 0.54,
    "rot": 7
   },
   {
    "layer": "aiko",
    "file": "scene_19_aiko_s5",
-   "x": -0.07,
-   "y": 0.44,
-   "h": 0.78,
-   "rot": 8
+   "x": -0.08,
+   "y": 0.37,
+   "h": 0.76,
+   "rot": 10.0
   },
   {
    "layer": "kenta",
    "file": "scene_19_kenta_s6",
-   "x": 0.57,
-   "y": 0.44,
-   "h": 0.78,
-   "rot": -8
+   "x": 0.6,
+   "y": 0.37,
+   "h": 0.76,
+   "rot": -10.0
   },
   {
    "layer": "sho",
    "file": "scene_19_sho_s4",
-   "x": 0.3,
-   "y": 0.64,
-   "h": 0.46
+   "x": 0.29,
+   "y": 0.56,
+   "h": 0.76
   }
  ],
  "review_notes": [

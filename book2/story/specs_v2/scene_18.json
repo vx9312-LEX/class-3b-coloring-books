@@ -25,7 +25,7 @@
    "ref": "DAICHI_J",
    "face_visible": false,
    "where": "far behind, small, left side of the picture beside Kota's head",
-   "action": "waves both arms high; the big broad boy with a short rounded crew cut, NOT spiky, in a star team T-shirt, visibly bigger than the girl",
+   "action": "waves both arms high; the big broad boy with messy short spiky hair drawn as outlines, in a star team T-shirt, visibly bigger than the girl",
    "emotion": "eager, calling",
    "props": [],
    "layer": "daichi"
@@ -64,7 +64,7 @@
   "the two friends are small because they stand far away on the same floor, feet on the ground",
   "the big boy far left is still visibly bigger than the ponytail girl far right"
  ],
- "prompt_scene": "Close-up at eye level in a school gym during a game. Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in his star team T-shirt, fills the front from the chest up: both hands, a wristband on each wrist, grip one basketball tight against his chest at the page bottom; a sweat drop outline on his cheek, eyebrows knitted, his eyes slide sideways back over his shoulder toward the voices behind him. Far behind, small, on the same floor by a plain wall with blank pennants: above his left shoulder, a big broad boy with a short rounded crew cut, NOT spiky, in a star T-shirt, waves both arms; above his right shoulder, a smaller girl with a high ponytail and a big bow, in a star T-shirt, cups one hand at her mouth and waves. Exactly three children are in the picture.",
+ "prompt_scene": "Close-up at eye level in a school gym during a game. Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in his star team T-shirt, fills the front from the chest up: both hands, a wristband on each wrist, grip one basketball tight against his chest at the page bottom; a sweat drop outline on his cheek, eyebrows knitted, his eyes slide sideways back over his shoulder toward the voices behind him. Far behind, small, on the same floor by a plain wall with blank pennants: above his left shoulder, a big broad boy with messy short spiky hair drawn as outlines, in a star T-shirt, waves both arms; above his right shoulder, a smaller girl with a high ponytail and a big bow, in a star T-shirt, cups one hand at her mouth and waves. Exactly three children are in the picture.",
  "check_notes": [
   "Idea line: 'eyes turn away from the hoop' was not drawable (the hoop is behind the camera); now the visible thing is the sideways glance back over his shoulder.",
   "Gaze (H8): he cannot see behind him, so his head turns a little and his eyes slide back over his shoulder - he hears them and turns toward the voices.",

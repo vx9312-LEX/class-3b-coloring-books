@@ -151,7 +151,7 @@
     "Daichi is about a head taller and much broader than small Kota, and both his feet stand on the ground",
     "Kota's feet are off the ground with a small oval shadow outline under him; the ball is about one child-head wide"
    ],
-   "prompt_scene": "Low-angle wide view from near the ground of an outdoor school basketball court at recess, with exactly two children; we look up at the underside of the hoop. One hoop with a big-holed net stands on a tall pole at the right, its rim high above the children; a low fence and the school behind. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, leaps for a layup, one knee raised, right arm stretched high, the basketball just leaving his fingertips toward the rim; he grins, a small oval shadow outline on the ground below him. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 2, both feet on the ground and both arms spread wide, twists round, mouth open in surprise. A zig-zag line of small dust puffs in open outlines runs along the ground from Daichi's feet to under Kota."
+   "prompt_scene": "Low-angle wide view from near the ground of an outdoor school basketball court at recess, with exactly two children; we look up at the underside of the hoop. One hoop with a big-holed net stands on a tall pole at the right, its rim high above the children; a low fence and the school behind. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, leaps for a layup, one knee raised, right arm stretched high, the basketball just leaving his fingertips toward the rim; he grins, a small oval shadow outline on the ground below him. On the left, Daichi, the tallest and broadest boy, with a messy short spiky hair drawn as outlines from image 2, both feet on the ground and both arms spread wide, twists round, mouth open in surprise. A zig-zag line of small dust puffs in open outlines runs along the ground from Daichi's feet to under Kota."
   },
   {
    "n": 3,
@@ -439,7 +439,7 @@
       "KOTA",
       "DAICHI"
      ],
-     "prompt": "Exactly two boys stand side by side on the same level, full body, cheering and looking up. On the left, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, holds one basketball tucked under his left arm, presses his right fist proudly against the middle of his own chest and lifts his chin with a big confident grin. On the right, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 2, his hair smooth and rounded, not spiky, a full head taller than Kota, throws both fists high above his head and laughs with a wide open grin. Exactly two children are in the picture: the small boy holds the ball.",
+     "prompt": "Exactly two boys stand side by side on the same level, full body, cheering and looking up. On the left, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, holds one basketball tucked under his left arm, presses his right fist proudly against the middle of his own chest and lifts his chin with a big confident grin. On the right, Daichi, the tallest and broadest boy, with a messy short spiky hair drawn as outlines from image 2, his hair drawn as outlines, not spiky, a full head taller than Kota, throws both fists high above his head and laughs with a wide open grin. Exactly two children are in the picture: the small boy holds the ball.",
      "people": 2
     },
     {
@@ -564,11 +564,11 @@
    },
    "idea": "the raised open hands of his own two teammates stand at the left and right edges like the two posts of an open gate, and Kota charges through the middle with his eyes on the net hanging at the top edge, past both of them",
    "reality": [
-    "the two teammates look bigger only because they are close; the broad crew-cut boy has higher, wider shoulders than the ponytail girl",
+    "the two teammates look bigger only because they are close; the broad boy has higher, wider shoulders than the ponytail girl",
     "the ball is about as wide as Kota's head and bounces just below his dribbling hand; one foot is on the floor as he runs",
-    "all three wear the team T-shirt; only Kota wears a sweatband, the two back views show a bare crew-cut head and a ponytail with a bow"
+    "all three wear the team T-shirt; only Kota wears a sweatband, the two back views show a bare head of short spiky hair and a ponytail with a bow"
    ],
-   "prompt_scene": "Over-the-shoulder view from under the basket in a school gym, with exactly three children in plain team T-shirts: a long empty court with painted lines, tall windows behind, the hoop net drawn as outlines at the top edge. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, dribbles one basketball fast toward us, the ball bouncing below his right hand, eyes locked on the rim, fierce. At the left front, seen from behind from the waist up, Daichi, the tallest and broadest boy, with a short rounded crew cut, not spiky, raises his open left hand. At the right front, seen from behind, Aiko, the girl with the high ponytail tied with a big bow, smaller than Daichi, raises her open right hand. Kota runs through the gap between their hands. Exactly three children are in the picture.",
+   "prompt_scene": "Over-the-shoulder view from under the basket in a school gym, with exactly three children in plain team T-shirts: a long empty court with painted lines, tall windows behind, the hoop net drawn as outlines at the top edge. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, dribbles one basketball fast toward us, the ball bouncing below his right hand, eyes locked on the rim, fierce. At the left front, seen from behind from the waist up, Daichi, the tallest and broadest boy, with a messy short spiky hair drawn as outlines, raises his open left hand. At the right front, seen from behind, Aiko, the girl with the high ponytail tied with a big bow, smaller than Daichi, raises her open right hand. Kota runs through the gap between their hands. Exactly three children are in the picture.",
    "review_notes": [
     "Draft never dressed the two back views: klein would have guessed their clothes (school uniform or a copy of Kota's). Both now wear the plain team T-shirt in the prompt.",
     "Draft had the right hand 'on the ball' in the action but the ball 'below the hand in mid-bounce' in reality; unified to the moment just after the push (hands lesson 9).",
@@ -862,10 +862,10 @@
     "Dropped the master's 'ball cart by the wall': a cart full of balls breaks the 'exactly one basketball' count and is a texture field.",
     "Sho seen far from behind is Kota's height with spiky hair in the same jersey: clone risk (law 4). Gave him a floppy tuft and an after-practice towel round his neck as a distinct silhouette.",
     "Far children had no clothing in the draft prompt (no refs for them): added team T-shirts and shorts for outfit continuity.",
-    "Daichi's crew cut stated as smooth and rounded (lesson 10) so it does not turn spiky; 'kind eyes' keeps the frown gentle.",
+    "Daichi's hair as on his sheet (lesson 10) so it does not turn spiky; 'kind eyes' keeps the frown gentle.",
     "Kenta is not in the picture and is not mentioned; 'everyone walks away' is carried by the two back views plus the empty floor."
    ],
-   "prompt_scene": "Wide eye-level view of exactly four children in a quiet school gym after practice: a long empty wooden floor, an open double door in the far wall. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth, from image 1, a full head taller than the small boy, rests his open right hand on his chest and looks down at him with kind eyes and a gentle, worried frown. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 2, turns half away, hugs one basketball to his chest with both arms and pouts at the floor. Far away in the door, in the gap between them, a ponytailed girl with a big bow and a tiny boy with a floppy tuft and a towel round his neck, both in team T-shirts, walk out with lowered heads, seen from behind. Exactly four children are in the picture.",
+   "prompt_scene": "Wide eye-level view of exactly four children in a quiet school gym after practice: a long empty wooden floor, an open double door in the far wall. On the left, Daichi, the tallest and broadest boy, with a messy short spiky hair drawn as outlines, from image 1, a full head taller than the small boy, rests his open right hand on his chest and looks down at him with kind eyes and a gentle, worried frown. On the right, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 2, turns half away, hugs one basketball to his chest with both arms and pouts at the floor. Far away in the door, in the gap between them, a ponytailed girl with a big bow and a tiny boy with a floppy tuft and a towel round his neck, both in team T-shirts, walk out with lowered heads, seen from behind. Exactly four children are in the picture.",
    "layers": [
     {
      "id": "bg",
@@ -1464,7 +1464,7 @@
     "the whiteboard stands on the floor on wheels and is about as tall as Yumi; she holds the marker against the board at her chest height, and the board shows only circles and arrows, with no letters or numbers",
     "Yumi wears her school uniform (she helps, she does not play); the two boys wear the star team T-shirts, shorts and sneakers"
    ],
-   "prompt_scene": "A school gym at practice seen at eye level, wall bars and one bench with two folded towels behind; three children. At the left, Yumi, the girl with the straight chin-length bob and big round glasses from image 2, in her school uniform, draws with a marker on a small wheeled whiteboard as tall as she is, glancing at the boys with a shy smile; the board shows only one big circle, one small circle and two curved arrows, with no letters. Beside the board, Daichi, the tallest and broadest boy, with a short rounded crew cut, not spiky, from image 1, raises both arms straight up with open hands like a wall, grinning down at Kota. At the right on the same floor line, seen from behind, Kota, a small boy with a spiky crest, a white sweatband and a team T-shirt, stretches both arms up to copy him; his hands reach only Daichi's chin. Exactly three children are in the picture, nobody else."
+   "prompt_scene": "A school gym at practice seen at eye level, wall bars and one bench with two folded towels behind; three children. At the left, Yumi, the girl with the straight chin-length bob and big round glasses from image 2, in her school uniform, draws with a marker on a small wheeled whiteboard as tall as she is, glancing at the boys with a shy smile; the board shows only one big circle, one small circle and two curved arrows, with no letters. Beside the board, Daichi, the tallest and broadest boy, with a messy short spiky hair drawn as outlines, from image 1, raises both arms straight up with open hands like a wall, grinning down at Kota. At the right on the same floor line, seen from behind, Kota, a small boy with a spiky crest, a white sweatband and a team T-shirt, stretches both arms up to copy him; his hands reach only Daichi's chin. Exactly three children are in the picture, nobody else."
   },
   {
    "n": 14,
@@ -1544,7 +1544,7 @@
     "Kota, crouching, is clearly lower than Daichi's head; Aiko and Kenta are much smaller because they stand far back on the same court, and their feet touch the ground",
     "there is only one ball on the page; all four children wear the star team T-shirts, shorts and sneakers"
    ],
-   "prompt_scene": "Low view from knee height across an outdoor school basketball court on a sunny afternoon: painted ground lines, three cones with outlined stripes, the hoop on a tall pole far behind, a low fence. Four children in star team T-shirts and shorts. In the middle, Daichi, the tallest and broadest boy, with a short rounded crew cut, smooth and not spiky, from image 2, stands feet wide, knees bent, tongue out, bouncing one basketball between his legs with his right hand, his left hand open behind his knee to catch it; a thin dashed zig-zag outline shows the ball's path. At the left, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, crouches even lower, both fists pumped, grinning proudly. Far behind, small, Aiko, a girl with a high ponytail and big bow, claps, and Kenta, a boy with swept-back spiky hair and a bare forehead, laughs with one fist up. Exactly four children are in the picture.",
+   "prompt_scene": "Low view from knee height across an outdoor school basketball court on a sunny afternoon: painted ground lines, three cones with outlined stripes, the hoop on a tall pole far behind, a low fence. Four children in star team T-shirts and shorts. In the middle, Daichi, the tallest and broadest boy, with a messy short spiky hair drawn as outlines and not spiky, from image 2, stands feet wide, knees bent, tongue out, bouncing one basketball between his legs with his right hand, his left hand open behind his knee to catch it; a thin dashed zig-zag outline shows the ball's path. At the left, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, crouches even lower, both fists pumped, grinning proudly. Far behind, small, Aiko, a girl with a high ponytail and big bow, claps, and Kenta, a boy with swept-back spiky hair and a bare forehead, laughs with one fist up. Exactly four children are in the picture.",
    "layers": [
     {
      "id": "bg",
@@ -1825,7 +1825,7 @@
       "PIP"
      ],
      "people": 2,
-     "prompt": "Exactly two children shake hands before a game, seen from a little above, standing on a wooden floor. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 1, NOT spiky, in his team T-shirt with a star drawn as an outline, white inside, bends forward low from the waist with a kind wide grin and holds out his big right hand. On the right, Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in his team T-shirt with a wave emblem of three curved lines, outline only, stands on tiptoe and reaches up with his right hand, shy but smiling. Their two right hands meet in the middle. The small boy's head reaches the big boy's chest. Exactly two children are in the picture."
+     "prompt": "Exactly two children shake hands before a game, seen from a little above, standing on a wooden floor. On the left, Daichi, the tallest and broadest boy, with a messy short spiky hair drawn as outlines from image 1, NOT spiky, in his team T-shirt with a star drawn as an outline, white inside, bends forward low from the waist with a kind wide grin and holds out his big right hand. On the right, Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in his team T-shirt with a wave emblem of three curved lines, outline only, stands on tiptoe and reaches up with his right hand, shy but smiling. Their two right hands meet in the middle. The small boy's head reaches the big boy's chest. Exactly two children are in the picture."
     },
     {
      "id": "family",
@@ -2093,7 +2093,7 @@
      "ref": "DAICHI_J",
      "face_visible": false,
      "where": "far behind, small, left side of the picture beside Kota's head",
-     "action": "waves both arms high; the big broad boy with a short rounded crew cut, NOT spiky, in a star team T-shirt, visibly bigger than the girl",
+     "action": "waves both arms high; the big broad boy with messy short spiky hair drawn as outlines, in a star team T-shirt, visibly bigger than the girl",
      "emotion": "eager, calling",
      "props": [],
      "layer": "daichi"
@@ -2132,7 +2132,7 @@
     "the two friends are small because they stand far away on the same floor, feet on the ground",
     "the big boy far left is still visibly bigger than the ponytail girl far right"
    ],
-   "prompt_scene": "Close-up at eye level in a school gym during a game. Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in his star team T-shirt, fills the front from the chest up: both hands, a wristband on each wrist, grip one basketball tight against his chest at the page bottom; a sweat drop outline on his cheek, eyebrows knitted, his eyes slide sideways back over his shoulder toward the voices behind him. Far behind, small, on the same floor by a plain wall with blank pennants: above his left shoulder, a big broad boy with a short rounded crew cut, NOT spiky, in a star T-shirt, waves both arms; above his right shoulder, a smaller girl with a high ponytail and a big bow, in a star T-shirt, cups one hand at her mouth and waves. Exactly three children are in the picture.",
+   "prompt_scene": "Close-up at eye level in a school gym during a game. Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, in his star team T-shirt, fills the front from the chest up: both hands, a wristband on each wrist, grip one basketball tight against his chest at the page bottom; a sweat drop outline on his cheek, eyebrows knitted, his eyes slide sideways back over his shoulder toward the voices behind him. Far behind, small, on the same floor by a plain wall with blank pennants: above his left shoulder, a big broad boy with messy short spiky hair drawn as outlines, in a star T-shirt, waves both arms; above his right shoulder, a smaller girl with a high ponytail and a big bow, in a star T-shirt, cups one hand at her mouth and waves. Exactly three children are in the picture.",
    "check_notes": [
     "Idea line: 'eyes turn away from the hoop' was not drawable (the hoop is behind the camera); now the visible thing is the sideways glance back over his shoulder.",
     "Gaze (H8): he cannot see behind him, so his head turns a little and his eyes slide back over his shoulder - he hears them and turns toward the voices.",
@@ -2310,7 +2310,7 @@
     "every raised arm runs unbroken from a shoulder to an open five-fingered hand; nobody holds a ball",
     "a time-out at the bench: all five wear the star team T-shirts and the shout shows only as open mouths"
    ],
-   "prompt_scene": "Over-the-shoulder medium view at a school gym sideline: a long bench behind with two folded towels and two water bottles. Exactly five children stand in a tight ring, all in team T-shirts with one star drawn as an outline. Across the ring, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, shouts with a determined grin, his wristband hand on top of the pile. Beside him, Daichi, the tallest and broadest boy, with a short rounded crew cut, NOT spiky, from image 2, a head taller, shouts too. In front, seen from behind: Aiko, a girl with a high ponytail and big bow, at the left edge; Kenta, a boy with swept-back spiky hair, at the right edge; Sho, the smallest boy with one tall tuft, only his head and raised arm at the bottom centre. Five simple hands stack in the middle at chest height. Exactly five children are in the picture.",
+   "prompt_scene": "Over-the-shoulder medium view at a school gym sideline: a long bench behind with two folded towels and two water bottles. Exactly five children stand in a tight ring, all in team T-shirts with one star drawn as an outline. Across the ring, Kota, the small boy with the white sweatband and tall crest of spiky hair from image 1, shouts with a determined grin, his wristband hand on top of the pile. Beside him, Daichi, the tallest and broadest boy, with messy short spiky hair drawn as outlines, from image 2, a head taller, shouts too. In front, seen from behind: Aiko, a girl with a high ponytail and big bow, at the left edge; Kenta, a boy with swept-back spiky hair, at the right edge; Sho, the smallest boy with one tall tuft, only his head and raised arm at the bottom centre. Five simple hands stack in the middle at chest height. Exactly five children are in the picture.",
    "layers": [
     {
      "id": "bg",
@@ -2385,41 +2385,41 @@
     {
      "layer": "daichi",
      "file": "scene_19_daichi_s8",
-     "x": 0.4,
-     "y": 0.1,
-     "h": 0.66,
+     "x": 0.42,
+     "y": 0.13,
+     "h": 0.62,
      "rot": -6
     },
     {
      "layer": "kota",
      "file": "scene_19_kota_s4",
-     "x": 0.14,
-     "y": 0.2,
-     "h": 0.56,
+     "x": 0.1,
+     "y": 0.19,
+     "h": 0.54,
      "rot": 7
     },
     {
      "layer": "aiko",
      "file": "scene_19_aiko_s5",
-     "x": -0.07,
-     "y": 0.44,
-     "h": 0.78,
-     "rot": 8
+     "x": -0.08,
+     "y": 0.37,
+     "h": 0.76,
+     "rot": 10.0
     },
     {
      "layer": "kenta",
      "file": "scene_19_kenta_s6",
-     "x": 0.57,
-     "y": 0.44,
-     "h": 0.78,
-     "rot": -8
+     "x": 0.6,
+     "y": 0.37,
+     "h": 0.76,
+     "rot": -10.0
     },
     {
      "layer": "sho",
      "file": "scene_19_sho_s4",
-     "x": 0.3,
-     "y": 0.64,
-     "h": 0.46
+     "x": 0.29,
+     "y": 0.56,
+     "h": 0.76
     }
    ],
    "review_notes": [
@@ -2537,7 +2537,7 @@
       "DAICHI_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper, seen from slightly above: Daichi, the tallest and broadest boy, with a short rounded crew cut, NOT spiky, from image 1, in a team T-shirt with a simple five-pointed star outline, shorts and sneakers, follows through a big two-handed pass with both arms stretched toward the upper right, hands open and empty, looking to the upper right and grinning happily. Full body, black ink outlines only."
+     "prompt": "Exactly one child on plain white paper, seen from slightly above: Daichi, the tallest and broadest boy, with messy short spiky hair drawn as outlines, from image 1, in a team T-shirt with a simple five-pointed star outline, shorts and sneakers, follows through a big two-handed pass with both arms stretched toward the upper right, hands open and empty, looking to the upper right and grinning happily. Full body, black ink outlines only."
     },
     {
      "id": "aiko",
@@ -3321,7 +3321,7 @@
       "DAICHI_J"
      ],
      "people": 2,
-     "prompt": "Exactly two children play a gentle game of guarding, seen from a little above, both giggling. In front, Sho, the smallest boy, with one tall tuft of messy hair from image 1, in a team shirt with a star outline, hops up with both arms waving high, asking for the ball, a small oval shadow under his feet. Just behind him, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 2, NOT spiky, in a team shirt with a star outline, spreads his big arms wide to guard him, grinning kindly. The small boy's head reaches the big boy's chest."
+     "prompt": "Exactly two children play a gentle game of guarding, seen from a little above, both giggling. In front, Sho, the smallest boy, with one tall tuft of messy hair from image 1, in a team shirt with a star outline, hops up with both arms waving high, asking for the ball, a small oval shadow under his feet. Just behind him, Daichi, the tallest and broadest boy, with a messy short spiky hair drawn as outlines from image 2, NOT spiky, in a team shirt with a star outline, spreads his big arms wide to guard him, grinning kindly. The small boy's head reaches the big boy's chest."
     }
    ],
    "compose": [
@@ -3500,10 +3500,10 @@
    "idea": "the picture of page 1 again - Kota seen between three very different heads (a broad crew cut, a tiny messy head, long loose hair) - but now the heads are friends from two teams sitting close, and the ball is held out to them instead of tucked under his arm",
    "reality": [
     "all four sit on the same court; the three in front are nearer, so their heads and shoulders are bigger on the page, and Kota's face and ball show above tiny Pip's head",
-    "back views differ: Daichi broadest with a short rounded crew cut (not spiky), Pip smallest with short low messy hair, Mina tallest with long straight hair; only Kota has a sweatband and a spiky crest",
+    "back views differ: Daichi broadest with a messy short spiky hair drawn as outlines (not spiky), Pip smallest with short low messy hair, Mina tallest with long straight hair; only Kota has a sweatband and a spiky crest",
     "the sun is behind Kota, so the long shadows (outline only) stretch toward us; the ball is about as wide as Kota's head and both his hands hold it"
    ],
-   "prompt_scene": "Back-row view of a park basketball court at sunset, four children sitting close together on the court. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a team shirt with a star outline, sits cross-legged facing us, holds one basketball out to his friends with both hands and smiles softly as he speaks. In front, seen from behind, in team T-shirts: at left, Daichi, a broad boy with a short rounded crew cut, smooth, not spiky; in the centre, sitting low, Pip, a tiny boy with short low messy hair; at right, Mina, a tall girl with long straight hair loose down her back. Behind Kota a big low sun with simple rays sits behind the hoop on its pole, with round treetops, and long outline shadows stretch toward us. Exactly four children are in the picture."
+   "prompt_scene": "Back-row view of a park basketball court at sunset, four children sitting close together on the court. In the middle, Kota, the small boy with the white sweatband on his forehead and the tall crest of spiky hair from image 1, in a team shirt with a star outline, sits cross-legged facing us, holds one basketball out to his friends with both hands and smiles softly as he speaks. In front, seen from behind, in team T-shirts: at left, Daichi, a broad boy with a messy short spiky hair drawn as outlines, not spiky; in the centre, sitting low, Pip, a tiny boy with short low messy hair; at right, Mina, a tall girl with long straight hair loose down her back. Behind Kota a big low sun with simple rays sits behind the hoop on its pole, with round treetops, and long outline shadows stretch toward us. Exactly four children are in the picture."
   },
   {
    "n": 29,
@@ -3708,7 +3708,7 @@
       "PIP"
      ],
      "people": 2,
-     "prompt": "Exactly two children stand side by side on the ground, both cheering and looking a little to the left, seen from slightly below. On the left, Daichi, the tallest and broadest boy, with a short rounded crew cut from image 1, smooth and not spiky, in a team shirt with a star outline, stands with both hands on his hips and a wide grin. On the right, Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in a team shirt with three curved wave lines in outline, stands on tiptoe with both fists raised at shoulder height and a big smile. His head reaches the big boy's chest."
+     "prompt": "Exactly two children stand side by side on the ground, both cheering and looking a little to the left, seen from slightly below. On the left, Daichi, the tallest and broadest boy, with a messy short spiky hair drawn as outlines from image 1, smooth and not spiky, in a team shirt with a star outline, stands with both hands on his hips and a wide grin. On the right, Pip, the smallest boy of the other team, with short messy hair and round cheeks from image 2, in a team shirt with three curved wave lines in outline, stands on tiptoe with both fists raised at shoulder height and a big smile. His head reaches the big boy's chest."
     },
     {
      "id": "kota",
