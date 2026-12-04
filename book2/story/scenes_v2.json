@@ -1241,7 +1241,7 @@
      "kind": "background",
      "refs": [],
      "people": 0,
-     "prompt": "An architectural line drawing of the side of an indoor sports hall at eye level: a wooden floor with two painted lines; on the back wall a short section of wall bars; on the floor at the right exactly three training cones in a row, each an outline cone with two open stripes; at the far left a basketball backboard mounted high on the wall, its hoop and net near the top edge of the picture, far above the floor. The floor is bare; the only objects are the wall bars, the three cones and the hoop."
+     "prompt": "An architectural line drawing of the side of an indoor sports hall, seen straight from the side at eye level: the line where the back wall meets the wooden floor runs straight and level across the whole picture at a little below the middle, the floor below it with two painted lines running level across; on the back wall in the middle a short section of wall bars standing on the floor; on the floor at the far right exactly three training cones in a row, each an outline cone with two open stripes; at the far left a basketball backboard mounted high on the wall, its hoop and net near the top edge of the picture. Open empty floor in the middle and at the left. No people, no balls."
     },
     {
      "id": "aiko",
@@ -1259,7 +1259,7 @@
       "KOTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter view turned to the right: he has just made a one-handed push pass to the right: his right arm stretched straight out toward the right with the open hand, five fingers spread, palm toward the right; his left arm hangs at his side with a loose fist; his right foot steps toward the right; eyebrows knitted in a doubtful frown, eyes to the right. His hands are empty."
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter view turned to the right: he has just made a one-handed push pass to the right: his right arm stretched straight out toward the right, the hand open with the palm toward the right, four fingers together pointing up and the thumb apart from them; his left arm hangs at his side with a loose fist; his right foot steps toward the right; eyebrows knitted in a doubtful frown, eyes to the right. His hands are empty."
     }
    ],
    "compose": [
@@ -1298,7 +1298,8 @@
     "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
     "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)",
     "2026-12-04 batch 10: the ball in the layer ties both hands; hair strands on the back of the head",
-    "2026-12-04 batch 13: one-handed push pass (Klein draws no two-handed pass); 18 grip as drawn; 19/aiko cheek turn"
+    "2026-12-04 batch 13: one-handed push pass (Klein draws no two-handed pass); 18 grip as drawn; 19/aiko cheek turn",
+    "2026-12-04 batch 14: 11/kota five digits named; bg as a level side view with open floor"
    ]
   },
   {
@@ -2250,10 +2251,10 @@
     },
     {
      "layer": "kota",
-     "x": 0.27,
-     "y": 0.3,
-     "h": 1.0,
-     "file": "scene_18_kota_s14"
+     "x": 0.25,
+     "y": 0.255,
+     "h": 1.06,
+     "file": "scene_18_kota_s14_fix"
     },
     {
      "erase": [
@@ -2270,12 +2271,6 @@
       1.0,
       0.47
      ]
-    },
-    {
-     "shape": "seams",
-     "x": 0.485,
-     "y": 0.885,
-     "h": 0.148
     }
    ],
    "review_notes": [

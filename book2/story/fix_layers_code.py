@@ -67,11 +67,27 @@ d, centre, R, crown, n=9, width=3):
         d.line([a, mid, b], fill=0, width=width, joint="curve")
 
 
+def redraw_arc(im, d, c, r, a0, a1, band=16, width=7):
+    """Wipe an outline's bumpy stretch (an annulus sector) and redraw it as one smooth elliptical arc."""
+    import numpy as np
+    a = np.array(im)
+    yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]
+    dx, dy = (xx - c[0]) / r[0], (yy - c[1]) / r[1]
+    rr = np.hypot(dx, dy)
+    ang = (np.degrees(np.arctan2(dy, dx)) + 360) % 360
+    sector = (ang >= a0) & (ang <= a1) & (abs(rr - 1) * min(r) < band / 2)
+    a[sector] = 255
+    im.paste(Image.fromarray(a))
+    d.arc((c[0] - r[0], c[1] - r[1], c[0] + r[0], c[1] + r[1]), a0, a1, fill=0, width=width)
+
+
 FIX = {
     # 7/kota s10: a star on the back of the T-shirt (sheet: the star is on the chest only) -> erase it
     "scene_07_kota_s10": lambda im, d: d.rectangle((430, 455, 491, 572), fill=255),
     # 14/daichi s11: no knee bandage -> a white band just below his left knee (picture right leg)
     "scene_14_daichi_s11": lambda im, d: band(d, 712, 742, (508, 596), (511, 595)),
+    # 18/kota s14: a jagged notch in the ball outline by his left thumb -> wipe it and redraw the smooth arc
+    "scene_18_kota_s14": lambda im, d: redraw_arc(im, d, (411, 599), (77, 81), 232, 334),
     # 21/pip s13: no cuff on his left wrist (the hand flat on the floor) -> a cuff band on that forearm
     "scene_21_pip_s13": lambda im, d: band(d, 712, 742, (640, 680), (644, 684), bow=3),
 }

@@ -35,7 +35,7 @@
    "ref": "AIKO_J",
    "face_visible": false,
    "where": "far behind, small, right side of the picture beside Kota's head",
-   "action": "cups one hand at her mouth and waves the other; high ponytail with a big bow, star team T-shirt",
+   "action": "waves both arms high and calls to Kota with a wide open smile",
    "emotion": "eager, calling",
    "props": [],
    "layer": "aiko"
@@ -96,7 +96,7 @@
     "AIKO_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, faces the viewer, one hand cupped beside her open mouth calling out, the other arm raised high and waving with the open hand, eager. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, her high ponytail with the big ribbon bow, faces the viewer, standing on both feet: both arms raised high above her head waving, both hands open with a thumb and four spread fingers; a wide open smiling mouth calling out, eyebrows raised, bright happy eyes. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "kota",
@@ -142,10 +142,10 @@
   },
   {
    "layer": "kota",
-   "x": 0.27,
-   "y": 0.3,
-   "h": 1.0,
-   "file": "scene_18_kota_s14"
+   "x": 0.25,
+   "y": 0.255,
+   "h": 1.06,
+   "file": "scene_18_kota_s14_fix"
   },
   {
    "erase": [
@@ -162,12 +162,6 @@
     1.0,
     0.47
    ]
-  },
-  {
-   "shape": "seams",
-   "x": 0.485,
-   "y": 0.885,
-   "h": 0.148
   }
  ],
  "review_notes": [
@@ -178,6 +172,7 @@
   "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
   "2026-12-04 batch 7: gate 17/18/19/22 layer faults re-rolled (digits, star, look-alike hair, legs)",
   "2026-12-04 batch 10: the ball in the layer ties both hands; hair strands on the back of the head",
-  "2026-12-04 batch 13: one-handed push pass (Klein draws no two-handed pass); 18 grip as drawn; 19/aiko cheek turn"
+  "2026-12-04 batch 13: one-handed push pass (Klein draws no two-handed pass); 18 grip as drawn; 19/aiko cheek turn",
+  "2026-12-04 batch 15: Aiko waves both arms with an open smile (no hand at the mouth)"
  ]
 }

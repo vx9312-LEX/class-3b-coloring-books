@@ -524,18 +524,18 @@
   "file": "scene_22.png"
  },
  "scene_18.png": {
-  "solid_black_in2": 0.1,
+  "solid_black_in2": 0.29,
   "largest_cores_px": [
-   862,
-   721,
-   255
+   2137,
+   1553,
+   1066
   ],
   "raw_gray_frac": 0.0,
-  "ink_coverage": 0.076,
-  "tiny_white_islands": 81,
-  "colorable_regions": 35,
+  "ink_coverage": 0.083,
+  "tiny_white_islands": 80,
+  "colorable_regions": 30,
   "flags": [],
-  "specks_removed": 36,
+  "specks_removed": 31,
   "fills_opened": 0,
   "file": "scene_18.png"
  },
