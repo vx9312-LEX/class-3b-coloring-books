@@ -66,7 +66,7 @@
    "kind": "background",
    "refs": [],
    "people": 0,
-   "prompt": "An empty school gym seen from high above, from just above and behind the basketball hoop: the round hoop rim and its empty net drawn as outlines in the top foreground of the picture, and far below them the wooden floor with the painted key and a big painted free-throw circle, large and whole in the lower half of the picture, with empty floor all around it. The gym is empty, with no people and no balls."
+   "prompt": "An empty school gym at eye level, seen from the side: at the upper left a plain rectangular backboard drawn as an outline with a small square on it, the round hoop rim under it and the empty net hanging straight down; a long wooden floor below with floorboard lines, the painted key and a big painted free-throw circle on the floor at the right, whole and with empty floor around it; a plain wall with tall windows behind. No people and no balls."
   },
   {
    "id": "kota",
@@ -84,7 +84,7 @@
     "KENTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, his head turned three-quarter toward the left side of the picture: eyebrows raised high, a big friendly smile with his mouth open, calling; his left hand cupped beside his mouth; his right arm raised high with the open hand waving; feet apart, both sneakers flat on the floor. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, his head in profile facing the left side of the picture, his nose and his eyes pointing to the left: eyebrows raised high, a big friendly smile with his mouth open, calling; his left hand cupped beside his mouth; his right arm raised high with the open hand waving; feet apart, both sneakers flat on the floor. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   }
  ],
  "compose": [
@@ -146,6 +146,7 @@
   "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer",
   "2026-12-04 batch 8: poses Klein can draw (ball as subject, named thumb, hands in pockets, front-view pass)",
   "2026-12-04 batch 11: gate 5/6/7/17 action parts (legs, turn, both forearms, lean, drooping pom-poms, high camera)",
-  "2026-12-04 batch 16: drawings that tell the story become the design (spec matched); 5/kota and 7/kota re-rolled"
+  "2026-12-04 batch 16: drawings that tell the story become the design (spec matched); 5/kota and 7/kota re-rolled",
+  "2026-12-04 batch 18: gaze by profile, palms with thumbs outward, house head count, rectangular backboard"
  ]
 }

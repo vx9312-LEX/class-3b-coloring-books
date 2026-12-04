@@ -106,7 +106,7 @@
     "NANA"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Nana from image 1, in her school uniform, sits on a short plain wooden bench drawn as outlines, front view, worried, her eyes looking to the right; two round cheer pom-poms drawn as outlines with white inside droop limply on her lap under her hands."
+   "prompt": "Exactly one child on plain white paper. Nana from image 1, about three and a third heads tall like the others in the book, not chibi, in her school uniform, sits on a short plain wooden bench drawn as outlines, front view, worried, her eyes looking to the right; two round cheer pom-poms drawn as outlines with white inside droop limply on her lap under her hands."
   },
   {
    "id": "yumi",
@@ -115,7 +115,7 @@
     "YUMI"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Yumi from image 1, in her school uniform, with big round glasses drawn as outlines over her eyes, stands in a front view holding a flat clipboard up with both hands so its top edge is just under her nose and it covers her mouth; her worried eyes look to the right side of the picture over the clipboard."
+   "prompt": "Exactly one child on plain white paper. Yumi from image 1, about three and a third heads tall like the others in the book, not chibi, in her school uniform, with big round glasses drawn as outlines over her eyes, stands in a front view holding a flat clipboard up with both hands so its top edge is just under her nose and it covers her mouth; her worried eyes look to the right side of the picture over the clipboard."
   },
   {
    "id": "kota",
@@ -124,7 +124,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing right: he jumps with both feet off the ground and knees bent, both arms stretched up toward the upper right, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand, as if the ball has just left his fingertips; eyes wide looking up to the upper right, mouth open in surprise. His hands are empty."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing right: he jumps with both feet off the ground and knees bent, both arms stretched up toward the upper right, both hands open with the palms facing the viewer and the thumbs pointing outward, four fingers spread on each hand, as if the ball has just left his fingertips; his head tilted back, his eyes looking up at his own fingertips, mouth open in surprise. His hands are empty."
   },
   {
    "id": "mina",
@@ -133,7 +133,7 @@
     "MINA"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Mina from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines on the chest, shorts, socks and sneakers, at the top of a high jump, both feet off the ground with knees bent, three-quarter view facing left: her long right arm stretched straight up with the open hand, palm facing left, five spread fingers; her left arm out to the side with the open hand, five fingers; her long loose hair flying; eyes looking up to the upper left, calm and focused. Her hands are empty. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Mina from image 1, in a Riverside team T-shirt with three wavy lines drawn as outlines on the chest, shorts, socks and sneakers, at the top of a high jump, both feet off the ground with knees bent, three-quarter view facing left: her long right arm stretched straight up with the open hand, palm facing left, five spread fingers; her left arm out to the side with the open hand; her long loose hair flying; her eyes looking at a spot just below her raised palm, calm and focused. Her hands are empty. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   }
  ],
  "compose": [
@@ -198,6 +198,7 @@
   "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
   "2026-12-04 batch 7: gate 17/18/19/22 layer faults re-rolled (digits, star, look-alike hair, legs)",
   "2026-12-04 batch 11: gate 5/6/7/17 action parts (legs, turn, both forearms, lean, drooping pom-poms, high camera)",
-  "2026-12-04 batch 16: drawings that tell the story become the design (spec matched); 5/kota and 7/kota re-rolled"
+  "2026-12-04 batch 16: drawings that tell the story become the design (spec matched); 5/kota and 7/kota re-rolled",
+  "2026-12-04 batch 18: gaze by profile, palms with thumbs outward, house head count, rectangular backboard"
  ]
 }

@@ -1,14 +1,32 @@
 {
  "book": "book2",
  "targets": [
-  "14/daichi~24",
-  "14/daichi~25",
-  "14/daichi~26",
-  "14/daichi~27",
-  "14/daichi~28",
-  "14/daichi~29"
+  "6/bg~10",
+  "6/bg~11",
+  "6/bg~12",
+  "6/bg~13",
+  "6/kenta~10",
+  "6/kenta~11",
+  "6/kenta~12",
+  "6/kenta~13",
+  "17/kota~10",
+  "17/kota~11",
+  "17/kota~12",
+  "17/kota~13",
+  "17/mina~13",
+  "17/mina~14",
+  "17/mina~15",
+  "17/mina~16",
+  "17/nana~14",
+  "17/nana~15",
+  "17/nana~16",
+  "17/nana~17",
+  "17/yumi~6",
+  "17/yumi~7",
+  "17/yumi~8",
+  "17/yumi~9"
  ],
  "size": "816x1024",
  "quant": "Q8_0",
- "run": 33
+ "run": 34
 }
