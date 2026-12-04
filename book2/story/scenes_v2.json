@@ -617,29 +617,31 @@
     },
     {
      "layer": "kota",
-     "x": 0.33,
-     "y": 0.28,
-     "h": 0.5,
-     "file": "scene_05_kota_s2"
+     "x": 0.36,
+     "y": 0.26,
+     "h": 0.42,
+     "file": "scene_05_kota_s3"
     },
     {
      "layer": "daichi",
-     "x": -0.14,
-     "y": 0.42,
-     "h": 0.95
+     "x": -0.06,
+     "y": 0.5,
+     "h": 0.7,
+     "hollow": true
     },
     {
      "layer": "aiko",
-     "x": 0.7,
+     "x": 0.55,
      "y": 0.5,
-     "h": 0.85,
-     "file": "scene_05_aiko_s2"
+     "h": 0.7,
+     "file": "scene_05_aiko_s4",
+     "flip": true
     },
     {
      "shape": "ball",
-     "x": 0.39,
-     "y": 0.68,
-     "h": 0.065
+     "x": 0.44,
+     "y": 0.6,
+     "h": 0.05
     }
    ],
    "review": [
@@ -654,7 +656,7 @@
    ],
    "route": "composite",
    "outfit": "jersey",
-   "story_sentence": "Kota's lone shot bounces off the rim and he looks up surprised, while Kenta stands wide open in the painted circle calling to him with his arms spread.",
+   "story_sentence": "Kota's lone shot bounces off the rim and he looks up surprised, while Kenta stands wide open in the painted circle calling to him with one hand at his mouth and the other waving high.",
    "named": [
     {
      "id": "KOTA",
@@ -671,7 +673,7 @@
      "ref": "KENTA_J",
      "face_visible": true,
      "where": "lower right, alone in the middle of the painted free-throw circle, far from Kota",
-     "action": "spreads both arms wide with open hands, turned toward Kota, calling for the ball",
+     "action": "cups one hand at his mouth and waves the other arm high with an open hand, turned toward Kota, calling for the ball",
      "emotion": "eager, mouth open, calling to Kota",
      "props": [],
      "layer": "kenta"
@@ -740,16 +742,26 @@
      "layer": "bg"
     },
     {
+     "erase": [
+      0.47,
+      0.605,
+      0.57,
+      0.655
+     ]
+    },
+    {
      "layer": "kota",
      "x": 0.06,
-     "y": 0.45,
-     "h": 0.48
+     "y": 0.48,
+     "h": 0.44,
+     "file": "scene_06_kota_s5"
     },
     {
      "layer": "kenta",
      "x": 0.6,
-     "y": 0.5,
-     "h": 0.42
+     "y": 0.44,
+     "h": 0.46,
+     "file": "scene_06_kenta_s4"
     },
     {
      "shape": "ball",
@@ -760,7 +772,8 @@
     }
    ],
    "review": [
-    "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)"
+    "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
+    "2026-12-04: Kenta's call drawn as hand-at-mouth plus a high wave (3/3 seeds); the story line is unchanged"
    ]
   },
   {
@@ -904,25 +917,29 @@
      "layer": "aiko",
      "x": 0.4,
      "y": 0.4,
-     "h": 0.22
+     "h": 0.22,
+     "file": "scene_07_aiko_s4"
     },
     {
      "layer": "sho",
      "x": 0.5,
      "y": 0.43,
-     "h": 0.19
+     "h": 0.19,
+     "file": "scene_07_sho_s4"
     },
     {
      "layer": "daichi",
      "x": 0.0,
      "y": 0.27,
-     "h": 0.7
+     "h": 0.7,
+     "hollow": true
     },
     {
      "layer": "kota",
      "x": 0.6,
-     "y": 0.42,
-     "h": 0.55
+     "y": 0.4,
+     "h": 0.57,
+     "file": "scene_07_kota_s3"
     }
    ],
    "review_notes": [
@@ -1236,19 +1253,22 @@
    ],
    "compose": [
     {
-     "layer": "bg"
+     "layer": "bg",
+     "file": "scene_11_bg_s4"
     },
     {
      "layer": "aiko",
      "x": 0.45,
      "y": 0.24,
-     "h": 0.45
+     "h": 0.45,
+     "file": "scene_11_aiko_s4"
     },
     {
      "layer": "kota",
      "x": 0.04,
      "y": 0.38,
-     "h": 0.58
+     "h": 0.58,
+     "file": "scene_11_kota_s5"
     },
     {
      "shape": "ball",
@@ -1568,46 +1588,42 @@
    ],
    "compose": [
     {
-     "layer": "bg"
+     "layer": "bg",
+     "file": "scene_14_bg_s5"
     },
     {
      "layer": "aiko",
-     "x": 0.62,
-     "y": 0.3,
-     "h": 0.24
+     "x": 0.74,
+     "y": 0.5,
+     "h": 0.18
     },
     {
      "layer": "kenta",
-     "x": 0.79,
-     "y": 0.29,
-     "h": 0.25
+     "x": 0.87,
+     "y": 0.49,
+     "h": 0.19
     },
     {
      "layer": "daichi",
      "x": 0.3,
      "y": 0.27,
      "h": 0.63,
-     "file": "scene_14_daichi_s2"
+     "file": "scene_14_daichi_s5",
+     "hollow": true
     },
     {
      "layer": "kota",
      "x": 0.02,
      "y": 0.56,
      "h": 0.4
-    },
-    {
-     "shape": "ball",
-     "x": 0.48,
-     "y": 0.8,
-     "h": 0.065,
-     "motion": "down"
     }
    ],
    "review_notes": [
     "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
    ],
    "review": [
-    "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)"
+    "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
+    "2026-12-04: daichi s5 draws the ball under his hand between his feet; code ball removed"
    ]
   },
   {
@@ -2008,20 +2024,22 @@
      "layer": "nana",
      "x": 0.7,
      "y": 0.77,
-     "h": 0.2
+     "h": 0.2,
+     "file": "scene_17_nana_s4"
     },
     {
      "layer": "yumi",
      "x": 0.86,
      "y": 0.74,
-     "h": 0.23
+     "h": 0.23,
+     "file": "scene_17_yumi_s4"
     },
     {
      "layer": "kota",
      "x": 0.12,
      "y": 0.4,
      "h": 0.42,
-     "file": "scene_17_kota_fix"
+     "file": "scene_17_kota_s5"
     },
     {
      "layer": "mina",
@@ -2159,10 +2177,24 @@
      "file": "scene_18_bg_fix"
     },
     {
+     "shape": "line",
+     "pts": [
+      [
+       0.0,
+       0.445
+      ],
+      [
+       1.0,
+       0.445
+      ]
+     ]
+    },
+    {
      "layer": "daichi",
      "x": 0.03,
      "y": 0.17,
-     "h": 0.27
+     "h": 0.27,
+     "hollow": true
     },
     {
      "layer": "aiko",
@@ -2174,7 +2206,8 @@
      "layer": "kota",
      "x": 0.12,
      "y": 0.2,
-     "h": 1.25
+     "h": 1.25,
+     "file": "scene_18_kota_s5"
     }
    ],
    "review_notes": [
@@ -2804,6 +2837,13 @@
      "layer": "bg"
     },
     {
+     "shape": "shadow",
+     "x": 0.63,
+     "y": 0.975,
+     "w": 0.22,
+     "h": 0.022
+    },
+    {
      "layer": "mina",
      "x": 0.2,
      "y": 0.08,
@@ -2813,13 +2853,15 @@
      "layer": "kota",
      "x": 0.3,
      "y": 0.26,
-     "h": 0.4
+     "h": 0.4,
+     "file": "scene_22_kota_s4"
     },
     {
      "layer": "sho",
      "x": 0.45,
-     "y": 0.4,
-     "h": 0.62
+     "y": 0.35,
+     "h": 0.6,
+     "file": "scene_22_sho_s5"
     },
     {
      "shape": "ball",

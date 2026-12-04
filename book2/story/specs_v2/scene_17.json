@@ -144,20 +144,22 @@
    "layer": "nana",
    "x": 0.7,
    "y": 0.77,
-   "h": 0.2
+   "h": 0.2,
+   "file": "scene_17_nana_s4"
   },
   {
    "layer": "yumi",
    "x": 0.86,
    "y": 0.74,
-   "h": 0.23
+   "h": 0.23,
+   "file": "scene_17_yumi_s4"
   },
   {
    "layer": "kota",
    "x": 0.12,
    "y": 0.4,
    "h": 0.42,
-   "file": "scene_17_kota_fix"
+   "file": "scene_17_kota_s5"
   },
   {
    "layer": "mina",

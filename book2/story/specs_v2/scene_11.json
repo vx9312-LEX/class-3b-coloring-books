@@ -97,19 +97,22 @@
  ],
  "compose": [
   {
-   "layer": "bg"
+   "layer": "bg",
+   "file": "scene_11_bg_s4"
   },
   {
    "layer": "aiko",
    "x": 0.45,
    "y": 0.24,
-   "h": 0.45
+   "h": 0.45,
+   "file": "scene_11_aiko_s4"
   },
   {
    "layer": "kota",
    "x": 0.04,
    "y": 0.38,
-   "h": 0.58
+   "h": 0.58,
+   "file": "scene_11_kota_s5"
   },
   {
    "shape": "ball",

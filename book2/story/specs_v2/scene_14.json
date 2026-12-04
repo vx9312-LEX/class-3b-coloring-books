@@ -124,45 +124,41 @@
  ],
  "compose": [
   {
-   "layer": "bg"
+   "layer": "bg",
+   "file": "scene_14_bg_s5"
   },
   {
    "layer": "aiko",
-   "x": 0.62,
-   "y": 0.3,
-   "h": 0.24
+   "x": 0.74,
+   "y": 0.5,
+   "h": 0.18
   },
   {
    "layer": "kenta",
-   "x": 0.79,
-   "y": 0.29,
-   "h": 0.25
+   "x": 0.87,
+   "y": 0.49,
+   "h": 0.19
   },
   {
    "layer": "daichi",
    "x": 0.3,
    "y": 0.27,
    "h": 0.63,
-   "file": "scene_14_daichi_s2"
+   "file": "scene_14_daichi_s5",
+   "hollow": true
   },
   {
    "layer": "kota",
    "x": 0.02,
    "y": 0.56,
    "h": 0.4
-  },
-  {
-   "shape": "ball",
-   "x": 0.48,
-   "y": 0.8,
-   "h": 0.065,
-   "motion": "down"
   }
  ],
  "review_notes": [
   "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
  ],
  "review": [
-  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)"
+  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
+  "2026-12-04: daichi s5 draws the ball under his hand between his feet; code ball removed"
  ]
 }

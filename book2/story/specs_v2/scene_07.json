@@ -139,25 +139,29 @@
    "layer": "aiko",
    "x": 0.4,
    "y": 0.4,
-   "h": 0.22
+   "h": 0.22,
+   "file": "scene_07_aiko_s4"
   },
   {
    "layer": "sho",
    "x": 0.5,
    "y": 0.43,
-   "h": 0.19
+   "h": 0.19,
+   "file": "scene_07_sho_s4"
   },
   {
    "layer": "daichi",
    "x": 0.0,
    "y": 0.27,
-   "h": 0.7
+   "h": 0.7,
+   "hollow": true
   },
   {
    "layer": "kota",
    "x": 0.6,
-   "y": 0.42,
-   "h": 0.55
+   "y": 0.4,
+   "h": 0.57,
+   "file": "scene_07_kota_s3"
   }
  ],
  "review_notes": [

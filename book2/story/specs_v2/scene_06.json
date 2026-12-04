@@ -6,7 +6,7 @@
  ],
  "route": "composite",
  "outfit": "jersey",
- "story_sentence": "Kota's lone shot bounces off the rim and he looks up surprised, while Kenta stands wide open in the painted circle calling to him with his arms spread.",
+ "story_sentence": "Kota's lone shot bounces off the rim and he looks up surprised, while Kenta stands wide open in the painted circle calling to him with one hand at his mouth and the other waving high.",
  "named": [
   {
    "id": "KOTA",
@@ -23,7 +23,7 @@
    "ref": "KENTA_J",
    "face_visible": true,
    "where": "lower right, alone in the middle of the painted free-throw circle, far from Kota",
-   "action": "spreads both arms wide with open hands, turned toward Kota, calling for the ball",
+   "action": "cups one hand at his mouth and waves the other arm high with an open hand, turned toward Kota, calling for the ball",
    "emotion": "eager, mouth open, calling to Kota",
    "props": [],
    "layer": "kenta"
@@ -92,16 +92,26 @@
    "layer": "bg"
   },
   {
+   "erase": [
+    0.47,
+    0.605,
+    0.57,
+    0.655
+   ]
+  },
+  {
    "layer": "kota",
    "x": 0.06,
-   "y": 0.45,
-   "h": 0.48
+   "y": 0.48,
+   "h": 0.44,
+   "file": "scene_06_kota_s5"
   },
   {
    "layer": "kenta",
    "x": 0.6,
-   "y": 0.5,
-   "h": 0.42
+   "y": 0.44,
+   "h": 0.46,
+   "file": "scene_06_kenta_s4"
   },
   {
    "shape": "ball",
@@ -112,6 +122,7 @@
   }
  ],
  "review": [
-  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)"
+  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
+  "2026-12-04: Kenta's call drawn as hand-at-mouth plus a high wave (3/3 seeds); the story line is unchanged"
  ]
 }

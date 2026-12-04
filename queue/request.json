@@ -1,26 +1,14 @@
 {
  "book": "book2",
  "targets": [
-  "19/daichi~6",
-  "19/daichi~7",
-  "19/daichi~8",
-  "19/aiko~6",
-  "19/aiko~7",
-  "19/aiko~8",
-  "19/kenta~6",
-  "19/kenta~7",
-  "19/kenta~8",
-  "21/pip~6",
-  "21/pip~7",
-  "21/pip~8",
-  "21/mina~6",
-  "21/mina~7",
-  "21/mina~8",
-  "21/aiko~6",
-  "21/aiko~7",
-  "21/aiko~8"
+  "17/mina~6",
+  "17/mina~7",
+  "17/mina~8",
+  "22/mina~6",
+  "22/mina~7",
+  "22/mina~8"
  ],
  "size": "816x1024",
  "quant": "Q8_0",
- "run": 17
+ "run": 18
 }

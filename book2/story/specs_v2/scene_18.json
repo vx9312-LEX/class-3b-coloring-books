@@ -114,10 +114,24 @@
    "file": "scene_18_bg_fix"
   },
   {
+   "shape": "line",
+   "pts": [
+    [
+     0.0,
+     0.445
+    ],
+    [
+     1.0,
+     0.445
+    ]
+   ]
+  },
+  {
    "layer": "daichi",
    "x": 0.03,
    "y": 0.17,
-   "h": 0.27
+   "h": 0.27,
+   "hollow": true
   },
   {
    "layer": "aiko",
@@ -129,7 +143,8 @@
    "layer": "kota",
    "x": 0.12,
    "y": 0.2,
-   "h": 1.25
+   "h": 1.25,
+   "file": "scene_18_kota_s5"
   }
  ],
  "review_notes": [

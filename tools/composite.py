@@ -9,7 +9,7 @@ How it works: every figure layer is black line art on blank white. The outside w
 image border (after sealing small gaps in the outlines), so everything else is the figure's silhouette. The
 silhouette (with a thin white halo) is scaled, its lines are thickened to match the background's line weight,
 and it is pasted over the background, later layers covering earlier ones. Output is pure black and white.
-compose entries: {"layer": id, "x": left, "y": top, "h": height}  as fractions of the page; "flip": true mirrors; "rot": degrees tilts;
+compose entries: {"layer": id, "x": left, "y": top, "h": height}  as fractions of the page; "flip": true mirrors; "rot": degrees tilts; "hollow": true opens solid black;
                  "file": stem picks a chosen candidate (e.g. scene_03_kota_s2), --pick overrides it.
                  {"shape": "ball"|"clock", "x", "y" (centre), "h" (diameter), "motion", "angle"} is drawn in code on top
                  (a ball in flight or under a palm, a clock with one hand and no numbers: things klein gets wrong).
@@ -45,6 +45,17 @@ def stroke_px(ink):
     d = cv2.distanceTransform(ink, cv2.DIST_L2, 5)
     v = d[(ink > 0) & (d > 0)]
     return 4 * float(np.median(v)) if v.size else 0.0
+
+
+def hollow(ink, core=15, min_area=1200):
+    """Solid black patches (hair, hems) copied from an old sheet become outlines: every black area wide enough to hold
+    a core x core square and larger than min_area px is whitened inside, leaving its rim. Pupils stay (too small)."""
+    k = cv2.getStructuringElement(cv2.MORPH_RECT, (core, core))
+    cores = cv2.erode(ink.astype(np.uint8), k)
+    n, lab, stats, _ = cv2.connectedComponentsWithStats(cores, connectivity=8)
+    big = np.isin(lab, [i for i in range(1, n) if stats[i, cv2.CC_STAT_AREA] >= min_area]).astype(np.uint8)
+    grow = cv2.dilate(big, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (core - 8, core - 8)))
+    return ink * (1 - grow)
 
 
 def cutout(ink):
@@ -203,7 +214,10 @@ def compose(bg_path, items, out_path, shapes=(), erase=()):
     report = []
     placed = []
     for i, (path, x, y, h, flip, *rest) in enumerate(items):
-        ink, mask = cutout(to_bw(path))
+        bw = to_bw(path)
+        if len(rest) > 1 and rest[1]:
+            bw = hollow(bw)
+        ink, mask = cutout(bw)
         hgt = (h or 0.5) * H
         if x is None:
             x = (0.05 + 0.9 * i / max(len(items), 1))
@@ -255,7 +269,7 @@ def main():
     raw = ROOT / "pages" / "raw"
     path = lambda c: raw / (picks.get(c["layer"], c.get("file", f"scene_{n:02d}_{c['layer']}")) + ".png")
     comp = spec["compose"]
-    items = [(path(c), c.get("x"), c.get("y"), c.get("h"), c.get("flip"), c.get("rot", 0)) for c in comp[1:] if "layer" in c]
+    items = [(path(c), c.get("x"), c.get("y"), c.get("h"), c.get("flip"), c.get("rot", 0), c.get("hollow", False)) for c in comp[1:] if "layer" in c]
     shapes = [c for c in comp if "shape" in c]
     erase = [c["erase"] for c in comp if "erase" in c]
     out = pathlib.Path(a.out or (raw / f"scene_{n:02d}.png"))
