@@ -1,0 +1,13 @@
+{
+ "target": "17/nana~6",
+ "seed": 13717,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 2691,
+ "mode": "v2-figure",
+ "refs": [
+  "ref_1_nana.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Nana. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nExactly one child on plain white paper. Nana from image 1, in her school uniform, sits on a short plain wooden bench drawn as outlines, front view, head bowed and shoulders low, worried, her eyes looking to the right side of the picture. In her lap she holds two big round cheer pom-poms drawn as outlines of many thin strips, white inside, hanging limp toward the floor.\n\nThe figures stand on a completely blank white background: full bodies visible from the top of the hair to the shoes, no ground line, no shadow, no scenery, nothing else in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}
