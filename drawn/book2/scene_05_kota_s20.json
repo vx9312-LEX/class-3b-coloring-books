@@ -1,0 +1,13 @@
+{
+ "target": "5/kota~20",
+ "seed": 40505,
+ "size": "816x1024",
+ "quant": "Q8_0",
+ "steps": 4,
+ "seconds": 1990,
+ "mode": "v2-figure",
+ "refs": [
+  "ref_1_kota_j.png"
+ ],
+ "prompt": "Reference image 1 is the design sheet of Kota. Draw each of them exactly as designed there (same hair, face, body size and accessories) in the new pose described below; do not copy the sheet's standing pose or blank background.\n\nExactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, dribbling one basketball drawn as a white outline with its curved seam lines while running toward the viewer, three-quarter view turned to the left of the picture: the basketball bounces beside his right knee and his right hand is open and pressing down on top of the ball, five fingers spread over it; his left arm swings back, the hand loose; body leaning forward, one sneaker on the floor and the other lifted behind; eyes looking ahead and up, fierce and focused.\n\nThe figures stand on a completely blank white background: full bodies visible from the top of the hair to the shoes, no ground line, no shadow, no scenery, nothing else in the picture.\n\nBlack ink outline drawing on pure white paper, a page of a children's coloring book in classic 1990s Japanese anime style: bold clean outlines of even medium weight, big expressive eyes, childlike proportions. Every shape is a closed outline left white inside: hair, clothes, shoes, emblems and balls are white with black outlines. Flat white areas only, no shading, no grey, no black-filled areas, no text. Every person has one head, two arms with five-fingered hands, two legs and two shoes; seated children show both knees and both shoes."
+}
