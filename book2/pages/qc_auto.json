@@ -460,18 +460,18 @@
   "file": "scene_07.png"
  },
  "scene_17.png": {
-  "solid_black_in2": 0.05,
+  "solid_black_in2": 0.04,
   "largest_cores_px": [
    497,
    318,
-   142
+   53
   ],
   "raw_gray_frac": 0.0,
   "ink_coverage": 0.128,
-  "tiny_white_islands": 270,
-  "colorable_regions": 66,
+  "tiny_white_islands": 294,
+  "colorable_regions": 67,
   "flags": [],
-  "specks_removed": 107,
+  "specks_removed": 111,
   "fills_opened": 0,
   "file": "scene_17.png"
  },
@@ -524,21 +524,21 @@
   "file": "scene_22.png"
  },
  "scene_18.png": {
-  "solid_black_in2": 0.66,
+  "solid_black_in2": 0.96,
   "largest_cores_px": [
-   2110,
-   1430,
-   1425
+   3688,
+   2132,
+   2110
   ],
   "raw_gray_frac": 0.0,
-  "ink_coverage": 0.103,
-  "tiny_white_islands": 48,
-  "colorable_regions": 32,
+  "ink_coverage": 0.107,
+  "tiny_white_islands": 46,
+  "colorable_regions": 26,
   "flags": [
    "large solid black areas"
   ],
-  "specks_removed": 3,
-  "fills_opened": 2,
+  "specks_removed": 24,
+  "fills_opened": 0,
   "file": "scene_18.png"
  },
  "scene_21_kota_s2.png": {

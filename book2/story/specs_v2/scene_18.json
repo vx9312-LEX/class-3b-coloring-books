@@ -105,7 +105,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper, seen from the waist up. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, front view, close: he holds one basketball tight against his chest; the backs of both hands face the viewer, four fingers of each hand curled over the top and sides of the ball, the thumbs underneath; his body faces the viewer but his head turns to his right and his eyes slide sideways to look back over his shoulder to the right side of the picture; knitted eyebrows, tense and unsure, one sweat drop on his cheek drawn as an outline."
+   "prompt": "Exactly one child on plain white paper, seen from the waist up. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, front view, close: he holds one basketball low in front of his belly with both hands, so the big star outline on the chest of his T-shirt shows clearly above the ball; the backs of both hands face the viewer with the fingers curled round the ball; his body faces the viewer but his head turns to his right and his eyes slide sideways to look over his shoulder to the right side of the picture; knitted eyebrows, tense and unsure, one sweat drop on his cheek drawn as an outline."
   }
  ],
  "compose": [
@@ -144,7 +144,7 @@
    "x": 0.12,
    "y": 0.2,
    "h": 1.25,
-   "file": "scene_18_kota_s5"
+   "file": "scene_18_kota_s9"
   }
  ],
  "review_notes": [
@@ -152,6 +152,7 @@
  ],
  "review": [
   "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
-  "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
+  "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
+  "2026-12-04 batch 7: gate 17/18/19/22 layer faults re-rolled (digits, star, look-alike hair, legs)"
  ]
 }

@@ -106,7 +106,7 @@
     "NANA"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Nana from image 1, in her school uniform, sits on a short plain wooden bench drawn as outlines, front view, head bowed and shoulders low, worried, her eyes looking to the right side of the picture. In her lap she holds two big round cheer pom-poms drawn as outlines of many thin strips, white inside, hanging limp toward the floor."
+   "prompt": "Exactly one child on plain white paper. Nana from image 1, in her school uniform, sits on a short plain wooden bench drawn as outlines, front view, head bowed and shoulders low, worried, her eyes looking to the right side of the picture. She holds two separate round cheer pom-poms, one in each hand, resting on her knees: each pom-pom is a round puff drawn as an outline with a few thin strip lines and white inside, no black."
   },
   {
    "id": "yumi",
@@ -124,7 +124,7 @@
     "KOTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing right: he jumps with both feet off the ground and knees bent, both arms stretched up toward the upper right with both hands open, five spread fingers each, as if the ball has just left his fingertips; eyes wide looking up to the upper right, mouth open in surprise. His hands are empty."
+   "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing right: he jumps with both feet off the ground and knees bent, both arms stretched up toward the upper right, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand, as if the ball has just left his fingertips; eyes wide looking up to the upper right, mouth open in surprise. His hands are empty."
   },
   {
    "id": "mina",
@@ -139,6 +139,13 @@
  "compose": [
   {
    "layer": "bg"
+  },
+  {
+   "shape": "shadow",
+   "x": 0.62,
+   "y": 0.87,
+   "h": 0.03,
+   "w": 0.16
   },
   {
    "layer": "nana",
@@ -165,7 +172,8 @@
    "layer": "mina",
    "x": 0.42,
    "y": 0.2,
-   "h": 0.55
+   "h": 0.55,
+   "file": "scene_17_mina_s9"
   },
   {
    "shape": "ball",
@@ -178,6 +186,7 @@
   "2026-12-03 redo after gate run wf_0c6e6ba5-855 (REDO): composite route, one child per layer with that child's own sheet; the ball in motion (and the clock) drawn in code; sizes and depth set in compose; Kota's sweatband and wristbands named only in his layer, every other child 'bare forehead and bare wrists'."
  ],
  "review": [
-  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)"
+  "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
+  "2026-12-04 batch 7: gate 17/18/19/22 layer faults re-rolled (digits, star, look-alike hair, legs)"
  ]
 }

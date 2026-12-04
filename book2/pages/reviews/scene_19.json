@@ -1,43 +1,43 @@
 {
  "image": "book2/pages/raw/scene_19.png",
  "scene": 19,
- "model": "FLUX.2 klein 4B layers picked by the hard per-layer gate, composed by tools/composite.py (tilt, code bottles)",
+ "model": "FLUX.2 klein 4B layers + code composite",
  "expected": {
   "story_sentence": "At the end of the time-out the five teammates stand in a tight ring and shout ONE TEAM!, all ten arms thrown up together from the middle of the ring, Kota and big Daichi facing us with wide open happy shouts.",
   "named": {
    "KOTA": {
-    "signature": "tall upswept crest of three big spikes, white sweatband on forehead, a wristband on each wrist, small (same height as Sho)",
-    "action": "throws both arms straight up from the middle of the ring, wristbands high; far side, centre-left, facing us",
+    "signature": "tall upswept crest of three big spikes, white sweatband across the forehead, a wristband on each wrist, small (same height as Sho)",
+    "action": "far side of the ring centre-left, facing us, throws both arms straight up from the middle of the ring",
     "emotion": "determined grin, mouth open in a shout",
-    "outfit": "star team T-shirt, shorts, sneakers",
+    "outfit": "star team T-shirt, shorts",
     "props": []
    },
    "DAICHI": {
-    "signature": "tallest and broadest boy, messy crown of short spiky hair with scalloped fringe, knee bandage",
-    "action": "throws both arms straight up; far side centre-right beside Kota, a full head higher",
+    "signature": "tallest and broadest, messy crown of short spiky hair with scalloped fringe, bandage on one knee",
+    "action": "far side centre-right beside Kota, facing us, head a full head higher than Kota's, both arms straight up",
     "emotion": "determined wide grin, mouth open in a shout",
-    "outfit": "star team T-shirt, shorts, sneakers",
+    "outfit": "star team T-shirt, shorts",
     "props": []
    },
    "AIKO": {
-    "signature": "long high ponytail with a big ribbon bow",
-    "action": "back view at the left edge, cut at the shoulder, both arms up toward the middle",
-    "emotion": "eager, body leaning in",
-    "outfit": "team T-shirt, shorts",
+    "signature": "high ponytail with a big ribbon bow, pointed tips",
+    "action": "foreground left edge, back view, both arms up toward the middle",
+    "emotion": "eager, leaning in",
+    "outfit": "star team T-shirt, shorts",
     "props": []
    },
    "SHO": {
-    "signature": "one tall spiky tuft, one of the two smallest",
-    "action": "back view at bottom centre, only head, shoulders and one arm visible, jumping a little with arms up",
-    "emotion": "excited",
-    "outfit": "team T-shirt, shorts",
+    "signature": "smallest, messy hair with one tall spiky tuft on top",
+    "action": "bottom centre, back view, head with tall tuft and arms up, lower than the hand pile",
+    "emotion": "excited, head tipped up",
+    "outfit": "star team T-shirt",
     "props": []
    },
    "KENTA": {
-    "signature": "swept-back spiky hair in five big points, plain ears",
-    "action": "back view at the right edge, cut at the shoulder, arms up, left cheek/ear/nose tip in profile",
-    "emotion": "eager, body leaning in",
-    "outfit": "team T-shirt, shorts",
+    "signature": "short spiky hair swept up and back in five large sharp points",
+    "action": "foreground right edge, back view, both arms up toward the middle",
+    "emotion": "eager, leaning in",
+    "outfit": "star team T-shirt, shorts",
     "props": []
    }
   },
@@ -51,10 +51,10 @@
    "towel": 1,
    "basketball": 0
   },
-  "setting": "sideline of the gym court during the time-out: the team bench with folded towels and two water bottles behind the ring, a plain wall above",
+  "setting": "sideline of the gym court during the time-out: team bench with folded towels and two water bottles behind the ring, plain wall above",
   "idea": "ten raised hands meet in one bunch above the middle of the ring like the burst at the top of a firework, and we look up between three very different heads of hair: a ponytail with a bow, a tiny tuft and swept-back spikes"
  },
- "blind_readback": "5 people: 2 boys facing viewer in star T-shirts cheering (small one with headband and two wristbands, tall one with spiky hair), 3 kids seen from behind with arms up (long-ponytail girl with bow at left, small spiky kid in center, big spiky kid at right; girl and right kid high-five in center). Wooden floor, back table with 2 bottles and a towel. Oddities: small boy's hand sits on tall boy's face, crown-like hair spikes, tangled high-five fingers, stray bottle outline behind tall boy.",
+ "blind_readback": "Five children on a wooden floor: two boys in back facing viewer with arms up cheering (left one with spiky hair, headband and two wristbands, fierce grin; right one with spiky hair and a star T-shirt, big smile), and three kids in front seen from behind with arms raised (left girl with long ponytail and big bow, center and right spiky-haired kids that look alike). Ten open hands, one water bottle at left. Oddities: star boy's legs drawn as a strange cylinder shape, front-right kid's left arm emerges from the hair area with a black mark, partial 'R' on the star shirt. Story told: three kids seen from behind raise their hands to cheer and reach for two excited boys in front of them, as if celebrating a win with high fives.",
  "observed": {
   "people_total": 5,
   "named_counts": {
@@ -64,7 +64,12 @@
    "SHO": 1,
    "KENTA": 1
   },
-  "lookalike_pairs": [],
+  "lookalike_pairs": [
+   [
+    "SHO",
+    "KENTA"
+   ]
+  ],
   "signature_misuse": [],
   "roles": {
    "KOTA": {
@@ -72,178 +77,188 @@
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Crest, sweatband, two wristbands, star T-shirt, both arms up, determined open-mouth grin. But his raised left hand (image right) is pasted flat over Daichi's cheek and jaw, although Kota stands beside/behind at a smaller scale - depth conflict."
+    "note": "Matches KOTA_J: three-spike crest, sweatband, two wristbands, determined open-mouth grin, both arms up, centre-left behind Aiko. Star on chest hidden behind Aiko's bow (acceptable)."
    },
    "DAICHI": {
     "action_ok": true,
     "emotion_ok": true,
-    "outfit_ok": true,
+    "outfit_ok": false,
     "prop_ok": true,
-    "note": "Tallest, a full head above Kota, both arms up, wide open shout, star T-shirt. Spiky crown matches DAICHI_J sheet. Only ONE leg drawn: floor boards show through under the left half of his shorts; knee bandage not visible."
+    "note": "Face and hair match DAICHI_J and his head is clearly higher than Kota's. But his sleeve carries a stray letter-like 'R' (the sheet says plain sleeves), and below the shorts his legs are a single malformed cylinder/cup shape, so no knee bandage and no readable legs."
    },
    "AIKO": {
     "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Back view at left with ponytail and big bow, arms up. Ponytail hangs beside the torso in the gap rather than on her back/shoulder."
+    "note": "Ponytail with big bow, back view at left, both arms up. Her raised left hand at the far left has only 4 digits."
    },
    "SHO": {
     "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Back view centre with arms up, but drawn as a whole small body down to shorts at the frame bottom at the same depth as Aiko and Kenta, about 60% of their height (toddler-sized) - the spec wanted only head, shoulders and arm low at bottom centre. Sheet says Sho is the same height as Kota, not a toddler."
+    "note": "Back view at bottom centre with arms up, but his hair is an all-round crown of spikes with no single tall tuft, so he is not recognisable as Sho and reads as a copy of the right boy. He is the largest head on the page (closest to camera), not visibly the smallest."
    },
    "KENTA": {
     "action_ok": true,
     "emotion_ok": true,
     "outfit_ok": true,
     "prop_ok": true,
-    "note": "Back view right with arms up and ear showing; the requested cheek/nose profile is absent and the hair is a big blank spiky mass. Small black filled artifact by his ear/arm."
+    "note": "Back view at right edge, arms up; spiky hair not clearly swept back in five points; near-identical to the centre boy from behind."
    }
   },
   "props": {
-   "team bench": 1,
-   "water bottle": 2,
-   "towel": 1,
+   "team bench": 0,
+   "water bottle": 1,
+   "towel": 0,
    "basketball": 0
   },
   "hands": {
    "visible": 10,
-   "wrong": 2,
-   "note": "Eight hands read as clean five-digit hands. The two hands meeting in the centre (Aiko's right, Kenta's left) have interlaced, merged fingers with no clear overlap order. Kota's hand on Daichi's face is five-fingered but sits in the wrong depth."
+   "wrong": 1,
+   "note": "Aiko's raised left hand at the far left edge (about x 0-180, y 700-860) has 3 fingers + thumb, fully on the page. The other 9 have 5 digits with correct thumb sides."
   },
   "limb_errors": [
-   "Daichi: second leg missing - only one leg and one sneaker drawn, floor lines visible under the left half of his shorts hem; he stands on one leg with both arms up",
-   "Centre: Aiko's and Kenta's hands interpenetrate with merged fingers",
-   "Kota's raised hand lies flat over Daichi's cheek and mouth (hand pasted on a face)",
-   "Small black filled artifact with broken lines beside Kenta's ear/left sleeve"
+   "Aiko: left hand has 4 digits (3 fingers + thumb).",
+   "Daichi: legs below the shorts are drawn as one tube/cup-like cylinder with bands, not two legs.",
+   "Kenta: left arm rises from behind his own hair with a small black wedge where it meets the hair (about x1130, y1110)."
   ],
-  "text_marks": [],
-  "setting_ok": true,
-  "story_match": true
+  "text_marks": [
+   "letter-like 'R' at the edge of Daichi's right sleeve (about x1200, y800)"
+  ],
+  "setting_ok": false,
+  "story_match": false
  },
  "human_reality": [
   {
    "id": "H1",
    "item": "proportions fit the age and sheets",
    "result": "pass",
-   "note": "Kota, Daichi and the large back views fit the house style; Sho's figure is judged under H2."
+   "note": "Kota and Daichi faces/heads match their sheets; back-view kids are cropped, no full heights to measure."
   },
   {
    "id": "H2",
-   "item": "relative heights",
-   "result": "fail",
-   "note": "Sho stands at the same depth as Aiko and Kenta (shorts end at the frame bottom like theirs, he overlaps the ponytail) but is about 60% of their height; the sheets make Sho the same height as Kota and only a little smaller than Kenta/Aiko. Daichi a full head above Kota is correct (reality fact met)."
+   "item": "relative heights match sheets and life",
+   "result": "pass",
+   "note": "Daichi's head sits clearly higher than Kota's (about half to two-thirds of a head; spec wanted a full head). Front kids are bigger because they are nearest the camera. Daichi's hidden feet leave his standing height unverified."
   },
   {
    "id": "H3",
-   "item": "joints bend right, hands on correct sides",
-   "result": "pass",
-   "note": "Elbows natural, thumbs on the correct sides where readable."
+   "item": "joints bend right, hands on correct sides, anatomy",
+   "result": "fail",
+   "note": "Aiko's 4-digit hand; Daichi's legs drawn as one cylinder shape; Kenta's left arm starts from his hair with a black wedge."
   },
   {
    "id": "H4",
    "item": "contact is real",
-   "result": "fail",
-   "note": "Daichi has one foot on the floor and no second leg; centre hands interpenetrate; Kota's hand is pasted onto Daichi's face. Spec reality 'every raised arm runs unbroken to an open five-fingered hand' fails at the centre pair."
+   "result": "na",
+   "note": "Nobody holds anything; no feet visible."
   },
   {
    "id": "H5",
    "item": "balance",
-   "result": "fail",
-   "note": "Daichi balances on a single leg with both arms overhead because the other leg is missing."
+   "result": "pass",
+   "note": "All upright, arms up."
   },
   {
    "id": "H6",
    "item": "object scale",
    "result": "pass",
-   "note": "Bench, two bottles and folded towel are sensible sizes; no ball (correct)."
+   "note": "The one water bottle is plausibly sized."
   },
   {
    "id": "H7",
    "item": "physics",
-   "result": "fail",
-   "note": "Aiko's ponytail hangs in the air beside her torso instead of lying on her back or over her shoulder."
+   "result": "pass",
+   "note": "Aiko's ponytail hangs down; clothes hang naturally."
   },
   {
    "id": "H8",
    "item": "gaze and attention",
    "result": "pass",
-   "note": "Back-view children face the two boys; the two boys shout outward, fine for a team cheer."
+   "note": "Kota and Daichi look toward the group/viewer; back-view kids face them."
   },
   {
    "id": "H9",
    "item": "emotion in face and body",
    "result": "pass",
-   "note": "Open mouths, raised arms, open chests read as joy."
+   "note": "Open-mouth shouts and raised arms read as joy."
   },
   {
    "id": "H10",
-   "item": "behaviour and clothing fit",
-   "result": "pass",
-   "note": "Team T-shirts and shorts at a gym time-out; open mouths only, no lettering."
+   "item": "behaviour and clothing fit place",
+   "result": "fail",
+   "note": "Spec reality: a time-out at the bench, but no bench, no towels and only one bottle; the scene reads as an empty floor. Stray 'R' on Daichi's plain team sleeve."
   },
   {
    "id": "H11",
    "item": "group looks real, no clones",
-   "result": "pass",
-   "note": "Ponytail girl, crest-and-sweatband Kota, tall Daichi, small Sho, big Kenta differ by size and hair, though four boys share spiky hair."
+   "result": "fail",
+   "note": "Centre (Sho) and right (Kenta) back views are near-identical spiky crowns, same shirt, same pose; Sho's tall tuft and smallness are missing."
   },
   {
    "id": "H12",
    "item": "safe and gentle",
    "result": "pass",
-   "note": "Nothing unsafe or immodest."
+   "note": "Nothing unsafe."
   }
  ],
  "variety": {
-  "camera": "medium shot, over-shoulder from behind three back-view children",
+  "camera": "over-shoulder medium, slightly low eye-level (page 18 was close-up eye-level on Kota alone)",
   "same_as_previous_page": false,
-  "distinct_silhouettes": true
+  "distinct_silhouettes": false
  },
  "creativity": {
   "survived": false,
-  "note": "The ten hands do not meet in one firework-like bunch above the middle: they are spread around the frame and only two meet (tangled) in the centre. The three heads of hair are a ponytail with bow, a full spiky head (not a tiny tuft) and a blank spiky mass, so the 'three very different heads' contrast is only partly there."
+  "note": "The ten hands do not meet in one bunch above the middle; they are spread around the page edges like separate waves (front kids reach toward the two back boys). Of the three different heads of hair only the ponytail-with-bow reads; the tiny tuft and the swept-back spikes look the same."
  },
  "lineart": {
   "width_px": 2100,
   "height_px": 2625,
   "dpi": 300,
-  "ink_coverage": 0.105,
-  "solid_black_in2": 0.04,
+  "ink_coverage": 0.107,
+  "solid_black_in2": 0.03,
   "grey": 0.0,
-  "regions": 31,
-  "tiny_regions": 59,
-  "line_px": 11.2,
-  "line_pt": 2.69
+  "regions": 29,
+  "tiny_regions": 48,
+  "line_px": 12.0,
+  "line_pt": 2.88
  },
  "code_fixable": [
-  "small black filled artifact beside Kenta's ear/left sleeve (about x1420-1460, y1490-1560 in the 2100x2625 page)"
+  "erase the small black wedge where Kenta's left arm meets his hair (about x1110-1160, y1080-1150)",
+  "erase the letter-like 'R' on Daichi's right sleeve edge (about x1190-1220, y780-820)"
  ],
  "lesson": {
-  "learned": "Composing a ring from separately drawn full-figure layers fails at the overlaps: a layer placed in front of another (Kota over Daichi, Aiko and Kenta at the centre) pastes hands onto faces and merges fingers, and a full-body layer scaled small at the same foreground depth (Sho) reads as a toddler, because the compositor knows nothing about depth or where limbs should stop.",
-  "apply": "For ring/huddle pages, set layer order strictly by depth (far children first, foreground last), place far children so their hands sit beside not over another face, keep the centre hands of two foreground layers at least a hand-width apart, crop small foreground children (Sho) to head-and-shoulders at the bottom edge as the spec says, and check each figure layer has both legs before picking it.",
-  "detect": "After composing, crop the centre where hands meet, every face that another layer crosses, and each standing figure's feet; count legs and look for floor lines showing through a body, merged fingers, and compare each foreground figure's head size with its neighbours at the same depth (should be within about 20%).",
-  "when": "Every composite page with more than three children overlapping, especially group cheers, huddles and hand-piles where arms converge to the middle, and any page with a small character drawn in the foreground."
+  "learned": "Compositing five separately drawn arms-up children did not make a ring, because each layer was posed facing a different way and placed by position only, so the hands spread to the page edges instead of meeting in the middle, and the two spiky back-view boys came out as clones because a back view drops the faces that told Sho and Kenta apart.",
+  "apply": "For a huddle page, draw the meeting hands as one shared code element or one layer at the centre, give every back-view child a silhouette difference that survives from behind (Sho a single very tall tuft and visibly smaller head scaled down in compose, Kenta clearly swept-back points), and draw the bench, towels and bottles in code if the background layer drops them.",
+  "detect": "Blind reader's story said 'three kids reach for two boys' instead of a ring, both readers flagged the centre and right backs as copies, a prop count showed 0 bench, 0 towels and 1 bottle against 1/1/2, and zoomed crops found a 4-digit hand and a cylinder in place of Daichi's legs.",
+  "when": "Any page with three or more back-view children, any team huddle or high-five page built by layer compositing, and any spec whose props live only in the background layer."
  },
  "gate": {
   "verdict": "REDO",
   "redo": [
-   "limb error: Daichi: second leg missing - only one leg and one sneaker drawn, floor lines visible under the left half of his shorts hem; he stands on one leg with both arms up",
-   "limb error: Centre: Aiko's and Kenta's hands interpenetrate with merged fingers",
-   "limb error: Kota's raised hand lies flat over Daichi's cheek and mouth (hand pasted on a face)",
-   "limb error: Small black filled artifact with broken lines beside Kenta's ear/left sleeve",
-   "2 hand(s) with a wrong finger count (Eight hands read as clean five-digit hands. The two hands meeting in the centre (Aiko's right, Kenta's left) have interlaced, merged fingers with no clear overlap order. Kota's hand on Daichi's face is five-fingered but sits in the wrong depth.)",
-   "real-life check H2 failed: Sho stands at the same depth as Aiko and Kenta (shorts end at the frame bottom like theirs, he overlaps the ponytail) but is about 60% of their height; the sheets make Sho the same height as Kota and only a little smaller than Kenta/Aiko. Daichi a full head above Kota is correct (reality fact met).",
-   "real-life check H4 failed: Daichi has one foot on the floor and no second leg; centre hands interpenetrate; Kota's hand is pasted onto Daichi's face. Spec reality 'every raised arm runs unbroken to an open five-fingered hand' fails at the centre pair.",
-   "real-life check H5 failed: Daichi balances on a single leg with both arms overhead because the other leg is missing.",
-   "real-life check H7 failed: Aiko's ponytail hangs in the air beside her torso instead of lying on her back or over her shoulder.",
+   "look-alike people: ['SHO', 'KENTA']",
+   "limb error: Aiko: left hand has 4 digits (3 fingers + thumb).",
+   "limb error: Daichi: legs below the shorts are drawn as one tube/cup-like cylinder with bands, not two legs.",
+   "limb error: Kenta: left arm rises from behind his own hair with a small black wedge where it meets the hair (about x1130, y1110).",
+   "text or logo-like mark: letter-like 'R' at the edge of Daichi's right sleeve (about x1200, y800)",
+   "DAICHI: wrong outfit (Face and hair match DAICHI_J and his head is clearly higher than Kota's. But his sleeve carries a stray letter-like 'R' (the sheet says plain sleeves), and below the shorts his legs are a single malformed cylinder/cup shape, so no knee bandage and no readable legs.)",
+   "team bench: 0 drawn, spec says 1",
+   "water bottle: 1 drawn, spec says 2",
+   "towel: 0 drawn, spec says 1",
+   "1 hand(s) with a wrong finger count (Aiko's raised left hand at the far left edge (about x 0-180, y 700-860) has 3 fingers + thumb, fully on the page. The other 9 have 5 digits with correct thumb sides.)",
+   "wrong setting",
+   "the picture does not tell the scene's story (law 6)",
+   "real-life check H3 failed: Aiko's 4-digit hand; Daichi's legs drawn as one cylinder shape; Kenta's left arm starts from his hair with a black wedge.",
+   "real-life check H10 failed: Spec reality: a time-out at the bench, but no bench, no towels and only one bottle; the scene reads as an empty floor. Stray 'R' on Daichi's plain team sleeve.",
+   "real-life check H11 failed: Centre (Sho) and right (Kenta) back views are near-identical spiky crowns, same shirt, same pose; Sho's tall tuft and smallness are missing.",
+   "two people share a silhouette (law 4)",
    "the page's idea line is not visible (law 7)"
   ],
   "fix": [
-   "fix in code: small black filled artifact beside Kenta's ear/left sleeve (about x1420-1460, y1490-1560 in the 2100x2625 page)"
+   "fix in code: erase the small black wedge where Kenta's left arm meets his hair (about x1110-1160, y1080-1150)",
+   "fix in code: erase the letter-like 'R' on Daichi's right sleeve edge (about x1190-1220, y780-820)"
   ],
   "incomplete": [],
   "warnings": []

@@ -516,7 +516,7 @@
      "ref": "KOTA_J",
      "face_visible": true,
      "where": "middle distance, centre, in the gap between the two raised hands, whole body visible",
-     "action": "dribbles one basketball at full speed toward the basket and the viewer, leaning forward, the ball in mid-bounce just below his right hand beside his front foot, left arm swinging back",
+     "action": "dribbles one basketball at full speed toward the basket and the viewer, leaning forward, his open right hand on top of the ball as it bounces beside his right knee, left arm swinging back",
      "emotion": "fierce, focused, eyes locked on the rim above",
      "props": [
       "basketball"
@@ -590,7 +590,7 @@
       "KOTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, runs straight toward the viewer while dribbling: body leaning forward, left sneaker flat on the floor, right foot lifted behind him; his right arm hangs down at his side with the open hand flat, palm facing the floor, at the height of his right knee, as if pushing a ball down; his left fist pumps at his chest; each visible hand has a thumb and four fingers; eyes look straight ahead past the viewer, fierce and focused. His hands are empty."
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view turned to the left of the picture, running fast while dribbling one basketball drawn as a white outline with its curved seam lines: the ball bounces low beside his right knee and his right hand is open wide on top of the ball, fingers spread over it; his left arm swings back; body leaning forward, one sneaker on the floor and the other lifted behind; eyes fixed ahead, fierce and focused."
     },
     {
      "id": "daichi",
@@ -646,7 +646,8 @@
    ],
    "review": [
     "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
-    "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
+    "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
+    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
    ]
   },
   {
@@ -664,7 +665,7 @@
      "ref": "KOTA_J",
      "face_visible": true,
      "where": "lower left, on the floor a few steps in front of the hoop",
-     "action": "has just landed from his jump shot, both feet on the floor, his right shooting arm still raised high in the follow-through, left arm low at his side",
+     "action": "has just landed from his jump shot, both feet on the floor, his right arm still raised high with the hand open and fingers spread, left arm low at his side",
      "emotion": "surprised, wide eyes and open mouth, staring up at the ball",
      "props": [],
      "layer": "kota"
@@ -726,7 +727,7 @@
       "KOTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing left, has just landed after a shot: both sneakers flat on the floor, his right arm stretched up and forward toward the upper left with the wrist bent forward so the fingers hang down like a swan's neck, his left hand low at his side; head tilted back, eyes looking up to the upper left, surprised, round open mouth. His hands are empty."
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, side view facing left, has just landed after a shot: both sneakers flat on the floor, his right arm stretched high toward the upper left with the hand open, palm facing forward, a thumb and four fingers spread wide; his left arm hangs low at his side; head tilted back, eyes looking up to the upper left, surprised, round open mouth. His hands are empty."
     },
     {
      "id": "kenta",
@@ -775,7 +776,8 @@
    "review": [
     "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
     "2026-12-04: Kenta's call drawn as hand-at-mouth plus a high wave (3/3 seeds); the story line is unchanged",
-    "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
+    "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
+    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
    ]
   },
   {
@@ -793,7 +795,7 @@
      "ref": "DAICHI_J",
      "face_visible": true,
      "where": "left foreground, standing, a full head taller than Kota",
-     "action": "rests his open right hand on his own chest and looks down at Kota; his left arm hangs relaxed at his side",
+     "action": "leans a little toward Kota with both hands clasped behind his back and looks down at him gently",
      "emotion": "gentle, worried frown with kind eyes (not angry)",
      "props": [],
      "layer": "daichi"
@@ -803,7 +805,7 @@
      "ref": "KOTA_J",
      "face_visible": true,
      "where": "right foreground, standing, turned half away from Daichi",
-     "action": "hugs one basketball against his chest with both arms, his shoulder turned toward Daichi",
+     "action": "hugs one basketball against his chest with both arms wrapped round it, his shoulder turned toward Daichi",
      "emotion": "pouting, eyes on the floor",
      "props": [
       "basketball"
@@ -899,7 +901,7 @@
       "DAICHI_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, a white bandage wrapped around his left knee, stands upright in a three-quarter view turned to the right, looking down to the right with a gentle, worried frown and kind eyes; his right hand rests open and flat on his own chest, the thumb on top and four fingers together pointing across the chest; his left arm hangs relaxed at his side. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, a white bandage wrapped around his left knee, three-quarter view turned to the right, leaning a little forward toward the right, both hands clasped behind his back so they are hidden, looking down to the right with a gentle, worried frown and kind eyes, his mouth a little open as he speaks softly. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     },
     {
      "id": "kota",
@@ -908,7 +910,7 @@
       "KOTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, turned away from the viewer in a lost profile, seen from behind his left shoulder: he hugs one basketball against his chest with both arms, his head bowed, only his cheek, the tip of his nose and a pouting lower lip showing, eyes looking down at the floor, shoulders hunched."
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, turned away from the viewer in a lost profile, seen from behind his left shoulder, the back of his T-shirt plain with no star: both arms wrapped tightly around one basketball drawn as a white outline with its curved seam lines held against his chest so his hands are hidden behind the ball; head bowed, only his cheek, the tip of his nose and a pouting lower lip showing, eyes looking down, shoulders hunched."
     }
    ],
    "compose": [
@@ -949,7 +951,8 @@
    ],
    "review": [
     "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
-    "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
+    "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
+    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
    ]
   },
   {
@@ -1172,7 +1175,7 @@
      "ref": "KOTA_J",
      "face_visible": true,
      "where": "left third, three-quarter view facing right so his frown is visible, the far hoop behind him at the left edge",
-     "action": "has just pushed a two-handed chest pass toward the right: both arms stretched straight out in front at chest height, hands open with thumbs turned down, his front foot stepping forward",
+     "action": "has just pushed a two-handed chest pass toward the right: both arms stretched straight out at chest height, both hands open with spread fingers, palms toward the right, his front foot stepping forward",
      "emotion": "doubtful frown, eyebrows knitted, but trying",
      "props": [
       "basketball (just left his hands)"
@@ -1251,7 +1254,7 @@
       "KOTA_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view, body turned to the right: he has just made a two-handed chest pass to the right: both arms stretched straight out in front of his chest toward the right side of the picture, the two hands side by side a hand-width apart, each on its own wrist, palms facing outward and thumbs pointing down; right foot stepping forward; eyebrows knitted in a doubtful frown, but trying. His hands are empty."
+     "prompt": "Exactly one child on plain white paper. Kota from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, with a plain white sweatband across his forehead below his three big spikes of hair and a plain wristband with no marks on each wrist, all drawn as outlines, three-quarter front view, body turned to the right, both arms fully visible from the shoulders: he has just made a two-handed chest pass to the right: both arms stretched straight out toward the right side of the picture at chest height, both hands open with all five fingers spread, palms pushed flat toward the right, the two hands apart with a gap between them, neither hand touching the other; right foot stepping forward; eyebrows knitted in a doubtful frown. His hands are empty."
     }
    ],
    "compose": [
@@ -1286,7 +1289,8 @@
    ],
    "review": [
     "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
-    "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
+    "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
+    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
    ]
   },
   {
@@ -1491,7 +1495,7 @@
      "ref": "DAICHI_J",
      "face_visible": true,
      "where": "centre, the biggest figure",
-     "action": "stands with feet wide apart, knees bent and both feet flat, pushing the one basketball down with his right hand so it bounces on the floor between his feet, his left hand open low behind his left knee ready to catch it",
+     "action": "stands with feet wide apart, knees bent and both feet flat, his open right hand on top of the one basketball as it bounces on the floor between his feet, his left hand open low behind his left knee",
      "emotion": "tongue out in concentration",
      "props": [
       "basketball"
@@ -1578,7 +1582,7 @@
       "DAICHI_J"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, a white bandage wrapped around his left knee, front view: feet wide apart, both knees deeply bent, body bent forward; his right arm reaches down between his knees with the open hand flat, palm facing the ground at knee height, away from his shorts; his left arm reaches back behind his left knee with the open hand ready; each visible hand has a thumb and four fingers; head bent forward, eyes looking down at the ground between his feet; tongue out in concentration. His hands are empty. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+     "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, a white bandage wrapped around his left knee, three-quarter front view: feet wide apart and both sneakers flat on the floor, knees deeply bent, body bent forward; one basketball drawn as a white outline with its curved seam lines is bouncing on the floor between his feet and his right hand is open on top of the ball, fingers spread over it; his left hand is open with five spread fingers, low behind his left knee; head bent, eyes looking down at the ball, tongue out in concentration. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
     },
     {
      "id": "kota",
@@ -1628,7 +1632,8 @@
    "review": [
     "2026-12-04 batch 2: layers rewritten after gate wf_fc421510-055 (lessons 23-28)",
     "2026-12-04: daichi s5 draws the ball under his hand between his feet; code ball removed",
-    "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate"
+    "2026-12-04 batch 5: re-roll failing layers under the hard per-layer gate",
+    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
    ]
   },
   {
@@ -2026,6 +2031,13 @@
      "layer": "bg"
     },
     {
+     "shape": "shadow",
+     "x": 0.62,
+     "y": 0.87,
+     "h": 0.03,
+     "w": 0.16
+    },
+    {
      "layer": "nana",
      "x": 0.7,
      "y": 0.77,
@@ -2050,7 +2062,8 @@
      "layer": "mina",
      "x": 0.42,
      "y": 0.2,
-     "h": 0.55
+     "h": 0.55,
+     "file": "scene_17_mina_s9"
     },
     {
      "shape": "ball",
@@ -2212,7 +2225,7 @@
      "x": 0.12,
      "y": 0.2,
      "h": 1.25,
-     "file": "scene_18_kota_s5"
+     "file": "scene_18_kota_s9"
     }
    ],
    "review_notes": [
@@ -2699,7 +2712,7 @@
       "PIP"
      ],
      "people": 1,
-     "prompt": "Exactly one child on plain white paper. Pip from image 1, in the Riverside team shirt from image 1 with three wavy lines drawn as outlines across the chest, shorts, white socks and sneakers, his short messy hair and round cheeks as in image 1, a plain cuff on his left wrist and nothing on his forehead, sits on the floor where he fell, side view facing left: his right knee bent up with that sneaker flat on the floor; his left leg lies straight along the floor toward the left, knee down, its whole shin, sock and second sneaker drawn fully; two legs and two sneakers in total; his left hand flat on the floor behind him; his right arm reaching up toward the upper left with a bent elbow and an open hand, a thumb and four fingers; looking up to the upper left with a grateful little smile; the insides of the shorts drawn white."
+     "prompt": "Exactly one child on plain white paper. Pip from image 1, in the Riverside team shirt from image 1 with three wavy lines drawn as outlines across the chest, shorts, socks and sneakers, his short messy hair and round cheeks as in image 1, a plain cuff on his left wrist and nothing on his forehead, sits on the floor where he fell, side view facing left: his right knee is bent up with that sneaker flat on the floor close to his hip; his left leg is stretched straight out far to the left with its own sneaker at the far left end, a wide gap of empty floor between the two sneakers; his left hand flat on the floor behind him; his right arm reaching up toward the upper left with the hand open, a thumb and four spread fingers; looking up to the upper left with a grateful little smile."
     }
    ],
    "compose": [
@@ -2748,7 +2761,8 @@
     "2026-12-04: bg redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
     "2026-12-04 batch 3: Pip's own curls (not Kota's crest), Mina's wave lines and clean eyes",
     "2026-12-04 batch 4: Pip and Mina from the fixed wave-shirt sheets; far girls three and a half heads tall, turned to the boys",
-    "2026-12-04 batch 5b: Pip re-roll with the second leg described concretely (3/3 seeds merged or stumped legs)"
+    "2026-12-04 batch 5b: Pip re-roll with the second leg described concretely (3/3 seeds merged or stumped legs)",
+    "2026-12-04 batch 6: hands hidden by a real thing, open spread palms, or the ball drawn in the layer"
    ]
   },
   {

@@ -110,7 +110,7 @@
     "DAICHI_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest, knee-length shorts, white socks and sneakers, front view, standing on both feet: both arms thrown straight up high above the head, both hands open with five spread fingers; head tilted up, mouth wide open in a big happy shout, his hair drawn only as outlines with white inside. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Daichi from image 1, in a plain team T-shirt with one big five-pointed star drawn as an outline on the chest only, the shorts hems drawn as outlines with white inside, knee-length shorts, white socks and sneakers, both sleeves plain with no letters, seen from the hips up, front view: both arms thrown straight up high above the head, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand; head tilted up, mouth wide open in a big happy shout, his messy short spiky hair drawn only as outlines with white inside. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "aiko",
@@ -119,7 +119,7 @@
     "AIKO_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: she stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers; her long high ponytail with a big ribbon bow hangs forward over her right shoulder, and the back of her head is smooth round hair that ends in one smooth curved line above a bare neck. The face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Aiko from image 1, in a team T-shirt seen from the back, the back of the T-shirt and both sleeves plain with no star, no letters and nothing on them, knee-length shorts, white socks and sneakers, seen from directly behind: she stands on both feet with both arms thrown straight up high above the head, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand; her long high ponytail with a big ribbon bow hangs forward over her right shoulder, and the back of her head is smooth round hair that ends in one smooth curved line above a bare neck. The face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "kenta",
@@ -128,7 +128,7 @@
     "KENTA_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from behind and a little from his left side: he stands on both feet with both arms thrown straight up high above the head, both hands open with five spread fingers; his head is turned so his left cheek, left ear and the tip of his nose show in profile, his swept-back spiky hair points backward. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Kenta from image 1, in a team T-shirt seen from the back, the back of the T-shirt and both sleeves plain with no star, no letters and nothing on them, knee-length shorts, white socks and sneakers, seen from behind and a little from his left side: he stands on both feet with both arms thrown straight up high above the head, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand; his head is turned so his left cheek, left ear and the tip of his nose show in profile; his hair is combed straight back: long flat spikes lying back along the head and pointing down to his nape, none standing up. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   },
   {
    "id": "sho",
@@ -137,7 +137,7 @@
     "SHO_J"
    ],
    "people": 1,
-   "prompt": "Exactly one child on plain white paper. Sho from image 1, in a team T-shirt seen from the back, the back of the T-shirt plain with nothing on it, knee-length shorts, white socks and sneakers, seen from directly behind: he jumps a little with both arms thrown straight up high above the head, both hands open with five spread fingers; we see the back of his head with the tall tuft of messy hair; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
+   "prompt": "Exactly one child on plain white paper. Sho from image 1, in a team T-shirt seen from the back, the back of the T-shirt and both sleeves plain with no star, no letters and nothing on them, knee-length shorts, white socks and sneakers, seen from directly behind: he jumps a little with both arms thrown straight up high above the head, both hands open with the palms facing forward, a thumb and four fingers spread wide on each hand; we see the back of his head: his hair is short and close to the head all round, with ONE single tall tuft standing straight up from the top of his head like a candle flame; the face is hidden. Bare forehead and bare wrists: nothing on the head and nothing on the wrists."
   }
  ],
  "compose": [
@@ -204,6 +204,7 @@
   "2026-12-04: bg redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
   "2026-12-04: pile redrawn - first try drew people/shoes into it (negative 'no people' ignored); now described positively as bare architecture / only hands",
   "2026-12-04 batch 3: hand pile dropped (lesson 29); the ONE TEAM! shout with all arms up",
-  "2026-12-04 batch 4: clean Daichi sheet; back views told apart by silhouette; ring recomposed with hidden far legs and code bottles"
+  "2026-12-04 batch 4: clean Daichi sheet; back views told apart by silhouette; ring recomposed with hidden far legs and code bottles",
+  "2026-12-04 batch 7: gate 17/18/19/22 layer faults re-rolled (digits, star, look-alike hair, legs)"
  ]
 }

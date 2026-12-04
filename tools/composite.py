@@ -157,14 +157,50 @@ def draw_shape(canvas, c, target):
             cv2.line(canvas, pt(sx, sy), pt(sx + ux * L, sy + uy * L), 1, max(2, t * 2 // 3), cv2.LINE_8)
 
 
-UNDER = ("shadow", "line", "bottle")      # code shapes drawn on the background, before the figures
+UNDER = ("shadow", "line", "bottle", "bench", "towel")   # code shapes drawn on the background, before the figures
+
+
+def outline_polys(canvas, polys, T):
+    for poly in polys:
+        poly = np.array(poly, np.int32)
+        cv2.fillPoly(canvas, [poly], 0)
+        cv2.polylines(canvas, [poly], True, 1, T, cv2.LINE_8)
 
 
 def draw_under(canvas, c, target):
     """{"shape": "shadow", "x", "y" = centre, "w", "h" = oval size (page fractions)}: outline oval under a jumper.
-    {"shape": "line", "pts": [[x, y], [x, y], ...]}: a floor line or edge (page fractions)."""
+    {"shape": "line", "pts": [[x, y], [x, y], ...]}: a floor line or edge (page fractions).
+    {"shape": "bench", "x" = centre, "y" = floor under the legs, "w", "h"}: a plain wooden team bench, seat plank in
+    perspective with a front edge, two legs.
+    {"shape": "towel", "x" = centre, "y" = bottom, "w", "h"}: a folded towel with fold lines and a fringe."""
     H, W = canvas.shape
     t = max(2, int(round(target * 2 / 3)))
+    T = max(2, int(round(target)))
+    if c["shape"] == "bench":
+        w, h, cx, yb = c["w"] * W, c["h"] * H, c["x"] * W, c["y"] * H
+        x0, x1, ys = cx - w / 2, cx + w / 2, yb - h
+        leg = 0.07 * w
+        legs = [[[x0 + 0.08 * w + dx, ys], [x0 + 0.08 * w + dx + leg, ys], [x0 + 0.08 * w + dx + leg, yb],
+                 [x0 + 0.08 * w + dx, yb]] for dx in (0, w * 0.84 - leg)]
+        top = [[x0 + 0.04 * w, ys - 0.28 * h], [x1 - 0.04 * w, ys - 0.28 * h], [x1, ys - 0.12 * h], [x0, ys - 0.12 * h]]
+        front = [[x0, ys - 0.12 * h], [x1, ys - 0.12 * h], [x1, ys + 0.06 * h], [x0, ys + 0.06 * h]]
+        outline_polys(canvas, legs + [top, front], T)
+        for k in (1, 2):                                  # plank lines on the seat
+            y = ys - 0.28 * h + k * 0.16 * h / 3
+            cv2.line(canvas, (int(x0 + 0.04 * w), int(y)), (int(x1 - 0.04 * w), int(y)), 1, t, cv2.LINE_8)
+        return
+    if c["shape"] == "towel":
+        w, h, cx, yb = c["w"] * W, c["h"] * H, c["x"] * W, c["y"] * H
+        x0, x1, y0 = cx - w / 2, cx + w / 2, yb - h
+        outline_polys(canvas, [[[x0, y0 + 0.1 * h], [x1 - 0.06 * w, y0], [x1, yb - 0.1 * h], [x0 + 0.06 * w, yb]]], T)
+        for f in (0.38, 0.68):                            # fold lines
+            cv2.line(canvas, (int(x0 + 0.03 * w), int(y0 + f * h)), (int(x1 - 0.03 * w), int(y0 + (f - 0.1) * h)), 1, t,
+                     cv2.LINE_8)
+        for k in range(6):                                # fringe
+            x = x0 + 0.1 * w + k * 0.14 * w
+            yy = yb - 0.02 * h - k * 0.016 * h
+            cv2.line(canvas, (int(x), int(yy)), (int(x - 0.02 * w), int(yy + 0.16 * h)), 1, t, cv2.LINE_8)
+        return
     if c["shape"] == "bottle":                    # "x" = centre, "y" = bottom, "h" = height: a plain water bottle
         h = c["h"] * H
         w, cx, yb = 0.36 * h, c["x"] * W, c["y"] * H
